@@ -35,7 +35,7 @@
         {
           "id": "F30-dd", "w": "dd",
           "q": "Womit kann man eine Manie verwechseln? Was musst du abklären?",
-          "mnemo": { "kind": "Checkliste", "text": "Startcheck vor dem RAKETEN-Start: Schon mal? – Körper? – Stoff? – Stimmen?" },
+          "mnemo": { "kind": "Checkliste", "text": "Vier Fragen, bevor du „Manie“ sagst: Schon mal? – Körper? – Stoff? – Stimmen?" },
           "need": 3,
           "points": [
             { "k": "Schon mal?", "t": "Bipolare Störung (F31)", "d": "frühere manische oder depressive Episoden erfragen" },
@@ -47,7 +47,7 @@
         {
           "id": "F30-hilft", "w": "hilft",
           "q": "Was hilft bei einer akuten Manie, und worauf musst du als Heilpraktiker*in achten?",
-          "mnemo": { "kind": "Bild", "text": "Die RAKETE landen: bremsen (Medikamente vom Arzt), in den Hangar (Klinik, Reize abschirmen), Motor aus (Schlaf), Flugschule (Psychoedukation)." },
+          "mnemo": { "kind": "Kernsatz", "text": "„Bremsen, abschirmen, schützen, vorbeugen“: Medikamente bremsen, Klinik und Ruhe schirmen ab, Betreuung schützt vor den Folgen, Psychoedukation beugt der nächsten Phase vor." },
           "need": 3,
           "points": [
             { "k": "Klinik", "t": "Oft stationäre Behandlung", "d": "fehlende Krankheitseinsicht; bei Selbst- oder Fremdgefährdung Unterbringung nach PsychKG" },
@@ -149,15 +149,15 @@
         {
           "id": "F32-zusatz", "w": "woran",
           "q": "Nenne die sieben Zusatzsymptome der depressiven Episode.",
-          "mnemo": { "kind": "Bild", "text": "Vier zischende Schlangen und eine KAZe: S-S-S-S = Selbstwert, Schuld, Suizidgedanken, Schlaf · K-A-Z = Konzentration, Appetit, Zukunft schwarz." },
+          "mnemo": { "kind": "Kernsatz", "text": "Sieben Zusatzsymptome in vier Bereichen: das Denken (Konzentration), das Ich (Selbstwert, Schuld), die Zukunft (schwarz, Suizidgedanken) und der Körper (Schlaf, Appetit)." },
           "points": [
-            { "k": "S", "t": "Selbstwertgefühl und Selbstvertrauen vermindert" },
-            { "k": "S", "t": "Schuldgefühle, Gefühle von Wertlosigkeit" },
-            { "k": "S", "t": "Suizidgedanken oder -handlungen", "d": "auch Selbstverletzung" },
-            { "k": "S", "t": "Schlafstörungen" },
-            { "k": "K", "t": "Konzentration und Aufmerksamkeit vermindert" },
-            { "k": "A", "t": "Appetit vermindert" },
-            { "k": "Z", "t": "Zukunft schwarz", "d": "negative und pessimistische Zukunftsperspektiven" }
+            { "k": "Ich", "t": "Selbstwertgefühl und Selbstvertrauen vermindert" },
+            { "k": "Ich", "t": "Schuldgefühle, Gefühle von Wertlosigkeit" },
+            { "k": "Zukunft", "t": "Suizidgedanken oder -handlungen", "d": "auch Selbstverletzung" },
+            { "k": "Körper", "t": "Schlafstörungen" },
+            { "k": "Denken", "t": "Konzentration und Aufmerksamkeit vermindert" },
+            { "k": "Körper", "t": "Appetit vermindert" },
+            { "k": "Zukunft", "t": "Zukunft schwarz", "d": "negative und pessimistische Zukunftsperspektiven" }
           ]
         },
         {

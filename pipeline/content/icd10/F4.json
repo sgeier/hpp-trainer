@@ -1,0 +1,709 @@
+{
+  "_info": "F4 Neurotische, Belastungs- und somatoforme Störungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien) und gängigen Lehrbuchangaben; Häufigkeiten sind Lehrbuchzahlen. Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F40", "block": "F4", "code": "F40", "codes": ["F40"], "name": "Phobische Störungen (Agoraphobie, soziale Phobie, spezifische Phobien)",
+      "ask": "Erzähl mir etwas zu den Phobien.",
+      "short": "Angst, die durch bestimmte, eigentlich ungefährliche Situationen oder Objekte ausgelöst wird. Diese werden gemieden oder nur mit Angst ertragen; schon der Gedanke daran löst Erwartungsangst aus.",
+      "cards": [
+        {
+          "id": "F40-was", "w": "was",
+          "q": "Was ist eine Phobie? Nenne die gemeinsamen Merkmale aller phobischen Störungen.",
+          "mnemo": { "kind": "Akronym", "text": "Die 5 V der Phobie: Vor etwas · Vorher schon Angst · Vermeiden · Vernunft sagt „übertrieben“ · Vegetativ." },
+          "need": 4,
+          "points": [
+            { "k": "Vor etwas", "t": "Angst vor bestimmten Situationen oder Objekten", "d": "die objektiv ungefährlich sind; außerhalb davon wenig Angst" },
+            { "k": "Vorher", "t": "Erwartungsangst", "d": "schon der Gedanke an die Situation macht Angst („Angst vor der Angst“)" },
+            { "k": "Vermeiden", "t": "Vermeidung oder Aushalten nur unter starker Angst", "d": "Vermeidung hält die Angst aufrecht" },
+            { "k": "Vernunft", "t": "Betroffene erkennen, dass die Angst übertrieben oder unvernünftig ist", "d": "Abgrenzung zum Wahn" },
+            { "k": "Vegetativ", "t": "Körperliche Angstsymptome", "d": "Herzrasen, Zittern, Schwitzen, Übelkeit – bis zur Panikattacke" }
+          ]
+        },
+        {
+          "id": "F40-formen", "w": "formen",
+          "q": "Welche phobischen Störungen unterscheidet die ICD-10?",
+          "mnemo": { "kind": "Bild", "text": "Platz – Publikum – Spinne: Angst auf dem Marktplatz (Agora), Angst vor dem Publikum (sozial), Angst vor der Spinne (spezifisch)." },
+          "points": [
+            { "k": "F40.0", "t": "Agoraphobie", "d": "Menschenmengen, öffentliche Plätze, Reisen allein oder weit weg von zu Hause; ohne (F40.00) oder mit Panikstörung (F40.01)" },
+            { "k": "F40.1", "t": "Soziale Phobie", "d": "Angst vor prüfender Betrachtung und Bewertung durch andere" },
+            { "k": "F40.2", "t": "Spezifische (isolierte) Phobie", "d": "auf eng umschriebene Situationen oder Objekte begrenzt: Tiere, Höhe, Enge, Blut …" }
+          ],
+          "more": "Agoraphobie ist hier mehr als „Platzangst“: Gemeint ist Angst vor Orten, von denen eine Flucht schwierig wäre oder wo keine Hilfe verfügbar ist."
+        },
+        {
+          "id": "F40-agora", "w": "woran",
+          "q": "Woran erkennst du eine Agoraphobie? In welchen Situationen tritt die Angst auf?",
+          "mnemo": { "kind": "Bild", "text": "Allein auf dem Marktplatz (Agora), weit weg von daheim: viele Menschen, offener Platz, niemand dabei, langer Heimweg – und kein Notausgang." },
+          "need": 4,
+          "points": [
+            { "k": "Menge", "t": "Menschenmengen", "d": "Kaufhaus, Konzert, Schlange an der Kasse" },
+            { "k": "Platz", "t": "Öffentliche Plätze" },
+            { "k": "Allein", "t": "Allein reisen", "d": "Bus, Bahn, Auto, Flugzeug" },
+            { "k": "Weit", "t": "Reisen weit weg von zu Hause" },
+            { "k": "Ausgang", "t": "Kern: Angst, nicht flüchten zu können oder keine Hilfe zu bekommen", "d": "z. B. bei einer Panikattacke oder Ohnmacht" }
+          ],
+          "more": "Nach den Forschungskriterien müssen mindestens 2 der 4 Situationen gefürchtet oder gemieden werden. Häufig zusammen mit Panikstörung (F40.01); im Extremfall wird das Haus nicht mehr verlassen."
+        },
+        {
+          "id": "F40-sozial", "w": "woran",
+          "q": "Woran erkennst du eine soziale Phobie?",
+          "mnemo": { "kind": "Geschichte", "text": "Auf der Party: Alle Blicke auf ihn – er wird rot, die Hände zittern, er will nur weg. Also greift er zum Glas. Und das kennt er schon seit der Schulzeit." },
+          "need": 4,
+          "points": [
+            { "k": "Blicke", "t": "Angst vor prüfender Betrachtung durch andere", "d": "in eher kleinen Gruppen (nicht in Menschenmengen); Angst, sich peinlich zu verhalten" },
+            { "k": "Rot", "t": "Typische Körpersymptome", "d": "Erröten, Händezittern, Übelkeit, Harndrang, Blickkontakt vermeiden" },
+            { "k": "Weg", "t": "Vermeidung sozialer Situationen", "d": "Reden halten, essen vor anderen, Partys, Telefonieren" },
+            { "k": "Glas", "t": "Erhöhtes Risiko für Alkohol- und Medikamentenmissbrauch", "d": "als Selbstmedikation" },
+            { "k": "Schule", "t": "Beginn meist in der Jugend", "d": "Männer und Frauen etwa gleich häufig; oft niedriges Selbstwertgefühl und Furcht vor Kritik" }
+          ],
+          "more": "Aufrechterhaltend wirken erhöhte Selbstaufmerksamkeit und Sicherheitsverhalten (z. B. Hände verstecken, kaum sprechen). Die soziale Phobie gehört zu den häufigsten Angststörungen."
+        },
+        {
+          "id": "F40-spez", "w": "woran",
+          "q": "Was kennzeichnet spezifische Phobien? Nenne typische Auslöser und eine Besonderheit.",
+          "mnemo": { "kind": "Kernsatz", "text": "Tiere, Natur, Situationen – und Blut: die einzige Phobie, bei der man umkippt statt wegzulaufen. Fast alle beginnen schon in der Kindheit." },
+          "need": 3,
+          "points": [
+            { "k": "Tiere", "t": "Tiere", "d": "Spinnen, Schlangen, Hunde, Insekten" },
+            { "k": "Natur", "t": "Natur und Umwelt", "d": "Höhe, Gewitter, Wasser, Dunkelheit" },
+            { "k": "Situation", "t": "Bestimmte Situationen", "d": "Fliegen, Aufzug, Tunnel, enge Räume (Klaustrophobie), Zahnarzt" },
+            { "k": "Blut", "t": "Blut-Spritzen-Verletzungs-Phobie: Ohnmacht möglich", "d": "nach kurzem Anstieg fallen Blutdruck und Puls ab" },
+            { "k": "Kindheit", "t": "Beginn meist in der Kindheit oder im frühen Erwachsenenalter", "d": "unbehandelt oft jahrzehntelang" }
+          ],
+          "more": "Bei der Blut-Spritzen-Verletzungs-Phobie hilft statt Entspannung die „Angewandte Anspannung“ (Muskeln anspannen, damit der Blutdruck nicht abfällt)."
+        },
+        {
+          "id": "F40-wen", "w": "wen",
+          "q": "Wen treffen Phobien? Häufigkeit, Geschlecht, typisches Erkrankungsalter.",
+          "mnemo": { "kind": "Zahlenregel", "text": "Kind – Jugend – Erwachsen: erst die Spinne, dann die Bühne, dann der Marktplatz." },
+          "need": 4,
+          "points": [
+            { "k": "häufig", "t": "Angststörungen sind zusammen die häufigsten psychischen Störungen", "d": "Lehrbuchzahl: ca. 15 % der Erwachsenen pro Jahr; spezifische Phobien sind die häufigste Form" },
+            { "k": "Frauen", "t": "Frauen etwa doppelt so häufig", "d": "Ausnahme: soziale Phobie etwa gleich verteilt" },
+            { "k": "Kind", "t": "Spezifische Phobie beginnt in der Kindheit" },
+            { "k": "Jugend", "t": "Soziale Phobie beginnt in der Jugend" },
+            { "k": "Erwachsen", "t": "Agoraphobie und Panikstörung beginnen meist im jungen Erwachsenenalter", "d": "etwa zwischen 20 und 30" },
+            { "k": "Folgen", "t": "Häufige Folgen: Depression, Alkohol- und Medikamentenmissbrauch" }
+          ]
+        },
+        {
+          "id": "F40-dd", "w": "dd",
+          "q": "Womit kann man eine Phobie verwechseln? Was klärst du ab?",
+          "mnemo": { "kind": "Checkliste", "text": "Fünf Fragen an die Angst: Kommt sie aus heiterem Himmel? – War sie schon immer da? – Glaubt er ihr? – Ist er einfach leer? – Steckt der Körper dahinter?" },
+          "need": 3,
+          "points": [
+            { "k": "Himmel", "t": "Panikstörung (F41.0)", "d": "Attacken ohne bestimmten Auslöser" },
+            { "k": "Immer", "t": "Ängstlich-vermeidende Persönlichkeitsstörung (F60.6)", "d": "durchgehendes Muster seit der Jugend, in allen Lebensbereichen" },
+            { "k": "Glaubt", "t": "Wahn bei Schizophrenie oder wahnhafter Störung", "d": "Angst wird nicht als übertrieben erkannt (keine Einsicht)" },
+            { "k": "Leer", "t": "Depression", "d": "Rückzug aus Antriebs- und Freudlosigkeit, nicht aus Angst" },
+            { "k": "Körper", "t": "Körperliche Ursachen und Substanzen", "d": "Schilddrüsenüberfunktion, Herzrhythmusstörungen, Koffein, Entzug von Alkohol oder Benzodiazepinen" }
+          ]
+        },
+        {
+          "id": "F40-hilft", "w": "hilft",
+          "q": "Wie behandelt man Phobien?",
+          "mnemo": { "kind": "Bild", "text": "Die Angstkurve ist ein Berg: Wer oben umdreht, lernt nur, dass Flucht hilft. Wer drüberläuft, lernt: Die Angst geht von allein." },
+          "need": 4,
+          "points": [
+            { "k": "Expo", "t": "Exposition (Konfrontation) – Mittel der Wahl", "d": "in vivo oder in sensu; schrittweise (systematische Desensibilisierung nach Wolpe) oder massiert (Flooding/Reizüberflutung)" },
+            { "k": "Kurve", "t": "Angstkurve vollständig durchlaufen: Habituation", "d": "in der Situation bleiben, bis die Angst deutlich sinkt" },
+            { "k": "Bleiben", "t": "Kein Flucht- und Sicherheitsverhalten", "d": "Reaktionsverhinderung" },
+            { "k": "Kopf", "t": "Kognitive Umstrukturierung", "d": "Katastrophengedanken prüfen; bei sozialer Phobie zusätzlich soziales Kompetenztraining" },
+            { "k": "Medis", "t": "Medikamente ärztlich: SSRI/SNRI", "d": "Benzodiazepine nur kurzfristig: Abhängigkeitsgefahr, und sie verhindern den Lerneffekt der Exposition" }
+          ],
+          "more": "Systematische Desensibilisierung: Entspannung lernen, Angsthierarchie aufstellen, Stufe für Stufe konfrontieren. Benzodiazepine nach langer Einnahme nie abrupt absetzen, sondern ärztlich ausschleichen."
+        }
+      ]
+    },
+    {
+      "id": "F41-panik", "block": "F4", "code": "F41.0", "codes": ["F41"], "name": "Panikstörung",
+      "ask": "Erzähl mir etwas zur Panikstörung.",
+      "short": "Wiederkehrende schwere Panikattacken, die nicht auf bestimmte Situationen beschränkt sind und deshalb nicht vorhersehbar sind. Zwischen den Attacken oft Erwartungsangst.",
+      "cards": [
+        {
+          "id": "F41-panik-woran", "w": "woran",
+          "q": "Woran erkennst du eine Panikattacke? Beschreibe Verlauf und Symptome.",
+          "mnemo": { "kind": "Akronym", "text": "PANIK: Puls rast · Atemnot · Nebel im Kopf · In Minuten am Gipfel · Katastrophenangst." },
+          "need": 4,
+          "points": [
+            { "k": "P", "t": "Puls rast", "d": "Herzklopfen, Schwitzen, Zittern, Hitzewallungen oder Kälteschauer, Mundtrockenheit" },
+            { "k": "A", "t": "Atemnot", "d": "Erstickungs- und Beklemmungsgefühl, Brustschmerz, Übelkeit" },
+            { "k": "N", "t": "Nebel im Kopf", "d": "Schwindel, Benommenheit, Derealisation und Depersonalisation" },
+            { "k": "I", "t": "In Minuten am Gipfel", "d": "abrupter Beginn, Höhepunkt nach wenigen Minuten, meist nach Minuten bis einer halben Stunde vorbei" },
+            { "k": "K", "t": "Katastrophenangst", "d": "Angst zu sterben, die Kontrolle zu verlieren oder verrückt zu werden" }
+          ]
+        },
+        {
+          "id": "F41-panik-diag", "w": "dauer",
+          "q": "Wann diagnostizierst du eine Panikstörung? Nenne die Kriterien.",
+          "mnemo": { "kind": "Bild", "text": "Blitze aus heiterem Himmel: mehrere im Monat, ohne echtes Gewitter, ohne Vorwarnung – dazwischen Sonne, aber man schaut ständig nach oben." },
+          "need": 3,
+          "points": [
+            { "k": "Monat", "t": "Mehrere schwere Panikattacken innerhalb von etwa 1 Monat" },
+            { "k": "Gefahr", "t": "In Situationen ohne objektive Gefahr" },
+            { "k": "Vorwarnung", "t": "Nicht auf bekannte oder vorhersehbare Situationen beschränkt", "d": "sonst Phobie" },
+            { "k": "Dazwischen", "t": "Zwischen den Attacken weitgehend angstfrei", "d": "Erwartungsangst („Angst vor der Angst“) ist aber häufig" }
+          ],
+          "more": "Tritt die Panik vor allem in agoraphobischen Situationen auf, wird Agoraphobie mit Panikstörung (F40.01) kodiert. Bestand bei Beginn der Attacken eine depressive Störung, hat die Depression als Diagnose Vorrang."
+        },
+        {
+          "id": "F41-panik-kreis", "w": "extra",
+          "q": "Erkläre den Teufelskreis der Angst bei Panikattacken.",
+          "mnemo": { "kind": "Geschichte", "text": "Das Herz stolpert – „Herzinfarkt!“ – Angst – Adrenalin – das Herz rast noch mehr – „Jetzt ist es so weit!“ Ein Karussell, das sich selbst antreibt." },
+          "need": 4,
+          "points": [
+            { "k": "Spüren", "t": "Harmlose Körperempfindung wird wahrgenommen", "d": "Herzklopfen, Schwindel, Atemnot – z. B. durch Kaffee, Treppensteigen, Aufregung" },
+            { "k": "Deuten", "t": "Katastrophisierende Bewertung", "d": "„Ich bekomme einen Herzinfarkt“" },
+            { "k": "Angst", "t": "Angst steigt" },
+            { "k": "Körper", "t": "Angst verstärkt die Körpersymptome", "d": "Stressreaktion: Puls, Atmung, Schwitzen" },
+            { "k": "Kreis", "t": "Stärkere Symptome bestätigen die Befürchtung", "d": "die Spirale schaukelt sich hoch" }
+          ],
+          "more": "Psychophysiologisches Modell (Margraf und Schneider). Hyperventilation kann Kribbeln, Schwindel und Verkrampfungen auslösen und den Kreis zusätzlich antreiben."
+        },
+        {
+          "id": "F41-panik-dd", "w": "dd",
+          "q": "Was musst du bei Panikattacken unbedingt abklären? Nenne körperliche und psychische Differenzialdiagnosen.",
+          "mnemo": { "kind": "Merksatz", "text": "„Erst Herz, Hormone, Lunge – dann Stoff – dann Seele.“" },
+          "need": 4,
+          "points": [
+            { "k": "Herz", "t": "Herzerkrankungen", "d": "Herzrhythmusstörungen, Angina pectoris, Herzinfarkt" },
+            { "k": "Hormone", "t": "Hormone und Stoffwechsel", "d": "Schilddrüsenüberfunktion, Unterzucker, selten Phäochromozytom" },
+            { "k": "Lunge", "t": "Lunge", "d": "Asthma, Lungenembolie" },
+            { "k": "Stoff", "t": "Substanzen", "d": "Koffein, Kokain, Amphetamine, Cannabis; Entzug von Alkohol oder Benzodiazepinen" },
+            { "k": "Seele", "t": "Andere psychische Störungen", "d": "Agoraphobie, soziale und spezifische Phobie, PTBS, Depression" }
+          ],
+          "more": "Bei erstmaligen Attacken mit Brustschmerz immer zuerst ärztlich abklären lassen – auch Epilepsie kann anfallsartige Angst auslösen."
+        },
+        {
+          "id": "F41-panik-hilft", "w": "hilft",
+          "q": "Wie wird eine Panikstörung behandelt?",
+          "mnemo": { "kind": "Bild", "text": "Den Fehlalarm verstehen, absichtlich auslösen und erleben, dass nichts passiert – so wird der Rauchmelder wieder normal empfindlich." },
+          "need": 4,
+          "points": [
+            { "k": "Verstehen", "t": "Psychoedukation", "d": "Teufelskreis der Angst erklären; Körpersymptome sind ungefährlich" },
+            { "k": "Auslösen", "t": "Interozeptive Exposition", "d": "Symptome absichtlich herbeiführen: Hyperventilieren, Treppensteigen, sich drehen" },
+            { "k": "Erleben", "t": "Exposition in vivo bei Agoraphobie", "d": "Vermeidung abbauen" },
+            { "k": "Denken", "t": "Kognitive Umstrukturierung", "d": "Katastrophengedanken prüfen" },
+            { "k": "Medis", "t": "Medikamente ärztlich: SSRI/SNRI", "d": "Benzodiazepine nur kurzfristig im Notfall – Abhängigkeitsgefahr" }
+          ],
+          "more": "Akut in der Attacke: ruhig bleiben, langsam ausatmen, nicht allein lassen. Lehrbuchzahlen: Lebenszeitprävalenz ca. 2–4 %, Frauen etwa doppelt so häufig, Beginn meist im jungen Erwachsenenalter."
+        }
+      ]
+    },
+    {
+      "id": "F41-gas", "block": "F4", "code": "F41.1", "codes": ["F41"], "name": "Generalisierte Angststörung",
+      "ask": "Erzähl mir etwas zur generalisierten Angststörung.",
+      "short": "Anhaltende, frei flottierende Angst und Sorgen um alltägliche Dinge, nicht auf bestimmte Situationen beschränkt, mit motorischer Anspannung und vegetativer Übererregbarkeit; mindestens 6 Monate.",
+      "cards": [
+        {
+          "id": "F41-gas-woran", "w": "woran",
+          "q": "Woran erkennst du eine generalisierte Angststörung? Nenne die Symptomgruppen und das Zeitkriterium.",
+          "mnemo": { "kind": "Akronym", "text": "SORGE: Sorgen um Alltägliches · Ohne Ende · Rastlos und verspannt · Gedanken unkonzentriert · Erregung vegetativ." },
+          "need": 4,
+          "points": [
+            { "k": "S", "t": "Sorgen um Alltägliches", "d": "Familie, Gesundheit, Geld, Arbeit; frei flottierend, nicht an eine Situation gebunden" },
+            { "k": "O", "t": "Ohne Ende: an den meisten Tagen, mindestens 6 Monate", "d": "Forschungskriterien; Leitlinien: mehrere Wochen, meist Monate" },
+            { "k": "R", "t": "Rastlos und verspannt (motorische Spannung)", "d": "Unruhe, Zittern, Spannungskopfschmerz, nicht entspannen können" },
+            { "k": "G", "t": "Gedanken unkonzentriert (Befürchtungen)", "d": "Nervosität, Konzentrationsprobleme, Einschlafstörungen durch Grübeln" },
+            { "k": "E", "t": "Erregung vegetativ", "d": "Herzrasen, Schwitzen, Schwindel, Mundtrockenheit, Oberbauchbeschwerden" }
+          ],
+          "more": "Typisch sind „Sorgen über die Sorgen“ (Metasorgen) und Rückversicherung. Viele Betroffene gehen wegen Schlaf- oder Körperbeschwerden zuerst zum Hausarzt."
+        },
+        {
+          "id": "F41-gas-dd", "w": "dd",
+          "q": "Wie grenzt du die generalisierte Angststörung von anderen Störungen ab?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die GAS sorgt sich um alles. Panik kommt in Anfällen, Hypochondrie fürchtet nur eine Krankheit, Zwang weiß um den Unsinn, Depression hat die Hoffnung verloren – und der Körper wird immer mit abgeklärt." },
+          "need": 4,
+          "points": [
+            { "k": "Anfälle", "t": "Panikstörung", "d": "abgegrenzte Attacken statt Dauerangst" },
+            { "k": "Krankheit", "t": "Hypochondrische Störung", "d": "Angst nur vor einer bestimmten Krankheit" },
+            { "k": "Unsinn", "t": "Zwangsstörung", "d": "Zwangsgedanken werden als unsinnig erlebt und neutralisiert; GAS-Sorgen wirken realistisch" },
+            { "k": "Hoffnung", "t": "Depression", "d": "Niedergeschlagenheit und Freudlosigkeit im Vordergrund; erfüllt sie die Kriterien, hat sie Vorrang" },
+            { "k": "Körper", "t": "Körperliche Ursachen und Substanzen", "d": "Schilddrüsenüberfunktion, Koffein, Entzug" }
+          ]
+        },
+        {
+          "id": "F41-gas-hilft", "w": "hilft",
+          "q": "Was hilft bei der generalisierten Angststörung?",
+          "mnemo": { "kind": "Bild", "text": "Die Sorgenstunde: Sorgen bekommen einen Termin, werden bis zum Ende durchgedacht und geprüft – danach dürfen die Muskeln loslassen." },
+          "need": 3,
+          "points": [
+            { "k": "Termin", "t": "Sorgenzeit (Stimuluskontrolle)", "d": "Sorgen auf eine feste Zeit am Tag verschieben" },
+            { "k": "Ende", "t": "Sorgenexposition", "d": "das schlimmste Szenario in der Vorstellung zu Ende denken, statt abzubrechen" },
+            { "k": "Prüfen", "t": "Kognitive Verhaltenstherapie", "d": "Metasorgen und Intoleranz von Unsicherheit bearbeiten, Problemlösetraining" },
+            { "k": "Loslassen", "t": "Entspannungsverfahren", "d": "progressive Muskelentspannung nach Jacobson, angewandte Entspannung" },
+            { "k": "Medis", "t": "Medikamente ärztlich", "d": "SSRI/SNRI, Pregabalin; Benzodiazepine nur kurzfristig" }
+          ],
+          "more": "Lehrbuchzahlen: Lebenszeitprävalenz ca. 4–6 %, Frauen etwa doppelt so häufig. Verlauf oft schleichend und chronisch schwankend, häufig zusammen mit Depression."
+        }
+      ]
+    },
+    {
+      "id": "F41-gemischt", "block": "F4", "code": "F41.2/.3", "codes": ["F41"], "name": "Angst und depressive Störung, gemischt",
+      "ask": "Was bedeutet „Angst und depressive Störung, gemischt“?",
+      "short": "Angst und Depression sind beide vorhanden, aber keine ist so stark, dass sie allein eine eigene Diagnose rechtfertigt.",
+      "cards": [
+        {
+          "id": "F41-gemischt-was", "w": "formen",
+          "q": "Wann vergibst du F41.2 und F41.3? Was ist die Regel?",
+          "mnemo": { "kind": "Kernsatz", "text": "Zwei halbe Diagnosen ergeben F41.2 – eine ganze schlägt sie." },
+          "need": 3,
+          "points": [
+            { "k": "beide", "t": "F41.2: Angst und depressive Symptome gleichzeitig", "d": "keine überwiegt eindeutig" },
+            { "k": "halb", "t": "Keine erfüllt für sich die Kriterien einer eigenen Diagnose", "d": "sonst die jeweilige Störung kodieren" },
+            { "k": "vegetativ", "t": "Einige vegetative Symptome müssen vorliegen", "d": "Zittern, Herzklopfen, Mundtrockenheit, Magenbeschwerden" },
+            { "k": "F41.3", "t": "Andere gemischte Angststörungen", "d": "Angst gemischt mit Symptomen aus F42–F48 (z. B. Zwang, dissoziative oder somatoforme Symptome)" }
+          ],
+          "more": "Häufig in der Hausarztpraxis. Ist die depressive Episode voll ausgeprägt, wird sie diagnostiziert – nicht F41.2."
+        }
+      ]
+    },
+    {
+      "id": "F42", "block": "F4", "code": "F42", "codes": ["F42"], "name": "Zwangsstörung",
+      "ask": "Erzähl mir etwas zur Zwangsstörung.",
+      "short": "Wiederkehrende Zwangsgedanken und/oder Zwangshandlungen, die als eigene, aber unsinnige Gedanken erkannt werden; Widerstand gelingt nicht. Mindestens 2 Wochen an den meisten Tagen.",
+      "cards": [
+        {
+          "id": "F42-woran", "w": "woran",
+          "q": "Woran erkennst du eine Zwangsstörung? Nenne die Kriterien der ICD-10.",
+          "mnemo": { "kind": "Kernsatz", "text": "„Eigen, unsinnig, bekämpft, freudlos – seit 2 Wochen.“" },
+          "need": 4,
+          "points": [
+            { "k": "Eigen", "t": "Als eigene Gedanken oder Impulse erkannt", "d": "nicht von außen eingegeben – Abgrenzung zur Gedankeneingebung bei Schizophrenie" },
+            { "k": "Unsinnig", "t": "Als übertrieben oder sinnlos erlebt (ich-dyston)", "d": "wiederholen sich in unangenehmer Weise" },
+            { "k": "Bekämpft", "t": "Widerstand wird geleistet, aber erfolglos", "d": "zumindest gegen einen Gedanken oder eine Handlung" },
+            { "k": "Freudlos", "t": "Ausführung ist nicht angenehm", "d": "bringt nur kurzfristig Erleichterung von Anspannung und Angst" },
+            { "k": "2 W", "t": "Mindestens 2 Wochen an den meisten Tagen", "d": "quälend oder deutlich beeinträchtigend (Zeitaufwand)" }
+          ]
+        },
+        {
+          "id": "F42-inhalte", "w": "formen",
+          "q": "Welche Formen der Zwangsstörung kodiert die ICD-10, und welche typischen Zwangsinhalte kennst du?",
+          "mnemo": { "kind": "Kernsatz", "text": "Hinter jedem Zwang steckt eine Befürchtung: Schmutz → waschen, Unglück → kontrollieren, Chaos → ordnen, Unheil → zählen. Und die schlimmsten Gedanken werden nie zur Tat." },
+          "need": 4,
+          "points": [
+            { "k": "Waschen", "t": "Wasch- und Reinigungszwang", "d": "Angst vor Schmutz, Keimen, Ansteckung" },
+            { "k": "Kontrolle", "t": "Kontrollzwang", "d": "Herd, Türschloss, Fenster – aus Angst, ein Unglück zu verursachen" },
+            { "k": "Ordnung", "t": "Ordnungs- und Symmetriezwang" },
+            { "k": "Zählen", "t": "Zähl- und Wiederholungszwang" },
+            { "k": "Gedanken", "t": "Zwangsgedanken: aggressiv, sexuell, religiös-blasphemisch", "d": "werden als abstoßend erlebt und praktisch nie in die Tat umgesetzt" }
+          ],
+          "more": "Kodierung: F42.0 vorwiegend Zwangsgedanken oder Grübelzwang, F42.1 vorwiegend Zwangshandlungen, F42.2 gemischt (häufigste Form)."
+        },
+        {
+          "id": "F42-dd", "w": "dd",
+          "q": "Womit kann man eine Zwangsstörung verwechseln?",
+          "mnemo": { "kind": "Merksatz", "text": "„Der Zwanghafte weiß, dass es Unsinn ist.“ Der Wahnkranke glaubt es, der Pedant findet es richtig, der Besorgte findet es realistisch, der Depressive grübelt traurig, der Tic braucht keinen Gedanken." },
+          "need": 4,
+          "points": [
+            { "k": "Wahn", "t": "Schizophrenie und Wahn", "d": "Gedanken werden als fremd erlebt oder fest geglaubt" },
+            { "k": "Pedant", "t": "Anankastische Persönlichkeitsstörung (F60.5)", "d": "Perfektionismus ist ich-synton, keine echten Zwangssymptome" },
+            { "k": "Sorge", "t": "Generalisierte Angststörung", "d": "realistische Alltagssorgen, kein Neutralisieren" },
+            { "k": "Grübeln", "t": "Depression", "d": "depressives Grübeln; Zwang und Depression treten oft gemeinsam auf" },
+            { "k": "Tic", "t": "Tics und Tourette-Syndrom (F95)", "d": "Bewegungen ohne Zwangsgedanken dahinter" }
+          ]
+        },
+        {
+          "id": "F42-wen", "w": "wen",
+          "q": "Wen trifft die Zwangsstörung, und wie verläuft sie?",
+          "mnemo": { "kind": "Merksatz", "text": "„Gerecht, früh und heimlich“: Männer = Frauen, Beginn in Jugend oder frühem Erwachsenenalter, jahrelang verborgen." },
+          "need": 3,
+          "points": [
+            { "k": "Gerecht", "t": "Männer und Frauen etwa gleich häufig", "d": "Lehrbuchzahl: Lebenszeitprävalenz ca. 1–3 %" },
+            { "k": "Früh", "t": "Beginn meist in Kindheit, Jugend oder frühem Erwachsenenalter" },
+            { "k": "Heimlich", "t": "Aus Scham lange verheimlicht", "d": "oft viele Jahre bis zur Behandlung; Angehörige werden aber häufig in Rituale einbezogen" },
+            { "k": "Chronisch", "t": "Unbehandelt meist chronisch", "d": "häufig zusammen mit Depression" }
+          ]
+        },
+        {
+          "id": "F42-hilft", "w": "hilft",
+          "q": "Wie wird eine Zwangsstörung behandelt?",
+          "mnemo": { "kind": "Bild", "text": "Die Türklinke anfassen, die Hände weg vom Waschbecken lassen und warten, bis die Angst von selbst sinkt." },
+          "need": 3,
+          "points": [
+            { "k": "Klinke", "t": "KVT mit Exposition – Mittel der Wahl", "d": "Konfrontation mit der gefürchteten Situation" },
+            { "k": "Hände weg", "t": "Reaktionsverhinderung", "d": "das Ritual wird nicht ausgeführt" },
+            { "k": "Warten", "t": "Angst aushalten, bis sie von selbst sinkt (Habituation)" },
+            { "k": "Kopf", "t": "Kognitive Techniken und Einbeziehung der Angehörigen", "d": "Angehörige sollen Rituale nicht mitmachen und nicht ständig beruhigen" },
+            { "k": "Medis", "t": "Medikamente ärztlich: SSRI oder Clomipramin", "d": "oft höhere Dosis, Wirkung erst nach mehreren Wochen" }
+          ],
+          "more": "KVT ohne Exposition, Hypnose oder Stimmungsstabilisierer sind bei Zwang nicht die Methode der Wahl."
+        }
+      ]
+    },
+    {
+      "id": "F43-akut", "block": "F4", "code": "F43.0", "codes": ["F43"], "name": "Akute Belastungsreaktion",
+      "ask": "Erzähl mir etwas zur akuten Belastungsreaktion.",
+      "short": "Vorübergehende Reaktion auf eine außergewöhnliche körperliche oder seelische Belastung. Beginnt innerhalb von Minuten und klingt innerhalb von Stunden bis wenigen Tagen ab.",
+      "cards": [
+        {
+          "id": "F43-akut-woran", "w": "woran",
+          "q": "Woran erkennst du eine akute Belastungsreaktion? Nenne Beginn, Symptome und Dauer.",
+          "mnemo": { "kind": "Bild", "text": "Die Schockwelle: Sofort trifft sie, zuerst ist man wie betäubt, dann erstarrt man oder rennt los, das Herz rast – und nach 3 Tagen ist die Welle vorbei." },
+          "need": 4,
+          "points": [
+            { "k": "Sofort", "t": "Beginn innerhalb von Minuten nach dem Ereignis", "d": "außergewöhnliche Belastung: Unfall, Überfall, Katastrophe, Tod eines Angehörigen" },
+            { "k": "Betäubt", "t": "Anfangs „Betäubung“", "d": "Bewusstseinseinengung, eingeschränkte Aufmerksamkeit, Desorientiertheit, „wie im Film“" },
+            { "k": "Erstarren", "t": "Danach Rückzug bis zum Stupor oder Unruhe und Überaktivität", "d": "auch Angst, Verzweiflung, Ärger; das Bild wechselt" },
+            { "k": "Herz", "t": "Vegetative Angstzeichen", "d": "Herzrasen, Schwitzen, Erröten" },
+            { "k": "3 Tage", "t": "Rasch rückläufig", "d": "nach Stunden; hält die Belastung an, nach 2–3 Tagen nur noch minimal" },
+            { "k": "Lücke", "t": "Teilweise Erinnerungslücke für die Episode möglich" }
+          ]
+        },
+        {
+          "id": "F43-akut-hilft", "w": "hilft",
+          "q": "Wie hilfst du einem Menschen in einer akuten Belastungsreaktion?",
+          "mnemo": { "kind": "Akronym", "text": "SANFT: Sicherheit herstellen · Anwesend bleiben · Nicht ausfragen · Freunde und Familie einbinden · Termin zur Nachkontrolle." },
+          "need": 4,
+          "points": [
+            { "k": "S", "t": "Sicherheit herstellen", "d": "aus der Gefahrenzone, Grundbedürfnisse (Wärme, Trinken), körperliche Verletzungen versorgen lassen" },
+            { "k": "A", "t": "Anwesend bleiben, Ruhe ausstrahlen", "d": "nicht allein lassen, einfache klare Informationen" },
+            { "k": "N", "t": "Nicht ausfragen, nichts erzwingen", "d": "kein verpflichtendes Nacherzählen (Debriefing) – zuhören, wenn die Person reden will" },
+            { "k": "F", "t": "Freunde und Familie einbinden", "d": "soziale Unterstützung ist der wichtigste Schutzfaktor" },
+            { "k": "T", "t": "Termin zur Nachkontrolle", "d": "beobachten, ob sich eine PTBS entwickelt; Suizidalität beachten" }
+          ],
+          "more": "Beruhigungsmittel nur ärztlich und im Ausnahmefall. Die meisten Menschen erholen sich ohne Behandlung."
+        }
+      ]
+    },
+    {
+      "id": "F43-ptbs", "block": "F4", "code": "F43.1", "codes": ["F43"], "name": "Posttraumatische Belastungsstörung (PTBS)",
+      "ask": "Erzähl mir etwas zur posttraumatischen Belastungsstörung.",
+      "short": "Verzögerte oder anhaltende Reaktion auf ein Trauma von außergewöhnlicher Bedrohung: Wiedererleben, Vermeidung, Übererregung und emotionale Taubheit. Beginn innerhalb von 6 Monaten nach dem Ereignis.",
+      "cards": [
+        {
+          "id": "F43-ptbs-woran", "w": "woran",
+          "q": "Woran erkennst du eine PTBS? Nenne die Kriterien.",
+          "mnemo": { "kind": "Akronym", "text": "TRAUMA: Trauma katastrophalen Ausmaßes · Re-Erleben · Ausweichen · Übererregung · Mattheit (Taubheit) · Anfang innerhalb von 6 Monaten." },
+          "need": 5,
+          "points": [
+            { "k": "T", "t": "Trauma von außergewöhnlicher Bedrohung oder katastrophalem Ausmaß", "d": "würde bei fast jedem tiefe Verzweiflung auslösen: Krieg, Gewalt, Vergewaltigung, schwerer Unfall, Katastrophe" },
+            { "k": "R", "t": "Re-Erleben (Intrusionen)", "d": "Flashbacks, sich aufdrängende Erinnerungen, Albträume" },
+            { "k": "A", "t": "Ausweichen (Vermeidung)", "d": "von Orten, Menschen, Gesprächen, die an das Trauma erinnern" },
+            { "k": "U", "t": "Übererregung (Hyperarousal)", "d": "Schlafstörungen, Reizbarkeit, Schreckhaftigkeit, Konzentrationsstörung, Hypervigilanz" },
+            { "k": "M", "t": "Mattheit: emotionale Taubheit", "d": "Gleichgültigkeit, Freudlosigkeit, sozialer Rückzug; teilweise Erinnerungslücken" },
+            { "k": "A", "t": "Anfang innerhalb von 6 Monaten nach dem Trauma", "d": "Symptome können also erst Wochen bis Monate später beginnen" }
+          ],
+          "more": "Nach den Forschungskriterien gilt: Wiedererleben und Vermeidung, dazu entweder Erinnerungslücken oder Übererregung. Häufige Begleiter: Depression, Sucht, Suizidgedanken."
+        },
+        {
+          "id": "F43-ptbs-formen", "w": "formen",
+          "q": "Welche Traumatypen und Verläufe der PTBS unterscheidet man?",
+          "mnemo": { "kind": "Bild", "text": "Typ I ist ein Blitz, Typ II ist Dauerregen. Nach Jahren im Dauerregen verändert sich das ganze Haus (F62.0)." },
+          "need": 3,
+          "points": [
+            { "k": "Typ I", "t": "Typ-I-Trauma: einmalig, kurz, plötzlich", "d": "Unfall, Überfall, Naturkatastrophe" },
+            { "k": "Typ II", "t": "Typ-II-Trauma: wiederholt oder lang andauernd", "d": "Folter, Krieg, Geiselhaft, wiederholter sexueller Missbrauch; schlechtere Prognose" },
+            { "k": "Man-made", "t": "Von Menschen verursachte Traumata wiegen schwerer als Naturereignisse" },
+            { "k": "Spät", "t": "Verzögerter Beginn ist möglich", "d": "in seltenen Fällen auch nach mehr als 6 Monaten" },
+            { "k": "F62.0", "t": "Chronischer Verlauf: andauernde Persönlichkeitsänderung nach Extrembelastung", "d": "mindestens 2 Jahre; misstrauisch, feindselig, Rückzug, Leere, Entfremdung" }
+          ],
+          "more": "Die ICD-11 führt zusätzlich die komplexe PTBS ein (vor allem nach Typ-II-Traumata, mit Störungen der Emotionsregulation, des Selbstbilds und der Beziehungen)."
+        },
+        {
+          "id": "F43-ptbs-wen", "w": "wen",
+          "q": "Wer erkrankt nach einem Trauma an einer PTBS? Nenne Risiko- und Schutzfaktoren.",
+          "mnemo": { "kind": "Merksatz", "text": "„Was passiert ist, wie oft, wer davor schon verletzt war – und wer danach allein ist.“" },
+          "need": 4,
+          "points": [
+            { "k": "Was", "t": "Art des Traumas", "d": "sexualisierte und von Menschen verursachte Gewalt am riskantesten (Lehrbuchzahl: nach Vergewaltigung bis ca. 50 %)" },
+            { "k": "Wie oft", "t": "Dauer, Schwere und Wiederholung des Traumas" },
+            { "k": "Davor", "t": "Frühere Traumata und psychische Vorerkrankungen" },
+            { "k": "Allein", "t": "Fehlende soziale Unterstützung danach", "d": "soziale Unterstützung ist der wichtigste Schutzfaktor" },
+            { "k": "Frauen", "t": "Frauen erkranken etwa doppelt so häufig", "d": "Lehrbuchzahl: Lebenszeitprävalenz in Deutschland ca. 1,5–2 %" }
+          ]
+        },
+        {
+          "id": "F43-ptbs-hilft", "w": "hilft",
+          "q": "Wie wird eine PTBS behandelt?",
+          "mnemo": { "kind": "Bild", "text": "Ein Haus nach dem Brand: erst sichern (Stabilisierung), dann in den Keller gehen und aufräumen (Traumabearbeitung), dann neu einrichten (Integration)." },
+          "need": 4,
+          "points": [
+            { "k": "Sichern", "t": "Stabilisierung zuerst", "d": "äußere Sicherheit (kein Täterkontakt), Ressourcen, Distanzierungstechniken wie Tresorübung oder sicherer Ort" },
+            { "k": "Keller", "t": "Traumafokussierte Psychotherapie – Mittel der Wahl", "d": "traumafokussierte KVT mit Konfrontation in sensu, kognitive Verarbeitungstherapie" },
+            { "k": "EMDR", "t": "EMDR", "d": "Traumabearbeitung mit bilateraler Stimulation (Augenbewegungen)" },
+            { "k": "Einrichten", "t": "Integration und Neuorientierung", "d": "Trauern, Sinn finden, Alltag neu aufbauen" },
+            { "k": "Medis", "t": "Medikamente ärztlich nur ergänzend: SSRI", "d": "Benzodiazepine werden nicht empfohlen" }
+          ],
+          "more": "Abgrenzung: Akute Belastungsreaktion (nur Stunden bis Tage), Anpassungsstörung (Belastung nicht katastrophal), Flashbacks sind keine Halluzinationen einer Schizophrenie."
+        }
+      ]
+    },
+    {
+      "id": "F43-anpassung", "block": "F4", "code": "F43.2", "codes": ["F43"], "name": "Anpassungsstörungen",
+      "ask": "Erzähl mir etwas zur Anpassungsstörung.",
+      "short": "Subjektives Leiden und emotionale Beeinträchtigung nach einer einschneidenden Lebensveränderung oder Belastung (nicht katastrophal). Beginn innerhalb 1 Monats, Dauer meist höchstens 6 Monate.",
+      "cards": [
+        {
+          "id": "F43-anpassung-woran", "w": "woran",
+          "q": "Woran erkennst du eine Anpassungsstörung? Nenne Auslöser, Symptome und Zeitkriterien.",
+          "mnemo": { "kind": "Zahlenregel", "text": "„Ein Umzug im Leben: 1 Monat bis zum Einbruch, 6 Monate bis zum Ankommen – nur die lange Traurigkeit darf 2 Jahre bleiben.“" },
+          "need": 4,
+          "points": [
+            { "k": "Umzug", "t": "Auslöser: einschneidende Lebensveränderung oder belastendes Ereignis", "d": "Trennung, Trauerfall, Jobverlust, Migration, Ruhestand, schwere körperliche Erkrankung – nicht katastrophal" },
+            { "k": "1 M", "t": "Beginn innerhalb von 1 Monat nach der Belastung" },
+            { "k": "6 M", "t": "Dauer meist nicht länger als 6 Monate", "d": "Ausnahme: längere depressive Reaktion (F43.21) bis 2 Jahre" },
+            { "k": "Gefühle", "t": "Depressive Stimmung, Angst, Sorge, Gefühl, nicht zurechtzukommen", "d": "Alltag eingeschränkt" },
+            { "k": "Jugend", "t": "Bei Jugendlichen auch aggressives oder dissoziales Verhalten" },
+            { "k": "Keine andere", "t": "Kriterien einer anderen Störung nicht erfüllt", "d": "z. B. keine depressive Episode" }
+          ],
+          "more": "Die persönliche Verletzlichkeit spielt hier eine größere Rolle als bei akuter Belastungsreaktion und PTBS. Meist gute Prognose; Behandlung durch stützende Gespräche, Krisenintervention, Problemlösen und Ressourcenaktivierung. Suizidalität trotzdem erfragen."
+        },
+        {
+          "id": "F43-anpassung-formen", "w": "formen",
+          "q": "Welche Formen der Anpassungsstörung kennst du?",
+          "mnemo": { "kind": "Zahlenregel", "text": "Die Zahlen nach F43.2: 0 kurz traurig – 1 lang traurig – 2 Angst und traurig – 3 andere Gefühle – 4 Verhalten – 5 Gefühle und Verhalten." },
+          "need": 3,
+          "points": [
+            { "k": "F43.20", "t": "Kurze depressive Reaktion", "d": "höchstens 1 Monat" },
+            { "k": "F43.21", "t": "Längere depressive Reaktion", "d": "höchstens 2 Jahre" },
+            { "k": "F43.22", "t": "Angst und depressive Reaktion gemischt" },
+            { "k": "F43.23", "t": "Vorwiegend Beeinträchtigung anderer Gefühle", "d": "Angst, Sorge, Anspannung, Ärger" },
+            { "k": "F43.24", "t": "Vorwiegend Störung des Sozialverhaltens" },
+            { "k": "F43.25", "t": "Gefühle und Sozialverhalten gemischt gestört" }
+          ],
+          "more": "Normale Trauer ist keine Störung. Eine ungewöhnlich lange oder schwere Trauerreaktion kann in der ICD-10 als Anpassungsstörung kodiert werden; die ICD-11 führt dafür die anhaltende Trauerstörung ein."
+        }
+      ]
+    },
+    {
+      "id": "F44", "block": "F4", "code": "F44", "codes": ["F44"], "name": "Dissoziative Störungen (Konversionsstörungen)",
+      "ask": "Erzähl mir etwas zu den dissoziativen Störungen.",
+      "short": "Teilweiser oder völliger Verlust der normalen Integration von Erinnerung, Identität, Empfindungen und Körperbewegungen – ohne körperliche Ursache, in zeitlichem Zusammenhang mit Belastungen oder Konflikten.",
+      "cards": [
+        {
+          "id": "F44-was", "w": "was",
+          "q": "Was sind dissoziative Störungen? Nenne die gemeinsamen Merkmale.",
+          "mnemo": { "kind": "Bild", "text": "Ein Puzzle, dessen Teile sich lösen: Gedächtnis, Ich, Empfinden, Bewegung. Unter dem Puzzle liegt kein Befund, sondern ein Konflikt – und der Mensch darüber wirkt seltsam gelassen." },
+          "need": 4,
+          "points": [
+            { "k": "Gedächtnis", "t": "Verlust der Integration von Erinnerungen" },
+            { "k": "Ich", "t": "… des Identitätsbewusstseins" },
+            { "k": "Empfinden", "t": "… unmittelbarer Empfindungen", "d": "Sehen, Hören, Spüren" },
+            { "k": "Bewegung", "t": "… der Kontrolle über Körperbewegungen" },
+            { "k": "Kein Befund", "t": "Keine körperliche Erkrankung, die die Symptome erklärt" },
+            { "k": "Konflikt", "t": "Zeitlicher Zusammenhang mit Belastung oder Konflikt", "d": "auch wenn Betroffene ihn verneinen" }
+          ],
+          "more": "Konversion (Freud): Ein unerträglicher seelischer Konflikt wird in ein Körpersymptom „umgewandelt“. Typisch, aber nicht immer: auffallende Gleichgültigkeit gegenüber den Symptomen („belle indifférence“). Die Symptome sind nicht absichtlich erzeugt."
+        },
+        {
+          "id": "F44-formen", "w": "formen",
+          "q": "Welche dissoziativen Störungen kennst du?",
+          "mnemo": { "kind": "Kernsatz", "text": "Was fällt aus? Das Gedächtnis (Amnesie – mit Reise: Fugue), die Reaktion auf die Welt (Stupor, Trance) oder der Körper (Bewegung, Anfall, Empfinden)." },
+          "need": 5,
+          "points": [
+            { "k": "F44.0", "t": "Dissoziative Amnesie", "d": "Erinnerungsverlust meist für belastende Ereignisse, nicht organisch" },
+            { "k": "F44.1", "t": "Dissoziative Fugue", "d": "zielgerichtete Reise weg von zu Hause, äußerlich geordnet, dazu Amnesie, evtl. neue Identität" },
+            { "k": "F44.2", "t": "Dissoziativer Stupor", "d": "Bewegungslosigkeit, keine Reaktion auf Licht, Geräusche, Berührung – aber weder bewusstlos noch schlafend" },
+            { "k": "F44.3", "t": "Trance- und Besessenheitszustände", "d": "unfreiwillig, außerhalb religiös oder kulturell akzeptierter Situationen" },
+            { "k": "F44.4", "t": "Dissoziative Bewegungsstörungen", "d": "Lähmung, Gangstörung (Astasie-Abasie), Stimmverlust (Aphonie)" },
+            { "k": "F44.5", "t": "Dissoziative Krampfanfälle" },
+            { "k": "F44.6", "t": "Dissoziative Sensibilitäts- und Empfindungsstörungen", "d": "Taubheit, Seh- oder Hörverlust; Grenzen folgen eher der Vorstellung als den Nervenverläufen" }
+          ],
+          "more": "F44.8 sonstige: Ganser-Syndrom (Vorbeiantworten: „2 + 2 = 5“) und multiple Persönlichkeitsstörung (F44.81, heute dissoziative Identitätsstörung)."
+        },
+        {
+          "id": "F44-anfall", "w": "dd",
+          "q": "Dissoziativer oder epileptischer Anfall – woran erkennst du den Unterschied?",
+          "mnemo": { "kind": "Merksatz", "text": "„Der dissoziative Anfall hat Publikum, geschlossene Augen und keine Wunden.“" },
+          "need": 3,
+          "points": [
+            { "k": "Publikum", "t": "Tritt meist in Anwesenheit anderer und nach Belastung auf", "d": "fast nie im Schlaf" },
+            { "k": "Augen", "t": "Augen oft fest geschlossen", "d": "beim epileptischen Anfall meist offen" },
+            { "k": "Wunden", "t": "Verletzungen, seitlicher Zungenbiss und Einnässen sind selten" },
+            { "k": "Bewusst", "t": "Bewusstsein oft teilweise erhalten", "d": "eher stupor- oder tranceartig" },
+            { "k": "Ablauf", "t": "Unregelmäßige, wechselnde Bewegungen, oft länger", "d": "keine typische Nachphase mit Verwirrtheit" }
+          ],
+          "more": "Die sichere Unterscheidung gehört in neurologische Hände (EEG, Video-EEG). Beides kann auch beim selben Menschen vorkommen."
+        },
+        {
+          "id": "F44-dd", "w": "dd",
+          "q": "Was musst du bei dissoziativen Symptomen abklären?",
+          "mnemo": { "kind": "Merksatz", "text": "„Erst der Neurologe, dann die Psyche.“ Ist es organisch? Absichtlich? Klagt er nur? Oder steckt eine andere Starre dahinter?" },
+          "need": 3,
+          "points": [
+            { "k": "Organisch", "t": "Neurologische Erkrankungen ausschließen", "d": "Epilepsie, Multiple Sklerose, Schlaganfall, Hirntumor, Kopfverletzung" },
+            { "k": "Absicht", "t": "Simulation oder artifizielle Störung (F68.1)", "d": "Symptome bewusst vorgetäuscht oder erzeugt" },
+            { "k": "Klagen", "t": "Somatoforme Störung (F45)", "d": "Beschwerden und Arztbesuche statt Funktionsausfall" },
+            { "k": "Starre", "t": "Andere Stupor-Formen", "d": "katatone Schizophrenie, depressiver Stupor, organisch" },
+            { "k": "Stoff", "t": "Substanzen", "d": "Intoxikation, Entzug, Blackout durch Alkohol" }
+          ]
+        },
+        {
+          "id": "F44-hilft", "w": "hilft",
+          "q": "Wie behandelt man dissoziative Störungen?",
+          "mnemo": { "kind": "Merksatz", "text": "„Ernst nehmen – erklären – üben – Konflikt lösen.“" },
+          "need": 3,
+          "points": [
+            { "k": "Ernst", "t": "Symptome ernst nehmen, nicht konfrontieren", "d": "kein „Sie simulieren ja nur“; organische Abklärung vorher" },
+            { "k": "Erklären", "t": "Psychoedukation", "d": "Zusammenhang von Belastung und Körpersymptom verständlich machen" },
+            { "k": "Üben", "t": "Funktionen wieder aufbauen", "d": "Physiotherapie bei Lähmungen und Gangstörungen; Krankheitsgewinn nicht verstärken" },
+            { "k": "Konflikt", "t": "Psychotherapie der Belastung", "d": "psychodynamisch, KVT, traumatherapeutisch mit Stabilisierung" }
+          ],
+          "more": "Akute Formen bessern sich oft rasch; Verläufe über 1–2 Jahre neigen zur Chronifizierung. Lehrbuch: häufiger bei Frauen und jungen Erwachsenen, oft mit Traumata in der Vorgeschichte."
+        }
+      ]
+    },
+    {
+      "id": "F45", "block": "F4", "code": "F45", "codes": ["F45"], "name": "Somatoforme Störungen",
+      "ask": "Erzähl mir etwas zu den somatoformen Störungen.",
+      "short": "Körperliche Beschwerden ohne ausreichenden organischen Befund. Betroffene fordern immer neue Untersuchungen und lassen sich trotz negativer Befunde nicht beruhigen.",
+      "cards": [
+        {
+          "id": "F45-was", "w": "was",
+          "q": "Was kennzeichnet somatoforme Störungen allgemein?",
+          "mnemo": { "kind": "Merksatz", "text": "„Der Körper spricht, der Befund schweigt – und der Patient glaubt dem Befund nicht.“" },
+          "need": 4,
+          "points": [
+            { "k": "Körper", "t": "Wiederholte körperliche Beschwerden" },
+            { "k": "Befund", "t": "Keine ausreichende organische Erklärung", "d": "vorhandene Krankheiten erklären Art und Ausmaß nicht" },
+            { "k": "Forderung", "t": "Hartnäckige Forderung nach weiteren Untersuchungen" },
+            { "k": "Nicht beruhigt", "t": "Ärztliche Versicherung beruhigt nicht" },
+            { "k": "Psyche? Nein", "t": "Widerstand gegen psychische Erklärungen" },
+            { "k": "Hausarzt", "t": "Gehen zuerst zu Hausarzt, Internist oder Fachärzten", "d": "„Doctor-Shopping“, Gefahr unnötiger Eingriffe und Medikamentenmissbrauch" }
+          ],
+          "more": "Oft begleitet von Depression und Angst. Die Beschwerden sind echt erlebt und nicht absichtlich erzeugt."
+        },
+        {
+          "id": "F45-formen", "w": "formen",
+          "q": "Welche somatoformen Störungen unterscheidet die ICD-10?",
+          "mnemo": { "kind": "Kernsatz", "text": "Viele Beschwerden (45.0, unvollständig 45.1) – Angst vor einer bestimmten Krankheit (45.2) – ein Organ (45.3) – Schmerz (45.4)." },
+          "need": 4,
+          "points": [
+            { "k": "F45.0", "t": "Somatisierungsstörung", "d": "viele wechselnde Beschwerden, mindestens 2 Jahre" },
+            { "k": "F45.1", "t": "Undifferenzierte Somatisierungsstörung", "d": "Bild nicht vollständig, kürzer (Lehrbuch: mindestens 6 Monate)" },
+            { "k": "F45.2", "t": "Hypochondrische Störung", "d": "Überzeugung, schwer krank zu sein; inklusive körperdysmorpher Störung" },
+            { "k": "F45.3", "t": "Somatoforme autonome Funktionsstörung", "d": "Beschwerden an einem vegetativ versorgten Organ: Herz, Magen, Darm, Atmung, Blase" },
+            { "k": "F45.4", "t": "Anhaltende Schmerzstörung", "d": "schwerer, quälender Schmerz mindestens 6 Monate, verbunden mit Konflikten oder psychosozialen Problemen" }
+          ]
+        },
+        {
+          "id": "F45-somat", "w": "dauer",
+          "q": "Woran erkennst du eine Somatisierungsstörung? Nenne Kriterien, Dauer und wen sie trifft.",
+          "mnemo": { "kind": "Zahlenregel", "text": "„2 Jahre, viele Organe, viele Ärzte – meist junge Frauen.“" },
+          "need": 4,
+          "points": [
+            { "k": "2 J", "t": "Mindestens 2 Jahre" },
+            { "k": "Organe", "t": "Multiple, wechselnde Beschwerden", "d": "Magen-Darm, Haut, Schmerzen, Sexualität und Menstruation" },
+            { "k": "Ärzte", "t": "Weigerung, die Versicherung mehrerer Ärzte anzunehmen" },
+            { "k": "Alltag", "t": "Beeinträchtigung familiärer und sozialer Funktionen" },
+            { "k": "Frauen", "t": "Frauen deutlich häufiger, Beginn im frühen Erwachsenenalter" },
+            { "k": "Pillen", "t": "Häufig Missbrauch oder Abhängigkeit von Medikamenten", "d": "Schmerz- und Beruhigungsmittel" }
+          ],
+          "more": "Verlauf chronisch und schwankend. Ein bestimmter Auslöser ist nicht erforderlich. Für eine Psychotherapie sind Betroffene oft schwer zu gewinnen."
+        },
+        {
+          "id": "F45-auto", "w": "woran",
+          "q": "Was ist eine somatoforme autonome Funktionsstörung? Nenne die Organsysteme.",
+          "mnemo": { "kind": "Bild", "text": "Der vegetative Organ-Parcours: Herz – Magen – Darm – Lunge – Blase. An jeder Station klopft, brennt oder drückt es, aber der Befund ist unauffällig." },
+          "need": 4,
+          "points": [
+            { "k": "F45.30", "t": "Herz und Kreislauf", "d": "„Herzneurose“, Herzangst" },
+            { "k": "F45.31", "t": "Oberer Verdauungstrakt", "d": "Reizmagen, Luftschlucken, Schluckauf" },
+            { "k": "F45.32", "t": "Unterer Verdauungstrakt", "d": "Reizdarm (Colon irritabile): Blähungen, Völlegefühl, Darmgeräusche, Durchfall" },
+            { "k": "F45.33", "t": "Atmung", "d": "psychogener Husten, Hyperventilation" },
+            { "k": "F45.34", "t": "Urogenitalsystem", "d": "Reizblase, häufiges Wasserlassen" },
+            { "k": "Zeichen", "t": "Vegetative Erregung plus unspezifische subjektive Beschwerden", "d": "Herzklopfen, Schwitzen, Zittern, Erröten; dazu Brennen, Enge, Druck" }
+          ],
+          "more": "Warnzeichen für eine körperliche Ursache, die immer ärztlich abgeklärt werden müssen: Blut im Stuhl, ungewollter Gewichtsverlust, Fieber, nächtliche Beschwerden."
+        },
+        {
+          "id": "F45-dd", "w": "dd",
+          "q": "Wovon grenzt du somatoforme Störungen ab?",
+          "mnemo": { "kind": "Checkliste", "text": "Sechs Fragen: Echt krank? – Traurig? – Ängstlich? – Wahn? – Ausfall? – Absicht?" },
+          "need": 4,
+          "points": [
+            { "k": "Echt", "t": "Körperliche Erkrankung", "d": "immer erst ärztlich abklären – aber nicht endlos wiederholen" },
+            { "k": "Traurig", "t": "Depression mit Körperbeschwerden", "d": "„larvierte“ Depression, somatisches Syndrom" },
+            { "k": "Ängstlich", "t": "Panikstörung und generalisierte Angststörung", "d": "Körpersymptome im Rahmen von Angst" },
+            { "k": "Wahn", "t": "Hypochondrischer Wahn", "d": "bei schwerer Depression oder Schizophrenie: unkorrigierbar, bizarr" },
+            { "k": "Ausfall", "t": "Dissoziative Störung (F44)", "d": "Funktionsausfall wie Lähmung statt Beschwerden" },
+            { "k": "Absicht", "t": "Artifizielle Störung (F68.1) und Simulation", "d": "Symptome werden bewusst erzeugt oder vorgetäuscht" }
+          ]
+        },
+        {
+          "id": "F45-hilft", "w": "hilft",
+          "q": "Was hilft bei somatoformen Störungen?",
+          "mnemo": { "kind": "Merksatz", "text": "„Fester Termin statt Feuerwehr.“ Ein Arzt, regelmäßige Termine, ernst nehmen, erklären, bewegen – und keine neuen Röhren." },
+          "need": 4,
+          "points": [
+            { "k": "Termin", "t": "Regelmäßige feste Termine, unabhängig von den Beschwerden", "d": "nicht erst, wenn es schlimmer wird; ein koordinierender Arzt, gemeinsamer Therapieplan" },
+            { "k": "Ernst", "t": "Beschwerden ernst nehmen", "d": "nicht „Sie haben nichts“" },
+            { "k": "Erklären", "t": "Psychosomatische Zusammenhänge erklären", "d": "Stress, Aufmerksamkeit und Körper; ausführliche Sozialanamnese" },
+            { "k": "KVT", "t": "Kognitive Verhaltenstherapie", "d": "Aufmerksamkeitslenkung, Bewertungen prüfen, Rückversicherung abbauen" },
+            { "k": "Bewegen", "t": "Aktivierung, Bewegung, Entspannung", "d": "progressive Muskelentspannung, Biofeedback" },
+            { "k": "Röhren", "t": "Keine wiederholten Untersuchungen ohne neuen Befund", "d": "Gefahr ärztlich verursachter Schäden (iatrogen)" }
+          ],
+          "more": "Medikamente nur ärztlich, z. B. Antidepressiva bei Schmerz oder begleitender Depression. Neuroleptika sind bei der Schmerzstörung nicht Mittel der Wahl. Die Prognose chronischer Verläufe ist eher ungünstig."
+        }
+      ]
+    },
+    {
+      "id": "F45-hypo", "block": "F4", "code": "F45.2", "codes": ["F45"], "name": "Hypochondrische Störung",
+      "ask": "Erzähl mir etwas zur Hypochondrie.",
+      "short": "Anhaltende Überzeugung oder Angst, an einer schweren körperlichen Krankheit zu leiden – trotz unauffälliger Befunde. Mindestens 6 Monate.",
+      "cards": [
+        {
+          "id": "F45-hypo-woran", "w": "woran",
+          "q": "Woran erkennst du eine hypochondrische Störung?",
+          "mnemo": { "kind": "Merksatz", "text": "„Der Somatisierer klagt über Symptome, der Hypochonder fürchtet eine Diagnose.“" },
+          "need": 4,
+          "points": [
+            { "k": "Diagnose", "t": "Überzeugung, an mindestens einer schweren Krankheit zu leiden", "d": "z. B. Krebs, Herzkrankheit, HIV; Aufmerksamkeit meist auf 1–2 Organe" },
+            { "k": "Deutung", "t": "Normale Körperempfindungen werden als Krankheitszeichen gedeutet" },
+            { "k": "Ärzte", "t": "Beruhigung durch Ärzte hält nicht an", "d": "immer neue Untersuchungen" },
+            { "k": "Checken", "t": "Ständiges Kontrollieren und Rückversichern", "d": "Körper abtasten, Puls messen, im Internet recherchieren" },
+            { "k": "6 M", "t": "Mindestens 6 Monate" }
+          ],
+          "more": "Auch die körperdysmorphe Störung gehört hierher: übermäßige Beschäftigung mit einem vermeintlichen Makel des Aussehens (nicht wahnhaft)."
+        },
+        {
+          "id": "F45-hypo-dd", "w": "dd",
+          "q": "Wie grenzt du die Hypochondrie ab, und was hilft?",
+          "mnemo": { "kind": "Bild", "text": "Die Angst wohnt im Körper, aber die Tür ist nicht verschlossen: Mit Hypochondrie ist man noch erreichbar. Beim Wahn ist die Tür zu." },
+          "need": 3,
+          "points": [
+            { "k": "Wahn", "t": "Hypochondrischer Wahn", "d": "bei Depression oder Schizophrenie: völlig unkorrigierbar" },
+            { "k": "Angst", "t": "Panikstörung und generalisierte Angst", "d": "Angst nicht nur auf Krankheit bezogen" },
+            { "k": "Klagen", "t": "Somatisierungsstörung", "d": "Symptome statt Diagnose im Vordergrund" },
+            { "k": "KVT", "t": "Behandlung: KVT", "d": "Fehlbewertungen prüfen, Kontroll- und Rückversicherungsverhalten abbauen, Aufmerksamkeit umlenken" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F48", "block": "F4", "code": "F48", "codes": ["F48"], "name": "Andere neurotische Störungen (Neurasthenie, Depersonalisation)",
+      "ask": "Was sind Neurasthenie und Depersonalisations-/Derealisationssyndrom?",
+      "short": "Neurasthenie: Erschöpfbarkeit nach geringer Anstrengung, mindestens 3 Monate. Depersonalisation/Derealisation: Sich selbst oder die Umwelt als fremd und unwirklich erleben, bei erhaltener Einsicht.",
+      "cards": [
+        {
+          "id": "F48-neura", "w": "woran",
+          "q": "Woran erkennst du eine Neurasthenie (F48.0)?",
+          "mnemo": { "kind": "Bild", "text": "Ein Akku, der nicht mehr lädt: nach kurzer Nutzung leer, auch über Nacht nicht voll – seit mindestens 3 Monaten." },
+          "need": 3,
+          "points": [
+            { "k": "Leer", "t": "Gesteigerte Ermüdbarkeit nach geringer geistiger oder körperlicher Anstrengung" },
+            { "k": "Lädt nicht", "t": "Erholung durch Ruhe, Entspannung oder Ablenkung gelingt nicht" },
+            { "k": "Beschwerden", "t": "Begleitbeschwerden", "d": "Muskelschmerzen, Schwindel, Spannungskopfschmerz, Schlafstörungen, Reizbarkeit, nicht entspannen können" },
+            { "k": "3 M", "t": "Mindestens 3 Monate" },
+            { "k": "Vorrang", "t": "Depression und Angststörung haben Vorrang", "d": "sind deren Kriterien erfüllt, werden diese diagnostiziert" }
+          ],
+          "more": "Burnout ist in der ICD-10 keine psychische Störung, sondern ein Zusatzcode (Z73.0 „Ausgebranntsein“)."
+        },
+        {
+          "id": "F48-deper", "w": "woran",
+          "q": "Was ist das Depersonalisations- und Derealisationssyndrom (F48.1)?",
+          "mnemo": { "kind": "Merksatz", "text": "„Depersonalisation: ICH bin fremd. Derealisation: die WELT ist fremd. Und ich weiß, dass es nicht stimmt.“" },
+          "need": 3,
+          "points": [
+            { "k": "Ich", "t": "Depersonalisation: die eigene Person wirkt fremd, unwirklich", "d": "wie ein Roboter, neben sich stehen, Gefühle wie abgeschaltet" },
+            { "k": "Welt", "t": "Derealisation: die Umgebung wirkt unwirklich, fern, leblos", "d": "wie eine Kulisse oder hinter Glas" },
+            { "k": "Einsicht", "t": "Einsicht bleibt erhalten", "d": "die Veränderung wird nicht als von außen gemacht erlebt – Abgrenzung zu Ich-Störungen bei Schizophrenie" },
+            { "k": "Klar", "t": "Bewusstsein klar", "d": "keine Vergiftung, keine Epilepsie" }
+          ],
+          "more": "Als Symptom sehr häufig – bei Panikattacken, PTBS, Depression, Schizophrenie, Drogen, Übermüdung. Als eigenständige Störung selten."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "_info": "F8 Entwicklungsstörungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien, ICD-10-GM) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F80", "block": "F8", "code": "F80", "codes": ["F80"], "name": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache",
+      "ask": "Erzähl mir etwas zu den Sprachentwicklungsstörungen.",
+      "short": "Der Spracherwerb ist von frühen Entwicklungsstadien an beeinträchtigt, ohne dass Hörstörung, neurologische Erkrankung, Intelligenzminderung oder Vernachlässigung das erklären. Formen: Artikulationsstörung, expressive und rezeptive Sprachstörung.",
+      "cards": [
+        {
+          "id": "F80-woran", "w": "woran",
+          "q": "Wann spricht man von einer umschriebenen Entwicklungsstörung des Sprechens und der Sprache?",
+          "mnemo": { "kind": "Kernsatz", "text": "„Umschrieben“ heißt: Nur die Sprache hinkt hinterher, alles andere ist altersgemäß – und keine andere Ursache (Gehör, Nerven, Intelligenz, Umgebung) erklärt es." },
+          "need": 4,
+          "points": [
+            { "k": "nur Sprache", "t": "Sprachfähigkeit deutlich unter dem Niveau, das nach Alter und Intelligenz zu erwarten ist" },
+            { "k": "von Anfang an", "t": "Von frühen Entwicklungsstadien an gestört", "d": "nicht nach normaler Entwicklung verloren (Ausnahme: Landau-Kleffner-Syndrom)" },
+            { "k": "Gehör", "t": "Nicht durch eine Hörstörung erklärbar", "d": "ein Hörtest gehört immer zur Abklärung" },
+            { "k": "Nerven", "t": "Nicht durch eine neurologische Erkrankung oder Fehlbildung erklärbar" },
+            { "k": "Intelligenz", "t": "Nicht durch eine Intelligenzminderung erklärbar" },
+            { "k": "Umgebung", "t": "Nicht durch Vernachlässigung oder fehlende Anregung erklärbar" }
+          ],
+          "more": "Häufige Folgen: Lese-Rechtschreib-Störung, Probleme mit Gleichaltrigen, emotionale und Verhaltensauffälligkeiten. Jungen sind häufiger betroffen (Lehrbuch)."
+        },
+        {
+          "id": "F80-formen", "w": "formen",
+          "q": "Welche Formen der Sprachentwicklungsstörung unterscheidet F80?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Vom Laut über das Sprechen zum Verstehen: Artikulation = Laute formen · expressiv (lat. exprimere, ausdrücken) = selbst sprechen · rezeptiv (lat. recipere, aufnehmen) = verstehen. Dazu der Sonderfall, bei dem Sprache mit einer Epilepsie wieder verloren geht." },
+          "need": 3,
+          "points": [
+            { "k": "Laut", "t": "F80.0 Artikulationsstörung", "d": "Laute werden falsch gebildet, ausgelassen oder ersetzt, z. B. Lispeln (Sigmatismus); Sprachverständnis und Ausdruck sonst altersgemäß" },
+            { "k": "Ausdruck", "t": "F80.1 Expressive Sprachstörung", "d": "Wortschatz und Satzbau deutlich unter dem Altersniveau; Sprachverständnis normal, Intelligenz in der Regel nicht gestört" },
+            { "k": "Verstehen", "t": "F80.2 Rezeptive Sprachstörung", "d": "Sprachverständnis unter dem Altersniveau; fast immer ist auch der sprachliche Ausdruck gestört; oft soziale und emotionale Probleme" },
+            { "k": "Verlust", "t": "F80.3 Erworbene Aphasie mit Epilepsie (Landau-Kleffner-Syndrom)", "d": "nach normaler Sprachentwicklung Verlust von Sprachverständnis und Sprache, dazu EEG-Veränderungen oder Krampfanfälle; Beginn meist zwischen 3 und 7 Jahren" }
+          ]
+        },
+        {
+          "id": "F80-hilft", "w": "hilft",
+          "q": "Was ist bei einer Sprachentwicklungsstörung zu tun?",
+          "mnemo": { "kind": "Kernsatz", "text": "Erst das Gehör prüfen, dann die Sprache behandeln – und die Folgen für Lesen, Freundschaften und Selbstwert im Blick behalten." },
+          "need": 3,
+          "points": [
+            { "k": "Gehör", "t": "Abklärung: Hörtest, kinderärztliche und neurologische Untersuchung" },
+            { "k": "Logo", "t": "Logopädie (Sprachtherapie)", "d": "möglichst früh beginnen" },
+            { "k": "Eltern", "t": "Eltern anleiten", "d": "sprachanregender Alltag: vorlesen, nachfragen, Fehler beiläufig richtig wiederholen statt tadeln" },
+            { "k": "Folgen", "t": "Folgeprobleme beachten", "d": "Lese-Rechtschreib-Störung, Hänseleien, Rückzug, geringer Selbstwert" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F81", "block": "F8", "code": "F81", "codes": ["F81"], "name": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten",
+      "ask": "Erzähl mir etwas zu Lese-Rechtschreib-Störung und Rechenstörung.",
+      "short": "Lesen, Rechtschreiben oder Rechnen liegen deutlich unter dem Niveau, das nach Alter, Intelligenz und Beschulung zu erwarten wäre – von Beginn der Schulzeit an. Formen: Lese-Rechtschreib-Störung, isolierte Rechtschreibstörung, Rechenstörung, kombinierte Störung.",
+      "cards": [
+        {
+          "id": "F81-woran", "w": "woran",
+          "q": "Wann diagnostiziert man eine umschriebene Entwicklungsstörung schulischer Fertigkeiten? Nenne die Kriterien.",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Leistung passt nicht zum Kind: Sie liegt deutlich unter dem, was Alter, Intelligenz und Unterricht erwarten lassen – und nichts anderes erklärt die Lücke." },
+          "need": 4,
+          "points": [
+            { "k": "Diskrepanz", "t": "Leistung deutlich unter dem Erwartbaren (Diskrepanzkriterium)", "d": "gemessen an Alter, allgemeiner Intelligenz und Beschulung" },
+            { "k": "IQ", "t": "Keine Intelligenzminderung", "d": "Forschungskriterien: IQ nicht unter 70" },
+            { "k": "Schule", "t": "Nicht durch fehlende oder unzureichende Beschulung erklärbar" },
+            { "k": "Sinne", "t": "Nicht durch Seh- oder Hörstörung oder neurologische Erkrankung erklärbar" },
+            { "k": "Anfang", "t": "Von Anfang an: in den ersten Schuljahren erkennbar", "d": "nicht später erworben, z. B. durch eine Hirnschädigung" }
+          ],
+          "more": "Einer Lese-Rechtschreib-Störung geht häufig eine Sprachentwicklungsstörung voraus. Emotionale Probleme und Verhaltensauffälligkeiten sind häufig – meist als Folge, nicht als Ursache. Dyskalkulie und Legasthenie sind keine Formen der Intelligenzminderung."
+        },
+        {
+          "id": "F81-formen", "w": "formen",
+          "q": "Welche Formen umschriebener Entwicklungsstörungen schulischer Fertigkeiten kennst du?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Legasthenie = Leseschwäche (griech. légein, lesen + asthéneia, Schwäche) · Dyskalkulie = gestörtes Rechnen (lat. calculare, rechnen). Die Reihenfolge der Codes: Lesen und Schreiben – nur Schreiben – nur Rechnen – alles zusammen." },
+          "need": 3,
+          "points": [
+            { "k": "F81.0", "t": "Lese- und Rechtschreibstörung (Legasthenie)", "d": "Lesegenauigkeit, Lesetempo und Leseverständnis beeinträchtigt: Wörter auslassen, vertauschen, hinzufügen; meist zusätzlich Rechtschreibfehler" },
+            { "k": "F81.1", "t": "Isolierte Rechtschreibstörung", "d": "Rechtschreibung gestört, Lesen nicht" },
+            { "k": "F81.2", "t": "Rechenstörung (Dyskalkulie)", "d": "Grundrechenarten (Addition, Subtraktion, Multiplikation, Division) betroffen, weniger die höhere Mathematik; Lesen und Schreiben im Normbereich" },
+            { "k": "F81.3", "t": "Kombinierte Störung schulischer Fertigkeiten", "d": "Rechnen sowie Lesen und Rechtschreiben deutlich beeinträchtigt" }
+          ]
+        },
+        {
+          "id": "F81-hilft", "w": "hilft",
+          "q": "Was hilft bei Lese-Rechtschreib-Störung oder Rechenstörung, und wen trifft es?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Schwäche gezielt üben, in der Schule ausgleichen – und den Frust behandeln, bevor er zum eigentlichen Problem wird." },
+          "need": 3,
+          "points": [
+            { "k": "üben", "t": "Spezifisches Training", "d": "Lese-Rechtschreib- oder Rechentraining, früh und regelmäßig" },
+            { "k": "ausgleichen", "t": "Nachteilsausgleich in der Schule", "d": "z. B. mehr Zeit, Rechtschreibung nicht bewerten" },
+            { "k": "aufklären", "t": "Eltern und Lehrkräfte aufklären", "d": "weder Faulheit noch Dummheit – Druck herausnehmen" },
+            { "k": "Frust", "t": "Sekundäre Probleme behandeln", "d": "Schulangst, geringer Selbstwert, depressive oder Verhaltensprobleme – hier setzt Psychotherapie an" }
+          ],
+          "more": "Lehrbuch: Jungen sind von der Lese-Rechtschreib-Störung häufiger betroffen, es gibt eine familiäre Häufung, und Rechtschreibprobleme bleiben oft bis ins Erwachsenenalter."
+        }
+      ]
+    },
+    {
+      "id": "F82", "block": "F8", "code": "F82", "codes": ["F82"], "name": "Umschriebene Entwicklungsstörung der motorischen Funktionen",
+      "ask": "Was ist eine umschriebene Entwicklungsstörung der motorischen Funktionen?",
+      "short": "Deutliche Ungeschicklichkeit in Grob- und Feinmotorik, die nicht durch Intelligenzminderung oder eine neurologische Erkrankung erklärt ist.",
+      "cards": [
+        {
+          "id": "F82-woran", "w": "woran",
+          "q": "Woran erkennst du eine umschriebene Entwicklungsstörung der Motorik?",
+          "mnemo": { "kind": "Bild", "text": "Das ungeschickte Kind: stolpert beim Laufen, kämpft mit Schleife und Stift – ist aber geistig altersgemäß, und neurologisch findet sich nichts." },
+          "need": 3,
+          "points": [
+            { "k": "Grobmotorik", "t": "Grobmotorik deutlich unter dem Altersniveau", "d": "Laufen, Hüpfen, Ballfangen, Gleichgewicht; oft spät laufen gelernt" },
+            { "k": "Feinmotorik", "t": "Feinmotorik beeinträchtigt", "d": "Schleife binden, Knöpfen, Schreiben, Malen, Schneiden" },
+            { "k": "Intelligenz", "t": "Nicht durch eine Intelligenzminderung erklärbar" },
+            { "k": "Neurologie", "t": "Keine neurologische Erkrankung", "d": "z. B. keine Zerebralparese oder Muskelerkrankung" }
+          ],
+          "more": "Auch „Entwicklungsdyspraxie“, „entwicklungsbedingte Koordinationsstörung“ oder „Syndrom des ungeschickten Kindes“. Häufig zusammen mit Sprach- oder Schulleistungsstörungen und ADHS. Hilfe: Ergotherapie, Psychomotorik, Physiotherapie."
+        }
+      ]
+    },
+    {
+      "id": "F83", "block": "F8", "code": "F83/F88/F89", "codes": ["F83", "F88", "F89"], "name": "Kombinierte, andere und nicht näher bezeichnete Entwicklungsstörungen",
+      "ask": "Was verbirgt sich hinter F83, F88 und F89?",
+      "short": "Restkategorien: Mischung aus Sprach-, Schul- und Motorikstörungen ohne klaren Schwerpunkt (F83), andere (F88) und nicht näher bezeichnete Entwicklungsstörungen (F89).",
+      "cards": [
+        {
+          "id": "F83-was", "w": "formen",
+          "q": "Was bedeuten F83, F88 und F89?",
+          "mnemo": { "kind": "Kernsatz", "text": "Restkategorien: von allem etwas ohne Schwerpunkt (F83), etwas anderes (F88), unklar (F89)." },
+          "need": 2,
+          "points": [
+            { "k": "F83", "t": "Kombinierte umschriebene Entwicklungsstörungen", "d": "Mischung aus Sprach-, Schulleistungs- und Motorikstörung, keine überwiegt; oft mit einer gewissen allgemeinen Beeinträchtigung kognitiver Funktionen" },
+            { "k": "F88", "t": "Andere Entwicklungsstörungen", "d": "z. B. entwicklungsbedingte Agnosie" },
+            { "k": "F89", "t": "Nicht näher bezeichnete Entwicklungsstörung" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F84", "block": "F8", "code": "F84", "codes": ["F84"], "name": "Tiefgreifende Entwicklungsstörungen (Autismus)",
+      "ask": "Erzähl mir etwas zum Autismus.",
+      "short": "Qualitative Beeinträchtigungen der sozialen Interaktion und der Kommunikation sowie eingeschränkte, stereotype, repetitive Interessen und Aktivitäten. Beginn in der frühen Kindheit; die Auffälligkeiten zeigen sich in allen Situationen.",
+      "cards": [
+        {
+          "id": "F84-woran", "w": "woran",
+          "q": "Woran erkennst du einen frühkindlichen Autismus? Nenne die drei Kernbereiche und das Zeitkriterium.",
+          "mnemo": { "kind": "Wortherkunft", "text": "Autismus kommt von griech. autós, „selbst“: in sich selbst zurückgezogen. Daraus folgt alles: wenig Kontakt, wenig gemeinsame Sprache, viel Gleichförmigkeit – sichtbar schon vor dem 3. Geburtstag." },
+          "points": [
+            { "k": "Kontakt", "t": "Qualitativ beeinträchtigte soziale Interaktion", "d": "wenig Blickkontakt, Mimik und Gestik; kaum geteilte Freude oder Aufmerksamkeit; keine Freundschaften mit Gleichaltrigen" },
+            { "k": "Sprache", "t": "Qualitativ beeinträchtigte Kommunikation", "d": "verzögerte oder fehlende Sprache, Echolalie (Nachsprechen), Pronomenumkehr („du“ statt „ich“), kaum Fantasie- und Rollenspiel" },
+            { "k": "Gleichförmigkeit", "t": "Eingeschränkte, stereotype, repetitive Verhaltensmuster und Interessen", "d": "Rituale, Bestehen auf Gleichförmigkeit, Spezialinteressen, Stereotypien wie Wedeln oder Schaukeln, Fixierung auf Teile von Gegenständen" },
+            { "k": "unter 3", "t": "Auffällige Entwicklung vor dem 3. Lebensjahr" }
+          ],
+          "more": "Die Auffälligkeiten zeigen sich in allen Situationen. Häufig zusätzlich: Ängste, Schlaf- und Essprobleme, Wutausbrüche, Selbstverletzung. Laut ICD-10 besteht bei etwa drei Vierteln der Kinder mit frühkindlichem Autismus eine deutliche Intelligenzminderung."
+        },
+        {
+          "id": "F84-asperger", "w": "formen",
+          "q": "Asperger-Syndrom oder frühkindlicher Autismus – worin unterscheiden sie sich, was haben sie gemeinsam?",
+          "mnemo": { "kind": "Merksatz", "text": "„Kanner kommt früh und spricht spät – Asperger spricht früh und fällt spät auf.“" },
+          "need": 4,
+          "points": [
+            { "k": "Sprache", "t": "Asperger: keine Verzögerung der Sprachentwicklung", "d": "Kanner: Sprache verzögert oder fehlt; Asperger spricht oft auffällig förmlich, „wie ein kleiner Professor“" },
+            { "k": "Intelligenz", "t": "Asperger: Intelligenz meist normal", "d": "Kanner: oft Intelligenzminderung" },
+            { "k": "spät", "t": "Asperger fällt meist später auf, oft erst im Kindergarten- oder Schulalter", "d": "Kanner: Auffälligkeiten vor dem 3. Lebensjahr" },
+            { "k": "gemeinsam", "t": "Gemeinsam: gestörte soziale Interaktion und stereotype, repetitive Interessen", "d": "bei Asperger oft ausgeprägte Spezialinteressen" },
+            { "k": "Motorik", "t": "Asperger: häufig motorische Ungeschicklichkeit" },
+            { "k": "Jungen", "t": "Asperger: Jungen stark überwiegend", "d": "laut ICD-10 etwa 8 : 1" }
+          ],
+          "more": "Das Asperger-Syndrom bleibt meist bis ins Erwachsenenalter bestehen. In ICD-11 und DSM-5 werden alle Formen zur „Autismus-Spektrum-Störung“ zusammengefasst."
+        },
+        {
+          "id": "F84-regression", "w": "formen",
+          "q": "Bei welchen tiefgreifenden Entwicklungsstörungen gehen bereits erworbene Fähigkeiten verloren? Beschreibe Rett- und Heller-Syndrom.",
+          "mnemo": { "kind": "Kontrast", "text": "Beide verlieren, was schon da war. Rett: ein Mädchen, Beginn im 1.–2. Lebensjahr, die Hände machen ständig Waschbewegungen. Heller: erst mindestens 2 normale Jahre, dann geht in wenigen Monaten fast alles verloren." },
+          "need": 4,
+          "points": [
+            { "k": "Rett: Mädchen", "t": "Rett-Syndrom (F84.2): bisher fast nur bei Mädchen beschrieben", "d": "genetisch bedingt" },
+            { "k": "Rett: Verlust", "t": "Nach scheinbar normaler früher Entwicklung Verlust von Sprache und gezieltem Handgebrauch", "d": "Beginn meist zwischen dem 7. und 24. Lebensmonat; das Kopfwachstum verlangsamt sich" },
+            { "k": "Rett: Hände", "t": "Typische Handstereotypien", "d": "Händewaschen, -wringen, -kneten; dazu Atemstörungen, Gang- und Rumpfstörungen, schwere Intelligenzminderung" },
+            { "k": "Heller: 2 J", "t": "Heller-Syndrom (F84.3): normale Entwicklung bis mindestens 2 Jahre", "d": "„andere desintegrative Störung des Kindesalters“" },
+            { "k": "Heller: Verlust", "t": "Danach innerhalb weniger Monate Verlust erworbener Fähigkeiten in mehreren Bereichen", "d": "Sprache, Spiel, soziale Fähigkeiten, Blasen- oder Darmkontrolle, Motorik; danach autismusähnliches Bild" }
+          ]
+        },
+        {
+          "id": "F84-atypisch", "w": "formen",
+          "q": "Was ist ein atypischer Autismus (F84.1), und was ist F84.4?",
+          "mnemo": { "kind": "Kernsatz", "text": "Atypisch heißt: zu spät (nach dem 3. Lebensjahr) oder unvollständig (nicht alle drei Kernbereiche betroffen)." },
+          "points": [
+            { "k": "spät", "t": "Atypischer Autismus: Auffälligkeiten erst nach dem 3. Lebensjahr", "d": "atypisches Erkrankungsalter" },
+            { "k": "unvollständig", "t": "Oder: nicht in allen drei Kernbereichen auffällig", "d": "atypische Symptomatik; oft bei schwerer Intelligenzminderung oder schwerer rezeptiver Sprachstörung" },
+            { "k": "F84.4", "t": "F84.4 Überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien", "d": "starke Überaktivität und Stereotypien bei deutlicher Intelligenzminderung (IQ unter 50); Stimulanzien wirken meist nicht" }
+          ]
+        },
+        {
+          "id": "F84-wen", "w": "wen",
+          "q": "Wen trifft Autismus? Häufigkeit, Geschlecht, Ursachen, Begleiterkrankungen.",
+          "mnemo": { "kind": "Kernsatz", "text": "„Jungen, Gene, Gehirn – nicht die Erziehung.“ Betroffen ist etwa jede hundertste Person." },
+          "need": 3,
+          "points": [
+            { "k": "Jungen", "t": "Jungen deutlich häufiger", "d": "frühkindlicher Autismus Lehrbuchzahl ca. 3–4 : 1, Asperger laut ICD-10 ca. 8 : 1" },
+            { "k": "Gene", "t": "Stark genetisch mitbedingt", "d": "familiäre Häufung, hohe Übereinstimmung bei eineiigen Zwillingen" },
+            { "k": "Gehirn", "t": "Neurobiologische Entwicklungsstörung des Gehirns", "d": "häufig mit Intelligenzminderung und Epilepsie verbunden" },
+            { "k": "nicht Erziehung", "t": "Nicht durch Erziehung verursacht", "d": "die alte These der „Kühlschrankmutter“ ist widerlegt; auch Impfungen sind keine Ursache" },
+            { "k": "1 %", "t": "Autismus-Spektrum insgesamt ca. 1 %", "d": "Lehrbuchzahl" }
+          ]
+        },
+        {
+          "id": "F84-dd", "w": "dd",
+          "q": "Womit kann man Autismus verwechseln? Was klärst du ab?",
+          "mnemo": { "kind": "Checkliste", "text": "Bevor du „Autismus“ sagst: Hört es? – Versteht es? – Denkt es altersgemäß? – Wurde es gut versorgt? – Schweigt es nur woanders?" },
+          "need": 3,
+          "points": [
+            { "k": "Hört es?", "t": "Hörstörung", "d": "Kind reagiert nicht auf Ansprache – immer einen Hörtest veranlassen" },
+            { "k": "Versteht es?", "t": "Rezeptive Sprachstörung (F80.2)", "d": "aber Interesse an Kontakt, Gestik und Fantasiespiel sind erhalten" },
+            { "k": "Denkt es?", "t": "Intelligenzminderung (F7)", "d": "das Sozialverhalten passt zum Entwicklungsalter; beides kann zusammen vorkommen" },
+            { "k": "Versorgt?", "t": "Reaktive Bindungsstörung (F94.1) und Deprivation", "d": "Folge von Vernachlässigung oder Misshandlung; bessert sich deutlich in fürsorglicher Umgebung" },
+            { "k": "Woanders?", "t": "Elektiver Mutismus (F94.0)", "d": "spricht in vertrauter Umgebung normal" }
+          ],
+          "more": "Weitere Abgrenzungen: Schizophrenie im Kindesalter (sehr selten, beginnt nach zunächst normaler Entwicklung), schizoide oder schizotype Störung, Zwangsstörung. ADHS kommt häufig zusätzlich vor."
+        },
+        {
+          "id": "F84-hilft", "w": "hilft",
+          "q": "Was hilft bei Autismus?",
+          "mnemo": { "kind": "Kernsatz", "text": "Nicht heilbar, aber förderbar: früh beginnen, den Alltag vorhersehbar machen, soziale Fähigkeiten gezielt üben, Eltern einbinden – Medikamente nur für Begleitsymptome." },
+          "need": 3,
+          "points": [
+            { "k": "früh", "t": "Möglichst frühe, intensive Förderung", "d": "verhaltenstherapeutisch orientierte Frühförderung" },
+            { "k": "Struktur", "t": "Strukturierung und Vorhersehbarkeit", "d": "feste Abläufe, visuelle Tagespläne (z. B. TEACCH-Ansatz)" },
+            { "k": "Training", "t": "Training sozialer und kommunikativer Fähigkeiten", "d": "Gefühle und Mimik erkennen, Gesprächsregeln; ggf. unterstützte Kommunikation mit Bildkarten" },
+            { "k": "Eltern", "t": "Elternberatung und Elterntraining" },
+            { "k": "Medis", "t": "Medikamente nur gegen Begleitsymptome (ärztlich)", "d": "z. B. bei schwerer Aggression, Selbstverletzung oder Schlafstörung" }
+          ],
+          "more": "Je nach Bedarf zusätzlich Logopädie und Ergotherapie. Autismus ist nicht heilbar, der Verlauf ist chronisch. Die Prognose hängt vor allem von Intelligenz und Sprachentwicklung ab."
+        }
+      ]
+    }
+  ]
+}

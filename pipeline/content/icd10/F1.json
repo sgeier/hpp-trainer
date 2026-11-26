@@ -1,0 +1,600 @@
+{
+  "_info": "F1 Störungen durch psychotrope Substanzen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien) und gängigen Lehrbuchangaben; Prüfungsschwerpunkte aus den Originalfragen abgeglichen; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F10", "block": "F1", "code": "F10", "codes": ["F10"], "name": "Alkohol – Rausch, Abhängigkeit und Behandlung",
+      "ask": "Erzähl mir etwas zur Alkoholabhängigkeit.",
+      "short": "Häufigste Suchterkrankung nach Tabak. Vom akuten Rausch über schädlichen Gebrauch bis zur Abhängigkeit (mindestens 3 von 6 Kriterien). Typologie nach Jellinek, Verlauf in Phasen, Behandlung in vier Schritten: Kontakt, Entgiftung, Entwöhnung, Nachsorge.",
+      "cards": [
+        {
+          "id": "F10-rausch", "w": "woran",
+          "q": "Woran erkennst du einen Alkoholrausch (akute Intoxikation), und was ist daran gefährlich?",
+          "mnemo": { "kind": "Bild", "text": "Vier Stufen abwärts: lustig – lallend – liegend – lebensgefährlich. Entscheidend ist das klinische Bild, nicht der Promillewert." },
+          "need": 4,
+          "points": [
+            { "k": "lustig", "t": "Enthemmung und veränderte Stimmung", "d": "gesellig, euphorisch – aber auch gereizt, aggressiv, distanzlos; Urteilsvermögen vermindert" },
+            { "k": "lallend", "t": "Koordinationsstörungen", "d": "verwaschene Sprache, Gangunsicherheit (Ataxie), Augenzittern (Nystagmus), Schwindel" },
+            { "k": "liegend", "t": "Bewusstsein zunehmend getrübt", "d": "Benommenheit, Schläfrigkeit bis Bewusstlosigkeit; Filmriss (Erinnerungslücke)" },
+            { "k": "lebensgefährlich", "t": "Gefahren: Atemdepression, Unterkühlung, Ersticken an Erbrochenem, Koma", "d": "auch Unterzuckerung, Stürze und Unfälle – im Zweifel Notarzt" },
+            { "k": "‰", "t": "Die Diagnose richtet sich nach dem klinischen Bild, nicht nach dem Promillewert", "d": "Rausch auch unter 1 ‰ möglich; Gewöhnte wirken bei hohen Werten oft kaum betrunken (Toleranz)" }
+          ],
+          "more": "Kodiert als F10.0. Als Hauptdiagnose nur, wenn keine länger dauernden Alkoholprobleme bestehen – sonst hat z. B. die Abhängigkeit (F10.2) Vorrang."
+        },
+        {
+          "id": "F10-patho", "w": "formen",
+          "q": "Was ist ein pathologischer Rausch, und woran erkennst du ihn?",
+          "mnemo": { "kind": "Merksatz", "text": "„Ein Glas – ein Gewitter – ein Loch.“ Wenig Alkohol, plötzlicher Ausbruch mit Verkennung und Aggression, danach Tiefschlaf und Erinnerungslücke." },
+          "need": 3,
+          "points": [
+            { "k": "wenig", "t": "Schon nach einer relativ geringen Menge Alkohol", "d": "die bei den meisten Menschen keinen Rausch auslösen würde" },
+            { "k": "plötzlich", "t": "Abrupter Umschlag in persönlichkeitsfremdes Verhalten" },
+            { "k": "Verkennung", "t": "Situationsverkennung, Desorientierung", "d": "evtl. wahnhafte Ideen oder Halluzinationen" },
+            { "k": "Wut", "t": "Erregung und Aggressivität bis zu Gewalttaten", "d": "forensisch bedeutsam" },
+            { "k": "Loch", "t": "Endet oft im Terminalschlaf, danach Erinnerungslücke (Amnesie)" }
+          ],
+          "more": "Kodiert als F10.07. Dauert meist Minuten bis wenige Stunden. Begünstigend sind nach Lehrbuch z. B. Hirnschädigungen, Erschöpfung oder Schlafmangel."
+        },
+        {
+          "id": "F10-mengen", "w": "extra",
+          "q": "Welche Mengenangaben zum Alkohol solltest du kennen? Standardglas, risikoarmer Konsum, Rauschtrinken.",
+          "mnemo": { "kind": "Zahlenregel", "text": "12 g für Frauen, doppelt so viel (24 g) für Männer, ab 5 Gläsern bei einer Gelegenheit Rauschtrinken – wirklich sicher ist nur 0." },
+          "need": 3,
+          "points": [
+            { "k": "Glas", "t": "Ein Standardglas enthält ca. 10–12 g reinen Alkohol", "d": "z. B. 0,25–0,33 l Bier, 0,1–0,125 l Wein oder 4 cl Schnaps (Lehrbuchwerte)" },
+            { "k": "12 / 24", "t": "Frühere Grenzwerte für risikoarmen Konsum: Frauen 12 g, Männer 24 g pro Tag", "d": "mit mindestens 2 alkoholfreien Tagen pro Woche" },
+            { "k": "5", "t": "Rauschtrinken (Binge Drinking): mindestens 5 Standardgläser bei einer Gelegenheit" },
+            { "k": "0", "t": "Es gibt keine gesundheitlich unbedenkliche Menge", "d": "so die aktuelle Haltung der WHO" }
+          ]
+        },
+        {
+          "id": "F10-jellinek", "w": "formen",
+          "q": "Welche Trinkertypen unterscheidet Jellinek? Nenne alle fünf mit ihrem Kennzeichen.",
+          "mnemo": { "kind": "Merksatz", "text": "Jeder griechische Buchstabe mit seinem Kernwort: Alpha = Ärger (Konflikt) · Beta = Bei Gelegenheit · Gamma = Gier (Kontrollverlust) · Delta = Dauerpegel · Epsilon = Episoden." },
+          "need": 4,
+          "points": [
+            { "k": "α Ärger", "t": "Alpha: Konflikt- oder Erleichterungstrinker", "d": "trinkt gegen Spannung und Probleme; psychisch abhängig, kein Kontrollverlust, kann aufhören" },
+            { "k": "β Gelegenheit", "t": "Beta: Gelegenheitstrinker", "d": "trinkt aus Gewohnheit bei sozialen Anlässen; nicht abhängig, aber körperliche Folgeschäden möglich" },
+            { "k": "γ Gier", "t": "Gamma: süchtiger Trinker", "d": "Kontrollverlust und Toleranz; erst psychisch, dann körperlich abhängig; zeitweise Abstinenz möglich" },
+            { "k": "δ Dauer", "t": "Delta: Gewohnheits- oder Spiegeltrinker", "d": "trinkt über den Tag verteilt, kaum Rausch, kein Kontrollverlust – kann aber nicht abstinent sein; körperlich abhängig" },
+            { "k": "ε Episoden", "t": "Epsilon: episodischer Trinker („Quartalstrinker“, Dipsomanie)", "d": "tagelange Exzesse mit Kontrollverlust, dazwischen abstinent" }
+          ],
+          "more": "Nur Gamma und Delta gelten bei Jellinek als Suchtkrankheit im engeren Sinn. Gamma hat den Kontrollverlust, Delta die Unfähigkeit zur Abstinenz."
+        },
+        {
+          "id": "F10-phasen", "w": "extra",
+          "q": "In welchen Phasen verläuft die Alkoholabhängigkeit nach Jellinek?",
+          "mnemo": { "kind": "Kernsatz", "text": "Erst hilft der Alkohol (Erleichterung), dann nimmt er das Gedächtnis (Filmrisse), dann die Kontrolle (Kontrollverlust), zuletzt den Körper (Abbau)." },
+          "points": [
+            { "k": "1 Prä", "t": "Präalkoholische Phase: Erleichterungstrinken", "d": "Alkohol hilft gegen Stress, Toleranz steigt langsam" },
+            { "k": "2 Prodrom", "t": "Prodromalphase (Vorläuferphase): Filmrisse", "d": "heimliches Trinken, gieriges Trinken der ersten Gläser, ständiges Denken an Alkohol, Schuldgefühle" },
+            { "k": "3 Kritisch", "t": "Kritische Phase: Kontrollverlust", "d": "Ausreden und Erklärungen, Morgentrinken, Vorräte, Probleme in Familie und Beruf, Abstinenzversuche scheitern" },
+            { "k": "4 Chronisch", "t": "Chronische Phase: körperlicher und psychischer Abbau", "d": "tagelange Räusche, Toleranzverlust (verträgt weniger), Zittern, Folgeschäden, sozialer Abstieg" }
+          ]
+        },
+        {
+          "id": "F10-wen", "w": "wen",
+          "q": "Wen trifft die Alkoholabhängigkeit? Häufigkeit, Geschlecht, Ursachen, Risiken.",
+          "mnemo": { "kind": "Kernsatz", "text": "Alkoholabhängigkeit ist eine Volkskrankheit: Männer häufiger, familiär gehäuft, über das Belohnungssystem gelernt – und oft zusammen mit Depression und Angst." },
+          "need": 3,
+          "points": [
+            { "k": "häufig", "t": "Sehr häufig: in Deutschland ca. 1,6 Millionen Erwachsene abhängig", "d": "Lehrbuchzahl; dazu viele mit schädlichem Gebrauch" },
+            { "k": "M > F", "t": "Männer deutlich häufiger als Frauen", "d": "etwa 2–3 : 1 (Lehrbuchzahl); Frauen trinken häufiger heimlich" },
+            { "k": "Gene", "t": "Multifaktorielle Entstehung: Gene, Lernen, Umfeld, Stress", "d": "Kinder alkoholabhängiger Eltern sind deutlich gefährdeter" },
+            { "k": "Dopamin", "t": "Belohnungssystem im limbischen System (Dopamin) spielt eine zentrale Rolle", "d": "Suchtgedächtnis, Craving" },
+            { "k": "Begleiter", "t": "Häufig zusammen mit Depression, Angst und Persönlichkeitsstörungen", "d": "Suizidrisiko deutlich erhöht" }
+          ]
+        },
+        {
+          "id": "F10-hilft", "w": "hilft",
+          "q": "In welchen vier Phasen wird eine Alkohol- oder Drogenabhängigkeit behandelt?",
+          "mnemo": { "kind": "Kernsatz", "text": "Erst ins Gespräch kommen (Kontakt), dann den Körper vom Stoff befreien (Entgiftung), dann das Leben ohne Stoff lernen (Entwöhnung), dann dabeibleiben (Nachsorge)." },
+          "points": [
+            { "k": "Kontakt", "t": "Kontakt- und Motivationsphase", "d": "Problembewusstsein schaffen, Motivation aufbauen (Motivierende Gesprächsführung), Beratung, Hausarzt" },
+            { "k": "Entgiftung", "t": "Entgiftung (körperlicher Entzug)", "d": "bei Alkohol meist stationär, Tage bis wenige Wochen; als „qualifizierter Entzug“ mit psychotherapeutischen Anteilen" },
+            { "k": "Entwöhnung", "t": "Entwöhnung (Rehabilitation)", "d": "Wochen bis Monate, meist stationär: Leben ohne Suchtmittel lernen, Rückfallprophylaxe" },
+            { "k": "Nachsorge", "t": "Nachsorge", "d": "Selbsthilfegruppen (Anonyme Alkoholiker, Blaues Kreuz, Kreuzbund), Suchtberatung, ambulante Therapie" }
+          ],
+          "more": "Eine „Remissionsphase“ gehört nicht zu diesem Schema – beliebte Falle in der Prüfung."
+        },
+        {
+          "id": "F10-medis", "w": "hilft",
+          "q": "Welche Medikamente werden bei Alkoholabhängigkeit eingesetzt (ärztlich)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Sortiert nach Zweck: Vitamine schützen das Gehirn, Entzugsmittel schützen vor Krampf und Delir, Anti-Craving-Mittel schützen vor dem Rückfall." },
+          "need": 3,
+          "points": [
+            { "k": "B1", "t": "Vitamin B1 (Thiamin) und Folsäure", "d": "fester Bestandteil der Behandlung; schützt vor Wernicke-Enzephalopathie" },
+            { "k": "Entzug", "t": "Im Entzug: Clomethiazol oder Benzodiazepine", "d": "gegen Entzugssymptome, Krampfanfälle und Delir; nur stationär bzw. ärztlich überwacht" },
+            { "k": "Gier", "t": "Anti-Craving-Mittel: Acamprosat, Naltrexon", "d": "senken das Rückfallrisiko" },
+            { "k": "Ekel", "t": "Disulfiram (Alkohol-Unverträglichkeit)", "d": "Alkohol führt zu Übelkeit, Hautrötung, Herzrasen; in Deutschland kaum noch gebräuchlich" },
+            { "k": "weniger", "t": "Nalmefen zur Trinkmengenreduktion" }
+          ],
+          "more": "Alle Medikamente verordnet der Arzt – als Heilpraktiker*in für Psychotherapie darfst du keine verschreiben oder empfehlen."
+        },
+        {
+          "id": "F10-hp", "w": "hilft",
+          "q": "Was kannst du als Heilpraktiker*in für Psychotherapie bei Alkoholabhängigkeit tun – und was nicht?",
+          "mnemo": { "kind": "Kernsatz", "text": "„Reden ja, entgiften nein.“ Motivation, Psychotherapie und Angehörigenarbeit sind deine Sache – Entzug und Medikamente gehören zum Arzt." },
+          "need": 4,
+          "points": [
+            { "k": "Motivieren", "t": "Motivierende Gesprächsführung", "d": "Ambivalenz ernst nehmen, nicht konfrontieren oder moralisieren" },
+            { "k": "Rückfall", "t": "Psychotherapie in Entwöhnung und Nachsorge", "d": "KVT, Rückfallprophylaxe: Risikosituationen erkennen, Ablehnen üben, Notfallplan; ein Rückfall ist kein Scheitern" },
+            { "k": "Angehörige", "t": "Angehörige einbeziehen", "d": "Co-Abhängigkeit, Selbsthilfe für Angehörige (z. B. Al-Anon)" },
+            { "k": "Vermitteln", "t": "Weitervermitteln", "d": "Arzt, Suchtberatungsstelle, Selbsthilfegruppen" },
+            { "k": "nein", "t": "Kein Entzug in der Praxis und keine Medikamente", "d": "Alkoholentzug kann lebensgefährlich sein (Krampfanfälle, Delir) – gehört in ärztliche Hand" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F10-folgen", "block": "F1", "code": "F10", "codes": ["F10"], "name": "Alkohol – Entzug, Delir und Folgeschäden",
+      "ask": "Erzähl mir etwas zum Alkoholentzug und zu den Folgen von Alkohol.",
+      "short": "Alkoholentzug kann lebensgefährlich sein (Krampfanfälle, Delirium tremens). Typische psychische Folgen: Alkoholhalluzinose, Eifersuchtswahn, Wernicke-Enzephalopathie, Korsakow-Syndrom. Dazu Schäden an fast allen Organen und das fetale Alkoholsyndrom.",
+      "cards": [
+        {
+          "id": "F10-entzug", "w": "woran",
+          "q": "Woran erkennst du ein Alkoholentzugssyndrom?",
+          "mnemo": { "kind": "Kernsatz", "text": "Alkohol bremst das Nervensystem. Fällt die Bremse weg, dreht alles hoch: Zittern, Schwitzen, Herzrasen, Unruhe, Schlaflosigkeit – im Extremfall Krampfanfall." },
+          "need": 5,
+          "points": [
+            { "k": "Zittern", "t": "Zittern (Tremor)", "d": "Hände, Zunge, Augenlider" },
+            { "k": "Schwitzen", "t": "Schwitzen" },
+            { "k": "Puls", "t": "Puls und Blutdruck erhöht", "d": "Herzrasen (Tachykardie), Hypertonie" },
+            { "k": "Magen", "t": "Übelkeit, Erbrechen, Durchfall" },
+            { "k": "Unruhe", "t": "Unruhe, Angst, Reizbarkeit, depressive Verstimmung" },
+            { "k": "Schlaf", "t": "Schlafstörungen" },
+            { "k": "Krampf", "t": "Krampfanfälle (Grand mal)", "d": "auch vorübergehende Illusionen oder Halluzinationen möglich" }
+          ],
+          "more": "Beginnt wenige Stunden nach dem letzten Trinken (sinkender Spiegel), Höhepunkt nach 1–2 Tagen, meist innerhalb einer Woche abgeklungen (Lehrbuchwerte). Erneutes Trinken lindert die Symptome. Kodiert als F10.3, mit Delir als F10.4."
+        },
+        {
+          "id": "F10-delir", "w": "woran",
+          "q": "Woran erkennst du ein Delirium tremens (F10.4), und was ist zu tun?",
+          "mnemo": { "kind": "Bild", "text": "Der Mann im Delir nestelt an der Bettdecke, sieht weiße Mäuse über die Wand laufen, weiß nicht, wo er ist, zittert und schwitzt – und „liest“ vom leeren Blatt vor." },
+          "need": 4,
+          "points": [
+            { "k": "verwirrt", "t": "Desorientiert, Bewusstsein getrübt", "d": "zeitlich und örtlich verwirrt, Aufmerksamkeit gestört" },
+            { "k": "Nesteln", "t": "Erregt und unruhig", "d": "Nesteln, Angst, Schlaflosigkeit oder umgekehrter Schlaf-Wach-Rhythmus" },
+            { "k": "Mäuse", "t": "Lebhafte, vor allem optische Halluzinationen", "d": "oft kleine bewegte Tiere („weiße Mäuse“), Illusionen" },
+            { "k": "suggestibel", "t": "Irreführbar: stark suggestibel", "d": "liest vom leeren Blatt ab, „zieht“ einen unsichtbaren Faden" },
+            { "k": "vegetativ", "t": "Rasender Körper: vegetative Entgleisung", "d": "grober Tremor, Schwitzen, Herzrasen, Fieber, Blutdruckanstieg" }
+          ],
+          "more": "Beginnt meist 1–3 Tage nach Absetzen oder starkem Reduzieren, oft angekündigt durch Entzugszeichen oder einen Krampfanfall. Lebensbedrohlicher Notfall (Kreislaufversagen, Koma): sofort Notarzt, Behandlung auf Intensivstation (u. a. Clomethiazol oder Benzodiazepine, Vitamin B1)."
+        },
+        {
+          "id": "F10-dd", "w": "dd",
+          "q": "Delirium tremens oder Alkoholhalluzinose – wie unterscheidest du sie?",
+          "mnemo": { "kind": "Merksatz", "text": "„Das Delir sieht, die Halluzinose hört.“ Das Delir ist trüb und entgleist körperlich, die Halluzinose ist klar und ängstlich." },
+          "need": 4,
+          "points": [
+            { "k": "Bewusstsein", "t": "Delir: getrübt · Halluzinose: klar" },
+            { "k": "Orientierung", "t": "Delir: desorientiert · Halluzinose: orientiert" },
+            { "k": "Sinne", "t": "Delir: vor allem optisch · Halluzinose: vor allem akustisch", "d": "Halluzinose: beschimpfende, bedrohende Stimmen, oft mehrere, die über den Betroffenen reden" },
+            { "k": "Körper", "t": "Delir: vegetativ entgleist · Halluzinose: kaum körperliche Zeichen", "d": "bei der Halluzinose stehen Angst, Verfolgungsideen und Erregung im Vordergrund" },
+            { "k": "Wann", "t": "Delir: im Entzug · Halluzinose: meist bei fortgesetztem Trinken oder nach Trinkreduktion", "d": "Halluzinose = psychotische Störung F10.5, Delir = F10.4" }
+          ],
+          "more": "Eine weitere alkoholbedingte psychotische Störung ist der alkoholische Eifersuchtswahn: meist Männer, unkorrigierbare Überzeugung, die Partnerin sei untreu – Gefahr von Gewalt."
+        },
+        {
+          "id": "F10-wernicke", "w": "woran",
+          "q": "Was ist die Wernicke-Enzephalopathie? Ursache, Symptome, Behandlung.",
+          "mnemo": { "kind": "Merksatz", "text": "B1-Mangel trifft Augen, Gang und Geist: Augenmuskelstörung, Ataxie, Verwirrtheit." },
+          "need": 4,
+          "points": [
+            { "k": "B1", "t": "Ursache: Vitamin-B1-Mangel (Thiamin)", "d": "bei chronischem Alkoholkonsum und Mangelernährung" },
+            { "k": "Augen", "t": "Augenmuskelstörungen", "d": "Doppelbilder, Augenzittern (Nystagmus), Blicklähmungen" },
+            { "k": "Gang", "t": "Ataxie: Gang- und Standunsicherheit" },
+            { "k": "Geist", "t": "Verwirrtheit, Bewusstseinsstörung, Desorientierung" },
+            { "k": "Notfall", "t": "Akuter Notfall: sofort hochdosiert Thiamin (ärztlich)", "d": "unbehandelt oft tödlich oder Übergang ins Korsakow-Syndrom (Wernicke-Korsakow-Syndrom)" }
+          ],
+          "more": "Die vollständige Trias zeigt nur ein Teil der Betroffenen – deshalb schon bei Verdacht behandeln. Vor einer Zuckerinfusion muss Thiamin gegeben werden. Kodiert ist sie als körperliche Krankheit (E51.2)."
+        },
+        {
+          "id": "F10-korsakow", "w": "woran",
+          "q": "Woran erkennst du ein Korsakow-Syndrom (amnestisches Syndrom, F10.6)?",
+          "mnemo": { "kind": "Bild", "text": "Korsakow erzählt Seemannsgarn: Was gestern war, weiß er nicht – die Lücken füllt er mit erfundenen Geschichten." },
+          "need": 4,
+          "points": [
+            { "k": "gestern?", "t": "Merkfähigkeitsstörung: Neues wird nicht behalten", "d": "Kurzzeitgedächtnis stark gestört; das Immediatgedächtnis (sofortiges Nachsprechen) ist erhalten" },
+            { "k": "wo?", "t": "Desorientierung", "d": "vor allem zeitlich und örtlich" },
+            { "k": "Reihenfolge", "t": "Zeitgitterstörung", "d": "Erinnerungen werden zeitlich falsch eingeordnet" },
+            { "k": "Garn", "t": "Konfabulationen", "d": "Gedächtnislücken werden mit Einfällen gefüllt, ohne bewusst zu lügen" },
+            { "k": "klar", "t": "Bewusstsein klar, keine allgemeine Demenz", "d": "oft nicht oder nur teilweise rückbildungsfähig" }
+          ],
+          "more": "Häufigste Ursache ist chronischer Alkoholkonsum mit Vitamin-B1-Mangel, oft nach einer Wernicke-Enzephalopathie. Ohne Alkohol oder Drogen als Ursache (z. B. nach Hirnverletzung) wird es als F04 kodiert."
+        },
+        {
+          "id": "F10-koerper", "w": "extra",
+          "q": "Welche körperlichen Folgeschäden kann chronischer Alkoholkonsum haben?",
+          "mnemo": { "kind": "Bild", "text": "Von oben nach unten durch den Körper: Hirn – Herz – Speiseröhre und Magen – Leber – Bauchspeicheldrüse – Nerven in den Beinen. Überall steigt das Krebsrisiko." },
+          "need": 5,
+          "points": [
+            { "k": "Hirn", "t": "Gehirn: Hirnatrophie, Demenz, Kleinhirnschaden, Krampfanfälle" },
+            { "k": "Herz", "t": "Herz: Kardiomyopathie, Bluthochdruck, Rhythmusstörungen" },
+            { "k": "Magen", "t": "Speiseröhre und Magen: Gastritis, Ösophagusvarizen", "d": "Varizen können lebensgefährlich bluten" },
+            { "k": "Leber", "t": "Leber: Fettleber → Hepatitis → Zirrhose" },
+            { "k": "Pankreas", "t": "Bauchspeicheldrüse: Pankreatitis" },
+            { "k": "Nerven", "t": "Polyneuropathie", "d": "Kribbeln, Taubheit, Schmerzen vor allem in den Beinen" },
+            { "k": "Krebs", "t": "Erhöhtes Krebsrisiko", "d": "Mund, Rachen, Speiseröhre, Leber, Darm, Brust" }
+          ]
+        },
+        {
+          "id": "F10-fasd", "w": "extra",
+          "q": "Was ist das fetale Alkoholsyndrom bzw. die fetale Alkoholspektrumstörung (FASD)? Woran erkennt man sie?",
+          "mnemo": { "kind": "Zahlenregel", "text": "0 Promille in der Schwangerschaft – sonst drohen die 3 G: Gesicht, Größe, Gehirn." },
+          "need": 3,
+          "points": [
+            { "k": "0 ‰", "t": "Ursache: Alkohol in der Schwangerschaft", "d": "es gibt keine sichere Menge und keinen sicheren Zeitraum; Drogen wie Amphetamine verstärken den Schaden" },
+            { "k": "Gesicht", "t": "Gesichtsauffälligkeiten", "d": "schmale Oberlippe, glattes (verstrichenes) Philtrum, kurze Lidspalten" },
+            { "k": "Größe", "t": "Wachstumsstörungen", "d": "Minderwuchs, Untergewicht, kleiner Kopf (Mikrozephalie)" },
+            { "k": "Gehirn", "t": "Schäden des Gehirns", "d": "Intelligenzminderung, Lernstörungen, gestörte Exekutivfunktionen, Aufmerksamkeit, Impulsivität" },
+            { "k": "lebenslang", "t": "Nicht heilbar, lebenslange Folgen", "d": "eine der häufigsten angeborenen Behinderungen in Deutschland" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F11", "block": "F1", "code": "F11", "codes": ["F11"], "name": "Opioide",
+      "ask": "Erzähl mir etwas zur Opioidabhängigkeit.",
+      "short": "Heroin, Morphin, Codein, Methadon, Fentanyl, auch Schmerzmittel wie Tramadol oder Oxycodon. Rasche körperliche und psychische Abhängigkeit. Rausch mit enger Pupille und Atemdepression, Entzug als Spiegelbild. Behandlung u. a. mit Substitution (ärztlich).",
+      "cards": [
+        {
+          "id": "F11-rausch", "w": "woran",
+          "q": "Woran erkennst du eine Opioidvergiftung? Nenne die typische Trias.",
+          "mnemo": { "kind": "Bild", "text": "Opioide machen alles klein: die Pupille stecknadelkopfklein, die Atmung flach, das Bewusstsein trüb." },
+          "need": 3,
+          "points": [
+            { "k": "Pupille", "t": "Stecknadelkopfgroße Pupillen (Miosis)" },
+            { "k": "Atem", "t": "Atemdepression bis Atemstillstand" },
+            { "k": "Bewusstsein", "t": "Bewusstseinstrübung bis Koma" },
+            { "k": "Kreislauf", "t": "Langsamer Puls, niedriger Blutdruck, Unterkühlung" },
+            { "k": "warm", "t": "Im Rausch: Euphorie, Wärme, Gleichgültigkeit, Schmerzfreiheit", "d": "dazu Übelkeit, Juckreiz, Verstopfung" }
+          ],
+          "more": "Notfall: Notarzt rufen, Atmung sichern. Der Arzt gibt den Gegenspieler Naloxon. Naloxon wirkt kürzer als viele Opioide – Betroffene können erneut eintrüben und müssen überwacht werden."
+        },
+        {
+          "id": "F11-entzug", "w": "woran",
+          "q": "Woran erkennst du einen Opioidentzug?",
+          "mnemo": { "kind": "Kernsatz", "text": "Der Entzug ist das Spiegelbild des Rausches: Statt eng, trocken und gedämpft ist jetzt alles weit, alles läuft, alles tut weh." },
+          "need": 4,
+          "points": [
+            { "k": "weit", "t": "Weite Pupillen (Mydriasis)" },
+            { "k": "Nase", "t": "Laufende Nase, Tränenfluss, Gähnen, Niesen" },
+            { "k": "Darm", "t": "Durchfall, Bauchkrämpfe, Übelkeit, Erbrechen" },
+            { "k": "Gänsehaut", "t": "Gänsehaut, Schwitzen, Frieren, Hitzewallungen" },
+            { "k": "Schmerz", "t": "Muskel- und Gliederschmerzen, Krämpfe" },
+            { "k": "Unruhe", "t": "Herzrasen, Unruhe, Schlaflosigkeit, starkes Verlangen (Craving)" }
+          ],
+          "more": "Bei Heroin beginnt der Entzug nach einigen Stunden, erreicht nach 2–3 Tagen den Höhepunkt und ist nach etwa einer Woche weitgehend vorbei (Lehrbuchwerte). Er ist sehr quälend, für sonst Gesunde aber deutlich weniger gefährlich als ein Alkohol- oder Benzodiazepinentzug. Die psychische Abhängigkeit bleibt noch lange bestehen."
+        },
+        {
+          "id": "F11-risiken", "w": "extra",
+          "q": "Welche besonderen Gefahren bringt eine Heroinabhängigkeit mit sich?",
+          "mnemo": { "kind": "Kernsatz", "text": "Heroin tötet selten durch die Sucht selbst, sondern durch Überdosis, Mischkonsum und Spritzeninfektionen – und zerstört über Beschaffung und Schwangerschaft auch das Leben drumherum." },
+          "need": 4,
+          "points": [
+            { "k": "Dosis", "t": "Überdosis", "d": "unbekannter Reinheitsgrad; besonders gefährlich nach Entzug oder Haft, weil die Toleranz verloren ist" },
+            { "k": "Mix", "t": "Mischkonsum mit Benzodiazepinen oder Alkohol", "d": "Gefahr des Atemstillstands" },
+            { "k": "Nadel", "t": "Infektionen durch Spritzen", "d": "HIV, Hepatitis B und C, Abszesse, Herzklappenentzündung" },
+            { "k": "Geld", "t": "Beschaffungskriminalität und sozialer Abstieg", "d": "Prostitution, Wohnungslosigkeit, Haft" },
+            { "k": "Schwangerschaft", "t": "Schwangerschaft", "d": "erhöhtes Risiko für Fehl- und Totgeburt, Schädigung des Kindes, Entzugssyndrom beim Neugeborenen" }
+          ]
+        },
+        {
+          "id": "F11-hilft", "w": "hilft",
+          "q": "Was weißt du über die Substitutionsbehandlung bei Opioidabhängigkeit?",
+          "mnemo": { "kind": "Kernsatz", "text": "„Substitution ersetzt die Straßendroge, nicht die Sucht.“ Sie sichert Überleben und Gesundheit und ist allein Sache des Arztes." },
+          "need": 4,
+          "points": [
+            { "k": "Ersatz", "t": "Ersatz durch langwirksame Opioide, kontrolliert und meist täglich", "d": "Methadon bzw. Levomethadon, Buprenorphin; in Ausnahmefällen Diamorphin (pharmazeutisches Heroin)" },
+            { "k": "Ziel", "t": "Ziel: Überleben und Gesundheit sichern, stabilisieren", "d": "weniger Überdosen, weniger HIV- und Hepatitis-Infektionen, weniger Beschaffungskriminalität; Abstinenz ist keine Voraussetzung" },
+            { "k": "Sucht bleibt", "t": "Die Opioidabhängigkeit wird aufrechterhalten", "d": "Methadon ist selbst suchterzeugend" },
+            { "k": "Schwanger", "t": "In der Schwangerschaft ist Substitution die Behandlung der ersten Wahl" },
+            { "k": "Arzt", "t": "Nur durch suchtmedizinisch qualifizierte Ärzte", "d": "Heilpraktiker*innen dürfen nie substituieren – auch nicht vertretungsweise" },
+            { "k": "Begleitung", "t": "Psychosoziale Begleitung und Psychotherapie gehören dazu" }
+          ],
+          "more": "Weitere Behandlung wie bei allen Abhängigkeiten: Entgiftung, Entwöhnung, Nachsorge. Eine Substitution schließt das Autofahren nicht grundsätzlich aus."
+        }
+      ]
+    },
+    {
+      "id": "F12", "block": "F1", "code": "F12", "codes": ["F12"], "name": "Cannabinoide",
+      "ask": "Erzähl mir etwas zu Cannabis.",
+      "short": "Haschisch und Marihuana, Wirkstoff THC. Die am häufigsten konsumierte illegale Droge. Vor allem psychische Abhängigkeit. Chronischer Konsum kann zu amotivationalem Syndrom, Flashbacks und Psychosen führen.",
+      "cards": [
+        {
+          "id": "F12-rausch", "w": "woran",
+          "q": "Woran erkennst du einen Cannabisrausch?",
+          "mnemo": { "kind": "Bild", "text": "Das typische Bild: rote Augen, trockener Mund, Heißhunger, Herzrasen – die Zeit dehnt sich, die Stimmung ist albern oder ängstlich." },
+          "need": 4,
+          "points": [
+            { "k": "Augen", "t": "Gerötete Augen (Bindehaut)", "d": "keine enge Pupille – die gehört zu den Opioiden" },
+            { "k": "Mund", "t": "Mundtrockenheit" },
+            { "k": "Magen", "t": "Heißhunger" },
+            { "k": "Herz", "t": "Herzrasen, evtl. Schwindel" },
+            { "k": "Zeit", "t": "Veränderte Wahrnehmung", "d": "Zeit gedehnt, Farben und Musik intensiver; Konzentration und Kurzzeitgedächtnis gestört" },
+            { "k": "Stimmung", "t": "Entspannt, euphorisch, albern – oder Angst, Panik, Misstrauen" }
+          ]
+        },
+        {
+          "id": "F12-folgen", "w": "formen",
+          "q": "Welche Folgen kann häufiger, chronischer Cannabiskonsum haben?",
+          "mnemo": { "kind": "Kernsatz", "text": "Bei Dauerkonsum geht der Antrieb (amotivationales Syndrom) und das Misstrauen kommt (dysphorisch, paranoid, bis zur Psychose); der Rausch kann als Flashback zurückkehren." },
+          "need": 4,
+          "points": [
+            { "k": "Antrieb", "t": "Amotivationales Syndrom", "d": "Antriebslosigkeit, Gleichgültigkeit, Leistungsabfall, sozialer Rückzug" },
+            { "k": "Flashback", "t": "Flashbacks (Echopsychosen, Nachhallzustände)", "d": "Rauscherleben kehrt ohne erneuten Konsum zurück" },
+            { "k": "Misstrauen", "t": "Misstrauisch-dysphorische Verstimmungen" },
+            { "k": "Psychose", "t": "Paranoid-halluzinatorische, schizophrenieähnliche Psychosen", "d": "kann bei Veranlagung eine Schizophrenie auslösen oder verschlimmern" },
+            { "k": "Gedächtnis", "t": "Konzentrations- und Gedächtnisstörungen", "d": "besonders bei Konsumbeginn in der Jugend" }
+          ],
+          "more": "Eine enge Pupille (Miosis) gehört nicht dazu – typische Prüfungsfalle."
+        },
+        {
+          "id": "F12-entzug", "w": "woran",
+          "q": "Welche Entzugssymptome können nach längerem, hochdosiertem Cannabiskonsum auftreten?",
+          "mnemo": { "kind": "Kernsatz", "text": "Spiegelbild des Rausches: Im Rausch entspannt, hungrig und müde – im Entzug unruhig, gereizt, ängstlich, appetitlos und schlaflos." },
+          "need": 4,
+          "points": [
+            { "k": "Schlaf", "t": "Schlafstörungen", "d": "oft lebhafte Träume" },
+            { "k": "Angst", "t": "Angst" },
+            { "k": "Unruhe", "t": "Unruhe und Craving" },
+            { "k": "gereizt", "t": "Reizbarkeit, Aggressivität" },
+            { "k": "Appetit", "t": "Essen: Appetitlosigkeit" },
+            { "k": "Körper", "t": "Zittern (Tremor) und Schwitzen" }
+          ],
+          "more": "Die Entzugssymptome sind meist mild und klingen nach 1–2 Wochen ab. Die psychische Abhängigkeit steht im Vordergrund."
+        }
+      ]
+    },
+    {
+      "id": "F13", "block": "F1", "code": "F13", "codes": ["F13"], "name": "Sedativa und Hypnotika (Benzodiazepine)",
+      "ask": "Erzähl mir etwas zur Benzodiazepinabhängigkeit.",
+      "short": "Beruhigungs- und Schlafmittel, vor allem Benzodiazepine und Z-Substanzen. Abhängigkeit schon nach wenigen Wochen möglich, auch in normaler Dosis (Niedrigdosisabhängigkeit). Entzug nie abrupt, sondern ärztlich ausschleichen.",
+      "cards": [
+        {
+          "id": "F13-was", "w": "was",
+          "q": "Was sind Benzodiazepine, und wie wirken sie?",
+          "mnemo": { "kind": "Kernsatz", "text": "Benzodiazepine dämpfen alles, was übererregt ist: Angst, Unruhe, Schlaflosigkeit, Muskelspannung, Krampfbereitschaft." },
+          "need": 4,
+          "points": [
+            { "k": "Unruhe", "t": "Beruhigend (sedierend)" },
+            { "k": "Angst", "t": "Angstlösend (anxiolytisch)", "d": "z. B. bei akuten Angst- und Erregungszuständen" },
+            { "k": "Schlaf", "t": "Schlaffördernd (hypnotisch)" },
+            { "k": "Muskeln", "t": "Muskelentspannend" },
+            { "k": "Krampf", "t": "Krampflösend (antiepileptisch)" }
+          ],
+          "more": "Beispiele: Diazepam (Valium), Lorazepam (Tavor), Oxazepam. Verwandt sind die Z-Substanzen (Zolpidem, Zopiclon), früher Barbiturate. Häufige Nebenwirkungen: Müdigkeit, Benommenheit. Bei langer Halbwertszeit und aktiven Abbauprodukten droht Kumulation."
+        },
+        {
+          "id": "F13-formen", "w": "formen",
+          "q": "Welche Formen der Benzodiazepinabhängigkeit gibt es, und welche Risiken hat der Langzeitgebrauch?",
+          "mnemo": { "kind": "Bild", "text": "Zwei Gesichter: die ältere Patientin mit dem Dauerrezept vom Hausarzt (Niedrigdosis) und der Drogenkonsument mit der Handvoll Tabletten (Hochdosis)." },
+          "need": 4,
+          "points": [
+            { "k": "Niedrig", "t": "Niedrigdosisabhängigkeit", "d": "in therapeutischer Dosis, ärztlich verordnet, oft unbemerkt; häufig Frauen und ältere Menschen" },
+            { "k": "Hoch", "t": "Hochdosisabhängigkeit", "d": "Dosissteigerung, oft Mischkonsum (z. B. bei Opioidabhängigen)" },
+            { "k": "schnell", "t": "Abhängigkeit schon nach wenigen Wochen regelmäßiger Einnahme möglich", "d": "nicht erst nach Monaten" },
+            { "k": "Sturz", "t": "Stürze und kognitive Einbußen", "d": "v. a. bei Älteren; Hüftfrakturen, Verwirrtheit, paradoxe Erregung" },
+            { "k": "Atem", "t": "Atemdepression zusammen mit Alkohol oder Opioiden" }
+          ]
+        },
+        {
+          "id": "F13-entzug", "w": "woran",
+          "q": "Woran erkennst du einen Benzodiazepinentzug?",
+          "mnemo": { "kind": "Kernsatz", "text": "Rebound: Was das Medikament gedämpft hat, kommt verstärkt zurück – Angst, Schlaflosigkeit, überempfindliche Sinne, im Extremfall Krampfanfall und Delir." },
+          "need": 4,
+          "points": [
+            { "k": "Angst", "t": "Rebound-Angst, Unruhe, Reizbarkeit" },
+            { "k": "Schlaf", "t": "Schlafstörungen" },
+            { "k": "Sinne", "t": "Wahrnehmungsstörungen", "d": "Überempfindlichkeit für Licht, Geräusche und Berührung, Missempfindungen, Depersonalisation" },
+            { "k": "Körper", "t": "Zittern, Schwitzen, Herzrasen, Übelkeit" },
+            { "k": "Krampf", "t": "Krampfanfälle, Delir, Psychosen", "d": "besonders bei abruptem Absetzen" }
+          ],
+          "more": "Der Beginn hängt von der Halbwertszeit ab (kurz wirksame Mittel: früher, lang wirksame: später). Entzugssymptome können sich über Wochen hinziehen."
+        },
+        {
+          "id": "F13-hilft", "w": "hilft",
+          "q": "Wie beugt man einer Benzodiazepinabhängigkeit vor, und wie wird entzogen?",
+          "mnemo": { "kind": "Akronym", "text": "Die 4-K-Regel: Klare Indikation · Kleinste Dosis · Kurze Dauer · Kein abruptes Absetzen. Beim Entzug: langsam ausschleichen." },
+          "need": 4,
+          "points": [
+            { "k": "K", "t": "Klare Indikation" },
+            { "k": "K", "t": "Kleinste wirksame Dosis" },
+            { "k": "K", "t": "Kurze Anwendung", "d": "so kurz wie möglich, meist nur wenige Wochen; kontrollierte, zeitlich begrenzte Verschreibung senkt das Risiko" },
+            { "k": "K", "t": "Kein abruptes Absetzen" },
+            { "k": "Ausschleichen", "t": "Entzug: ärztlich, langsam über Wochen bis Monate ausschleichen", "d": "bei Hochdosis meist stationär; begleitend Psychotherapie (z. B. Entspannung, Angst- und Schlafbewältigung)" }
+          ],
+          "more": "Methadon spielt bei Benzodiazepinabhängigkeit keine Rolle – Substitution gibt es nur bei Opioiden."
+        }
+      ]
+    },
+    {
+      "id": "F14", "block": "F1", "code": "F14", "codes": ["F14"], "name": "Kokain",
+      "ask": "Erzähl mir etwas zu Kokain.",
+      "short": "Stark aufputschendes Stimulans, geschnupft, gespritzt oder geraucht (Crack). Rausch in drei Stadien: euphorisch – Rausch mit Angst und Wahn – depressiver Absturz. Starke psychische Abhängigkeit.",
+      "cards": [
+        {
+          "id": "F14-woran", "w": "woran",
+          "q": "Wie verläuft ein Kokainrausch? Nenne die drei Stadien und die körperlichen Zeichen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Euphorie – Paranoia – Crash: Kokain hebt an, kippt in Angst und Wahn und lässt dann tief fallen. Der Körper läuft die ganze Zeit auf Hochtouren." },
+          "need": 4,
+          "points": [
+            { "k": "Euphorie", "t": "Euphorisches Stadium", "d": "Hochgefühl, Selbstüberschätzung, Rededrang, Antrieb, kein Hunger und kein Schlaf, sexuelle Enthemmung" },
+            { "k": "Paranoia", "t": "Rauschstadium mit Angst und psychotischen Symptomen", "d": "Misstrauen, Verfolgungsideen, Halluzinationen – typisch: Tierchen auf oder unter der Haut („Kokainwanzen“)" },
+            { "k": "Crash", "t": "Depressives Stadium („Crash“)", "d": "Erschöpfung, Niedergeschlagenheit, Suizidgedanken, starkes Verlangen nach mehr" },
+            { "k": "Herz", "t": "Körper: weite Pupillen, Herzrasen, Bluthochdruck, Überhitzung" }
+          ]
+        },
+        {
+          "id": "F14-folgen", "w": "extra",
+          "q": "Welche Gefahren und Folgen hat Kokainkonsum?",
+          "mnemo": { "kind": "Kernsatz", "text": "Kokain verengt die Gefäße und peitscht das Herz: Infarkt und Schlaganfall auch bei Jungen. Die Nase leidet unter dem Schnupfen, die Psyche unter Wahn und Crash." },
+          "need": 4,
+          "points": [
+            { "k": "Nase", "t": "Beim Schnupfen: Schäden der Nasenschleimhaut bis zum Loch in der Nasenscheidewand" },
+            { "k": "Herz", "t": "Herzinfarkt, Herzrhythmusstörungen, Schlaganfall, Krampfanfälle", "d": "auch bei jungen Menschen und schon beim ersten Konsum" },
+            { "k": "Wahn", "t": "Kokainpsychose", "d": "paranoid, mit taktilen Halluzinationen (Dermatozoenwahn)" },
+            { "k": "Crash", "t": "Nach dem Rausch Depression mit Suizidgefahr" },
+            { "k": "Sucht", "t": "Sehr starke psychische Abhängigkeit, kaum körperliche Entzugszeichen", "d": "Crack (geraucht) wirkt in Sekunden und macht besonders schnell abhängig" }
+          ],
+          "more": "Es gibt keine Substitution. Behandlung: Entgiftung, Psychotherapie (v. a. KVT, Rückfallprophylaxe), auf Suizidalität achten. Kokain plus Alkohol ist besonders herzschädigend."
+        }
+      ]
+    },
+    {
+      "id": "F15", "block": "F1", "code": "F15", "codes": ["F15"], "name": "Andere Stimulanzien einschließlich Koffein",
+      "ask": "Erzähl mir etwas zu Amphetaminen und Ecstasy.",
+      "short": "Amphetamin („Speed“), Methamphetamin („Crystal Meth“), MDMA („Ecstasy“), auch Koffein. Aufputschend, appetit- und schlafhemmend; Ecstasy zusätzlich gefühlsöffnend. Vor allem psychische Abhängigkeit; Gefahr von Überhitzung, Psychosen und Hirnschäden.",
+      "cards": [
+        {
+          "id": "F15-woran", "w": "woran",
+          "q": "Woran erkennst du einen Rausch mit Amphetaminen oder Ecstasy?",
+          "mnemo": { "kind": "Kernsatz", "text": "Stimulanzien geben Gas: wach, euphorisch, ohne Hunger, Herz und Temperatur hoch. Ecstasy öffnet zusätzlich das Gefühl für Nähe." },
+          "need": 5,
+          "points": [
+            { "k": "wach", "t": "Wach, kein Schlafbedürfnis, gesteigerter Antrieb und Rededrang" },
+            { "k": "Euphorie", "t": "Euphorie und Selbstüberschätzung" },
+            { "k": "Hunger", "t": "Kein Hunger, kein Durstgefühl" },
+            { "k": "heiß", "t": "Überhitzung und Austrocknung", "d": "besonders beim Tanzen; Gefahr des Hitzschlags" },
+            { "k": "Herz", "t": "Herzrasen, Bluthochdruck, weite Pupillen, Schwitzen" },
+            { "k": "Kiefer", "t": "Kiefermahlen, Zähneknirschen" },
+            { "k": "Nähe", "t": "Bei Ecstasy: Gefühl von Nähe, Offenheit und Verbundenheit (entaktogen)" }
+          ]
+        },
+        {
+          "id": "F15-folgen", "w": "extra",
+          "q": "Welche Folgen und Gefahren haben Amphetamine, Crystal Meth und Ecstasy?",
+          "mnemo": { "kind": "Kernsatz", "text": "„Wer hochfliegt, landet hart“: Psychose im Hoch, Depression im Crash, dazu Schäden an Herz und Gehirn – bei Crystal auch an Zähnen und Haut." },
+          "need": 4,
+          "points": [
+            { "k": "Psychose", "t": "Amphetaminpsychose", "d": "paranoid-halluzinatorisch, kann wie eine Schizophrenie aussehen" },
+            { "k": "Crash", "t": "Nach dem Rausch: Erschöpfung, Depression, Reizbarkeit" },
+            { "k": "Crystal", "t": "Bei Crystal Meth: Zahnverfall, Hautschäden, starker Gewichtsverlust", "d": "macht besonders schnell abhängig" },
+            { "k": "Gehirn", "t": "Nervenzellschäden mit Gedächtnis- und Konzentrationsstörungen", "d": "Ecstasy schädigt das Serotoninsystem" },
+            { "k": "Herz", "t": "Herzinfarkt, Schlaganfall, Herzrhythmusstörungen" },
+            { "k": "Sucht", "t": "Vor allem psychische Abhängigkeit", "d": "Ecstasy macht keine körperliche Abhängigkeit" }
+          ]
+        },
+        {
+          "id": "F15-koffein", "w": "extra",
+          "q": "Koffein gehört auch zu F15. Was passiert bei zu viel Koffein und beim Koffeinentzug?",
+          "mnemo": { "kind": "Kernsatz", "text": "Zu viel Koffein wirkt wie ein kleiner Amphetaminrausch; der Entzug zeigt sich vor allem als Kopfschmerz und Müdigkeit." },
+          "need": 3,
+          "points": [
+            { "k": "Herz", "t": "Herzklopfen, Herzrasen" },
+            { "k": "Zittern", "t": "Zittern, Nervosität, Unruhe" },
+            { "k": "Kopf", "t": "Schlaflosigkeit, Gedankenrasen, Angst" },
+            { "k": "Magen", "t": "Magen-Darm-Beschwerden, vermehrter Harndrang" },
+            { "k": "Entzug", "t": "Entzug: Kopfschmerzen, Müdigkeit, Reizbarkeit, Konzentrationsstörungen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F16", "block": "F1", "code": "F16", "codes": ["F16"], "name": "Halluzinogene",
+      "ask": "Erzähl mir etwas zu Halluzinogenen wie LSD.",
+      "short": "LSD, Psilocybin („Magic Mushrooms“), Meskalin. Verändern Wahrnehmung, Denken und Ich-Erleben stark. Keine körperliche Abhängigkeit. Gefahren: Horrortrip, gefährliche Fehlhandlungen, Psychosen, Flashbacks.",
+      "cards": [
+        {
+          "id": "F16-woran", "w": "woran",
+          "q": "Woran erkennst du einen Rausch durch Halluzinogene?",
+          "mnemo": { "kind": "Bild", "text": "Ein Kaleidoskop im Kopf: Wahrnehmung, Zeit und Ich-Grenzen verschwimmen – und die Stimmung kann jederzeit kippen." },
+          "need": 4,
+          "points": [
+            { "k": "Farben", "t": "Intensive Wahrnehmung, Illusionen, Pseudohalluzinationen", "d": "Farben und Formen verändert, Muster bewegen sich" },
+            { "k": "Töne", "t": "Synästhesien", "d": "Töne werden gesehen, Farben gehört" },
+            { "k": "Zeit", "t": "Verändertes Zeit- und Raumerleben" },
+            { "k": "Ich", "t": "Ich-Störungen: Entgrenzung, Depersonalisation, Derealisation" },
+            { "k": "kippen", "t": "Stark schwankende Stimmung: Glück bis Panik" },
+            { "k": "Körper", "t": "Körperlich: weite Pupillen, Herzrasen, Blutdruckanstieg" }
+          ],
+          "more": "Die Wirkung hängt stark von Erwartung und Umgebung ab („Set und Setting“). Ein LSD-Rausch dauert viele Stunden."
+        },
+        {
+          "id": "F16-gefahren", "w": "extra",
+          "q": "Welche Gefahren haben Halluzinogene, und wie hilfst du bei einem Horrortrip?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Gefahr liegt nicht in körperlicher Sucht, sondern im Trip selbst (Panik, Fehlhandlungen) und in dem, was bleibt (Psychose, Flashbacks)." },
+          "need": 4,
+          "points": [
+            { "k": "Panik", "t": "Horrortrip", "d": "Panik, Todesangst, Gefühl, verrückt zu werden" },
+            { "k": "Fehlhandlung", "t": "Gefährliche Fehlhandlungen", "d": "z. B. glauben, fliegen zu können; Unfälle" },
+            { "k": "Psychose", "t": "Auslösen einer länger dauernden Psychose", "d": "besonders bei Veranlagung" },
+            { "k": "Flashback", "t": "Flashbacks (Nachhallzustände, F16.70)", "d": "Rauscherleben kehrt Wochen bis Monate später ohne Konsum zurück" },
+            { "k": "Sucht", "t": "Keine körperliche Abhängigkeit, schnelle Toleranz", "d": "Toleranz verschwindet nach wenigen Tagen wieder" },
+            { "k": "Reden", "t": "Hilfe beim Horrortrip: „Talking down“", "d": "ruhige, reizarme Umgebung, nicht allein lassen, beruhigend und orientierend sprechen; bei Gefahr Notarzt" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F17", "block": "F1", "code": "F17", "codes": ["F17"], "name": "Tabak",
+      "ask": "Erzähl mir etwas zur Tabakabhängigkeit.",
+      "short": "Nikotin macht schnell körperlich und psychisch abhängig. Rauchen ist die häufigste vermeidbare Todesursache. Entzug mit Craving, Reizbarkeit, Unruhe und Appetitsteigerung. Raucherentwöhnung ist auch für Heilpraktiker*innen für Psychotherapie möglich – mit psychologischen Methoden.",
+      "cards": [
+        {
+          "id": "F17-entzug", "w": "woran",
+          "q": "Welche Symptome hat das Nikotinentzugssyndrom nach ICD-10?",
+          "mnemo": { "kind": "Kernsatz", "text": "Nikotinentzug macht vor allem die Psyche unruhig – gereizt, ängstlich, unkonzentriert, schlaflos und hungrig. Der Kreislauf wird eher ruhiger, der Puls sinkt." },
+          "need": 5,
+          "points": [
+            { "k": "Craving", "t": "Starkes Verlangen (Craving)" },
+            { "k": "krank", "t": "Krankheitsgefühl, Schwäche" },
+            { "k": "Angst", "t": "Ängstlichkeit, gedrückte Stimmung" },
+            { "k": "gereizt", "t": "Reizbarkeit, Unruhe" },
+            { "k": "Konzentration", "t": "Konzentrationsstörungen" },
+            { "k": "Schlaf", "t": "Schlafstörungen" },
+            { "k": "Appetit", "t": "Gesteigerter Appetit", "d": "Gewichtszunahme; dazu vermehrt Husten, Mundgeschwüre" }
+          ],
+          "more": "Bluthochdruck und erhöhte Risikobereitschaft gehören nicht dazu – im Entzug sinkt der Puls eher."
+        },
+        {
+          "id": "F17-hilft", "w": "hilft",
+          "q": "Wie kannst du als Heilpraktiker*in für Psychotherapie bei der Raucherentwöhnung helfen – und was ist nicht erlaubt?",
+          "mnemo": { "kind": "Kernsatz", "text": "„Erlaubt ist, was mit Worten geht.“ Gespräch, Hypnose und Verhaltenstherapie ja – Nadeln und Medikamente nein." },
+          "need": 4,
+          "points": [
+            { "k": "KVT", "t": "Kognitive Verhaltenstherapie", "d": "Selbstbeobachtung, Auslöser erkennen, Alternativen, Rauchstopp-Tag, Rückfallprophylaxe" },
+            { "k": "Hypnose", "t": "Hypnose – einzeln oder in der Gruppe" },
+            { "k": "Motivation", "t": "Motivierende Gesprächsführung", "d": "Vor- und Nachteile abwägen, Ambivalenz bearbeiten" },
+            { "k": "Medikamente nein", "t": "Keine Medikamente verordnen", "d": "Vareniclin, Bupropion und Nikotinersatz sind Sache des Arztes" },
+            { "k": "Akupunktur nein", "t": "Keine Akupunktur", "d": "Eingriff am Körper, nicht von der Erlaubnis für Psychotherapie gedeckt" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F18", "block": "F1", "code": "F18/F19", "codes": ["F18", "F19"], "name": "Lösungsmittel und multipler Substanzgebrauch",
+      "ask": "Was weißt du über Schnüffelstoffe und über Mischkonsum?",
+      "short": "F18: flüchtige Lösungsmittel (Klebstoff, Verdünner, Benzin, Gase), vor allem bei Kindern und Jugendlichen; gefährlich für Herz und Gehirn. F19: mehrere Substanzen, wenn keine einzelne klar im Vordergrund steht. Mischkonsum ist besonders gefährlich.",
+      "cards": [
+        {
+          "id": "F18-woran", "w": "woran",
+          "q": "Was sind flüchtige Lösungsmittel, wer konsumiert sie, und was ist daran gefährlich?",
+          "mnemo": { "kind": "Kernsatz", "text": "Billig und überall erhältlich – deshalb eine Droge von Kindern und Jugendlichen: kurzer Rausch, aber akute Gefahr für das Herz und bleibende Schäden am Gehirn." },
+          "need": 4,
+          "points": [
+            { "k": "billig", "t": "Schnüffelstoffe: Klebstoffe, Verdünner, Benzin, Feuerzeuggas, Lacke", "d": "billig und leicht erhältlich" },
+            { "k": "jung", "t": "Vor allem Kinder und Jugendliche" },
+            { "k": "schnell", "t": "Kurzer Rausch ähnlich wie bei Alkohol", "d": "Euphorie, Benommenheit, Schwindel, auch Halluzinationen" },
+            { "k": "Herz", "t": "Plötzlicher Herztod durch Rhythmusstörungen, Ersticken", "d": "z. B. mit der Tüte über dem Kopf" },
+            { "k": "Organe", "t": "Bleibende Schäden an Gehirn, Nerven, Leber und Nieren" },
+            { "k": "Zeichen", "t": "Erkennungszeichen: Lösungsmittelgeruch, Hautausschlag um Mund und Nase" }
+          ]
+        },
+        {
+          "id": "F19-woran", "w": "was",
+          "q": "Wann kodiert man F19, und warum ist Mischkonsum so gefährlich?",
+          "mnemo": { "kind": "Kernsatz", "text": "F19, wenn sich die Substanzen nicht trennen lassen. Am gefährlichsten sind Kombinationen, die sich verstärken: Dämpfer plus Dämpfer (Atemstillstand), Kokain plus Alkohol (Herz), Ecstasy plus Antidepressiva (Serotonin)." },
+          "need": 3,
+          "points": [
+            { "k": "Cocktail", "t": "F19: mehrere Substanzen, keine steht klar im Vordergrund", "d": "oder die Substanzen sind nicht sicher bekannt; chaotischer Mischkonsum (Polytoxikomanie)" },
+            { "k": "sonst", "t": "Lassen sich die Substanzen trennen, wird jede einzeln kodiert", "d": "die wichtigste als Hauptdiagnose" },
+            { "k": "Atemstopp", "t": "Opioide plus Benzodiazepine oder Alkohol", "d": "Gefahr des Atemstillstands" },
+            { "k": "Herz", "t": "Kokain plus Alkohol", "d": "besonders herzschädigend" },
+            { "k": "Serotonin", "t": "Ecstasy plus bestimmte Antidepressiva", "d": "Gefahr eines Serotoninsyndroms" }
+          ]
+        }
+      ]
+    }
+  ]
+}

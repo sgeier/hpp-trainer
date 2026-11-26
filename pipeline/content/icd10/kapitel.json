@@ -151,7 +151,7 @@
         {
           "id": "F-bloecke", "w": "gliederung",
           "q": "Kapitel F hat zehn Blöcke. Nenne sie der Reihe nach von F0 bis F9.",
-          "mnemo": { "kind": "Merksatz", "text": "„Ohne Sekt sieht Anna nur Kartoffeln – Peter isst eben Kekse.“ O-S-S-A-N-K-P-I-E-K" },
+          "mnemo": { "kind": "Kernsatz", "text": "Von außen nach innen, vom Erwachsenen zum Kind: erst was das Gehirn trifft (0 Organ, 1 Stoff), dann die großen Psychosen (2 Denken, 3 Stimmung), dann Angst und Körper (4, 5), dann der Charakter (6) – zum Schluss die Kinder (7 Intelligenz, 8 Entwicklung, 9 Verhalten)." },
           "need": 8,
           "points": [
             { "k": "F0", "t": "Organische Störungen", "d": "z. B. Demenz, Delir" },
@@ -188,7 +188,7 @@
         {
           "id": "F0-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F0 (F00–F09)?",
-          "mnemo": { "kind": "Geschichte", "text": "Opa Otto: Erst vergisst er schleichend – AVA (Alzheimer, Vaskulär, Andere) und „weiß nicht genau“ (F00–F03). Dann merkt er sich nur Neues nicht (F04 amnestisch). Eines Nachts ist er völlig verwirrt (F05 Delir). Dann kommt alles Mögliche dazu (F06). Am Ende ist er ein anderer Mensch (F07 Persönlichkeit)." },
+          "mnemo": { "kind": "Kernsatz", "text": "Vom Gedächtnis bis zur Persönlichkeit: erst die Demenzen (00 Alzheimer, 01 vaskulär, 02 bei anderen Krankheiten, 03 ohne nähere Angabe), dann nur das Gedächtnis (04 amnestisch), dann das Bewusstsein (05 Delir), dann einzelne Symptome (06: Halluzinose, Wahn, Stimmung, Angst …) – zuletzt die Persönlichkeit (07)." },
           "need": 6,
           "points": [
             { "k": "F00", "t": "Demenz bei Alzheimer-Krankheit" },
@@ -222,7 +222,7 @@
         {
           "id": "F1-gliederung", "w": "gliederung",
           "q": "Welche Substanzgruppen unterscheidet F1 (F10–F19)?",
-          "mnemo": { "kind": "Merksatz", "text": "„Alle Opas chillen sonntags – kein Stress, heute tanzen lustige Männer.“ A-O-C-S-K-S-H-T-L-M" },
+          "mnemo": { "kind": "Kernsatz", "text": "Erst die eher dämpfenden Stoffe (10 Alkohol, 11 Opioide, 12 Cannabis, 13 Beruhigungs- und Schlafmittel), dann die Aufputscher (14 Kokain, 15 Stimulanzien), dann der Trip (16 Halluzinogene) – zum Schluss Zigarette, Schnüffeln und alles durcheinander (17, 18, 19)." },
           "need": 8,
           "points": [
             { "k": "F10", "t": "Alkohol" },
@@ -257,14 +257,14 @@
         {
           "id": "F1-abhaengigkeit", "w": "woran",
           "q": "Woran erkennst du ein Abhängigkeitssyndrom? Nenne die 6 Kriterien – und wie viele müssen erfüllt sein?",
-          "mnemo": { "kind": "Merksatz", "text": "„Wer kifft, endet total verpeilt – kapiert?“ W-K-E-T-V-K · mindestens 3 von 6 gleichzeitig in den letzten 12 Monaten" },
+          "mnemo": { "kind": "Kernsatz", "text": "Zwei im Kopf, zwei im Körper, zwei im Leben: Verlangen und Kontrollverlust – Entzug und Toleranz – Vernachlässigung und Weitermachen trotz Schaden. Drei davon gleichzeitig im letzten Jahr reichen." },
           "points": [
-            { "k": "W", "t": "Wunsch, starker Drang zu konsumieren (Craving)" },
-            { "k": "K", "t": "Kontrollverlust", "d": "über Beginn, Ende und Menge des Konsums" },
-            { "k": "E", "t": "Entzugssyndrom", "d": "oder Konsum, um Entzug zu mildern" },
-            { "k": "T", "t": "Toleranz", "d": "Dosis muss gesteigert werden" },
-            { "k": "V", "t": "Vernachlässigung anderer Interessen", "d": "viel Zeit für Beschaffung, Konsum und Erholung" },
-            { "k": "K", "t": "Konsum trotz schädlicher Folgen", "d": "obwohl die Folgen bewusst sind" },
+            { "k": "Kopf", "t": "Wunsch, starker Drang zu konsumieren (Craving)" },
+            { "k": "Kopf", "t": "Kontrollverlust", "d": "über Beginn, Ende und Menge des Konsums" },
+            { "k": "Körper", "t": "Entzugssyndrom", "d": "oder Konsum, um Entzug zu mildern" },
+            { "k": "Körper", "t": "Toleranz", "d": "Dosis muss gesteigert werden" },
+            { "k": "Leben", "t": "Vernachlässigung anderer Interessen", "d": "viel Zeit für Beschaffung, Konsum und Erholung" },
+            { "k": "Leben", "t": "Konsum trotz schädlicher Folgen", "d": "obwohl die Folgen bewusst sind" },
             { "k": "3/6", "t": "Mindestens 3 Kriterien gleichzeitig irgendwann in den letzten 12 Monaten" }
           ],
           "need": 6
@@ -288,7 +288,7 @@
         {
           "id": "F2-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F2 (F20–F29)?",
-          "mnemo": { "kind": "Geschichte", "text": "Familie Schizo: 0 = das Original (Schizophrenie). 1 = der schrullige Cousin, nie ganz psychotisch (schizotyp). 2 = der Onkel mit der einen fixen Idee (nur Wahn). 3 = die Tante mit dem kurzen Ausraster (akut, vorübergehend). 4 = die Frau, die sich vom Onkel anstecken lässt (induziert). 5 = die Schwester mit den Stimmungen (schizoaffektiv)." },
+          "mnemo": { "kind": "Kernsatz", "text": "Vom Vollbild zu den Varianten: 20 das Vollbild, 21 abgeschwächt und dauerhaft (schizotyp), 22 nur Wahn, 23 kurz und akut, 24 übertragen (induziert), 25 mit Stimmung gemischt (schizoaffektiv)." },
           "need": 5,
           "points": [
             { "k": "F20", "t": "Schizophrenie" },
@@ -302,16 +302,16 @@
         {
           "id": "F2-f20", "w": "formen",
           "q": "Welche Unterformen der Schizophrenie (F20.0–F20.6) unterscheidet die ICD-10?",
-          "mnemo": { "kind": "Merksatz", "text": "„Paula hebt Katzen und pflegt Rentner sanft.“ P-H-K-U-P-R-S" },
+          "mnemo": { "kind": "Kernsatz", "text": "Drei Leitformen nach dem Hauptschauplatz: Wahn (paranoid), Gefühl und Verhalten wie in der Pubertät (hebephren, von Hebe, der Göttin der Jugend), Bewegung (kataton, von tonos = Spannung). Dazu unklar (undifferenziert) und drei Formen rund um die Psychose: danach depressiv, Rest bleibt (Residuum), schleichend ganz ohne Plussymptome (Simplex)." },
           "need": 6,
           "points": [
-            { "k": "P", "t": "F20.0 paranoide Schizophrenie", "d": "häufigste Form: Wahn und Halluzinationen im Vordergrund" },
-            { "k": "H", "t": "F20.1 hebephrene Schizophrenie", "d": "Beginn im Jugendalter, läppischer Affekt, Denkstörungen" },
-            { "k": "K", "t": "F20.2 katatone Schizophrenie", "d": "Psychomotorik: Stupor, Erregung, Haltungsstereotypien" },
-            { "k": "U", "t": "F20.3 undifferenzierte Schizophrenie" },
-            { "k": "P", "t": "F20.4 postschizophrene Depression" },
-            { "k": "R", "t": "F20.5 schizophrenes Residuum", "d": "Negativsymptome bleiben" },
-            { "k": "S", "t": "F20.6 Schizophrenia simplex", "d": "schleichende Negativsymptomatik ohne vorherige Positivsymptome" }
+            { "k": "Wahn", "t": "F20.0 paranoide Schizophrenie", "d": "häufigste Form: Wahn und Halluzinationen im Vordergrund" },
+            { "k": "Jugend", "t": "F20.1 hebephrene Schizophrenie", "d": "Beginn im Jugendalter (meist 15–25), läppischer Affekt: albern-kindisch, unpassend heiter, oberflächlich; zerfahrenes Denken, Manierismen; eher ungünstige Prognose" },
+            { "k": "Bewegung", "t": "F20.2 katatone Schizophrenie", "d": "Psychomotorik: Stupor, Erregung, Haltungsstereotypien" },
+            { "k": "unklar", "t": "F20.3 undifferenzierte Schizophrenie" },
+            { "k": "danach", "t": "F20.4 postschizophrene Depression" },
+            { "k": "Rest", "t": "F20.5 schizophrenes Residuum", "d": "Negativsymptome bleiben" },
+            { "k": "schleichend", "t": "F20.6 Schizophrenia simplex", "d": "schleichende Negativsymptomatik ohne vorherige Positivsymptome" }
           ]
         },
         {
@@ -325,7 +325,7 @@
             { "k": "3 M", "t": "Anhaltende wahnhafte Störung: mindestens 3 Monate" },
             { "k": "2 J", "t": "Schizotype Störung: mindestens 2 Jahre" },
             { "k": "2 W", "t": "Akute vorübergehende psychotische Störung: Beginn innerhalb von 2 Wochen" },
-            { "k": "12 M", "t": "Postschizophrene Depression und Residuum: Bezug auf die letzten 12 Monate" }
+            { "k": "12 M", "t": "Postschizophrene Depression: Schizophrenie in den letzten 12 Monaten · Residuum: mindestens 1 Jahr kaum noch Plussymptome" }
           ]
         }
       ]
@@ -373,7 +373,7 @@
         {
           "id": "F4-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F4 (F40–F48)?",
-          "mnemo": { "kind": "Merksatz", "text": "„Pauls Angst zwingt Brigitte, das Sofa neu zu beziehen.“ P-A-Z-B-D-S-N" },
+          "mnemo": { "kind": "Kernsatz", "text": "Erst die Angst – mit Auslöser (40), ohne Auslöser (41), mit Ritual (42) –, dann die Belastung (43). Dann geht die Not in den Körper: als Ausfall (44 dissoziativ) oder als Beschwerde (45 somatoform). 48 ist der Rest." },
           "need": 6,
           "points": [
             { "k": "F40", "t": "Phobische Störungen", "d": "Agoraphobie, soziale Phobie, spezifische Phobien – Angst VOR etwas" },
@@ -442,7 +442,7 @@
         {
           "id": "F6-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F6 (F60–F69)?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„3 – 1 – 3 – 1“: dreimal Persönlichkeit (60 typisch, 61 gemischt, 62 verändert), einmal Impulse (63), dreimal Sexualität (64 Identität, 65 Vorlieben, 66 Entwicklung), zum Schluss der Simulant (68)." },
+          "mnemo": { "kind": "Zahlenregel", "text": "„3 – 1 – 3 – 1“: dreimal Persönlichkeit (60 typisch, 61 gemischt, 62 verändert), einmal Impulse (63), dreimal Sexualität (64 Identität, 65 Vorlieben, 66 Entwicklung), zum Schluss vorgetäuschte oder selbst erzeugte Symptome (68)." },
           "need": 6,
           "points": [
             { "k": "F60", "t": "Spezifische Persönlichkeitsstörungen" },
@@ -458,17 +458,17 @@
         {
           "id": "F6-f60", "w": "formen",
           "q": "Welche spezifischen Persönlichkeitsstörungen (F60.0–F60.7) unterscheidet die ICD-10?",
-          "mnemo": { "kind": "Merksatz", "text": "„Paula sucht den einen hübschen Anwalt – ängstlich, abwartend.“ P-S-D-E-H-A-Ä-A" },
+          "mnemo": { "kind": "Kernsatz", "text": "Die Reihenfolge folgt den drei Clustern: erst die Sonderbaren (A: 0 misstrauisch, 1 distanziert), dann die Dramatischen (B: 2 rücksichtslos, 3 instabil, 4 theatralisch), dann die Ängstlichen (C: 5 pedantisch, 6 vermeidend, 7 anklammernd)." },
           "need": 7,
           "points": [
-            { "k": "P", "t": "F60.0 paranoid", "d": "misstrauisch, kränkbar, streitsüchtig" },
-            { "k": "S", "t": "F60.1 schizoid", "d": "distanziert, kühl, Einzelgänger" },
-            { "k": "D", "t": "F60.2 dissozial", "d": "missachtet Regeln, kein Schuldgefühl, geringe Frustrationstoleranz" },
-            { "k": "E", "t": "F60.3 emotional instabil", "d": "impulsiver Typ (F60.30) und Borderline-Typ (F60.31)" },
-            { "k": "H", "t": "F60.4 histrionisch", "d": "theatralisch, sucht Aufmerksamkeit" },
-            { "k": "A", "t": "F60.5 anankastisch (zwanghaft)", "d": "perfektionistisch, rigide" },
-            { "k": "Ä", "t": "F60.6 ängstlich (vermeidend)", "d": "Angst vor Ablehnung" },
-            { "k": "A", "t": "F60.7 abhängig (asthenisch)", "d": "überlässt anderen die Entscheidungen" }
+            { "k": "A", "t": "F60.0 paranoid", "d": "misstrauisch, kränkbar, streitsüchtig" },
+            { "k": "A", "t": "F60.1 schizoid", "d": "distanziert, kühl, Einzelgänger" },
+            { "k": "B", "t": "F60.2 dissozial", "d": "missachtet Regeln, kein Schuldgefühl, geringe Frustrationstoleranz" },
+            { "k": "B", "t": "F60.3 emotional instabil", "d": "impulsiver Typ (F60.30) und Borderline-Typ (F60.31)" },
+            { "k": "B", "t": "F60.4 histrionisch", "d": "theatralisch, sucht Aufmerksamkeit" },
+            { "k": "C", "t": "F60.5 anankastisch (zwanghaft)", "d": "perfektionistisch, rigide" },
+            { "k": "C", "t": "F60.6 ängstlich (vermeidend)", "d": "Angst vor Ablehnung" },
+            { "k": "C", "t": "F60.7 abhängig (asthenisch)", "d": "überlässt anderen die Entscheidungen" }
           ],
           "more": "Die narzisstische Persönlichkeitsstörung hat in der ICD-10 keine eigene Nummer, sie steht unter F60.8 (sonstige)."
         }
@@ -482,7 +482,7 @@
         {
           "id": "F7-gliederung", "w": "gliederung",
           "q": "Nenne die Schweregrade der Intelligenzminderung mit ihren IQ-Bereichen.",
-          "mnemo": { "kind": "Zahlenregel", "text": "Unter 70 geht es los, dann in 15er-Schritten runter: 50 – 35 – 20." },
+          "mnemo": { "kind": "Zahlenregel", "text": "Unter 70 beginnt die Intelligenzminderung. Die Stufengrenzen liegen bei 50 – 35 – 20: ab 50 jeweils 15 Punkte tiefer." },
           "need": 4,
           "points": [
             { "k": "F70", "t": "Leicht: IQ 50–69", "d": "Intelligenzalter 9 bis unter 12 Jahre, ca. 80 % aller Betroffenen" },
@@ -502,7 +502,7 @@
         {
           "id": "F8-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F8 (F80–F89)?",
-          "mnemo": { "kind": "Reihe", "text": "Die 5 S: Sprache (80) – Schule (81) – Sport/Motorik (82) – Sammelsurium (83) – Soziales/Autismus (84)." },
+          "mnemo": { "kind": "Kernsatz", "text": "Erst einzelne Fähigkeiten, dann alles: Sprache (80), Schule (81), Motorik (82), mehrere davon (83) – und tiefgreifend die ganze soziale Entwicklung (84 Autismus)." },
           "need": 4,
           "points": [
             { "k": "F80", "t": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache" },
@@ -515,15 +515,15 @@
         {
           "id": "F8-f84", "w": "formen",
           "q": "Welche tiefgreifenden Entwicklungsstörungen (F84) gibt es?",
-          "mnemo": { "kind": "Merksatz", "text": "„Karl arbeitet ruhig, Hans übt Akkordeon.“ K-A-R-H-Ü-A" },
+          "mnemo": { "kind": "Kernsatz", "text": "Vom Kern zu den Rändern: Kanner ist das Vollbild (vor dem 3. Lebensjahr), atypisch erfüllt nicht alles, Rett und Heller verlieren Gelerntes wieder, die überaktive Form hat zusätzlich eine Intelligenzminderung – und Asperger spricht früh und ist klug, aber sozial ungeschickt." },
           "need": 4,
           "points": [
-            { "k": "K", "t": "F84.0 frühkindlicher Autismus (Kanner)", "d": "Beginn vor dem 3. Lebensjahr" },
-            { "k": "A", "t": "F84.1 atypischer Autismus" },
-            { "k": "R", "t": "F84.2 Rett-Syndrom", "d": "fast nur Mädchen, Verlust erworbener Fähigkeiten, Handwasch-Stereotypien" },
-            { "k": "H", "t": "F84.3 andere desintegrative Störung (Heller-Syndrom)" },
-            { "k": "Ü", "t": "F84.4 überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien" },
-            { "k": "A", "t": "F84.5 Asperger-Syndrom", "d": "keine Sprach- und Intelligenzverzögerung" }
+            { "k": "Kanner", "t": "F84.0 frühkindlicher Autismus (Kanner)", "d": "Beginn vor dem 3. Lebensjahr" },
+            { "k": "atypisch", "t": "F84.1 atypischer Autismus" },
+            { "k": "Rett", "t": "F84.2 Rett-Syndrom", "d": "fast nur Mädchen, Verlust erworbener Fähigkeiten, Handwasch-Stereotypien" },
+            { "k": "Heller", "t": "F84.3 andere desintegrative Störung (Heller-Syndrom)" },
+            { "k": "überaktiv", "t": "F84.4 überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien" },
+            { "k": "Asperger", "t": "F84.5 Asperger-Syndrom", "d": "keine Sprach- und Intelligenzverzögerung" }
           ]
         }
       ]
@@ -536,7 +536,7 @@
         {
           "id": "F9-gliederung", "w": "gliederung",
           "q": "Welche Kategorien gehören zu F9 (F90–F98)?",
-          "mnemo": { "kind": "Reihe", "text": "Die 7 Z: Zappeln (90) – Zoff (91) – Zoff mit Kummer (92) – Zagen (93) – zugeknöpft (94) – Zucken (95) – Zeug in der Hose & Rest (98)." },
+          "mnemo": { "kind": "Kernsatz", "text": "Erst nach außen (90 zappelig, 91 regelbrechend), dann beides zusammen (92), dann nach innen (93 ängstlich, 94 stumm oder bindungsgestört), dann der Körper (95 Tics) – und der Rest (98: Einnässen, Einkoten, Stottern, Pica)." },
           "need": 6,
           "points": [
             { "k": "F90", "t": "Hyperkinetische Störungen (ADHS)" },

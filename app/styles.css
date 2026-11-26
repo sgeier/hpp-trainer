@@ -272,3 +272,24 @@ a { color: var(--primary); }
 .maphead small { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 .pruef > .topbar { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px; padding: calc(env(safe-area-inset-top) + 4px) 16px 4px; }
 .pruef .bottombar { position: static; }
+/* ICD: aufklappbare Erklärungen in der Übersicht, Markieren zum Wiederholen */
+.coderow { cursor: pointer; }
+.coderow .cmore { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--primary); }
+.cdesc { margin-top: 6px; font-size: 14px; line-height: 1.45; }
+.csubx { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line-soft); }
+.csubrow { display: flex; gap: 8px; font-size: 13.5px; line-height: 1.4; }
+.csubrow > b { flex: 0 0 auto; min-width: 46px; color: var(--text); }
+.csubrow .csn { display: block; font-weight: 700; }
+.csubrow small { display: block; margin-top: 1px; font-size: 13px; color: var(--muted); }
+.pill.gocards { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 2px; border: 0; cursor: pointer; background: var(--primary-soft); color: var(--primary); }
+.pill.gocards svg { width: 14px; height: 14px; }
+.coderow.scheme { background: var(--line-soft); box-shadow: none; }
+.icard-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.chip.flag { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; font-size: 13px; }
+.chip.flag svg { width: 16px; height: 16px; }
+.chip.flag.on { border-color: var(--warn); background: var(--warn-soft); color: var(--warn); }
+.ipt.lastmiss:not(.on) { border-color: var(--warn); border-style: dashed; }
+.ipt em { font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--warn); }
+.coderow { flex-wrap: wrap; }
+.coderow .cbody { flex-basis: 100%; padding-left: 50px; }
+.coderow .cbody .cdesc { margin-top: 0; }

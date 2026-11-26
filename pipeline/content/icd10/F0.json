@@ -1,0 +1,577 @@
+{
+  "_info": "F0 Organische, einschließlich symptomatischer psychischer Störungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F0-demenz", "block": "F0", "code": "F00–F03", "codes": ["F03"], "name": "Demenz (allgemein)",
+      "ask": "Erzähl mir etwas zur Demenz.",
+      "short": "Erworbener, meist fortschreitender Abbau von Gedächtnis und Denkvermögen mit Beeinträchtigung des Alltags – bei klarem Bewusstsein, mindestens 6 Monate. Die Ursache bestimmt den Code: F00 Alzheimer, F01 vaskulär, F02 bei anderen Krankheiten, F03 ohne nähere Angabe.",
+      "cards": [
+        {
+          "id": "F0-demenz-woran", "w": "woran",
+          "q": "Wann spricht man nach ICD-10 von einer Demenz? Nenne die Kriterien.",
+          "mnemo": { "kind": "Kernsatz", "text": "Demenz ist der Verlust erworbener geistiger Fähigkeiten – Gedächtnis und Denken –, so stark, dass der Alltag leidet: bei klarem Bewusstsein und über mindestens ein halbes Jahr." },
+          "need": 5,
+          "points": [
+            { "k": "6 M", "t": "Dauer mindestens 6 Monate" },
+            { "k": "Gedächtnis", "t": "Abnahme des Gedächtnisses", "d": "zuerst Neues lernen und behalten, später geht auch Altbekanntes verloren" },
+            { "k": "Denken", "t": "Abnahme von Denkvermögen und Urteilsfähigkeit", "d": "Planen, Ideenfluss, Informationsverarbeitung" },
+            { "k": "Alltag", "t": "Deutliche Beeinträchtigung der Aktivitäten des täglichen Lebens" },
+            { "k": "klar", "t": "Bewusstsein klar", "d": "kein Delir – ein Delir kann aber zusätzlich auftreten" },
+            { "k": "Gefühl", "t": "Oft Veränderungen von Affekt, Antrieb und Sozialverhalten", "d": "emotionale Kontrolle, Motivation; können den Gedächtnisstörungen auch vorausgehen" }
+          ],
+          "more": "Demenz heißt Verlust bereits erworbener Fähigkeiten – bei der Intelligenzminderung (F7) wurden sie nie erworben. Die Diagnose ist an kein Mindestalter gebunden."
+        },
+        {
+          "id": "F0-demenz-4a", "w": "woran",
+          "q": "Welche Störungen der höheren Hirnleistungen treten bei einer Demenz typischerweise auf?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Alle vier A bedeuten „ohne“ (griechisch a-): A-mnesie = ohne Erinnerung, A-phasie = ohne Sprache, A-praxie = ohne Handeln, A-gnosie = ohne Erkennen. Genauso A-lexie (ohne Lesen), A-grafie (ohne Schreiben), A-kalkulie (ohne Rechnen)." },
+          "need": 4,
+          "points": [
+            { "k": "Amnesie", "t": "Gedächtnisstörung", "d": "Merkfähigkeit zuerst" },
+            { "k": "Aphasie", "t": "Sprachstörung", "d": "Wortfindungsstörungen, später Sprachzerfall" },
+            { "k": "Apraxie", "t": "Gestörtes Handeln trotz intakter Muskelkraft", "d": "z. B. weiß nicht mehr, wie man sich anzieht oder Kaffee kocht" },
+            { "k": "Agnosie", "t": "Gestörtes Erkennen trotz intakter Sinne", "d": "erkennt Gegenstände, Gesichter, später Angehörige nicht" },
+            { "k": "kleine A", "t": "Alexie, Agrafie, Akalkulie", "d": "Lesen, Schreiben, Rechnen gehen verloren" }
+          ],
+          "more": "Dazu kommen Störungen der Orientierung (zuerst zeitlich) und der Exekutivfunktionen: Planen, Organisieren, Urteilen."
+        },
+        {
+          "id": "F0-demenz-diagnostik", "w": "woran",
+          "q": "Wie wird eine Demenz abgeklärt? Nenne Tests und Untersuchungen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Erst klären, OB eine Demenz vorliegt (Angehörige fragen, MMST, Uhrentest), dann klären, WARUM (Blutwerte, Bildgebung)." },
+          "need": 4,
+          "points": [
+            { "k": "Fragen", "t": "Anamnese und Fremdanamnese", "d": "Angehörige bemerken die Veränderungen oft zuerst" },
+            { "k": "MMST", "t": "Kurztests: Mini-Mental-Status-Test (MMST), DemTect", "d": "MMST: höchstens 30 Punkte, je weniger, desto schwerer; für Diagnose und Verlaufskontrolle" },
+            { "k": "Uhr", "t": "Uhrentest", "d": "Zifferblatt mit Uhrzeit zeichnen; korrekt gezeichnet spricht gegen eine schwere Demenz" },
+            { "k": "Blut", "t": "Blutuntersuchung zum Ausschluss anderer Ursachen", "d": "Schilddrüse, Vitamin B12, Entzündungswerte, Elektrolyte – einen spezifischen Demenz-Blutwert gibt es nicht" },
+            { "k": "Bild", "t": "Bildgebung: CT oder MRT des Kopfes", "d": "Hirnschwund, Infarkte, Tumor, Blutung, Hydrozephalus" }
+          ],
+          "more": "In Spezialfällen: Nervenwasser (Liquor) mit Amyloid- und Tau-Werten, PET. Die Diagnostik ist ärztlich – als Heilpraktiker*in bei Verdacht immer zur ärztlichen Abklärung schicken."
+        },
+        {
+          "id": "F0-demenz-formen", "w": "formen",
+          "q": "Welche Demenzformen kennst du, und welche sind am häufigsten?",
+          "mnemo": { "kind": "Zahlenregel", "text": "Rund zwei Drittel Alzheimer, etwa ein Sechstel Gefäße – der Rest verteilt sich auf Mischformen, seltene Hirnkrankheiten (F02) und behandelbare Ursachen." },
+          "need": 4,
+          "points": [
+            { "k": "Alzheimer", "t": "Alzheimer-Demenz (F00): häufigste Form", "d": "Lehrbuchzahl: ca. 60–70 %" },
+            { "k": "vaskulär", "t": "Vaskuläre Demenz (F01): zweithäufigste Form", "d": "Lehrbuchzahl: ca. 15–20 %" },
+            { "k": "Mix", "t": "Mischformen aus Alzheimer und vaskulär", "d": "im hohen Alter häufig (F00.2 bzw. F01.3)" },
+            { "k": "F02", "t": "Demenz bei anderen Krankheiten", "d": "frontotemporal (Pick), Lewy-Körperchen, Parkinson, Huntington, Creutzfeldt-Jakob, HIV" },
+            { "k": "sekundär", "t": "Sekundäre Demenzen durch behandelbare Ursachen", "d": "z. B. Schilddrüse, Vitamin-B12-Mangel, Normaldruckhydrozephalus – teilweise rückbildungsfähig" },
+            { "k": "F03", "t": "Nicht näher bezeichnete Demenz", "d": "wenn die Form (noch) nicht bestimmt werden kann" }
+          ],
+          "more": "Die Prozentzahlen schwanken je nach Quelle. Man unterscheidet auch kortikale Demenzen (Hirnrinde: Alzheimer, Pick – mit Aphasie, Apraxie, Agnosie) von subkortikalen (unterhalb der Rinde: Huntington, Parkinson, Binswanger – mit Verlangsamung und Antriebsminderung)."
+        },
+        {
+          "id": "F0-demenz-dd", "w": "dd",
+          "q": "Bevor du „Demenz“ sagst: Was musst du ausschließen?",
+          "mnemo": { "kind": "Akronym", "text": "Buchstabiere DEMENZ: Depression und Delir · Endokrin und Ernährung · Medikamente · Entzündung · Normaldruckhydrozephalus · Zerebrale Raumforderung." },
+          "need": 4,
+          "points": [
+            { "k": "D", "t": "Depression (depressive Pseudodemenz) und Delir", "d": "Pseudodemenz: siehe Karte bei F32; Delir: akut, Bewusstsein getrübt" },
+            { "k": "E", "t": "Endokrin und Ernährung", "d": "Schilddrüsenunterfunktion, Vitamin-B12- oder Folsäuremangel" },
+            { "k": "M", "t": "Medikamente und Alkohol", "d": "z. B. Beruhigungsmittel, anticholinerg wirkende Mittel, Vielfachmedikation" },
+            { "k": "E", "t": "Entzündungen und Infektionen", "d": "Neurosyphilis, HIV, Enzephalitis (Gehirnentzündung)" },
+            { "k": "N", "t": "Normaldruckhydrozephalus", "d": "Nervenwasserstau; Trias: Gangstörung, Inkontinenz, Demenz – „wacklig, wässrig, wirr“" },
+            { "k": "Z", "t": "Zerebrale Raumforderung", "d": "Hirntumor, chronisches subdurales Hämatom (Bluterguss unter der harten Hirnhaut, z. B. nach Sturz)" }
+          ],
+          "more": "Diese Ursachen sind ganz oder teilweise behandelbar. Deshalb gehören zu jeder Demenzabklärung eine ärztliche Untersuchung, Blutwerte und Bildgebung. Auch die leichte kognitive Störung (F06.7) und eine Intelligenzminderung (F7) sind abzugrenzen."
+        },
+        {
+          "id": "F0-demenz-wen", "w": "wen",
+          "q": "Wen trifft eine Demenz? Häufigkeit, Alter, Geschlecht, Risikofaktoren.",
+          "mnemo": { "kind": "Kernsatz", "text": "Der größte Risikofaktor ist das Alter – und was den Gefäßen schadet, schadet auch dem Gehirn." },
+          "need": 3,
+          "points": [
+            { "k": "Alter", "t": "Alter ist der größte Risikofaktor", "d": "ab 65 verdoppelt sich die Häufigkeit etwa alle 5 Jahre (Lehrbuchzahl)" },
+            { "k": "Zahl", "t": "In Deutschland ca. 1,8 Millionen Menschen mit Demenz", "d": "Lehrbuchzahl, steigend" },
+            { "k": "Frauen", "t": "Frauen häufiger betroffen", "d": "vor allem wegen der höheren Lebenserwartung" },
+            { "k": "Gefäße", "t": "Beeinflussbare Risikofaktoren", "d": "Bluthochdruck, Diabetes, Rauchen, Bewegungsmangel, Übergewicht, Schwerhörigkeit, soziale Isolation, Depression, Alkohol" },
+            { "k": "Gene", "t": "Erbliche Faktoren", "d": "selten erbliche Alzheimer-Formen mit frühem Beginn; bei Trisomie 21 häufig früh Alzheimer" }
+          ],
+          "more": "Demenzen beginnen meist nach dem 65. Lebensjahr, aber nicht nur: Frontotemporale Demenz und früh beginnende Alzheimer-Demenz treten oft schon zwischen 50 und 65 auf."
+        }
+      ]
+    },
+    {
+      "id": "F00", "block": "F0", "code": "F00", "codes": ["F00"], "name": "Demenz bei Alzheimer-Krankheit",
+      "ask": "Erzähl mir etwas zur Alzheimer-Demenz.",
+      "short": "Häufigste Demenzform: primär degenerative Hirnerkrankung mit schleichendem Beginn und langsamem, stetigem Fortschreiten. Eiweißablagerungen (Plaques und Fibrillen) führen zum Untergang von Nervenzellen. Nicht heilbar.",
+      "cards": [
+        {
+          "id": "F00-was", "w": "was",
+          "q": "Was passiert bei der Alzheimer-Krankheit im Gehirn?",
+          "mnemo": { "kind": "Bild", "text": "Außen Müll, innen Knoten: Amyloid-Plaques lagern sich zwischen den Nervenzellen ab, Tau-Fibrillen verknäueln sich in ihnen. Die Zellen sterben, das Gehirn schrumpft, der Botenstoff Acetylcholin fehlt." },
+          "need": 3,
+          "points": [
+            { "k": "außen", "t": "Beta-Amyloid-Plaques", "d": "Eiweißablagerungen zwischen den Nervenzellen" },
+            { "k": "innen", "t": "Tau-Fibrillen (Neurofibrillenbündel)", "d": "verklumpte Eiweißfasern in den Nervenzellen" },
+            { "k": "Schwund", "t": "Nervenzellen gehen zugrunde: Hirnatrophie (Hirnschwund)", "d": "zuerst Hippocampus und Schläfenlappen, später Scheitel- und Stirnhirn" },
+            { "k": "ACh", "t": "Mangel am Botenstoff Acetylcholin", "d": "Ansatzpunkt der Antidementiva" },
+            { "k": "Jahre", "t": "Die Veränderungen beginnen viele Jahre vor den ersten Symptomen" }
+          ],
+          "more": "Primär degenerativ: Die Krankheit entsteht im Gehirn selbst, nicht durch Gefäßschäden. Die Ursache ist nicht vollständig geklärt. Nach heutigem Stand ist sie nicht heilbar und nicht rückbildungsfähig."
+        },
+        {
+          "id": "F00-woran", "w": "woran",
+          "q": "Woran erkennst du eine Alzheimer-Demenz? Was ist typisch für Beginn und Symptome?",
+          "mnemo": { "kind": "Kernsatz", "text": "Schleichend und stetig: Zuerst geht das Neue verloren – das Alte und die Fassade bleiben lange." },
+          "need": 5,
+          "points": [
+            { "k": "schleichend", "t": "Schleichender Beginn", "d": "nicht genau datierbar" },
+            { "k": "stetig", "t": "Langsames, kontinuierliches Fortschreiten", "d": "keine Stufen wie bei der vaskulären Demenz" },
+            { "k": "Neues", "t": "Zuerst ist die Merkfähigkeit gestört", "d": "Neues wird nicht behalten, Altgedächtnis bleibt lange erhalten" },
+            { "k": "Wörter", "t": "Wortfindungsstörungen", "d": "später Aphasie, Apraxie, Agnosie" },
+            { "k": "Zeit", "t": "Orientierungsstörungen, zuerst zeitlich" },
+            { "k": "Fassade", "t": "Die soziale Fassade bleibt lange erhalten", "d": "Höflichkeit, Ausreden, Defizite werden überspielt" },
+            { "k": "Psyche", "t": "Psychische Begleitsymptome", "d": "Depression, Rückzug, Unruhe, Misstrauen, Bestehlungswahn; im Verlauf auch Halluzinationen" }
+          ],
+          "more": "ICD-10: Für Alzheimer spricht auch, dass in der Frühphase ein plötzlicher (apoplektischer, schlaganfallartiger) Beginn und neurologische Herdzeichen fehlen und keine andere Ursache gefunden wird."
+        },
+        {
+          "id": "F00-dauer", "w": "dauer",
+          "q": "Wie verläuft eine Alzheimer-Demenz? Beschreibe die Stadien.",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Orientierung geht in der Reihenfolge verloren, in der sich die Dinge ändern: Die Zeit ändert sich ständig, der Ort seltener, die Situation noch seltener – die eigene Person nie. Sie geht zuletzt." },
+          "need": 4,
+          "points": [
+            { "k": "früh", "t": "Leichtes Stadium", "d": "Merkfähigkeit, Wortfindung, zeitliche Orientierung gestört; Rückzug, oft Depression; Alltag mit Hilfen noch weitgehend selbstständig" },
+            { "k": "mittel", "t": "Mittleres Stadium", "d": "örtliche Desorientierung, Aphasie, Apraxie, Agnosie, Unruhe, Wahn, Tag-Nacht-Umkehr; braucht Hilfe im Alltag" },
+            { "k": "spät", "t": "Schweres Stadium", "d": "Sprachzerfall, erkennt Angehörige nicht mehr, Inkontinenz, Schluck- und Gangstörungen; vollständig pflegebedürftig" },
+            { "k": "ZOSP", "t": "Orientierung geht in der Reihenfolge Zeit – Ort – Situation – Person verloren" },
+            { "k": "Jahre", "t": "Verlauf über viele Jahre", "d": "Tod meist durch Komplikationen wie Lungenentzündung" }
+          ]
+        },
+        {
+          "id": "F00-formen", "w": "formen",
+          "q": "Welche Formen der Alzheimer-Demenz unterscheidet die ICD-10?",
+          "mnemo": { "kind": "Kernsatz", "text": "Je früher der Beginn, desto schneller und heftiger der Verlauf." },
+          "points": [
+            { "k": "F00.0", "t": "Mit frühem Beginn: vor dem 65. Lebensjahr", "d": "rasches Fortschreiten, früh deutliche Aphasie, Apraxie, Agnosie, Alexie" },
+            { "k": "F00.1", "t": "Mit spätem Beginn: ab dem 65. Lebensjahr", "d": "meist Ende 70 oder später; langsames Fortschreiten, Gedächtnisstörung steht im Vordergrund" },
+            { "k": "F00.2", "t": "Atypische oder gemischte Form", "d": "z. B. Alzheimer zusammen mit vaskulärer Demenz" }
+          ]
+        },
+        {
+          "id": "F00-hilft", "w": "hilft",
+          "q": "Was hilft bei einer Alzheimer-Demenz? Nenne medikamentöse und nicht-medikamentöse Maßnahmen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Medikamente verzögern nur – den größten Unterschied im Alltag machen Aktivierung, Struktur und entlastete Angehörige." },
+          "need": 5,
+          "points": [
+            { "k": "Medis", "t": "Antidementiva (ärztlich)", "d": "Acetylcholinesterase-Hemmer (Donepezil, Rivastigmin, Galantamin) bei leichter bis mittelschwerer, Memantin bei mittelschwerer bis schwerer Demenz – verzögern, heilen nicht" },
+            { "k": "Kopf", "t": "Kognitive Aktivierung", "d": "Realitätsorientierungstraining (ROT: regelmäßige Hinweise auf Datum, Ort, Ereignisse), Erinnerungs- und Biografiearbeit" },
+            { "k": "Körper", "t": "Körperliche Aktivierung und Bewegung" },
+            { "k": "Ergo", "t": "Ergotherapie, Musik- und Kunsttherapie, basale Stimulation", "d": "basale Stimulation: Anregung über Berührung, Bewegung und Sinne – vor allem im späten Stadium" },
+            { "k": "Psyche", "t": "Supportive Psychotherapie und Validation", "d": "Validation: Gefühle anerkennen statt korrigieren; im Frühstadium Hilfe bei der Krankheitsverarbeitung" },
+            { "k": "Angehörige", "t": "Angehörige beraten und entlasten", "d": "Selbsthilfe, Tagespflege, Pflegegrad beantragen" },
+            { "k": "Struktur", "t": "Struktur und Sicherheit", "d": "fester Tagesablauf, Orientierungshilfen, sichere Wohnung; früh Vorsorgevollmacht und Patientenverfügung" }
+          ],
+          "more": "Begleitsymptome wie Depression, Unruhe oder Wahn werden ärztlich mitbehandelt. Neuroleptika bei Demenz nur zurückhaltend: Sie erhöhen das Risiko für Schlaganfall und Sterblichkeit."
+        }
+      ]
+    },
+    {
+      "id": "F01", "block": "F0", "code": "F01", "codes": ["F01"], "name": "Vaskuläre Demenz",
+      "ask": "Erzähl mir etwas zur vaskulären Demenz.",
+      "short": "Demenz als Folge von Durchblutungsstörungen und Infarkten im Gehirn: oft plötzlicher Beginn, stufenweise Verschlechterung, fleckförmige Ausfälle und neurologische Herdzeichen. Zweithäufigste Demenzform.",
+      "cards": [
+        {
+          "id": "F01-woran", "w": "woran",
+          "q": "Woran erkennst du eine vaskuläre Demenz?",
+          "mnemo": { "kind": "Bild", "text": "Alzheimer ist eine Rampe, die vaskuläre Demenz eine Treppe: Jeder neue Infarkt ist eine Stufe nach unten. Und weil jeder Infarkt nur einzelne Hirnregionen trifft, sind die Ausfälle fleckförmig und es gibt neurologische Herdzeichen." },
+          "need": 4,
+          "points": [
+            { "k": "Treppe", "t": "Plötzlicher Beginn oder stufenweise Verschlechterung", "d": "oft nach jedem neuen Infarkt eine Stufe tiefer; Symptome können schwanken" },
+            { "k": "fleckig", "t": "Fleckförmige (lückenhafte) Ausfälle", "d": "manche Fähigkeiten bleiben lange erhalten" },
+            { "k": "Einsicht", "t": "Persönlichkeit, Einsicht und Urteilsvermögen bleiben relativ lange erhalten" },
+            { "k": "Herd", "t": "Neurologische Herdzeichen", "d": "Ausfälle einzelner Hirnregionen: Lähmungen, Sprach-, Seh- oder Gangstörungen" },
+            { "k": "Gefühl", "t": "Affektlabilität bis Affektinkontinenz", "d": "Gefühle können nicht zurückgehalten werden: plötzliches Weinen oder Lachen; dazu depressive Verstimmungen" },
+            { "k": "Verwirrt", "t": "Episoden von Verwirrtheit oder Delir", "d": "oft durch weitere Infarkte ausgelöst" }
+          ],
+          "more": "In der Vorgeschichte finden sich oft Schlaganfälle, TIAs (flüchtige Durchblutungsstörungen des Gehirns) und Bluthochdruck. Die Bildgebung zeigt Infarkte oder Schäden im Marklager."
+        },
+        {
+          "id": "F01-formen", "w": "formen",
+          "q": "Welche Formen der vaskulären Demenz gibt es?",
+          "mnemo": { "kind": "Bild", "text": "Ein großer Schlag (akut) – viele kleine Schläge in der Rinde (Multiinfarkt) – Schäden darunter, im Marklager (subkortikal) – beides zusammen (gemischt)." },
+          "need": 3,
+          "points": [
+            { "k": "F01.0", "t": "Mit akutem Beginn", "d": "entwickelt sich rasch nach einem oder mehreren Schlaganfällen oder einer massiven Blutung" },
+            { "k": "F01.1", "t": "Multiinfarkt-Demenz", "d": "allmählicher Beginn nach mehreren kleinen Infarkten, vorwiegend in der Hirnrinde" },
+            { "k": "F01.2", "t": "Subkortikale vaskuläre Demenz (Binswanger)", "d": "subkortikal = unterhalb der Hirnrinde; Bluthochdruck in der Vorgeschichte, Schäden im tiefen Marklager, Rinde meist intakt" },
+            { "k": "F01.3", "t": "Gemischte kortikale und subkortikale Form" }
+          ]
+        },
+        {
+          "id": "F01-dd", "w": "dd",
+          "q": "Wie unterscheidest du eine vaskuläre Demenz von einer Alzheimer-Demenz?",
+          "mnemo": { "kind": "Merksatz", "text": "„Alzheimer ist eine leise Rampe, die Vaskuläre eine laute Treppe.“ Leise: schleichend, gleichmäßig, global. Laut: plötzlich, stufenweise, fleckig, mit Herdzeichen." },
+          "need": 4,
+          "points": [
+            { "k": "Beginn", "t": "Alzheimer schleichend · vaskulär oft plötzlich" },
+            { "k": "Verlauf", "t": "Alzheimer gleichmäßig fortschreitend · vaskulär stufenweise und schwankend" },
+            { "k": "Muster", "t": "Alzheimer global · vaskulär fleckförmig" },
+            { "k": "Neuro", "t": "Alzheimer anfangs ohne Herdzeichen · vaskulär mit Lähmungen, Sprach- oder Gangstörungen" },
+            { "k": "Gefühl", "t": "Vaskulär: Affektlabilität, Einsicht bleibt länger erhalten" },
+            { "k": "Bild", "t": "Bildgebung: Alzheimer zeigt Hirnschwund · vaskulär zeigt Infarkte und Marklagerschäden" }
+          ],
+          "more": "Im höheren Alter liegen oft beide gemeinsam vor (Mischform). Die Hachinski-Ischämie-Skala hilft bei der Abgrenzung."
+        },
+        {
+          "id": "F01-hilft", "w": "hilft",
+          "q": "Was hilft bei einer vaskulären Demenz? Welche Risikofaktoren musst du kennen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Behandelt werden die Gefäße: Was den nächsten Schlaganfall verhindert, bremst auch die Demenz." },
+          "need": 4,
+          "points": [
+            { "k": "Druck", "t": "Bluthochdruck behandeln", "d": "wichtigster Risikofaktor" },
+            { "k": "Zucker", "t": "Diabetes gut einstellen" },
+            { "k": "Fett", "t": "Erhöhte Blutfette senken" },
+            { "k": "Rauch", "t": "Rauchstopp" },
+            { "k": "Herz", "t": "Herzerkrankungen und Vorhofflimmern behandeln", "d": "Blutverdünnung bzw. Gerinnungshemmung (ärztlich)" },
+            { "k": "Bewegung", "t": "Bewegung, Gewicht, Ernährung" },
+            { "k": "wie A", "t": "Aktivierung, Ergotherapie und Angehörigenarbeit wie bei Alzheimer" }
+          ],
+          "more": "Verlorene Fähigkeiten kommen meist nicht zurück, aber das Fortschreiten lässt sich bremsen. Zweithäufigste Demenzform (Lehrbuchzahl ca. 15–20 %), Männer sind etwas häufiger betroffen."
+        }
+      ]
+    },
+    {
+      "id": "F02", "block": "F0", "code": "F02", "codes": ["F02"], "name": "Demenz bei anderen Krankheiten",
+      "ask": "Welche Demenzen bei anderen Krankheiten kennst du?",
+      "short": "Demenzen als Teil anderer Hirnerkrankungen: Pick-Krankheit (frontotemporale Demenz), Creutzfeldt-Jakob, Chorea Huntington, Parkinson, HIV – und unter F02.8 weitere wie die Lewy-Körperchen-Demenz.",
+      "cards": [
+        {
+          "id": "F02-formen", "w": "formen",
+          "q": "Welche Demenzen bei anderen Krankheiten (F02) kennst du?",
+          "mnemo": { "kind": "Merksatz", "text": "Jede über ihr Leitsymptom merken: Pick – der Charakter geht zuerst. Creutzfeldt-Jakob – rasend schnell. Huntington – Tanzbewegungen (Chorea = Tanz). Parkinson – Zittern und Steifigkeit. HIV – die Infektion." },
+          "need": 4,
+          "points": [
+            { "k": "F02.0", "t": "Pick-Krankheit (frontotemporale Demenz)", "d": "Persönlichkeit und Verhalten verändern sich zuerst" },
+            { "k": "F02.1", "t": "Creutzfeldt-Jakob-Krankheit", "d": "Prionen, rasch fortschreitend" },
+            { "k": "F02.2", "t": "Chorea Huntington", "d": "erblich, unwillkürliche Bewegungen" },
+            { "k": "F02.3", "t": "Parkinson-Krankheit" },
+            { "k": "F02.4", "t": "HIV-Krankheit", "d": "Verlangsamung, Konzentrationsstörung, Apathie" },
+            { "k": "F02.8", "t": "Sonstige", "d": "u. a. Lewy-Körperchen-Demenz, Multiple Sklerose, Epilepsie, Hypothyreose, Vitamin-B12-Mangel, Neurosyphilis" }
+          ]
+        },
+        {
+          "id": "F02-pick", "w": "woran",
+          "q": "Woran erkennst du eine frontotemporale Demenz (Pick-Krankheit)?",
+          "mnemo": { "kind": "Bild", "text": "Typische Szene: Ein 55-Jähriger erzählt im Restaurant anzügliche Witze und isst vom Teller der Nachbarin – weiß aber noch genau, wo er geparkt hat. Charakter vor Gedächtnis." },
+          "need": 4,
+          "points": [
+            { "k": "zuerst", "t": "Persönlichkeits- und Verhaltensänderung vor den Gedächtnisstörungen" },
+            { "k": "Benehmen", "t": "Enthemmung und Verlust sozialer Fähigkeiten", "d": "Taktlosigkeit, Distanzlosigkeit, vergröbertes Sozialverhalten" },
+            { "k": "Antrieb", "t": "Apathie oder Ruhelosigkeit", "d": "dazu emotionale Verflachung, manchmal Euphorie" },
+            { "k": "Gedächtnis", "t": "Gedächtnis anfangs relativ erhalten" },
+            { "k": "Sprache", "t": "Sprachverarmung", "d": "Wortfindungsstörungen, Echolalie (Nachsprechen des Gehörten), stereotype Floskeln" },
+            { "k": "Alter", "t": "Beginn meist zwischen 50 und 60", "d": "früher als die typische Alzheimer-Demenz" }
+          ],
+          "more": "Ursache ist ein Schwund von Stirn- und Schläfenlappen (frontal und temporal – daher der Name). Oft wird sie zuerst als Depression, Manie oder Lebenskrise verkannt. Auch das Essverhalten ändert sich häufig (Heißhunger, vor allem auf Süßes)."
+        },
+        {
+          "id": "F02-cjk", "w": "woran",
+          "q": "Was weißt du über die Creutzfeldt-Jakob-Krankheit?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die schnellste Demenz: Monate statt Jahre, mit Muskelzuckungen – tödlich meist innerhalb von 1–2 Jahren." },
+          "need": 4,
+          "points": [
+            { "k": "rasch", "t": "Rasch fortschreitende Demenz über Monate" },
+            { "k": "Zucken", "t": "Myoklonien (blitzartige Muskelzuckungen) und weitere neurologische Ausfälle", "d": "Gangunsicherheit (Ataxie), Sehstörungen, Spastik" },
+            { "k": "Prion", "t": "Ursache: Prionen (fehlgefaltete Eiweiße)", "d": "meist sporadisch (ohne erkennbaren Auslöser), selten erblich oder übertragen" },
+            { "k": "BSE", "t": "Variante (vCJK) durch BSE-verseuchtes Rindfleisch" },
+            { "k": "Tod", "t": "Tödlich, meist innerhalb von 1–2 Jahren" },
+            { "k": "EEG", "t": "Typische EEG-Veränderungen", "d": "dazu Liquor-Marker und MRT" }
+          ],
+          "more": "Sehr selten. Typische Prüfungsfalle: Creutzfeldt-Jakob ist gerade keine langsam fortschreitende Demenz."
+        },
+        {
+          "id": "F02-huntington", "w": "woran",
+          "q": "Was weißt du über die Chorea Huntington?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Chorea = griechisch „Tanz“: unwillkürliche, tänzelnde Bewegungen. Die Seele erkrankt oft zuerst, die Demenz kommt zuletzt. Dominant vererbt – jedes Kind trägt ein Risiko von 50 %." },
+          "need": 4,
+          "points": [
+            { "k": "Gene", "t": "Autosomal-dominant vererbt", "d": "ein betroffenes Elternteil reicht: Kinder erkranken mit 50 % Wahrscheinlichkeit" },
+            { "k": "Alter", "t": "Beginn meist im mittleren Erwachsenenalter", "d": "etwa zwischen 30 und 50" },
+            { "k": "Seele", "t": "Psychische Veränderungen oft Jahre vor den Bewegungsstörungen", "d": "Reizbarkeit, Depression, Persönlichkeitsänderung, auch Wahn" },
+            { "k": "Tanz", "t": "Choreatische Hyperkinesen", "d": "plötzliche, unwillkürliche, ausfahrende Bewegungen bei vermindertem Muskeltonus" },
+            { "k": "Demenz", "t": "Später subkortikale Demenz", "d": "Verlangsamung, Planungsstörungen" },
+            { "k": "unheilbar", "t": "Nicht heilbar, hohes Suizidrisiko" }
+          ],
+          "more": "Männer und Frauen sind gleich häufig betroffen. Ein Gentest ist möglich, aber nur mit humangenetischer Beratung."
+        },
+        {
+          "id": "F02-parkinson", "w": "woran",
+          "q": "Welche psychischen Veränderungen gibt es bei der Parkinson-Krankheit?",
+          "mnemo": { "kind": "Kernsatz", "text": "Parkinson ist Dopaminmangel: Dopamin fehlt für die Bewegung (Rigor, Tremor, Akinese) und für Antrieb und Stimmung (Depression, Verlangsamung) – zu viel Dopamin durch Medikamente macht Halluzinationen." },
+          "need": 4,
+          "points": [
+            { "k": "Motorik", "t": "Leitsymptome: Rigor (Steifigkeit), Tremor (Ruhezittern), Akinese (Bewegungsarmut)", "d": "dazu Haltungsinstabilität" },
+            { "k": "Depression", "t": "Depression häufig, oft schon früh", "d": "kann den Bewegungsstörungen vorausgehen" },
+            { "k": "Angst", "t": "Angst, Affektlabilität, Antriebsarmut" },
+            { "k": "langsam", "t": "Verlangsamtes Denken (Bradyphrenie)" },
+            { "k": "Demenz", "t": "Demenz meist erst nach Jahren im Verlauf (F02.3)" },
+            { "k": "Medis", "t": "Halluzinationen und Psychosen oft als Nebenwirkung der Parkinson-Medikamente", "d": "v. a. L-Dopa" }
+          ],
+          "more": "Ursache ist der Untergang dopaminbildender Nervenzellen in der Substantia nigra. Klassische Neuroleptika blockieren Dopamin und verschlechtern deshalb die Bewegungsstörung."
+        },
+        {
+          "id": "F02-lewy", "w": "woran",
+          "q": "Woran erkennst du eine Lewy-Körperchen-Demenz?",
+          "mnemo": { "kind": "Kernsatz", "text": "Lewy = Demenz plus Parkinson plus Halluzinationen plus starke Schwankungen – und Neuroleptika sind gefährlich." },
+          "need": 4,
+          "points": [
+            { "k": "Schwanken", "t": "Stark schwankende Aufmerksamkeit und Wachheit", "d": "gute und schlechte Tage oder Stunden" },
+            { "k": "Sehen", "t": "Wiederkehrende, detailreiche optische Halluzinationen", "d": "oft Menschen oder Tiere" },
+            { "k": "Parkinson", "t": "Parkinson-Symptome", "d": "Steifigkeit, Verlangsamung, Stürze" },
+            { "k": "Neuroleptika", "t": "Überempfindlichkeit gegen Neuroleptika", "d": "schwere, teils lebensgefährliche Reaktionen" },
+            { "k": "Traum", "t": "REM-Schlaf-Verhaltensstörung", "d": "lebt Träume aus: schlägt, tritt oder schreit im Schlaf" }
+          ],
+          "more": "In der ICD-10-GM unter F02.8 kodiert. Faustregel: Kommt die Demenz vor oder innerhalb eines Jahres nach den Parkinson-Symptomen, spricht das für eine Lewy-Körperchen-Demenz; kommt sie erst Jahre später, für eine Demenz bei Parkinson. Sie ist nicht die häufigste Demenzform."
+        }
+      ]
+    },
+    {
+      "id": "F04", "block": "F0", "code": "F04", "codes": ["F04"], "name": "Organisches amnestisches Syndrom (Korsakow-Syndrom)",
+      "ask": "Erzähl mir etwas zum amnestischen Syndrom.",
+      "short": "Ausgeprägte Störung des Neu- und Kurzzeitgedächtnisses mit zeitlicher Desorientierung und oft Konfabulationen – bei klarem Bewusstsein und sonst erhaltener Intelligenz. Alkoholbedingt wird es als F10.6 kodiert.",
+      "cards": [
+        {
+          "id": "F04-woran", "w": "woran",
+          "q": "Woran erkennst du ein amnestisches Syndrom (Korsakow-Syndrom)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Wer sich nichts Neues merken kann, verliert den Faden der Zeit und füllt die Lücken mit Geschichten (Kon-fabulation, von lateinisch fabula = Erzählung). Alles andere – Bewusstsein, Sofortgedächtnis, Intelligenz – bleibt erhalten." },
+          "need": 4,
+          "points": [
+            { "k": "Merken", "t": "Schwere Störung von Merkfähigkeit und Kurzzeitgedächtnis", "d": "Neues kann nicht gelernt werden (anterograde Amnesie); Erinnerungslücken auch für die Vergangenheit möglich" },
+            { "k": "Zeit", "t": "Zeitliche Desorientierung, Zeitgitterstörung", "d": "Ereignisse können nicht in die richtige zeitliche Reihenfolge gebracht werden" },
+            { "k": "Geschichten", "t": "Konfabulationen", "d": "Gedächtnislücken werden mit Einfällen gefüllt, die der Betroffene selbst für Erinnerungen hält" },
+            { "k": "erhalten", "t": "Erhalten bleiben Sofortgedächtnis, Bewusstsein, Aufmerksamkeit und Intelligenz", "d": "Zahlen nachsprechen gelingt – Unterschied zu Delir und Demenz" },
+            { "k": "Hirn", "t": "Nachweis einer Hirnschädigung", "d": "besonders Zwischenhirn und Hippocampus" }
+          ],
+          "more": "Häufig fehlen Krankheitseinsicht und Antrieb (Apathie). Die Korsakow-Trias aus dem Lehrbuch: Merkfähigkeitsstörung, Desorientierung, Konfabulationen."
+        },
+        {
+          "id": "F04-was", "w": "was",
+          "q": "Welche Ursachen hat ein amnestisches Syndrom, das nicht durch Alkohol bedingt ist (F04)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Alles, was die Gedächtniszentren (Zwischenhirn, Hippocampus) schädigt: Ihnen fehlt etwas (Vitamin B1, Sauerstoff) oder sie werden getroffen (Trauma, Schlaganfall), entzündet (Enzephalitis) oder verdrängt (Tumor)." },
+          "need": 3,
+          "points": [
+            { "k": "B1", "t": "Vitamin-B1-(Thiamin-)Mangel ohne Alkohol", "d": "Mangelernährung, Magersucht, anhaltendes Erbrechen, nach Magenoperationen" },
+            { "k": "Sauerstoff", "t": "Sauerstoffmangel des Gehirns", "d": "nach Herzstillstand und Wiederbelebung, Kohlenmonoxidvergiftung" },
+            { "k": "getroffen", "t": "Schädelhirntrauma oder Schlaganfall", "d": "z. B. im Thalamus oder Hippocampus" },
+            { "k": "entzündet", "t": "Gehirnentzündung (Enzephalitis)", "d": "z. B. Herpes-Enzephalitis" },
+            { "k": "verdrängt", "t": "Tumoren", "d": "im Bereich von Zwischenhirn und drittem Ventrikel" }
+          ],
+          "more": "Häufigste Ursache insgesamt ist Alkohol – das wird aber als F10.6 kodiert. Akute Vorstufe ist oft die Wernicke-Enzephalopathie (Augenmuskelstörungen, Gangunsicherheit, Verwirrtheit) – ein Notfall, der sofort mit Vitamin B1 behandelt werden muss (ärztlich). Augenmuskellähmungen gehören zu Wernicke, nicht zum Korsakow-Syndrom."
+        },
+        {
+          "id": "F04-dd", "w": "dd",
+          "q": "Wovon grenzt du das amnestische Syndrom ab?",
+          "mnemo": { "kind": "Checkliste", "text": "Nur das Gedächtnis? → Korsakow. Auch Denken und Sprache? → Demenz. Benommen? → Delir. Seelisch ausgelöst? → dissoziativ. Nur ein paar Stunden? → transiente globale Amnesie." },
+          "need": 3,
+          "points": [
+            { "k": "Demenz", "t": "Demenz", "d": "betrifft auch Denken, Urteilen, Sprache; beim amnestischen Syndrom ist die Intelligenz erhalten" },
+            { "k": "Delir", "t": "Delir", "d": "Bewusstsein und Aufmerksamkeit gestört, akut und schwankend" },
+            { "k": "seelisch", "t": "Dissoziative Amnesie (F44.0)", "d": "psychisch ausgelöst, meist nach Belastung; betrifft vor allem persönliche, belastende Erinnerungen; kein organischer Befund" },
+            { "k": "Stunden", "t": "Transiente globale Amnesie", "d": "plötzlich, dauert einige Stunden, stellt immer wieder dieselben Fragen; bildet sich vollständig zurück" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05", "block": "F0", "code": "F05", "codes": ["F05"], "name": "Delir (nicht durch Alkohol oder andere psychotrope Substanzen)",
+      "ask": "Erzähl mir etwas zum Delir.",
+      "short": "Akuter, schwankender Verwirrtheitszustand mit Störungen von Bewusstsein und Aufmerksamkeit, Kognition, Psychomotorik, Schlaf-Wach-Rhythmus und Affekt. Ursache ist eine körperliche Erkrankung – ein Notfall. Durch Alkohol oder Drogen bedingte Delirien gehören zu F1.",
+      "cards": [
+        {
+          "id": "F05-woran", "w": "woran",
+          "q": "Woran erkennst du ein Delir? Nenne die Symptombereiche nach ICD-10.",
+          "mnemo": { "kind": "Wortherkunft", "text": "De-lirium = lateinisch „aus der Furche geraten“ (lira = Ackerfurche): Das ganze Gehirn kommt plötzlich aus der Spur – Bewusstsein, Denken, Bewegung, Schlaf und Gefühl –, und zwar schwankend." },
+          "need": 5,
+          "points": [
+            { "k": "Bewusstsein", "t": "Bewusstsein und Aufmerksamkeit gestört", "d": "Bewusstseinstrübung; kann Aufmerksamkeit nicht ausrichten, halten oder umstellen" },
+            { "k": "Denken", "t": "Kognition global gestört", "d": "Desorientierung (zuerst zeitlich), Gedächtnis, zerfahrenes Denken; Illusionen (Verkennungen) und meist optische Halluzinationen, flüchtiger Wahn" },
+            { "k": "Bewegung", "t": "Psychomotorik gestört", "d": "überaktiv oder verlangsamt, unvorhersehbarer Wechsel; Nesteln" },
+            { "k": "Schlaf", "t": "Schlaf-Wach-Rhythmus gestört", "d": "nachts unruhig, tagsüber schläfrig, nächtliche Verschlimmerung" },
+            { "k": "Gefühl", "t": "Affektive Störungen", "d": "Angst, Reizbarkeit, Depression, Euphorie, Apathie, Ratlosigkeit" },
+            { "k": "plötzlich", "t": "Akuter Beginn, schwankender Verlauf im Tagesverlauf" }
+          ],
+          "more": "Ein Delir ist ätiologisch unspezifisch: Dasselbe Bild kann viele körperliche Ursachen haben. ICD-Synonyme: akuter Verwirrtheitszustand, akutes organisches Psychosyndrom. Ein Delir ist immer ein Notfall."
+        },
+        {
+          "id": "F05-was", "w": "was",
+          "q": "Welche Ursachen kann ein Delir haben?",
+          "mnemo": { "kind": "Kernsatz", "text": "Das Gehirn ist im Delir Opfer, nicht Täter: Alles, was den Körper akut aus dem Gleichgewicht bringt, kann ein Gehirn mit wenig Reserve ins Delir kippen lassen." },
+          "need": 4,
+          "points": [
+            { "k": "Medis", "t": "Medikamente", "d": "Vielfachmedikation, anticholinerg wirkende Mittel, Schmerz- und Beruhigungsmittel" },
+            { "k": "Infekt", "t": "Infektionen und Fieber", "d": "Harnwegsinfekt, Lungenentzündung, Sepsis" },
+            { "k": "Stoffwechsel", "t": "Stoffwechselstörungen", "d": "Unter- oder Überzucker, Leber- oder Nierenversagen, Schilddrüse" },
+            { "k": "Wasser", "t": "Elektrolytstörungen und Flüssigkeitsmangel", "d": "Exsikkose = Austrocknung, besonders bei Älteren" },
+            { "k": "Hirn", "t": "Erkrankungen des Gehirns", "d": "Schlaganfall, Blutung, Schädelhirntrauma, Epilepsie, Enzephalitis" },
+            { "k": "OP", "t": "Operationen", "d": "postoperatives Delir, Narkose" },
+            { "k": "Sauerstoff", "t": "Sauerstoffmangel", "d": "Herzschwäche, Lungenerkrankungen, Blutarmut" }
+          ],
+          "more": "Meist wirken mehrere Ursachen zusammen. Begünstigend: hohes Alter, vorbestehende Demenz, Seh- oder Hörminderung, Schmerzen, Schlafmangel, fremde Umgebung. Entzugs- und Rauschdelirien durch Alkohol oder Drogen werden unter F1 kodiert (z. B. Delirium tremens F10.4)."
+        },
+        {
+          "id": "F05-formen", "w": "formen",
+          "q": "Welche Formen des Delirs unterscheidet man?",
+          "mnemo": { "kind": "Merksatz", "text": "„Laut, leise oder wechselnd – und war die Demenz schon vorher da?“ Das leise Delir ist das gefährlichste, weil es übersehen wird." },
+          "need": 4,
+          "points": [
+            { "k": "F05.0", "t": "Delir ohne Demenz" },
+            { "k": "F05.1", "t": "Delir bei Demenz", "d": "das Delir setzt auf eine bestehende Demenz auf" },
+            { "k": "F05.8", "t": "Sonstige Delirformen", "d": "z. B. postoperatives Delir, Delir gemischter Ursache" },
+            { "k": "laut", "t": "Hyperaktives Delir", "d": "unruhig, nestelnd, ängstlich, aggressiv, halluzinierend" },
+            { "k": "leise", "t": "Hypoaktives Delir", "d": "still, schläfrig, teilnahmslos – wird oft übersehen, besonders bei Älteren" },
+            { "k": "wechselnd", "t": "Gemischtes Delir", "d": "Wechsel zwischen beiden Formen" }
+          ]
+        },
+        {
+          "id": "F05-dd", "w": "dd",
+          "q": "Wie unterscheidest du ein Delir von einer Demenz?",
+          "mnemo": { "kind": "Bild", "text": "Das Delir ist ein Gewitter: plötzlich, heftig, mit Blitzen (Halluzinationen) – und es zieht wieder vorbei. Die Demenz ist ein Sonnenuntergang: langsam, gleichmäßig, es wird immer dunkler. Ein Gewitter am Abend ist möglich (Delir bei Demenz)." },
+          "need": 4,
+          "points": [
+            { "k": "Beginn", "t": "Delir akut (Stunden bis Tage) · Demenz schleichend (Monate bis Jahre)" },
+            { "k": "Bewusstsein", "t": "Delir getrübt · Demenz klar" },
+            { "k": "Aufmerksamkeit", "t": "Delir stark gestört · Demenz anfangs meist erhalten" },
+            { "k": "Verlauf", "t": "Delir schwankend, nachts schlimmer · Demenz relativ stabil, langsam fortschreitend" },
+            { "k": "Halluzinationen", "t": "Delir: häufig optische Halluzinationen · Demenz: im Frühstadium selten" },
+            { "k": "Dauer", "t": "Delir meist Tage bis Wochen, rückbildungsfähig · Demenz mindestens 6 Monate, meist fortschreitend" }
+          ],
+          "more": "Zur depressiven Pseudodemenz siehe die Karte bei F32."
+        },
+        {
+          "id": "F05-wen", "w": "wen",
+          "q": "Wen trifft ein Delir besonders häufig, und welche Folgen kann es haben?",
+          "mnemo": { "kind": "Kernsatz", "text": "Je weniger Reserve das Gehirn hat, desto leichter kippt es ins Delir." },
+          "need": 3,
+          "points": [
+            { "k": "Alter", "t": "Ältere Menschen", "d": "besonders im Krankenhaus" },
+            { "k": "Demenz", "t": "Menschen mit vorbestehender Demenz", "d": "eine Demenz ist der wichtigste Risikofaktor" },
+            { "k": "OP", "t": "Nach Operationen und auf der Intensivstation" },
+            { "k": "krank", "t": "Schwer körperlich Kranke mit vielen Medikamenten", "d": "dazu Seh- und Hörminderung" },
+            { "k": "Kinder", "t": "Kinder bei hohem Fieber (Fieberdelir)" },
+            { "k": "Folgen", "t": "Folgen: erhöhte Sterblichkeit, Stürze, bleibende kognitive Einbußen, Pflegebedürftigkeit" }
+          ]
+        },
+        {
+          "id": "F05-hilft", "w": "hilft",
+          "q": "Was ist bei einem Delir zu tun?",
+          "mnemo": { "kind": "Kernsatz", "text": "Ein Delir behandelt man an der Ursache, nicht am Verhalten: zuerst Arzt und Ursache, dann Sicherheit und Orientierung – Medikamente nur zur Überbrückung." },
+          "need": 4,
+          "points": [
+            { "k": "Notfall", "t": "Sofort ärztlich bzw. stationär abklären lassen" },
+            { "k": "Ursache", "t": "Ursache suchen und behandeln", "d": "der wichtigste Schritt: Infekt, Flüssigkeit, Medikamente überprüfen" },
+            { "k": "Sicherheit", "t": "Vor Stürzen, Weglaufen und Selbstverletzung schützen", "d": "Begleitung, Sitzwache" },
+            { "k": "Orientierung", "t": "Orientierung geben", "d": "Uhr, Kalender, Tageslicht, nachts Ruhe; Brille und Hörgerät; vertraute Personen; ruhig und klar sprechen" },
+            { "k": "Medis", "t": "Medikamente nur symptomatisch und ärztlich", "d": "z. B. niedrig dosierte Neuroleptika; beim Alkoholentzugsdelir andere Mittel" },
+            { "k": "Vorbeugen", "t": "Vorbeugen", "d": "ausreichend trinken, Mobilisation, Schlafrhythmus, unnötige Medikamente meiden" }
+          ],
+          "more": "Ein Delir verläuft nicht symptomlos und kann lebensbedrohlich sein. Als Heilpraktiker*in behandelst du es nicht selbst – Notarzt bzw. Klinikeinweisung."
+        }
+      ]
+    },
+    {
+      "id": "F06", "block": "F0", "code": "F06", "codes": ["F06"], "name": "Andere organische psychische Störungen",
+      "ask": "Was sind andere organische psychische Störungen (F06)?",
+      "short": "Psychische Syndrome, die wie eine Schizophrenie, Depression oder Angststörung aussehen, aber durch eine Hirnerkrankung oder eine körperliche Krankheit verursacht sind – z. B. Schilddrüse, Epilepsie, Multiple Sklerose, Tumor.",
+      "cards": [
+        {
+          "id": "F06-was", "w": "was",
+          "q": "Wann ordnest du eine psychische Störung als organisch bedingt ein (F06)? Nenne die Kriterien.",
+          "mnemo": { "kind": "Bild", "text": "Beweisführung wie im Krimi: Es gibt eine Tatwaffe (körperliche Krankheit), die Tatzeit passt (zeitlicher Zusammenhang), die Probe aufs Exempel gelingt (wird die Ursache behandelt, bessert sich die Psyche) – und es gibt keinen anderen Verdächtigen." },
+          "points": [
+            { "k": "Tatwaffe", "t": "Nachweis einer Hirnerkrankung oder körperlichen Krankheit", "d": "die bekanntermaßen solche Symptome verursachen kann" },
+            { "k": "Tatzeit", "t": "Zeitlicher Zusammenhang", "d": "die psychische Störung beginnt Wochen bis wenige Monate nach der Grunderkrankung" },
+            { "k": "Probe", "t": "Rückbildung, wenn die Ursache behandelt wird" },
+            { "k": "kein anderer", "t": "Keine überzeugende andere Erklärung", "d": "z. B. keine starke familiäre Belastung, keine auslösende seelische Belastung" }
+          ],
+          "more": "Für die HP-Praxis: Bei jedem psychischen Bild an körperliche Ursachen denken und ärztlich abklären lassen – besonders bei Erstauftreten im höheren Alter, plötzlichem Beginn, neurologischen Zeichen oder Bewusstseinsstörung."
+        },
+        {
+          "id": "F06-formen", "w": "formen",
+          "q": "Welche organischen psychischen Störungen umfasst F06?",
+          "mnemo": { "kind": "Bild", "text": "F06 ist Kapitel F im Kleinformat, in derselben Reihenfolge: zuerst die Psychosen wie in F2 (Halluzinose, Katatonie, Wahn), dann die Stimmung wie in F3, dann Angst und Dissoziation wie in F4 – zum Schluss emotionale Labilität und leichte kognitive Störung." },
+          "need": 6,
+          "points": [
+            { "k": "F06.0", "t": "Organische Halluzinose", "d": "anhaltende oder wiederkehrende Halluzinationen bei klarem Bewusstsein" },
+            { "k": "F06.1", "t": "Organische katatone Störung", "d": "Stupor (Erstarrung) oder Erregung" },
+            { "k": "F06.2", "t": "Organische wahnhafte (schizophreniforme) Störung", "d": "z. B. bei Epilepsie" },
+            { "k": "F06.3", "t": "Organische affektive Störung", "d": "Depression oder Manie, z. B. bei Schilddrüsenerkrankung, Parkinson, MS, Kortison" },
+            { "k": "F06.4", "t": "Organische Angststörung", "d": "z. B. bei Schilddrüsenüberfunktion, Unterzuckerung" },
+            { "k": "F06.5", "t": "Organische dissoziative Störung" },
+            { "k": "F06.6", "t": "Organische emotional labile (asthenische) Störung", "d": "asthenisch = kraftlos; Affektlabilität bis Affektinkontinenz, rasche Ermüdbarkeit, z. B. bei Gefäßerkrankungen des Gehirns" },
+            { "k": "F06.7", "t": "Leichte kognitive Störung", "d": "Gedächtnis-, Lern- und Konzentrationsstörungen, die nicht das Ausmaß einer Demenz erreichen" }
+          ]
+        },
+        {
+          "id": "F06-ursachen", "w": "was",
+          "q": "Welche körperlichen Erkrankungen können psychische Störungen verursachen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Psyche ist Hirnfunktion: Alles, was das Gehirn direkt schädigt oder seine Versorgung stört – Hormone, Erreger, Stoffwechsel, Immunsystem –, kann psychische Symptome machen." },
+          "need": 4,
+          "points": [
+            { "k": "Hirn", "t": "Erkrankungen des Gehirns", "d": "Tumor, Schlaganfall, Epilepsie, Multiple Sklerose, Parkinson, Schädelhirntrauma" },
+            { "k": "Hormone", "t": "Hormonstörungen", "d": "Schilddrüse (Überfunktion: Unruhe, Angst; Unterfunktion: Depression, Verlangsamung), Cushing-Syndrom, Kortison" },
+            { "k": "Erreger", "t": "Infektionen", "d": "Enzephalitis, Neurosyphilis, HIV, Borreliose" },
+            { "k": "Stoffwechsel", "t": "Stoffwechselstörungen", "d": "Unterzuckerung, Leber- und Nierenerkrankungen, Vitamin-B12-Mangel" },
+            { "k": "Immun", "t": "Autoimmunerkrankungen", "d": "z. B. systemischer Lupus erythematodes" }
+          ],
+          "more": "Prüfungsklassiker: Bei Multipler Sklerose kommen Depression, Euphorie, Affektverflachung, paranoide Symptome und im Spätstadium Demenz vor. Bei Parkinson zeigen sich Angst und Depression oft schon früh."
+        }
+      ]
+    },
+    {
+      "id": "F07", "block": "F0", "code": "F07/F09", "codes": ["F07", "F09"], "name": "Organische Persönlichkeits- und Verhaltensstörungen",
+      "ask": "Erzähl mir etwas zur organischen Persönlichkeitsstörung.",
+      "short": "Anhaltende Veränderung von Persönlichkeit und Verhalten nach einer Schädigung des Gehirns – z. B. Frontalhirnsyndrom, nach einer Gehirnentzündung oder nach einem Schädelhirntrauma. F09 ist die Restkategorie des ganzen Blocks.",
+      "cards": [
+        {
+          "id": "F07-formen", "w": "formen",
+          "q": "Welche Störungen gehören zu F07, und was ist F09?",
+          "mnemo": { "kind": "Kernsatz", "text": "Drei Wege zur veränderten Persönlichkeit: ein Schaden im Stirnhirn (F07.0), eine Entzündung (F07.1), ein Schlag auf den Kopf (F07.2). Alles Unklare kommt in die Restkategorie F09." },
+          "need": 3,
+          "points": [
+            { "k": "F07.0", "t": "Organische Persönlichkeitsstörung", "d": "z. B. Frontalhirnsyndrom nach Verletzung, Tumor, Schlaganfall, Epilepsie" },
+            { "k": "F07.1", "t": "Postenzephalitisches Syndrom", "d": "Verhaltensänderungen nach einer Gehirnentzündung; oft rückbildungsfähig" },
+            { "k": "F07.2", "t": "Organisches Psychosyndrom nach Schädelhirntrauma", "d": "postkontusionelles Syndrom (Kontusion = Prellung)" },
+            { "k": "F09", "t": "Nicht näher bezeichnete organische oder symptomatische psychische Störung" }
+          ]
+        },
+        {
+          "id": "F07-frontal", "w": "woran",
+          "q": "Woran erkennst du eine organische Persönlichkeitsstörung, z. B. ein Frontalhirnsyndrom?",
+          "mnemo": { "kind": "Bild", "text": "Das Stirnhirn ist Lenkrad und Bremse des Verhaltens. Fällt es aus, fehlt das Ziel (keine Ausdauer) und die Bremse (Enthemmung, Gefühlsausbrüche)." },
+          "need": 4,
+          "points": [
+            { "k": "Ziel", "t": "Fähigkeit, zielgerichtete Tätigkeiten durchzuhalten, ist vermindert" },
+            { "k": "Gefühl", "t": "Verändertes emotionales Verhalten", "d": "Labilität, flache, unpassende Heiterkeit (Witzelsucht), rasche Reizbarkeit und Wutausbrüche oder Apathie" },
+            { "k": "Bremse", "t": "Enthemmung", "d": "Bedürfnisse und Impulse ohne Rücksicht auf Folgen oder soziale Regeln: Distanzlosigkeit, Diebstahl, maßloses Essen, vernachlässigte Körperpflege" },
+            { "k": "Misstrauen", "t": "Misstrauen, paranoides Denken", "d": "oder übermäßige Beschäftigung mit einem einzigen Thema" },
+            { "k": "Sprache", "t": "Veränderte Sprache", "d": "umständlich, weitschweifig, zähflüssig; manchmal Schreibsucht" },
+            { "k": "Sex", "t": "Verändertes Sexualverhalten" }
+          ],
+          "more": "ICD-10: Neben dem Nachweis einer Hirnschädigung müssen mindestens zwei dieser Merkmale vorliegen. Berühmtes Beispiel: Phineas Gage (1848) – nach einer Eisenstange durchs Stirnhirn war er „nicht mehr Gage“."
+        },
+        {
+          "id": "F07-sht", "w": "woran",
+          "q": "Welche Beschwerden zeigen sich beim organischen Psychosyndrom nach Schädelhirntrauma (postkontusionelles Syndrom)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Das verletzte Gehirn hat weniger Reserve: Es schmerzt und schwindelt, ermüdet schnell, regt sich schnell auf, vergisst – und verträgt weniger: Stress, Reize, Alkohol." },
+          "need": 4,
+          "points": [
+            { "k": "Kopf", "t": "Kopfschmerzen" },
+            { "k": "Schwindel", "t": "Schwindel" },
+            { "k": "müde", "t": "Erschöpfung, rasche Ermüdbarkeit" },
+            { "k": "reizbar", "t": "Reizbarkeit, emotionale Labilität" },
+            { "k": "Gedächtnis", "t": "Konzentrations- und Gedächtnisstörungen" },
+            { "k": "Schlaf", "t": "Schlafstörungen" },
+            { "k": "verträgt weniger", "t": "Verminderte Belastbarkeit für Stress, emotionale Reize und Alkohol" }
+          ],
+          "more": "Tritt meist nach einem Schädeltrauma auf, das schwer genug für eine Bewusstlosigkeit war. Häufig begleitet von Depression, Angst und der Sorge vor einem bleibenden Hirnschaden."
+        }
+      ]
+    }
+  ]
+}

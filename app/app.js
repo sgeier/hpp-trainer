@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = 'a448342420';
+const DATA_V = 'cfc4333f16';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -56,7 +56,7 @@ function loadState() {
   return withDefaults({});
 }
 function withDefaults(s) {
-  s.answers ||= []; s.vanswers ||= []; s.recent ||= []; s.tf ||= {}; s.tfanswers ||= []; s.srs ||= {}; s.sessions ||= []; s.flags ||= {}; s.vocab ||= {}; s.icd ||= {}; s.ianswers ||= []; s.imnemo ||= {};
+  s.answers ||= []; s.vanswers ||= []; s.recent ||= []; s.tf ||= {}; s.tfanswers ||= []; s.srs ||= {}; s.sessions ||= []; s.flags ||= {}; s.vocab ||= {}; s.icd ||= {}; s.ianswers ||= []; s.imnemo ||= {}; s.iflag ||= {};
   s.settings = Object.assign({ len: 20, pools: { official: true, husum: false, likamundi: true }, theme: 'auto', haptic: true, examTimer: 0, vocabMode: 'quiz', icdMode: 'self' }, s.settings || {});
   return s;
 }
@@ -748,10 +748,12 @@ const I_MODE_INFO = {
   self: 'Frage lesen, laut antworten, bei Bedarf die Eselsbrücke holen. Dann aufdecken und antippen, was du wusstest.',
   pruefer: 'Für die Person, die abfragt: Einstiegsfrage, alle Stichpunkte und Eselsbrücken sind sofort offen. Antippen, was genannt wurde.',
 };
-let ICD = { blocks: [], topics: [] }, ITOP = {}, ICARD = {}, ICODE = {}, is = null, ip = null, iMapFilter = '';
+let ICD = { blocks: [], topics: [] }, ITOP = {}, ICARD = {}, ICODE = {}, ICOBJ = {}, is = null, ip = null, iMapFilter = '';
+const iOpenCodes = new Set();
 function buildIcd() {
-  ICD = DATA.icd || { blocks: [], topics: [] }; ITOP = {}; ICARD = {}; ICODE = {};
-  ICD.topics.forEach((t) => { ITOP[t.id] = t; t.cards.forEach((c) => { c.tid = t.id; ICARD[c.id] = c; }); if (!t.overview) (t.codes || []).forEach((code) => { ICODE[code] = t.id; }); });
+  ICD = DATA.icd || { blocks: [], topics: [] }; ITOP = {}; ICARD = {}; ICODE = {}; ICOBJ = {};
+  ICD.blocks.forEach((b) => b.codes.forEach((c) => { ICOBJ[c.c] = c; }));
+  ICD.topics.forEach((t) => { ITOP[t.id] = t; t.cards.forEach((c) => { c.tid = t.id; ICARD[c.id] = c; }); if (!t.overview) (t.codes || []).forEach((code) => { if (!ICODE[code]) ICODE[code] = t.id; }); });
 }
 const iBlock = (id) => (id === 'F' ? I_CHAPTER : ICD.blocks.find((b) => b.id === id));
 const iTopicsOf = (bid) => ICD.topics.filter((t) => t.block === bid);
@@ -761,11 +763,12 @@ const iNeed = (c) => Math.min(c.need || c.points.length, c.points.length);
 function iState(id) { const r = S.icd[id]; return r && typeof r.box === 'number' ? r : null; }
 // 2 = sicher (genug Punkte ohne Tipp), 1 = teilweise (genug mit Tipp oder mind. die Hälfte), 0 = nicht gewusst
 function iGrade(c, hits, tip) { if (hits >= iNeed(c)) return tip ? 1 : 2; return hits * 2 >= c.points.length ? 1 : 0; }
-function iUpdate(id, lvl, hits) {
+function iUpdate(id, lvl, hits, miss, keepFlag) {
   const r = iState(id) || { box: 0, due: 0, seen: 0, wrong: 0 };
   r.seen++;
   if (lvl === 2) r.box = Math.min(r.box + 1, 5); else if (lvl === 1) r.box = 1; else { r.box = 0; r.wrong++; }
-  r.due = today() + BOX_DAYS[r.box]; r.last = Date.now(); r.lvl = lvl; S.icd[id] = r;
+  r.due = today() + BOX_DAYS[r.box]; r.last = Date.now(); r.lvl = lvl; r.miss = miss || []; S.icd[id] = r;
+  if (lvl === 2 && !keepFlag) delete S.iflag[id];
   S.ianswers.push({ t: Date.now(), k: id, ok: lvl === 2, h: hits });
 }
 function iStats(cards) { const t = today(); let seen = 0, sure = 0, due = 0; cards.forEach((c) => { const r = iState(c.id); if (r) { seen++; if (r.box >= 3) sure++; if (r.box === 0 || r.due <= t) due++; } }); return { n: cards.length, seen, sure, due, fresh: cards.length - seen }; }
@@ -776,6 +779,14 @@ function iPick(cards, n) {  // new cards keep their authored order (Hauptsymptom
   return [...wrong, ...due, ...fresh, ...rest].slice(0, n).map((c) => c.id);
 }
 function iWeakTopics(ts) { const sc = (t) => t.cards.reduce((a, c) => a + (iState(c.id) ? iState(c.id).box : 0), 0) / t.cards.length; return shuffle([...ts]).sort((a, b) => sc(a) - sc(b)).map((t) => t.id); }
+// "Wiederholen": cards marked by hand (or "Nicht gewusst" in Prüfer mode); cleared once answered sicher in a later round
+const iFlagged = () => Object.keys(S.iflag).filter((id) => ICARD[id]).sort((a, b) => S.iflag[a] - S.iflag[b]);
+function iToggleFlag(id, on, x) { if (on ?? !S.iflag[id]) { S.iflag[id] = Date.now(); if (x) x.flagged.add(id); } else delete S.iflag[id]; save(); }
+function iStartFlagged() {
+  const ids = iFlagged(); if (!ids.length) return;
+  if (S.settings.icdMode === 'pruefer') startPruefer([...new Set(ids.map((id) => ICARD[id].tid))], 'Prüfer · markiert');
+  else startSelf(ids, 'Markiert · wiederholen');
+}
 window.iOpen = (tid) => {
   const t = ITOP[tid]; if (!t) return;
   if (S.settings.icdMode === 'pruefer') { const ids = iTopicsOf(t.block).map((x) => x.id); startPruefer(ids.slice(ids.indexOf(tid)), 'Prüfer · ' + t.block); }
@@ -787,14 +798,32 @@ function iTopicRow(t) {
   const s = iStats(t.cards);
   return `<div class="row" onclick="iOpen('${t.id}')"><span class="codebadge${t.overview ? ' ov' : ''}">${esc(t.overview ? 'Ü' : t.code)}</span><div class="grow"><div class="t" style="white-space:normal">${esc(t.name)}</div><div class="s">${nKarten(t.cards.length)} · ${s.sure} sicher${s.due ? ` · ${s.due} fällig` : ''}</div><div class="bar" style="margin-top:6px"><i style="width:${(s.sure / t.cards.length) * 100}%"></i></div></div>${ICON.chevron}</div>`;
 }
+const iSubsHTML = (subs, open) => (open
+  ? `<div class="csubx">${subs.map(([k, n, d]) => `<div class="csubrow"><b>${k ? esc(k) : '·'}</b><span><span class="csn">${esc(n)}</span>${d ? `<small>${esc(d)}</small>` : ''}</span></div>`).join('')}</div>`
+  : `<div class="csub">${subs.map(([k, n]) => `<span>${k ? `<b>${k}</b> ` : ''}${esc(n)}</span>`).join('')}</div>`);
+function iCodeRow(c) {
+  const tid = ICODE[c.c], subs = c.sub || [], hasX = !!c.d || subs.some((x) => x[2]), open = hasX && iOpenCodes.has(c.c);
+  const body = open ? `<div class="cbody">${c.d ? `<div class="cdesc">${esc(c.d)}</div>` : ''}${subs.length ? iSubsHTML(subs, true) : ''}<div class="cmore">weniger</div></div>` : '';
+  return `<div class="coderow${open ? ' open' : ''}" data-code="${c.c}"><span class="cc">${c.c}</span><div class="grow"><div class="cn">${esc(c.n)}</div>${!open && subs.length ? iSubsHTML(subs, false) : ''}${hasX && !open ? '<div class="cmore">Erklärung</div>' : ''}</div>${tid ? `<button class="pill gocards" data-tid="${tid}">Karten ${ICON.chevron}</button>` : ''}${body}</div>`;
+}
+function iSchemeHTML(b) {
+  const hasX = b.scheme.some((x) => x[2]), open = hasX && iOpenCodes.has('F1x');
+  return `<div class="coderow scheme${open ? ' open' : ''}" data-code="F1x"><div class="grow"><div class="cn">4. Stelle bei F1x</div>${iSubsHTML(b.scheme, open)}${hasX ? `<div class="cmore">${open ? 'weniger' : 'Erklärung'}</div>` : ''}</div></div>`;
+}
 function iCodesHTML(b, f) {
-  const rows = b.codes.filter((c) => !f || f(c)).map((c) => {
-    const tid = ICODE[c.c];
-    return `<div class="coderow${tid ? ' has' : ''}"${tid ? ` onclick="iOpen('${tid}')"` : ''}><span class="cc">${c.c}</span><div class="grow"><div class="cn">${esc(c.n)}</div>${c.sub ? `<div class="csub">${c.sub.map(([k, n]) => `<span>${k ? `<b>${k}</b> ` : ''}${esc(n)}</span>`).join('')}</div>` : ''}</div>${tid ? '<span class="pill">Karten</span>' : ''}</div>`;
-  }).join('');
+  const rows = b.codes.filter((c) => !f || f(c)).map(iCodeRow).join('');
   if (!rows) return '';
-  const scheme = b.scheme && !f ? `<div class="scheme"><div class="cn">4. Stelle bei F1x</div><div class="csub">${b.scheme.map(([k, n]) => `<span><b>${k}</b> ${esc(n)}</span>`).join('')}</div></div>` : '';
-  return `<div class="codes">${rows}${scheme}</div>`;
+  return `<div class="codes">${rows}${b.scheme && !f ? iSchemeHTML(b) : ''}</div>`;
+}
+// one delegated handler: "Karten" starts the cards, a tap anywhere else on a row unfolds or folds its explanations
+function bindCodes(el) {
+  if (!el) return;
+  el.addEventListener('click', (e) => {
+    const g = e.target.closest('[data-tid]'); if (g) { iOpen(g.dataset.tid); return; }
+    const r = e.target.closest('.coderow'); if (!r) return;
+    const k = r.dataset.code; if (iOpenCodes.has(k)) iOpenCodes.delete(k); else iOpenCodes.add(k);
+    r.outerHTML = k === 'F1x' ? iSchemeHTML(ICD.blocks.find((b) => b.scheme)) : iCodeRow(ICOBJ[k]);
+  });
 }
 function renderIcd() {
   const all = iCardsOf(ICD.topics), st = iStats(all), pr = S.settings.icdMode === 'pruefer';
@@ -804,12 +833,14 @@ function renderIcd() {
     <p class="muted small" style="margin:8px 2px 12px">${I_MODE_INFO[pr ? 'pruefer' : 'self']}</p>
     ${pr ? `<button class="cta" id="igo"><span class="grow"><b class="display">Zufällig abfragen</b><small>${ICD.topics.length} Themen · ${nSteck} Steckbriefe · Schwächstes zuerst</small></span><span class="ring">${ICON.bolt}</span></button>`
       : `<button class="cta" id="igo"><span class="grow"><b class="display">Fällige Karten</b><small>${st.due} fällig · ${st.fresh} neu · ${st.sure} sicher · ${S.settings.len} pro Runde</small></span><span class="ring">${ICON.bolt}</span></button>`}
-    <button class="cta2" style="margin-top:12px" onclick="location.hash='#/icdmap'"><span class="ico-box">${ICON.list}</span><span class="grow"><b>Gesamtübersicht F00–F99</b><small>alle Kategorien mit Unterformen · zum Nachschlagen</small></span>${ICON.chevron}</button>
+    ${iFlagged().length ? `<button class="cta2" id="iflagged" style="margin-top:12px"><span class="ico-box">${ICON.starFill}</span><span class="grow"><b>Markiert zum Wiederholen</b><small>${nKarten(iFlagged().length)} · ${pr ? 'im Prüfer-Modus' : 'im Selbsttest'}</small></span>${ICON.chevron}</button>` : ''}
+    <button class="cta2" style="margin-top:12px" onclick="location.hash='#/icdmap'"><span class="ico-box">${ICON.list}</span><span class="grow"><b>Gesamtübersicht F00–F99</b><small>alle Kategorien mit Unterformen und Erklärungen · zum Nachschlagen</small></span>${ICON.chevron}</button>
     <h2>Blöcke</h2>
     <div class="list">${[I_CHAPTER, ...ICD.blocks].map((b) => { const ts = iTopicsOf(b.id), cs = iCardsOf(ts), s = iStats(cs), ns = ts.filter((t) => !t.overview).length; return `<div class="row" onclick="location.hash='#/icdb/${b.id}'"><span class="codebadge">${b.id}</span><div class="grow"><div class="t">${esc(b.short)}</div><div class="s">${esc(b.range)} · ${ns ? `${ns} Steckbriefe · ` : ''}${nKarten(cs.length)} · ${s.sure} sicher</div><div class="bar" style="margin-top:6px"><i style="width:${cs.length ? (s.sure / cs.length) * 100 : 0}%"></i></div></div>${ICON.chevron}</div>`; }).join('')}</div>
   </div>`;
   bindModeSeg(renderIcd);
   $('#igo').onclick = () => (pr ? startPruefer(iWeakTopics(ICD.topics), 'Prüfer · zufällig') : startSelf(iPick(all, S.settings.len), 'ICD-10 · fällig'));
+  if ($('#iflagged')) $('#iflagged').onclick = iStartFlagged;
 }
 function renderIcdBlock(id) {
   const b = iBlock(id); if (!b) { go('#/icd'); return; }
@@ -822,22 +853,22 @@ function renderIcdBlock(id) {
     <h2>${id === 'F' ? 'Karten' : 'Themen'}</h2>
     <div class="list">${ts.map(iTopicRow).join('')}</div>
     ${id !== 'F' && !steck ? `<p class="muted small" style="margin:8px 2px">Die Steckbriefe zu den einzelnen Störungen in ${esc(b.id)} kommen noch. Die Gliederung kannst du schon üben.</p>` : ''}
-    ${b.codes ? `<h2>Alle Kategorien</h2>${iCodesHTML(b)}` : ''}
+    ${b.codes ? `<h2>Alle Kategorien</h2><div id="bcodes">${iCodesHTML(b)}</div>` : ''}
   </div>`;
-  bindModeSeg(() => renderIcdBlock(id));
+  bindModeSeg(() => renderIcdBlock(id)); bindCodes($('#bcodes'));
   if ($('#bgo')) $('#bgo').onclick = () => (pr ? startPruefer(ts.map((t) => t.id), 'Prüfer · ' + b.id) : startSelf(iPick(cs, S.settings.len), b.id + ' · ' + b.short));
 }
 function renderIcdMap() {
   app.innerHTML = `<div class="view">${topbar('Gesamtübersicht F00–F99', '', '#/icd')}
     <input type="search" id="mq" placeholder="Filtern, z. B. Pica, Tourette, F43" value="${esc(iMapFilter)}" autocomplete="off" autocapitalize="none">
-    <p class="muted small" style="margin:8px 2px 0">Kategorien mit „Karten“ antippen, um sie abzufragen (${S.settings.icdMode === 'pruefer' ? 'Prüfer' : 'Selbsttest'}).</p>
+    <p class="muted small" style="margin:8px 2px 0">Eine Kategorie antippen klappt die Erklärungen zu allen Unterformen auf. „Karten“ startet die Abfrage (${S.settings.icdMode === 'pruefer' ? 'Prüfer' : 'Selbsttest'}).</p>
     <div id="mres"></div></div>`;
   const run = () => {
     iMapFilter = $('#mq').value; const w = normS(iMapFilter.trim());
-    const f = w ? (c) => normS([c.c, c.n, ...(c.sub || []).flat()].join(' ')).includes(w) : null;
+    const f = w ? (c) => normS([c.c, c.n, c.d || '', ...(c.sub || []).flat()].join(' ')).includes(w) : null;
     $('#mres').innerHTML = ICD.blocks.map((b) => { const body = iCodesHTML(b, f); if (!body) return ''; return `<div class="mapblock"><button class="maphead" onclick="location.hash='#/icdb/${b.id}'"><span class="codebadge">${b.id}</span><span class="grow"><b>${esc(b.title)}</b><small>${esc(b.range)}${b.triad ? ' · ' + esc(b.triad) : ''}</small></span>${ICON.chevron}</button>${body}</div>`; }).join('') || '<p class="muted">Nichts gefunden.</p>';
   };
-  $('#mq').oninput = run; run();
+  $('#mq').oninput = run; run(); bindCodes($('#mres'));
 }
 function iMnemoHTML(c) {
   const own = S.imnemo[c.id];
@@ -852,14 +883,16 @@ function iOwnEdit(btn, rerender) {
   box.querySelector('[data-s]').onclick = (e) => { e.stopPropagation(); const v = ta.value.trim(); if (v) S.imnemo[id] = v; else delete S.imnemo[id]; save(); rerender(); };
 }
 function iPointsHTML(c, ticks) {
-  return `<div class="ipts">${c.points.map((p, i) => `<button class="ipt${ticks.has(i) ? ' on' : ''}" data-c="${c.id}" data-i="${i}"><span class="ik">${esc(p.k || i + 1)}</span><span class="grow"><b>${esc(p.t)}</b>${p.d ? `<small>${esc(p.d)}</small>` : ''}</span><span class="itick">${ICON.check}</span></button>`).join('')}</div>`;
+  const last = new Set((iState(c.id) || {}).miss || []);
+  return `<div class="ipts">${c.points.map((p, i) => `<button class="ipt${ticks.has(i) ? ' on' : ''}${last.has(i) ? ' lastmiss' : ''}" data-c="${c.id}" data-i="${i}"><span class="ik">${esc(p.k || i + 1)}</span><span class="grow"><b>${esc(p.t)}</b>${p.d ? `<small>${esc(p.d)}</small>` : ''}${last.has(i) ? '<em>zuletzt gefehlt</em>' : ''}</span><span class="itick">${ICON.check}</span></button>`).join('')}</div>`;
 }
+const iFlagBtn = (id) => `<button class="chip flag${S.iflag[id] ? ' on' : ''}" data-flag="${id}">${S.iflag[id] ? ICON.starFill : ICON.star} ${S.iflag[id] ? 'Markiert' : 'Wiederholen'}</button>`;
 const iTopbar = (x, i, n, right = '<div style="width:44px"></div>') => `<div class="topbar compact"><button class="iconbtn" id="qclose" aria-label="Beenden">${ICON.x}</button><div class="progress"><i style="width:${(x / n) * 100}%"></i></div><div class="tb-right" style="min-width:56px;justify-content:flex-end"><span>${i + 1}<span class="muted">/${n}</span></span></div>${right}</div>`;
 
 // --- Selbsttest: one card at a time, hint on demand, then reveal and tick
 function startSelf(ids, label) {
   if (!ids.length) { toast('Keine Karten in dieser Auswahl'); return; }
-  is = { sid: Date.now().toString(36), kind: 'self', label: label || 'Selbsttest', items: ids, i: 0, res: {}, start: Date.now(), stage: 0, tip: false, ticks: new Set() };
+  is = { sid: Date.now().toString(36), kind: 'self', label: label || 'Selbsttest', items: ids, i: 0, res: {}, start: Date.now(), stage: 0, tip: false, ticks: new Set(), flagged: new Set() };
   go('#/iself');
 }
 function renderISelf() {
@@ -869,7 +902,7 @@ function renderISelf() {
   const t = ITOP[c.tid], n = is.items.length, open = is.stage === 2, need = iNeed(c);
   app.innerHTML = `<div class="view quiz">${iTopbar(Object.keys(is.res).length, is.i, n)}
     <div class="icard">
-      <div class="qmeta">${esc(t.code)} · ${esc(t.name)}</div>
+      <div class="icard-head"><div class="qmeta">${esc(t.code)} · ${esc(t.name)}</div>${iFlagBtn(c.id)}</div>
       <div class="wtag">${esc(W_NAMES[c.w] || '')}</div>
       <div class="iq">${esc(c.q)}</div>
       <div><span class="pill gray">${c.points.length} Punkte${need < c.points.length ? ` · ${need} reichen` : ''}</span></div>
@@ -881,9 +914,9 @@ function renderISelf() {
       : `${is.stage === 0 ? `<button class="btn" id="itip" style="flex:1;justify-content:center">${ICON.bulb} Eselsbrücke</button>` : ''}<button class="btn primary" id="iopen" style="flex:1.4">Aufdecken</button>`}</div>
   </div>`;
   const commit = () => {
-    const hits = is.ticks.size, lvl = iGrade(c, hits, is.tip);
-    iUpdate(c.id, lvl, hits); save(); haptic(lvl === 2);
-    is.res[c.id] = { h: hits, n: c.points.length, lvl, tip: is.tip, miss: c.points.map((_, i) => i).filter((i) => !is.ticks.has(i)) };
+    const hits = is.ticks.size, lvl = iGrade(c, hits, is.tip), miss = c.points.map((_, i) => i).filter((i) => !is.ticks.has(i));
+    iUpdate(c.id, lvl, hits, miss, is.flagged.has(c.id)); save(); haptic(lvl === 2);
+    is.res[c.id] = { h: hits, n: c.points.length, lvl, tip: is.tip, miss };
     is.i++; is.stage = 0; is.tip = false; is.ticks = new Set(); window.scrollTo(0, 0); renderISelf();
   };
   if ($('#itip')) $('#itip').onclick = () => { is.stage = 1; is.tip = true; renderISelf(); };
@@ -892,13 +925,14 @@ function renderISelf() {
   if ($('#iall')) $('#iall').onclick = () => { c.points.forEach((_, i) => is.ticks.add(i)); commit(); };
   app.querySelectorAll('.ipt').forEach((b) => b.onclick = () => { const i = +b.dataset.i; if (is.ticks.has(i)) is.ticks.delete(i); else is.ticks.add(i); b.classList.toggle('on', is.ticks.has(i)); $('#icount').textContent = `Weiter · ${is.ticks.size}/${c.points.length}`; });
   app.querySelectorAll('[data-own]').forEach((b) => b.onclick = () => iOwnEdit(b, renderISelf));
+  app.querySelectorAll('[data-flag]').forEach((b) => b.onclick = () => { iToggleFlag(c.id, undefined, is); b.outerHTML = iFlagBtn(c.id); renderISelf(); });
   $('#qclose').onclick = () => { if (!Object.keys(is.res).length) { is = null; go('#/icd'); } else if (confirm('Runde beenden und auswerten?')) finishIcd(is); };
 }
 
 // --- Prüfer: one disorder per page, everything open, examiner ticks what was named
 function startPruefer(tids, label) {
   if (!tids.length) { toast('Keine Themen'); return; }
-  ip = { sid: Date.now().toString(36), kind: 'pruefer', label: label || 'Prüfer', topics: tids, ti: 0, res: {}, start: Date.now(), marks: {} };
+  ip = { sid: Date.now().toString(36), kind: 'pruefer', label: label || 'Prüfer', topics: tids, ti: 0, res: {}, start: Date.now(), marks: {}, flagged: new Set() };
   go('#/ipruef');
 }
 const pMark = (cid) => (ip.marks[cid] ||= { ticks: new Set(), tip: false, none: false });
@@ -911,16 +945,16 @@ function iSecHTML(c) {
     ${iMnemoHTML(c)}
     ${iPointsHTML(c, m ? m.ticks : new Set())}
     ${c.more ? `<div class="imore"><b>Gut zu wissen:</b> ${esc(c.more)}</div>` : ''}
-    <div class="psec-foot"><button class="chip${m && m.tip ? ' on' : ''}" data-tip="${c.id}">${ICON.bulb} Tipp gegeben</button><button class="chip${m && m.none ? ' on bad' : ''}" data-none="${c.id}">Nicht gewusst</button></div>
+    <div class="psec-foot"><button class="chip${m && m.tip ? ' on' : ''}" data-tip="${c.id}">${ICON.bulb} Tipp gegeben</button><button class="chip${m && m.none ? ' on bad' : ''}" data-none="${c.id}">Nicht gewusst</button>${iFlagBtn(c.id)}</div>
   </section>`;
 }
 function pCommit() {
   const t = ITOP[ip.topics[ip.ti]]; if (!t) return;
   t.cards.forEach((c) => {
     const m = ip.marks[c.id]; if (!pAsked(m)) return;
-    const hits = m.ticks.size, lvl = iGrade(c, hits, m.tip);
-    iUpdate(c.id, lvl, hits);
-    ip.res[c.id] = { h: hits, n: c.points.length, lvl, tip: m.tip, miss: c.points.map((_, i) => i).filter((i) => !m.ticks.has(i)) };
+    const hits = m.ticks.size, lvl = iGrade(c, hits, m.tip), miss = c.points.map((_, i) => i).filter((i) => !m.ticks.has(i));
+    iUpdate(c.id, lvl, hits, miss, ip.flagged.has(c.id));
+    ip.res[c.id] = { h: hits, n: c.points.length, lvl, tip: m.tip, miss };
   });
   save();
 }
@@ -947,7 +981,8 @@ function renderIPruef() {
     const own = e.target.closest('[data-own]'); if (own) { iOwnEdit(own, () => refresh(own.dataset.own)); return; }
     const pt = e.target.closest('.ipt'); if (pt) { const m = pMark(pt.dataset.c), i = +pt.dataset.i; if (m.ticks.has(i)) m.ticks.delete(i); else m.ticks.add(i); m.none = false; refresh(pt.dataset.c); return; }
     const tip = e.target.closest('[data-tip]'); if (tip) { const m = pMark(tip.dataset.tip); m.tip = !m.tip; refresh(tip.dataset.tip); return; }
-    const no = e.target.closest('[data-none]'); if (no) { const m = pMark(no.dataset.none); m.none = !m.none; if (m.none) m.ticks.clear(); refresh(no.dataset.none); }
+    const no = e.target.closest('[data-none]'); if (no) { const m = pMark(no.dataset.none); m.none = !m.none; if (m.none) { m.ticks.clear(); iToggleFlag(no.dataset.none, true, ip); } refresh(no.dataset.none); return; }
+    const fl = e.target.closest('[data-flag]'); if (fl) { iToggleFlag(fl.dataset.flag, undefined, ip); refresh(fl.dataset.flag); }
   };
   $('#qclose').onclick = () => {
     const pending = t.cards.some((c) => pAsked(ip.marks[c.id]));
@@ -976,7 +1011,7 @@ function renderIcdSession(s, fresh = false) {
     <h2>Karten</h2>
     <div class="list">${s.items.map((it) => {
       const c = ICARD[it.k]; if (!c) return ''; const t = ITOP[c.tid]; const miss = (it.miss || []).map((i) => c.points[i]).filter(Boolean);
-      return `<div class="row" style="align-items:flex-start;cursor:default"><span class="badge ${['bad', 'warn', 'ok'][it.lvl]}">${it.lvl === 2 ? ICON.check : it.lvl === 1 ? '½' : ICON.xs}</span><div class="grow"><div class="t" style="white-space:normal">${esc(t.code)} · ${esc(W_NAMES[c.w] || '')} <span class="muted">${it.h}/${it.n}${it.tip ? ' · mit Tipp' : ''}</span></div><div class="s" style="white-space:normal">${esc(c.q)}</div>${miss.length ? `<div class="missing">Fehlte: ${miss.map((p) => esc(p.t)).join(' · ')}</div>` : ''}</div></div>`;
+      return `<div class="row" style="align-items:flex-start;cursor:default"><span class="badge ${['bad', 'warn', 'ok'][it.lvl]}">${it.lvl === 2 ? ICON.check : it.lvl === 1 ? '½' : ICON.xs}</span><div class="grow"><div class="t" style="white-space:normal">${esc(t.code)} · ${esc(W_NAMES[c.w] || '')} <span class="muted">${it.h}/${it.n}${it.tip ? ' · mit Tipp' : ''}</span>${S.iflag[it.k] ? ' <span class="pill warn">markiert</span>' : ''}</div><div class="s" style="white-space:normal">${esc(c.q)}</div>${miss.length ? `<div class="missing">Fehlte: ${miss.map((p) => esc(p.t)).join(' · ')}</div>` : ''}</div></div>`;
     }).join('')}</div>
   </div>`;
   if ($('#redo')) $('#redo').onclick = () => startSelf(redo, 'Lücken wiederholen');

@@ -1,0 +1,716 @@
+{
+  "_info": "F6 Persönlichkeits- und Verhaltensstörungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien) und gängigen Lehrbuchangaben; Cluster A/B/C nach DSM; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F60", "block": "F6", "code": "F60", "codes": ["F60"], "name": "Persönlichkeitsstörungen allgemein",
+      "ask": "Erzähl mir etwas zu Persönlichkeitsstörungen.",
+      "short": "Tief verwurzelte, anhaltende und unflexible Muster im Erleben und Verhalten. Sie beginnen in Kindheit oder Jugend, betreffen mehrere Lebensbereiche und führen zu Leid oder Beeinträchtigung. Betroffene erleben sie meist als zu sich gehörig (ich-synton).",
+      "cards": [
+        {
+          "id": "F60-allg", "w": "woran",
+          "q": "Welche allgemeinen Kriterien muss jede Persönlichkeitsstörung erfüllen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Kein Zustand, sondern ein Stil: früh begonnen, in vielen Bereichen, starr und dauerhaft – und er kostet Leid und Leistungsfähigkeit." },
+          "need": 5,
+          "points": [
+            { "k": "Bereiche", "t": "Mehrere Bereiche betroffen", "d": "Affektivität, Antrieb, Impulskontrolle, Wahrnehmen und Denken, Beziehungen zu anderen" },
+            { "k": "Dauerhaft", "t": "Andauernd", "d": "nicht auf Episoden einer psychischen Krankheit begrenzt" },
+            { "k": "Starr", "t": "Tiefgreifend und unflexibel", "d": "in vielen persönlichen und sozialen Situationen eindeutig unpassend" },
+            { "k": "Früh", "t": "Beginn in Kindheit oder Jugend", "d": "und dauerhaft im Erwachsenenalter" },
+            { "k": "Leid", "t": "Leiden", "d": "deutliches subjektives Leid, manchmal erst im späteren Verlauf" },
+            { "k": "Leistung", "t": "Leistungsfähigkeit eingeschränkt", "d": "meist deutliche Einschränkungen im Beruf und im sozialen Leben" }
+          ],
+          "more": "Außerdem: nicht durch eine Hirnschädigung, Hirnerkrankung oder eine andere psychische Störung erklärbar. Für einen bestimmten Typ müssen laut Leitlinien meist mindestens 3 seiner typischen Merkmale vorliegen."
+        },
+        {
+          "id": "F60-dauer", "w": "dauer",
+          "q": "Ab wann darf man eine Persönlichkeitsstörung diagnostizieren, und wie verläuft sie?",
+          "mnemo": { "kind": "Kernsatz", "text": "Vor 16–17 ist die Persönlichkeit noch im Werden, deshalb wird erst danach diagnostiziert. Die Störung bleibt, wird mit dem Alter aber oft milder." },
+          "need": 3,
+          "points": [
+            { "k": "Früh", "t": "Beginn in Kindheit oder Jugend" },
+            { "k": "16–17", "t": "Diagnose meist erst ab 16–17 Jahren", "d": "vorher ist die Persönlichkeit noch in Entwicklung, die Diagnose wäre unangemessen" },
+            { "k": "Dauerhaft", "t": "Stabil über Jahre, nicht episodisch" },
+            { "k": "Milder", "t": "Chronischer Verlauf, aber mit dem Alter oft Abschwächung", "d": "besonders impulsive Merkmale (Borderline, dissozial)" }
+          ],
+          "more": "Verändert sich eine vorher unauffällige Persönlichkeit erst im Erwachsenenalter, denk an eine Persönlichkeitsänderung (F62) oder an eine organische Ursache (F07)."
+        },
+        {
+          "id": "F60-cluster", "w": "formen",
+          "q": "In welche drei Cluster teilt man die Persönlichkeitsstörungen ein? Ordne die Typen zu.",
+          "mnemo": { "kind": "Merksatz", "text": "A = absonderlich, B = Bühne (Drama), C = Courage fehlt (Angst)." },
+          "points": [
+            { "k": "A", "t": "Cluster A – sonderbar, exzentrisch", "d": "paranoid, schizoid (im DSM auch schizotyp)" },
+            { "k": "B", "t": "Cluster B – dramatisch, emotional, launisch", "d": "dissozial, emotional instabil (Borderline), histrionisch, narzisstisch" },
+            { "k": "C", "t": "Cluster C – ängstlich, vermeidend", "d": "ängstlich-vermeidend, abhängig, anankastisch (zwanghaft)" }
+          ],
+          "more": "Die Cluster stammen aus dem amerikanischen DSM, werden aber gern geprüft. Besonderheiten der ICD-10: Die schizotype Störung steht unter F21 (bei den Schizophrenien), die narzisstische Persönlichkeitsstörung unter F60.8 (sonstige)."
+        },
+        {
+          "id": "F60-wen", "w": "wen",
+          "q": "Wen treffen Persönlichkeitsstörungen? Häufigkeit, Begleiterkrankungen, Risiken, Ursachen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Häufig, selten allein und gefährdet – aber die Betroffenen halten ihre Art für normal (ich-synton). Deshalb kommen sie spät und meist wegen der Folgen." },
+          "need": 4,
+          "points": [
+            { "k": "10 %", "t": "Häufig: ca. 10 % der Bevölkerung", "d": "Lehrbuchzahl" },
+            { "k": "Komorbidität", "t": "Hohe Komorbidität", "d": "Sucht (Alkohol, Drogen), Depression, Angststörungen, Essstörungen" },
+            { "k": "Suizid", "t": "Erhöhtes Suizidrisiko", "d": "besonders bei Borderline, auch narzisstisch (Kränkung) und dissozial" },
+            { "k": "Ich-synton", "t": "Ich-synton", "d": "ich-synton = als zum eigenen Ich gehörig erlebt („So bin ich eben“); Leidensdruck entsteht oft erst durch Konflikte und Folgen, Hilfe wird spät gesucht" },
+            { "k": "Ursachen", "t": "Anlage und Umwelt", "d": "Temperament und Gene plus belastende Kindheit (Vernachlässigung, Gewalt, unsichere Bindung)" }
+          ]
+        },
+        {
+          "id": "F60-dd", "w": "dd",
+          "q": "Bevor du „Persönlichkeitsstörung“ sagst: Was musst du ausschließen?",
+          "mnemo": { "kind": "Checkliste", "text": "Fünf Fragen: Immer schon? – Körper? – Phase? – Nur Eigenart? – Alt genug?" },
+          "need": 3,
+          "points": [
+            { "k": "Immer schon?", "t": "Erst im Erwachsenenalter aufgetreten?", "d": "dann eher Persönlichkeitsänderung (F62) oder organische Ursache" },
+            { "k": "Körper?", "t": "Organische Persönlichkeitsstörung (F07)", "d": "Frontalhirnsyndrom, Schädel-Hirn-Trauma, Demenz, Epilepsie, Tumor" },
+            { "k": "Phase?", "t": "Symptom einer anderen Störung", "d": "Manie, Depression, Schizophrenie, Sucht – verlaufen episodisch statt dauerhaft" },
+            { "k": "Nur Eigenart?", "t": "Akzentuierte Persönlichkeitszüge", "d": "auffällig, aber ohne deutliches Leid oder Beeinträchtigung – keine Störung" },
+            { "k": "Alt genug?", "t": "Kinder und Jugendliche", "d": "zurückhaltend diagnostizieren; eher Störung des Sozialverhaltens (F91) oder emotionale Störung (F93)" }
+          ]
+        },
+        {
+          "id": "F60-hilft", "w": "hilft",
+          "q": "Wie werden Persönlichkeitsstörungen behandelt?",
+          "mnemo": { "kind": "Kernsatz", "text": "Ziel ist nicht eine andere Persönlichkeit, sondern mehr Spielraum in der eigenen. Das gelingt über Beziehung und Psychotherapie; Medikamente lindern nur Begleitsymptome." },
+          "need": 4,
+          "points": [
+            { "k": "Therapie", "t": "Psychotherapie ist Mittel der Wahl", "d": "langfristig angelegt" },
+            { "k": "Beziehung", "t": "Tragfähige therapeutische Beziehung", "d": "verlässlich, transparent, klare Absprachen und Grenzen" },
+            { "k": "Spezifisch", "t": "Störungsspezifische Verfahren", "d": "DBT (Borderline), Schematherapie, mentalisierungsbasierte Therapie (MBT), übertragungsfokussierte Psychotherapie (TFP)" },
+            { "k": "Medis", "t": "Medikamente nur gegen Begleitsymptome (ärztlich)", "d": "z. B. Depression, starke Impulsivität – kein Medikament behandelt die Persönlichkeitsstörung selbst" },
+            { "k": "Begleiter", "t": "Begleiterkrankungen mitbehandeln", "d": "Sucht, Depression, Essstörung" },
+            { "k": "Ziel", "t": "Ziel ist keine neue Persönlichkeit", "d": "sondern flexibleres Verhalten, weniger Leid und Konflikte" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F60-A", "block": "F6", "code": "F60.0/F60.1", "codes": ["F60"], "name": "Paranoide und schizoide Persönlichkeitsstörung",
+      "ask": "Erzähl mir etwas zur paranoiden und zur schizoiden Persönlichkeitsstörung.",
+      "short": "Cluster A („sonderbar“): misstrauisch, kränkbar und streitbar (paranoid) oder kühl, distanziert und einzelgängerisch (schizoid). Kein Wahn, keine Halluzinationen.",
+      "cards": [
+        {
+          "id": "F600-woran", "w": "woran",
+          "q": "Woran erkennst du eine paranoide Persönlichkeitsstörung (F60.0)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Der paranoide Mensch lebt im Verteidigungsmodus: Er erwartet Angriffe (Misstrauen, Verschwörung, Untreue), spürt jede Kränkung (empfindlich, nachtragend), schlägt zurück (streitbar) – und nimmt sich dabei sehr wichtig (Selbstbezogenheit)." },
+          "need": 4,
+          "points": [
+            { "k": "Empfindlich", "t": "Übertrieben empfindlich bei Rückschlägen und Zurücksetzung" },
+            { "k": "Groll", "t": "Trägt lange nach", "d": "kann Kränkungen und Beleidigungen nicht verzeihen" },
+            { "k": "Misstrauen", "t": "Misstrauisch", "d": "deutet neutrale oder freundliche Handlungen anderer als feindlich oder verächtlich" },
+            { "k": "Streit", "t": "Streitsüchtig und rechthaberisch", "d": "beharrt unangemessen auf eigenen Rechten; querulatorisch = ständig klagend, prozessierend" },
+            { "k": "Ich", "t": "Überhöhtes Selbstwertgefühl, ständige Selbstbezogenheit" },
+            { "k": "Verschwörung", "t": "Unbegründete Gedanken an „Verschwörungen“ hinter Ereignissen" },
+            { "k": "Treue", "t": "Unbegründetes Misstrauen gegenüber der sexuellen Treue des Partners" }
+          ],
+          "more": "Das Misstrauen ist überzogen, aber kein Wahn. Eingeschlossen sind z. B. die fanatische, querulatorische und sensitive Persönlichkeit."
+        },
+        {
+          "id": "F601-woran", "w": "woran",
+          "q": "Woran erkennst du eine schizoide Persönlichkeitsstörung (F60.1)?",
+          "mnemo": { "kind": "Bild", "text": "Der Leuchtturmwärter, der niemanden vermisst. Alles Weitere folgt daraus: allein, ohne Freunde, kühl, unberührt von Lob, Kritik und Liebe, fern von den Regeln an Land." },
+          "need": 4,
+          "points": [
+            { "k": "Allein", "t": "Bevorzugt fast immer Tätigkeiten allein", "d": "zieht sich in Fantasie und Innenwelt zurück" },
+            { "k": "Freunde", "t": "Keine engen Freunde oder vertrauensvollen Beziehungen", "d": "höchstens eine – und kein Wunsch nach mehr" },
+            { "k": "Freudlos", "t": "Wenige oder keine Tätigkeiten bereiten Freude" },
+            { "k": "Kühl", "t": "Emotionale Kühle, Distanziertheit, flacher Affekt", "d": "kann Wärme, Zärtlichkeit oder Ärger kaum zeigen" },
+            { "k": "Gleichgültig", "t": "Scheinbar gleichgültig gegenüber Lob und Kritik" },
+            { "k": "Sex", "t": "Wenig Interesse an sexuellen Erfahrungen mit anderen" },
+            { "k": "Regeln", "t": "Wenig Gespür für gesellschaftliche Regeln und Konventionen" }
+          ],
+          "more": "Abgrenzung: Die ängstlich-vermeidende Person wünscht sich Kontakt und traut sich nicht, die schizoide Person will gar keinen."
+        },
+        {
+          "id": "F60A-dd", "w": "dd",
+          "q": "Sonderbar, aber nicht psychotisch: Wovon grenzt du paranoide und schizoide Persönlichkeitsstörung ab?",
+          "mnemo": { "kind": "Kernsatz", "text": "Sonderbar ist nicht psychotisch: Die Persönlichkeitsstörung hat weder Wahn noch Halluzinationen und besteht lebenslang statt in Episoden. Die schizotype Störung steht in der ICD-10 bei F2." },
+          "need": 3,
+          "points": [
+            { "k": "Wahn", "t": "Wahnhafte Störung (F22)", "d": "fester, unkorrigierbarer Wahn – bei der PS nur überzogenes Misstrauen" },
+            { "k": "Stimmen", "t": "Paranoide Schizophrenie (F20.0)", "d": "Halluzinationen und Ich-Störungen gehören nicht zur Persönlichkeitsstörung" },
+            { "k": "F21", "t": "Schizotype Störung (F21)", "d": "exzentrisch, magisches Denken, Beziehungsideen, kurze quasipsychotische Episoden – in der ICD-10 bei F2" },
+            { "k": "Autismus", "t": "Asperger-Syndrom (F84.5)", "d": "Auffälligkeiten seit früher Kindheit, Sonderinteressen, Probleme mit sozialer Kommunikation" },
+            { "k": "Phase", "t": "Depression", "d": "Rückzug und Freudlosigkeit kommen in Episoden; schizoid ist ein lebenslanges Muster" }
+          ],
+          "more": "Die paranoide Persönlichkeitsstörung gehört nicht zum schizophrenen Formenkreis. Behandlung: Psychotherapie, nicht in erster Linie Antipsychotika."
+        }
+      ]
+    },
+    {
+      "id": "F60-B", "block": "F6", "code": "F60.2/F60.4/F60.8", "codes": ["F60"], "name": "Dissoziale, histrionische und narzisstische Persönlichkeitsstörung",
+      "ask": "Erzähl mir etwas zur dissozialen, histrionischen und narzisstischen Persönlichkeitsstörung.",
+      "short": "Cluster B („dramatisch“): rücksichtslos und ohne Schuldgefühl (dissozial), theatralisch und aufmerksamkeitssuchend (histrionisch), grandios und bewunderungsbedürftig (narzisstisch). Die emotional instabile Persönlichkeitsstörung hat einen eigenen Steckbrief.",
+      "cards": [
+        {
+          "id": "F602-woran", "w": "woran",
+          "q": "Woran erkennst du eine dissoziale Persönlichkeitsstörung (F60.2)?",
+          "mnemo": { "kind": "Merksatz", "text": "Fünfmal KEIN, einmal IMMER: kein Mitgefühl – keine Regeln – keine Dauer – keine Geduld – keine Schuld – immer Ausreden." },
+          "need": 4,
+          "points": [
+            { "k": "Mitgefühl", "t": "Herzloses Unbeteiligtsein gegenüber den Gefühlen anderer" },
+            { "k": "Regeln", "t": "Verantwortungslos, missachtet soziale Normen, Regeln und Verpflichtungen" },
+            { "k": "Dauer", "t": "Kann Beziehungen nicht lange halten", "d": "hat aber keine Schwierigkeiten, sie einzugehen" },
+            { "k": "Geduld", "t": "Sehr geringe Frustrationstoleranz", "d": "niedrige Schwelle für aggressives, auch gewalttätiges Verhalten" },
+            { "k": "Schuld", "t": "Kein Schuldbewusstsein", "d": "lernt nicht aus Erfahrung, besonders nicht aus Bestrafung" },
+            { "k": "Ausreden", "t": "Beschuldigt andere", "d": "bietet scheinbar vernünftige Erklärungen (Rationalisierungen) für das eigene Verhalten" }
+          ],
+          "more": "Eingeschlossen: antisoziale, psychopathische und soziopathische Persönlichkeit. Oft geht eine Störung des Sozialverhaltens (F91) in Kindheit und Jugend voraus. Männer deutlich häufiger; oft Sucht und Straffälligkeit, geringe Therapiemotivation."
+        },
+        {
+          "id": "F604-woran", "w": "woran",
+          "q": "Woran erkennst du eine histrionische Persönlichkeitsstörung (F60.4)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "histrio (lat.) = Schauspieler. Alles ist Bühne: große Gefühle ohne Tiefe, die Rolle wechselt mit dem Publikum, der Scheinwerfer muss immer auf die eigene Person, Auftritt und Aussehen sind alles." },
+          "need": 4,
+          "points": [
+            { "k": "Drama", "t": "Dramatisiert, theatralisch, übertriebener Ausdruck von Gefühlen" },
+            { "k": "Beeinflussbar", "t": "Leicht beeinflussbar durch andere oder Umstände", "d": "Fachwort: suggestibel" },
+            { "k": "Oberflächlich", "t": "Oberflächliche, labile Affektivität" },
+            { "k": "Mittelpunkt", "t": "Sucht ständig Aufregung und den Mittelpunkt der Aufmerksamkeit" },
+            { "k": "Verführerisch", "t": "Unangemessen verführerisch in Auftreten und Verhalten" },
+            { "k": "Aussehen", "t": "Übermäßig mit körperlicher Attraktivität beschäftigt" }
+          ],
+          "more": "Oft zusätzlich: Egozentrik, starkes Verlangen nach Anerkennung, leichte Kränkbarkeit, manipulatives Verhalten. Alter Begriff: hysterische Persönlichkeit."
+        },
+        {
+          "id": "F608-woran", "w": "woran",
+          "q": "Woran erkennst du eine narzisstische Persönlichkeitsstörung, und wo steht sie in der ICD-10?",
+          "mnemo": { "kind": "Akronym", "text": "Narziss verliebte sich in sein Spiegelbild – der Narzisst lebt im SPIEGEL: Superlative – Privilegien – Ich bin einzigartig – Empathie fehlt – Größe – Eifersucht und Neid – Lob." },
+          "need": 4,
+          "points": [
+            { "k": "S", "t": "Superlative Fantasien", "d": "von grenzenlosem Erfolg, Macht, Schönheit, idealer Liebe" },
+            { "k": "P", "t": "Privilegien: Anspruchshaltung", "d": "erwartet Sonderbehandlung" },
+            { "k": "I", "t": "„Ich bin einzigartig“", "d": "nur von besonderen Menschen zu verstehen" },
+            { "k": "E", "t": "Empathie fehlt", "d": "nutzt andere für eigene Ziele aus" },
+            { "k": "G", "t": "Größengefühl", "d": "arrogant, überheblich" },
+            { "k": "E", "t": "Eifersucht und Neid", "d": "neidisch oder überzeugt, andere seien neidisch" },
+            { "k": "L", "t": "Lob und Bewunderung", "d": "braucht übermäßig viel davon" }
+          ],
+          "more": "Hinter der grandiosen Fassade steckt ein brüchiges, sehr kränkbares Selbstwertgefühl. In der ICD-10 hat sie keine eigene Nummer: F60.8 (sonstige), zusammen mit z. B. exzentrischer, haltloser, passiv-aggressiver und unreifer Persönlichkeit."
+        },
+        {
+          "id": "F608-hilft", "w": "hilft",
+          "q": "Was ist bei der Behandlung einer narzisstischen Persönlichkeitsstörung wichtig?",
+          "mnemo": { "kind": "Kernsatz", "text": "Hilfe wird erst gesucht, wenn das Selbstbild zerbricht (Kränkung, Krise, Suizidgefahr). Dann trägt nur eine stabile, wertschätzende Beziehung – Ziel ist Beziehungsfähigkeit." },
+          "need": 3,
+          "points": [
+            { "k": "Spät", "t": "Sucht meist erst spät Hilfe", "d": "in einer Krise nach Kränkung, Trennung oder Jobverlust, oft wegen Depression oder Sucht" },
+            { "k": "Kränkung", "t": "Narzisstische Krise mit erhöhtem Suizidrisiko", "d": "Kränkungen erschüttern das brüchige Selbstwertgefühl" },
+            { "k": "Beziehung", "t": "Tragfähige therapeutische Beziehung ist entscheidend", "d": "wertschätzend und ohne zu kränken, aber ohne sich entwerten zu lassen" },
+            { "k": "Ziel", "t": "Beziehungsfähigkeit und Empathie verbessern", "d": "stabiles, realistisches Selbstwertgefühl" },
+            { "k": "Begleiter", "t": "Begleiterkrankungen behandeln", "d": "Depression, Sucht" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F60.3", "block": "F6", "code": "F60.3", "codes": ["F60"], "name": "Emotional instabile Persönlichkeitsstörung (Borderline)",
+      "ask": "Erzähl mir etwas zur Borderline-Persönlichkeitsstörung.",
+      "short": "Impulsives Handeln ohne Rücksicht auf Folgen, launische Stimmung und Wutausbrüche (F60.30 impulsiver Typ). Beim Borderline-Typ (F60.31) kommen ein gestörtes Selbstbild, intensive instabile Beziehungen, Angst vor dem Verlassenwerden, Selbstverletzung und innere Leere hinzu.",
+      "cards": [
+        {
+          "id": "F603-woran", "w": "woran",
+          "q": "Woran erkennst du eine emotional instabile Persönlichkeitsstörung? Nenne die Merkmale, die beide Typen gemeinsam haben.",
+          "mnemo": { "kind": "Bild", "text": "Die kurze Zündschnur: Ein Funke genügt – sofort handeln, Streit, Wutausbruch. Die Stimmung schlägt rasch um, und für lange Vorhaben reicht die Lunte nicht." },
+          "need": 3,
+          "points": [
+            { "k": "Impulsiv", "t": "Handelt impulsiv, ohne an die Folgen zu denken" },
+            { "k": "Streit", "t": "Neigt zu Streit und Konflikten", "d": "besonders, wenn impulsive Handlungen gebremst oder kritisiert werden" },
+            { "k": "Wut", "t": "Wut- und Gewaltausbrüche", "d": "kann explosives Verhalten kaum kontrollieren" },
+            { "k": "Launen", "t": "Unbeständige, launische Stimmung" },
+            { "k": "Ausdauer", "t": "Kann schlecht dranbleiben", "d": "Handlungen ohne sofortige Belohnung werden abgebrochen, Ziele kaum langfristig verfolgt" }
+          ],
+          "more": "F60.30 impulsiver Typ: Diese Merkmale stehen im Vordergrund, typisch sind Gewalt und Drohungen, besonders bei Kritik. F60.31 Borderline-Typ: zusätzlich Störungen von Selbstbild und Beziehungen und ein Gefühl innerer Leere."
+        },
+        {
+          "id": "F603-borderline", "w": "woran",
+          "q": "Was kommt beim Borderline-Typ (F60.31) zur Impulsivität hinzu?",
+          "mnemo": { "kind": "Kernsatz", "text": "Borderline ist Instabilität im Ich und im Du: Innen sind Selbstbild und Gefühl unklar oder leer, Beziehungen sind intensiv, aber brüchig, und Verlassenwerden wird um jeden Preis vermieden. Wird die Spannung unerträglich, richtet sie sich gegen den eigenen Körper." },
+          "need": 4,
+          "points": [
+            { "k": "Ich", "t": "Selbstbild, Ziele und innere Vorlieben unklar oder gestört", "d": "auch die sexuellen" },
+            { "k": "Beziehungen", "t": "Intensive, aber unbeständige Beziehungen", "d": "oft mit emotionalen Krisen; Wechsel zwischen Idealisierung und Entwertung" },
+            { "k": "Verlassen", "t": "Übermäßige Bemühungen, nicht verlassen zu werden" },
+            { "k": "Selbstverletzung", "t": "Wiederholte Drohungen oder Handlungen mit Selbstverletzung", "d": "z. B. Schneiden, Suizidversuche" },
+            { "k": "Leere", "t": "Chronisches Gefühl innerer Leere" }
+          ],
+          "more": "Forschungskriterien: mindestens 3 Merkmale der Impulsivität plus mindestens 2 dieser Borderline-Merkmale. Selbstverletzung ist häufig, aber nicht zwingend. Unter Stress sind Dissoziation (Gefühl von Unwirklichkeit und Abwesenheit) und kurze psychosenahe Erlebnisse möglich."
+        },
+        {
+          "id": "F603-wen", "w": "wen",
+          "q": "Wen trifft die Borderline-Störung? Häufigkeit, Beginn, Ursachen, Verlauf.",
+          "mnemo": { "kind": "Kernsatz", "text": "Früh, verletzlich, oft verletzt – gefährdet, aber mit den Jahren ruhiger." },
+          "need": 4,
+          "points": [
+            { "k": "1–3 %", "t": "Ca. 1–3 % der Bevölkerung", "d": "Lehrbuchzahl; in Behandlung überwiegend Frauen, in Bevölkerungsstudien sind die Geschlechter etwa gleich verteilt" },
+            { "k": "Früh", "t": "Beginn in Jugend und frühem Erwachsenenalter" },
+            { "k": "Verletzlich", "t": "Biosoziales Modell (Linehan)", "d": "angeborene emotionale Verletzlichkeit plus invalidierende Umgebung, also eine, in der Gefühle abgewertet oder ignoriert werden" },
+            { "k": "Verletzt", "t": "Die Mehrzahl berichtet von belastenden oder traumatischen Kindheitserfahrungen", "d": "Gewalt, sexueller Missbrauch, Vernachlässigung" },
+            { "k": "Suizid", "t": "Hohes Suizidrisiko", "d": "häufig Suizidversuche; bis zu ca. 10 % versterben durch Suizid (Lehrbuchzahl)" },
+            { "k": "Ruhiger", "t": "Oft langer, chronischer Verlauf, aber mit den Jahren deutliche Besserung möglich", "d": "viele erfüllen nach Jahren die Kriterien nicht mehr" }
+          ],
+          "more": "Häufige Begleiterkrankungen: Depression, PTBS, Sucht, Essstörungen (v. a. Bulimie), ADHS."
+        },
+        {
+          "id": "F603-dd", "w": "dd",
+          "q": "Womit kann man eine Borderline-Persönlichkeitsstörung verwechseln?",
+          "mnemo": { "kind": "Kernsatz", "text": "Entscheidend sind Tempo und Auslöser: Borderline-Stimmungen kippen in Stunden und als Reaktion auf Beziehungen, bipolare Phasen dauern Tage bis Wochen und kommen von selbst." },
+          "need": 3,
+          "points": [
+            { "k": "Bipolar", "t": "Bipolare Störung", "d": "Phasen dauern Tage bis Wochen und kommen unabhängig von Beziehungen; bei Borderline kippt die Stimmung in Stunden, meist als Reaktion auf andere" },
+            { "k": "PTBS", "t": "Posttraumatische Belastungsstörung", "d": "in der ICD-11 auch komplexe PTBS; oft zusätzlich vorhanden" },
+            { "k": "ADHS", "t": "ADHS", "d": "Impulsivität und Unruhe schon in der Kindheit, Aufmerksamkeitsprobleme" },
+            { "k": "Sucht", "t": "Substanzmissbrauch", "d": "Rausch und Entzug können Impulsivität und Stimmungsschwankungen erklären; oft komorbid" },
+            { "k": "Psychose", "t": "Schizophrenie oder andere Psychose", "d": "bei Borderline höchstens kurze, stressabhängige psychosenahe Erlebnisse" },
+            { "k": "Depression", "t": "Depression", "d": "die Leere bei Borderline ist chronisch, Depressionen verlaufen in Episoden – Borderline ist keine schwere Depression" }
+          ]
+        },
+        {
+          "id": "F603-hilft", "w": "hilft",
+          "q": "Wie wird eine Borderline-Persönlichkeitsstörung behandelt?",
+          "mnemo": { "kind": "Merksatz", "text": "Therapie statt Tablette, kurz statt lang, Plan statt Panik – und klare Grenzen." },
+          "need": 4,
+          "points": [
+            { "k": "Therapie", "t": "Psychotherapie ist Mittel der Wahl", "d": "störungsspezifisch: DBT, Schematherapie, mentalisierungsbasierte Therapie (MBT), übertragungsfokussierte Psychotherapie (TFP)" },
+            { "k": "Tablette", "t": "Medikamente nur begleitend gegen Zielsymptome (ärztlich)", "d": "kein Medikament ist für Borderline zugelassen; keine Dauermedikation als Kern der Behandlung; Vorsicht mit Benzodiazepinen (Abhängigkeit)" },
+            { "k": "Kurz", "t": "Stationär nur kurz zur Krisenintervention", "d": "lange Klinikaufenthalte können Regression (Rückfall in unselbstständiges Verhalten) und Selbstverletzung fördern; Ausnahme: geplante DBT-Programme" },
+            { "k": "Plan", "t": "Gemeinsamen Krisenplan erstellen", "d": "Frühwarnzeichen, Skills, Notfallnummern" },
+            { "k": "Grenzen", "t": "Verlässliche, validierende Beziehung mit klaren Absprachen und Grenzen", "d": "validierend = Gefühle als nachvollziehbar anerkennen, ohne jedes Verhalten gutzuheißen" }
+          ],
+          "more": "Gerade die impulsiven Verhaltensweisen sprechen gut auf Psychotherapie an."
+        },
+        {
+          "id": "F603-dbt", "w": "hilft",
+          "q": "Was ist die Dialektisch-Behaviorale Therapie (DBT), und wie ist sie aufgebaut?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Der Name erklärt die Methode: dialektisch = Akzeptanz UND Veränderung zugleich, behavioral = Verhaltenstherapie (plus Zen-Achtsamkeit). Gearbeitet wird von oben nach unten: erst Leben sichern, dann die Therapie, dann die Lebensqualität." },
+          "need": 4,
+          "points": [
+            { "k": "Dialektik", "t": "Dialektik: Akzeptanz und Veränderung im Gleichgewicht", "d": "„Du bist okay, wie du bist – und du kannst dich verändern.“" },
+            { "k": "Behavioral", "t": "Behavioral: Verhaltenstherapie plus Achtsamkeit aus dem Zen", "d": "dazu Elemente anderer Therapieschulen" },
+            { "k": "Hierarchie", "t": "Feste Rangfolge der Therapieziele", "d": "zuerst Suizidalität und Selbstverletzung, dann therapiegefährdendes Verhalten, dann Lebensqualität; Traumabearbeitung erst nach Stabilisierung" },
+            { "k": "Setting", "t": "Vier Bausteine: Einzeltherapie, Skillsgruppe, Telefoncoaching in Krisen, Konsultationsteam der Therapeut*innen" },
+            { "k": "Linehan", "t": "Entwickelt von Marsha Linehan für chronisch suizidale Borderline-Patientinnen", "d": "Wirksamkeit wissenschaftlich belegt" }
+          ]
+        },
+        {
+          "id": "F603-skills", "w": "hilft",
+          "q": "Welche Module hat das Skillstraining der DBT?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Module folgen dem Weg aus der Krise: wahrnehmen, was ist – die Spannung überstehen – Gefühle steuern – Beziehungen gestalten – sich selbst achten." },
+          "need": 4,
+          "points": [
+            { "k": "Achtsamkeit", "t": "Achtsamkeit", "d": "wahrnehmen, beschreiben, teilnehmen – ohne zu bewerten" },
+            { "k": "Stresstoleranz", "t": "Stresstoleranz", "d": "Hochspannung ohne Selbstverletzung überstehen: starke Sinnesreize (Eiswürfel, Chilischote, Ammoniak), Ablenkung, radikale Akzeptanz" },
+            { "k": "Emotionen", "t": "Emotionsregulation", "d": "Gefühle erkennen, benennen und beeinflussen – lernen, mit ihnen umzugehen" },
+            { "k": "Zwischenmenschlich", "t": "Zwischenmenschliche Fertigkeiten", "d": "Wünsche äußern, Nein sagen, Beziehungen halten" },
+            { "k": "Selbstwert", "t": "Selbstwert", "d": "in der deutschen DBT-Version ergänzt" }
+          ],
+          "more": "Skills sind Fertigkeiten, die in der Gruppe geübt werden. Die Zusammenstellung wird an die Symptome der einzelnen Person angepasst."
+        },
+        {
+          "id": "F603-krise", "w": "hilft",
+          "q": "Eine Person mit Borderline-Störung kommt nach Selbstverletzung oder mit Suizidgedanken in die Praxis. Worauf achtest du?",
+          "mnemo": { "kind": "Kernsatz", "text": "Erst fragen, dann verstehen, dann sichern: Suizidalität offen ansprechen, die Funktion der Selbstverletzung verstehen, Skills und Krisenplan einsetzen – und sachlich bleiben." },
+          "need": 4,
+          "points": [
+            { "k": "Ansprechen", "t": "Suizidgedanken direkt und offen ansprechen", "d": "das erhöht das Risiko nicht, sondern entlastet" },
+            { "k": "Funktion", "t": "Funktion der Selbstverletzung verstehen", "d": "meist Abbau unerträglicher Anspannung, Beenden von Dissoziation oder Leere – nicht immer Suizidabsicht, trotzdem ernst nehmen" },
+            { "k": "Skills", "t": "Skills statt Selbstverletzung", "d": "Anspannung auf einer Skala von 0–100 einschätzen und früh gegensteuern" },
+            { "k": "Sicherheit", "t": "Krisenplan und Notfallkontakte vereinbaren", "d": "bei akuter Suizidalität Notruf 112 oder Klinik, ggf. Unterbringung nach PsychKG" },
+            { "k": "Sachlich", "t": "Ruhig und sachlich reagieren", "d": "Wunde ärztlich versorgen lassen, nicht dramatisieren, Selbstverletzung nicht mit besonderer Zuwendung belohnen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F60-C", "block": "F6", "code": "F60.5–F60.7", "codes": ["F60"], "name": "Anankastische, ängstliche und abhängige Persönlichkeitsstörung",
+      "ask": "Erzähl mir etwas zur anankastischen, ängstlich-vermeidenden und abhängigen Persönlichkeitsstörung.",
+      "short": "Cluster C („ängstlich“): perfektionistisch, rigide und kontrollierend (anankastisch), gehemmt und voller Angst vor Ablehnung (ängstlich-vermeidend) oder unselbstständig und klammernd (abhängig).",
+      "cards": [
+        {
+          "id": "F605-woran", "w": "woran",
+          "q": "Woran erkennst du eine anankastische (zwanghafte) Persönlichkeitsstörung (F60.5)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "anankastisch kommt von griech. anankē = Zwang, Notwendigkeit. Alles „muss“: richtig, vollständig, nach Regel. Wer so lebt, zweifelt, plant, perfektioniert und kontrolliert." },
+          "need": 4,
+          "points": [
+            { "k": "Zweifel", "t": "Übermäßiger Zweifel und Vorsicht" },
+            { "k": "Details", "t": "Ständige Beschäftigung mit Details, Regeln, Listen, Ordnung und Plänen" },
+            { "k": "Perfekt", "t": "Perfektionismus, der das Fertigwerden behindert" },
+            { "k": "Pflicht", "t": "Übertriebene Gewissenhaftigkeit und Leistungsbezogenheit", "d": "Vergnügen und Beziehungen kommen zu kurz" },
+            { "k": "Pedant", "t": "Übermäßige Pedanterie, hält sich streng an Konventionen" },
+            { "k": "Starr", "t": "Rigide und eigensinnig" },
+            { "k": "Kontrolle", "t": "Besteht darauf, dass andere sich seinen Gewohnheiten unterordnen", "d": "delegiert ungern" }
+          ],
+          "more": "Möglich sind auch unerwünschte, sich aufdrängende Gedanken oder Impulse, die aber nicht die Schwere einer Zwangsstörung erreichen."
+        },
+        {
+          "id": "F605-dd", "w": "dd",
+          "q": "Anankastische Persönlichkeitsstörung oder Zwangsstörung – wie unterscheidest du sie?",
+          "mnemo": { "kind": "Merksatz", "text": "Der Pedant hält sein Verhalten für richtig, der Zwangskranke hält seine Zwänge für unsinnig." },
+          "need": 3,
+          "points": [
+            { "k": "PS", "t": "Persönlichkeitsstörung: ich-synton", "d": "ich-synton = als zum eigenen Ich gehörig erlebt: „So macht man das eben“" },
+            { "k": "Zwang", "t": "Zwangsstörung: ich-dyston", "d": "ich-dyston = als fremd und unsinnig erlebt; Betroffene wehren sich gegen die Zwänge" },
+            { "k": "Rituale", "t": "Nur die Zwangsstörung hat echte Zwangsgedanken und -handlungen", "d": "z. B. Waschen, Kontrollieren – mindestens 2 Wochen an den meisten Tagen; die PS ist ein allgemeiner Lebensstil" },
+            { "k": "Leiden", "t": "Bei der PS leiden oft eher die anderen", "d": "Partner, Kolleg*innen; bei der Zwangsstörung leidet die betroffene Person selbst stark" },
+            { "k": "Therapie", "t": "Zwangsstörung: KVT mit Exposition und Reaktionsmanagement", "d": "PS: langfristige Psychotherapie, mehr Flexibilität" }
+          ]
+        },
+        {
+          "id": "F606-woran", "w": "woran",
+          "q": "Woran erkennst du eine ängstliche (vermeidende) Persönlichkeitsstörung (F60.6)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Person möchte dazugehören, hält sich aber für minderwertig. Deshalb ist sie ständig angespannt, fürchtet Kritik und Ablehnung, lässt nur sichere Kontakte zu und meidet alles andere." },
+          "need": 4,
+          "points": [
+            { "k": "Anspannung", "t": "Andauernde Anspannung und Besorgtheit" },
+            { "k": "Minderwertig", "t": "Hält sich für sozial unbeholfen, unattraktiv und minderwertig" },
+            { "k": "Kritik", "t": "Übertriebene Sorge, kritisiert oder abgelehnt zu werden" },
+            { "k": "Sicherheit", "t": "Kontakte nur, wenn sicher ist, gemocht zu werden" },
+            { "k": "Eingeschränkt", "t": "Eingeschränkter Lebensstil", "d": "aus Bedürfnis nach Sicherheit" },
+            { "k": "Vermeidung", "t": "Meidet berufliche und soziale Aktivitäten mit engem Kontakt", "d": "aus Furcht vor Kritik, Missbilligung oder Ablehnung" }
+          ]
+        },
+        {
+          "id": "F606-dd", "w": "dd",
+          "q": "Schüchtern und zurückgezogen: ängstlich-vermeidende PS, soziale Phobie, schizoide oder abhängige PS – wie unterscheidest du sie?",
+          "mnemo": { "kind": "Merksatz", "text": "Vier Arten, allein zu sein: traut sich nicht (vermeidend) – nur in bestimmten Situationen nicht (soziale Phobie) – will nicht (schizoid) – kann nicht ohne (abhängig)." },
+          "need": 3,
+          "points": [
+            { "k": "Traut sich nicht", "t": "Ängstlich-vermeidende PS", "d": "wünscht sich Kontakt, meidet ihn aus Angst vor Ablehnung; durchgehendes Muster seit der Jugend, Minderwertigkeitsgefühl prägt die ganze Person" },
+            { "k": "Nur Situationen", "t": "Soziale Phobie (F40.1)", "d": "Angst vor prüfender Betrachtung in umschriebenen Situationen (Reden, Essen, Prüfungen), mit körperlichen Angstsymptomen" },
+            { "k": "Will nicht", "t": "Schizoide PS", "d": "kein Wunsch nach Nähe, gleichgültig gegenüber Lob und Kritik" },
+            { "k": "Kann nicht ohne", "t": "Abhängige PS", "d": "sucht Nähe, klammert, kann nicht allein entscheiden" }
+          ],
+          "more": "Soziale Phobie und ängstlich-vermeidende PS überschneiden sich stark und können zusammen vorkommen. Typischer Prüfungsfall: „seit der Jugend schüchtern, fühlt sich minderwertig, meidet neue Kontakte aus Angst vor Ablehnung“ → ängstlich-vermeidende PS."
+        },
+        {
+          "id": "F607-woran", "w": "woran",
+          "q": "Woran erkennst du eine abhängige (asthenische = kraftlose) Persönlichkeitsstörung (F60.7)?",
+          "mnemo": { "kind": "Bild", "text": "Efeu braucht eine Mauer: Ohne Halt fühlt sich die Person hilflos. Deshalb lässt sie andere entscheiden, ordnet sich unter, stellt keine Ansprüche und fürchtet nichts mehr als Alleinsein und Verlassenwerden." },
+          "need": 4,
+          "points": [
+            { "k": "Entscheiden", "t": "Überlässt wichtige Lebensentscheidungen anderen" },
+            { "k": "Unterordnen", "t": "Ordnet eigene Bedürfnisse denen anderer unter", "d": "übermäßig nachgiebig gegenüber den Wünschen der Menschen, von denen sie abhängt" },
+            { "k": "Ansprüche", "t": "Äußert kaum eigene Ansprüche gegenüber diesen Menschen" },
+            { "k": "Allein", "t": "Unbehagen beim Alleinsein", "d": "aus übertriebener Angst, nicht für sich selbst sorgen zu können" },
+            { "k": "Verlassen", "t": "Häufige Angst, verlassen zu werden" },
+            { "k": "Rat", "t": "Kann Alltagsentscheidungen nur mit viel Rat und Bestätigung treffen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F61", "block": "F6", "code": "F61/F69", "codes": ["F61", "F69"], "name": "Kombinierte und nicht näher bezeichnete Persönlichkeitsstörungen",
+      "ask": "Was ist eine kombinierte Persönlichkeitsstörung?",
+      "short": "F61: Merkmale mehrerer Persönlichkeitsstörungen, ohne dass ein Typ vorherrscht. F69: nicht näher bezeichnete Persönlichkeits- und Verhaltensstörung.",
+      "cards": [
+        {
+          "id": "F61-was", "w": "was",
+          "q": "Was bedeuten F61 und F69?",
+          "mnemo": { "kind": "Kernsatz", "text": "F61 ist eine Mischung ohne Hauptrolle, F69 die Restkategorie." },
+          "need": 2,
+          "points": [
+            { "k": "Mix", "t": "F61: Merkmale mehrerer Persönlichkeitsstörungen gleichzeitig", "d": "z. B. paranoide und dissoziale Züge" },
+            { "k": "Kein Solo", "t": "Kein Typ herrscht so vor, dass eine spezifische Diagnose (F60.x) passt", "d": "oft belastend für Betroffene und Umfeld, schwer einzuordnen" },
+            { "k": "F69", "t": "F69: nicht näher bezeichnete Persönlichkeits- und Verhaltensstörung", "d": "Restkategorie" }
+          ],
+          "more": "Nicht verwechseln: F60.8 (z. B. narzisstisch) ist ein eigener „sonstiger“ Typ, F61 dagegen eine Mischung."
+        }
+      ]
+    },
+    {
+      "id": "F62", "block": "F6", "code": "F62", "codes": ["F62"], "name": "Andauernde Persönlichkeitsänderung",
+      "ask": "Erzähl mir etwas zur andauernden Persönlichkeitsänderung nach Extrembelastung.",
+      "short": "Dauerhafte Änderung einer zuvor unauffälligen Persönlichkeit nach Extrembelastung (F62.0) oder nach schwerer psychischer Krankheit (F62.1). Mindestens 2 Jahre, nicht durch eine Hirnschädigung bedingt.",
+      "cards": [
+        {
+          "id": "F62-woran", "w": "woran",
+          "q": "Woran erkennst du eine andauernde Persönlichkeitsänderung nach Extrembelastung (F62.0)?",
+          "mnemo": { "kind": "Akronym", "text": "Nach der Extrembelastung ist sich der Mensch selbst FREMD: Feindselig – Rückzug – Entfremdung – Mutlos und leer – Dauernd bedroht." },
+          "need": 4,
+          "points": [
+            { "k": "F", "t": "Feindselige oder misstrauische Haltung gegenüber der Welt" },
+            { "k": "R", "t": "Rückzug aus sozialen Beziehungen" },
+            { "k": "E", "t": "Entfremdung", "d": "Gefühl, anders zu sein und nicht mehr dazuzugehören" },
+            { "k": "M", "t": "Mutlos und leer", "d": "Gefühle von Leere oder Hoffnungslosigkeit" },
+            { "k": "D", "t": "Dauernd bedroht", "d": "chronische Nervosität wie bei ständiger Bedrohung" }
+          ],
+          "more": "Auslöser sind Extrembelastungen wie KZ-Haft, Folter, Geiselhaft, langes Gefangensein mit Todesdrohung oder Katastrophen. Die Änderung besteht mindestens 2 Jahre und kann auf eine PTBS folgen. Die ICD-11 fasst ähnliche Bilder als komplexe PTBS."
+        },
+        {
+          "id": "F62-was", "w": "was",
+          "q": "Was unterscheidet eine Persönlichkeitsänderung (F62) von einer Persönlichkeitsstörung, und welche zwei Formen gibt es?",
+          "mnemo": { "kind": "Kernsatz", "text": "Nicht angeboren, sondern erlitten: Die Persönlichkeit war vorher unauffällig, die Änderung hält mindestens 2 Jahre an, Auslöser ist ein Trauma oder eine schwere Krankheit – nicht das Gehirn." },
+          "need": 4,
+          "points": [
+            { "k": "Später", "t": "Tritt bei Erwachsenen mit vorher unauffälliger Persönlichkeit auf", "d": "eine Persönlichkeitsstörung beginnt dagegen in Kindheit oder Jugend" },
+            { "k": "2 J", "t": "Mindestens 2 Jahre anhaltend", "d": "deutlich und unflexibel" },
+            { "k": "F62.0", "t": "Nach Extrembelastung", "d": "Folter, Geiselhaft, KZ, Katastrophen" },
+            { "k": "F62.1", "t": "Nach schwerer psychischer Krankheit", "d": "starke Abhängigkeit und Anspruchshaltung, Überzeugung, durch die Krankheit verändert oder stigmatisiert zu sein, Passivität, ständiges Klagen über das Kranksein" },
+            { "k": "Nicht F07", "t": "Nicht durch Hirnschädigung oder Hirnerkrankung", "d": "sonst organische Persönlichkeitsänderung (F07)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F63", "block": "F6", "code": "F63", "codes": ["F63"], "name": "Abnorme Gewohnheiten und Störungen der Impulskontrolle",
+      "ask": "Erzähl mir etwas zu den Störungen der Impulskontrolle.",
+      "short": "Wiederholte Handlungen ohne vernünftiges Motiv, die nicht kontrolliert werden können und meist der eigenen Person oder anderen schaden: pathologisches Spielen, Brandstiften, Stehlen, Haareausreißen. Typisch: Spannung vorher, Erleichterung danach.",
+      "cards": [
+        {
+          "id": "F63-was", "w": "was",
+          "q": "Was haben die Störungen der Impulskontrolle gemeinsam?",
+          "mnemo": { "kind": "Bild", "text": "Der Dampfkessel: Der Druck steigt, bis das Ventil aufspringt, danach kommt Erleichterung. Das wiederholt sich ohne vernünftigen Grund, lässt sich nicht steuern und richtet jedes Mal Schaden an." },
+          "need": 4,
+          "points": [
+            { "k": "Spannung", "t": "Wachsende Spannung vor der Handlung, Erleichterung oder Befriedigung danach" },
+            { "k": "Wiederholt", "t": "Die Handlungen wiederholen sich" },
+            { "k": "Ohne Motiv", "t": "Kein vernünftiges oder verständliches Motiv" },
+            { "k": "Unkontrollierbar", "t": "Den Impulsen kann nicht widerstanden werden" },
+            { "k": "Schaden", "t": "Schadet meist den eigenen Interessen oder denen anderer" }
+          ],
+          "more": "Nicht hierher gehören exzessiver Alkohol- oder Drogenkonsum (F1) und sexuelle Impulse (F65). Auch pathologisches Lügen (Pseudologia phantastica) und der pathologische Rausch (F10.07) sind keine Impulskontrollstörungen."
+        },
+        {
+          "id": "F63-formen", "w": "formen",
+          "q": "Welche Störungen der Impulskontrolle nennt die ICD-10 (F63.0–F63.3)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Die Namen verraten alles: -manie = Drang; pyr = Feuer, kleptein = stehlen, thrix = Haar + tillein = rupfen. Dazu das Glücksspiel." },
+          "points": [
+            { "k": "F63.0", "t": "Pathologisches Spielen", "d": "häufiges, wiederholtes Glücksspiel, das das Leben beherrscht" },
+            { "k": "F63.1", "t": "Pathologische Brandstiftung (Pyromanie)", "d": "wiederholte Brandstiftung ohne Motiv, intensive Beschäftigung mit Feuer; Spannung vorher, starke Erregung danach" },
+            { "k": "F63.2", "t": "Pathologisches Stehlen (Kleptomanie)", "d": "stiehlt Dinge, die nicht gebraucht werden (weggeworfen, verschenkt, gehortet); Spannung vorher, Befriedigung während und nach der Tat" },
+            { "k": "F63.3", "t": "Trichotillomanie", "d": "reißt sich immer wieder Haare aus bis zu sichtbarem Haarverlust; Spannung vorher, Erleichterung danach" }
+          ],
+          "more": "Außerdem F63.8, z. B. die intermittierende explosible Störung (wiederholte, unverhältnismäßige Wutausbrüche). Trichotillomanie wird nicht diagnostiziert, wenn eine Hautentzündung vorausging oder das Ausreißen auf Wahn oder Halluzinationen beruht."
+        },
+        {
+          "id": "F63-dd", "w": "dd",
+          "q": "Wann ist Stehlen oder Feuerlegen eine Impulskontrollstörung – und wann nicht?",
+          "mnemo": { "kind": "Checkliste", "text": "Vier Fragen vor der Diagnose: Brauchst du's? – Schon öfter? – Druck vorher? – Sonst krank?" },
+          "need": 3,
+          "points": [
+            { "k": "Nutzen?", "t": "Kein Nutzen, kein verständliches Motiv", "d": "das Diebesgut wird nicht gebraucht; Feuer nicht aus Rache, für Geld (Versicherung), aus politischen Gründen oder zum Vertuschen" },
+            { "k": "Öfter?", "t": "Wiederholt, nicht einmalig", "d": "eine einzelne Brandstiftung reicht nicht" },
+            { "k": "Druck?", "t": "Spannung vor der Tat, Erleichterung oder Befriedigung danach" },
+            { "k": "Sonst krank?", "t": "Keine andere Ursache", "d": "nicht durch Manie, Schizophrenie, Demenz, Rausch, dissoziale PS oder Störung des Sozialverhaltens erklärbar" }
+          ],
+          "more": "Wer Alkohol stiehlt, um ihn zu trinken, hat ein Motiv – das ist keine Kleptomanie."
+        },
+        {
+          "id": "F630-woran", "w": "woran",
+          "q": "Woran erkennst du pathologisches Spielen (F63.0)?",
+          "mnemo": { "kind": "Akronym", "text": "Das Leben ist ein SPIEL: Steuerung verloren – Permanent im Kopf – Immer wieder – Einsätze jagen – Leben ruiniert, trotzdem weiter." },
+          "need": 4,
+          "points": [
+            { "k": "S", "t": "Steuerung verloren", "d": "Kontrollverlust: kann trotz Vorsatz nicht aufhören – zentral für die Diagnose" },
+            { "k": "P", "t": "Permanent im Kopf", "d": "ständige Gedanken an das Spielen und an Geldbeschaffung" },
+            { "k": "I", "t": "Immer wieder", "d": "häufiges, wiederholtes, episodenhaftes Glücksspiel, das die Lebensführung beherrscht" },
+            { "k": "E", "t": "Einsätze und Verluste jagen", "d": "will Verluste zurückgewinnen, erhöht die Einsätze" },
+            { "k": "L", "t": "Leben ruiniert, trotzdem weiter", "d": "Schulden, Lügen, Verlust von Arbeit, Familie und Verpflichtungen" }
+          ],
+          "more": "In der ICD-10 eine Impulskontrollstörung, im DSM-5 und in der ICD-11 eine Verhaltenssucht (Glücksspielstörung). Nicht diagnostizieren bei exzessivem Spielen in einer Manie oder bei gewohnheitsmäßigem Spielen ohne Kontrollverlust."
+        },
+        {
+          "id": "F630-wen", "w": "wen",
+          "q": "Wen trifft pathologisches Spielen, und welche Risiken bestehen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Typisch: jung, männlich, mit Begleiterkrankungen – und suizidgefährdet." },
+          "need": 3,
+          "points": [
+            { "k": "Jung", "t": "Beginn meist in Jugend oder jungem Erwachsenenalter" },
+            { "k": "Männer", "t": "Männer deutlich häufiger betroffen" },
+            { "k": "Automaten", "t": "Nicht jedes Glücksspiel ist gleich gefährlich", "d": "Geldspielautomaten und Sportwetten sind wegen der schnellen Spielfolge besonders riskant" },
+            { "k": "Begleiter", "t": "Häufige Begleiterkrankungen", "d": "Substanzmissbrauch (Alkohol, Nikotin), Depression, Angst, ADHS" },
+            { "k": "Suizid", "t": "Erhöhtes Suizidrisiko", "d": "Schulden, Scham, Verlust von Beziehungen" }
+          ]
+        },
+        {
+          "id": "F630-hilft", "w": "hilft",
+          "q": "Was hilft bei pathologischem Spielen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Behandelt wird ähnlich wie eine Sucht: Denkfehler korrigieren, den Zugang sperren, das Geld sichern und Unterstützung organisieren." },
+          "need": 3,
+          "points": [
+            { "k": "KVT", "t": "Kognitive Verhaltenstherapie", "d": "Denkfehler wie Kontrollillusion („Gleich kommt die Glückssträhne“), Rückfallprävention; Psychotherapie ist wirksam" },
+            { "k": "Selbsthilfe", "t": "Selbsthilfegruppen und Suchtberatung", "d": "z. B. Anonyme Spieler" },
+            { "k": "Sperre", "t": "Spielersperre", "d": "in Spielbanken und bei Online-Anbietern, bundesweites Sperrsystem (OASIS)" },
+            { "k": "Geld", "t": "Schuldnerberatung und Geldmanagement", "d": "wenig Bargeld, Konten vorübergehend von Vertrauenspersonen verwalten lassen" },
+            { "k": "Angehörige", "t": "Angehörige einbeziehen", "d": "auch eigene Beratung für sie" }
+          ],
+          "more": "Begleiterkrankungen (Depression, Sucht) mitbehandeln und Suizidalität abklären."
+        }
+      ]
+    },
+    {
+      "id": "F64", "block": "F6", "code": "F64", "codes": ["F64"], "name": "Störungen der Geschlechtsidentität",
+      "ask": "Was versteht die ICD-10 unter Störungen der Geschlechtsidentität?",
+      "short": "Anhaltender Wunsch, im anderen Geschlecht zu leben (F64.0), zeitweises Tragen gegengeschlechtlicher Kleidung ohne sexuelle Erregung (F64.1) und Geschlechtsidentitätsstörung im Kindesalter (F64.2). In der ICD-11 gilt das nicht mehr als psychische Störung.",
+      "cards": [
+        {
+          "id": "F64-formen", "w": "formen",
+          "q": "Welche Störungen der Geschlechtsidentität unterscheidet die ICD-10?",
+          "mnemo": { "kind": "Kernsatz", "text": "Je nach Wunsch: dauerhaft im anderen Geschlecht leben (F64.0), es zeitweise über Kleidung erleben – ohne sexuelle Erregung (F64.1) – oder schon vor der Pubertät darunter leiden (F64.2)." },
+          "points": [
+            { "k": "F64.0", "t": "Transsexualismus", "d": "Wunsch, dauerhaft im anderen Geschlecht zu leben und anerkannt zu werden, meist mit Unbehagen am eigenen Körper und Wunsch nach Hormonbehandlung oder Operation; mindestens 2 Jahre, nicht Symptom einer anderen Störung" },
+            { "k": "F64.1", "t": "Transvestitismus unter Beibehaltung beider Geschlechtsrollen", "d": "zeitweise gegengeschlechtliche Kleidung, um sich dem anderen Geschlecht zugehörig zu fühlen – ohne sexuelle Erregung, ohne Wunsch nach dauerhafter Angleichung" },
+            { "k": "F64.2", "t": "Störung der Geschlechtsidentität des Kindesalters", "d": "Beginn vor der Pubertät; anhaltendes, starkes Leiden am zugewiesenen Geschlecht" }
+          ],
+          "more": "Abzugrenzen ist der fetischistische Transvestitismus (F65.1): Dort dient die Kleidung der sexuellen Erregung."
+        },
+        {
+          "id": "F64-heute", "w": "extra",
+          "q": "Was hat sich an der Sicht auf Geschlechtsidentität geändert, und womit darfst du sie nicht verwechseln?",
+          "mnemo": { "kind": "Kernsatz", "text": "Identität ist nicht Orientierung, nicht Fetisch und nicht Wahn – und seit der ICD-11 keine psychische Störung mehr." },
+          "need": 3,
+          "points": [
+            { "k": "ICD-11", "t": "ICD-11: „Geschlechtsinkongruenz“", "d": "nicht mehr bei den psychischen Störungen, sondern im Kapitel zur sexuellen Gesundheit – also nicht mehr als Krankheit eingestuft (Entpathologisierung)" },
+            { "k": "Orientierung", "t": "Identität ist nicht Orientierung", "d": "wen jemand liebt, ist eine andere Frage; Homo- und Bisexualität sind keine Störung" },
+            { "k": "Fetisch", "t": "Kein Fetisch", "d": "beim fetischistischen Transvestitismus (F65.1) dient die Kleidung der sexuellen Erregung" },
+            { "k": "Wahn", "t": "Kein Wahn", "d": "abzugrenzen ist die wahnhafte Überzeugung, das Geschlecht habe sich verwandelt (z. B. bei Schizophrenie)" },
+            { "k": "Respekt", "t": "Gewünschten Namen und Pronomen verwenden", "d": "Belastungen entstehen oft durch Ablehnung und Diskriminierung (Minderheitenstress)" }
+          ],
+          "more": "In Deutschland regelt seit November 2024 das Selbstbestimmungsgesetz die Änderung von Geschlechtseintrag und Vornamen beim Standesamt, ohne Gutachten."
+        }
+      ]
+    },
+    {
+      "id": "F65", "block": "F6", "code": "F65", "codes": ["F65"], "name": "Störungen der Sexualpräferenz (Paraphilien)",
+      "ask": "Erzähl mir etwas zu den Störungen der Sexualpräferenz.",
+      "short": "Paraphilien: wiederkehrende, intensive sexuelle Fantasien und Impulse, die sich auf ungewöhnliche Objekte oder Aktivitäten richten, z. B. Fetischismus, Exhibitionismus, Voyeurismus, Pädophilie, Sadomasochismus.",
+      "cards": [
+        {
+          "id": "F65-was", "w": "was",
+          "q": "Was ist eine Störung der Sexualpräferenz (Paraphilie)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Para-philie = „neben der Liebe“: Die Erregung richtet sich auf etwas neben dem Üblichen – wiederkehrend, bestimmend, mindestens 6 Monate." },
+          "need": 3,
+          "points": [
+            { "k": "Neben", "t": "Sexuelle Erregung durch ungewöhnliche Objekte oder Aktivitäten" },
+            { "k": "Drängend", "t": "Wiederkehrende, intensive Fantasien und Impulse", "d": "die Person handelt danach oder leidet deutlich darunter" },
+            { "k": "Bestimmend", "t": "Die Vorliebe bestimmt das sexuelle Erleben", "d": "bevorzugt oder ausschließlich – gelegentliches Ausprobieren ist keine Störung" },
+            { "k": "6 Mon", "t": "Mindestens 6 Monate", "d": "Forschungskriterien" },
+            { "k": "Männer", "t": "Überwiegend Männer betroffen" }
+          ]
+        },
+        {
+          "id": "F65-formen", "w": "formen",
+          "q": "Welche Störungen der Sexualpräferenz nennt die ICD-10 (F65.0–F65.5)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Frag, woran sich die Erregung entzündet: an Dingen (Fetischismus, fetischistischer Transvestitismus), am Sehen und Gesehenwerden (Voyeurismus, Exhibitionismus), an Schmerz und Macht (Sadomasochismus), an Kindern (Pädophilie)." },
+          "need": 5,
+          "points": [
+            { "k": "F", "t": "F65.0 Fetischismus", "d": "unbelebte Gegenstände (Schuhe, Wäsche, Gummi) sind die wichtigste Erregungsquelle oder unerlässlich" },
+            { "k": "T", "t": "F65.1 fetischistischer Transvestitismus", "d": "Kleidung des anderen Geschlechts wird zur sexuellen Erregung getragen; danach Wunsch, sie auszuziehen" },
+            { "k": "E", "t": "F65.2 Exhibitionismus", "d": "Entblößen der Genitalien vor Fremden in der Öffentlichkeit, ohne näheren Kontakt zu wollen; fast nur Männer" },
+            { "k": "V", "t": "F65.3 Voyeurismus", "d": "heimliches Beobachten anderer bei sexuellen oder intimen Handlungen, z. B. beim Ausziehen" },
+            { "k": "P", "t": "F65.4 Pädophilie", "d": "sexuelle Präferenz für Kinder, meist vor oder zu Beginn der Pubertät" },
+            { "k": "S", "t": "F65.5 Sadomasochismus", "d": "Zufügen oder Erleiden von Schmerz, Erniedrigung oder Fesselung" }
+          ],
+          "more": "Außerdem F65.6 (multiple Störungen der Sexualpräferenz) und F65.8 (sonstige, z. B. Frotteurismus = Reiben am Körper fremder Menschen, Nekrophilie)."
+        },
+        {
+          "id": "F65-dd", "w": "dd",
+          "q": "Was gehört NICHT zu den Störungen der Sexualpräferenz?",
+          "mnemo": { "kind": "Merksatz", "text": "Präferenz fragt nur: WAS erregt? Nicht WIE GUT es klappt, nicht WER ich bin, nicht WEN ich liebe und nicht WIE VIEL ich will." },
+          "need": 3,
+          "points": [
+            { "k": "WIE GUT", "t": "Sexuelle Funktionsstörungen (F52)", "d": "z. B. Lustlosigkeit, Erektionsstörung, Orgasmusstörung (Anorgasmie), Vaginismus (Scheidenkrampf), Dyspareunie (Schmerzen beim Verkehr)" },
+            { "k": "WER", "t": "Geschlechtsidentität (F64)", "d": "z. B. Transsexualismus; ICD-11: Geschlechtsinkongruenz" },
+            { "k": "WEN", "t": "Sexuelle Orientierung", "d": "Homo- und Bisexualität sind keine Störung" },
+            { "k": "WIE VIEL", "t": "Gesteigertes sexuelles Verlangen (F52.7)", "d": "zählt zu den Funktionsstörungen" }
+          ],
+          "more": "Merke: Exhibitionismus ist eine Störung der Sexualpräferenz (F65.2), keine Funktionsstörung."
+        },
+        {
+          "id": "F65-paedo", "w": "extra",
+          "q": "Was solltest du zur Pädophilie wissen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Pädophilie ist eine Neigung, keine Tat: Prävention setzt vor der Tat an, und der Kinderschutz geht immer vor." },
+          "need": 3,
+          "points": [
+            { "k": "Neigung", "t": "Neigung ist nicht gleich Tat", "d": "nicht alle Betroffenen werden übergriffig, nicht alle Täter sind pädophil" },
+            { "k": "16 + 5", "t": "Person mindestens 16 Jahre alt und mindestens 5 Jahre älter als das Kind", "d": "Forschungskriterien" },
+            { "k": "Vorpubertär", "t": "Interesse an Kindern meist vor oder zu Beginn der Pubertät" },
+            { "k": "Prävention", "t": "Therapie vor der Tat", "d": "z. B. Präventionsnetzwerk „Kein Täter werden“ – kostenlos und unter Schweigepflicht" },
+            { "k": "Kinderschutz", "t": "Kinderschutz hat Vorrang", "d": "bei konkreter Gefahr für ein Kind handeln (Jugendamt, Polizei)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F66", "block": "F6", "code": "F66", "codes": ["F66"], "name": "Störungen in Verbindung mit sexueller Entwicklung und Orientierung",
+      "ask": "Was gehört zu F66?",
+      "short": "Die sexuelle Orientierung selbst ist keine Störung. F66 beschreibt Leiden in diesem Zusammenhang: sexuelle Reifungskrise, ich-dystone Sexualorientierung, sexuelle Beziehungsstörung.",
+      "cards": [
+        {
+          "id": "F66-was", "w": "formen",
+          "q": "Was beschreibt F66, und was ist ausdrücklich keine Störung?",
+          "mnemo": { "kind": "Kernsatz", "text": "Nicht die Orientierung ist die Störung, sondern das Leiden daran: Unsicherheit in der Entwicklung (F66.0), Ablehnung der eigenen Orientierung (F66.1), Probleme in der Partnerschaft (F66.2)." },
+          "need": 3,
+          "points": [
+            { "k": "Orientierung", "t": "Die sexuelle Orientierung selbst ist keine Störung" },
+            { "k": "F66.0", "t": "Sexuelle Reifungskrise", "d": "Unsicherheit über Geschlechtsidentität oder Orientierung mit Angst oder Depression, meist bei Jugendlichen" },
+            { "k": "F66.1", "t": "Ich-dystone Sexualorientierung", "d": "ich-dyston = die Person lehnt ihre eigene, eindeutige Orientierung ab und wünscht sich, sie wäre anders" },
+            { "k": "F66.2", "t": "Sexuelle Beziehungsstörung", "d": "Schwierigkeiten, wegen Identität oder Orientierung eine Partnerschaft einzugehen oder zu halten" }
+          ],
+          "more": "Sogenannte „Konversionstherapien“ sind in Deutschland seit 2020 bei Minderjährigen verboten (Gesetz zum Schutz vor Konversionsbehandlungen). In der ICD-11 gibt es F66 nicht mehr."
+        }
+      ]
+    },
+    {
+      "id": "F68", "block": "F6", "code": "F68", "codes": ["F68"], "name": "Andere Persönlichkeits- und Verhaltensstörungen (artifizielle Störung, Münchhausen)",
+      "ask": "Erzähl mir etwas zur artifiziellen Störung und zum Münchhausen-Syndrom.",
+      "short": "Echte körperliche Beschwerden werden aus psychischen Gründen verstärkt (F68.0), oder Symptome werden absichtlich vorgetäuscht oder selbst erzeugt, um die Krankenrolle einzunehmen (F68.1, Münchhausen-Syndrom).",
+      "cards": [
+        {
+          "id": "F68-formen", "w": "formen",
+          "q": "Was steht unter F68.0 und F68.1?",
+          "mnemo": { "kind": "Kernsatz", "text": "F68.0 verstärkt echte Beschwerden, F68.1 erzeugt oder erfindet sie. Das Münchhausen-Syndrom ist die Extremform von F68.1." },
+          "points": [
+            { "k": "F68.0", "t": "Entwicklung körperlicher Symptome aus psychischen Gründen", "d": "echte körperliche Erkrankung, die Beschwerden werden aus psychischen Gründen verstärkt oder halten länger an, z. B. Rentenneurose" },
+            { "k": "F68.1", "t": "Artifizielle Störung", "d": "Symptome werden absichtlich vorgetäuscht oder selbst erzeugt, ohne äußeren Vorteil – Ziel ist die Krankenrolle" },
+            { "k": "Münchhausen", "t": "Münchhausen-Syndrom: schwerste Form der artifiziellen Störung", "d": "Klinikwandern, Lügengeschichten, viele Eingriffe" }
+          ]
+        },
+        {
+          "id": "F681-woran", "w": "woran",
+          "q": "Woran erkennst du eine artifizielle Störung bzw. ein Münchhausen-Syndrom?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Benannt nach dem „Lügenbaron“ Münchhausen, der unglaubliche Reisegeschichten erzählte: Betroffene erzählen erfundene Krankengeschichten, reisen von Klinik zu Klinik und erzeugen Symptome selbst – um Patient zu sein." },
+          "need": 4,
+          "points": [
+            { "k": "Reisen", "t": "Klinikwandern („Hospital-Hopping“)", "d": "viele Ärzt*innen, viele Untersuchungen und Operationen, Narben" },
+            { "k": "Geschichten", "t": "Pseudologia phantastica", "d": "ausgeschmückte, erfundene Krankengeschichten" },
+            { "k": "Wissen", "t": "Oft gute medizinische Kenntnisse", "d": "häufig aus Gesundheitsberufen" },
+            { "k": "Selbst", "t": "Symptome selbst erzeugt oder vorgetäuscht", "d": "Wunden manipulieren, Keime oder Insulin spritzen, Blut abnehmen, Fieber vortäuschen" },
+            { "k": "Patient", "t": "Ziel ist die Krankenrolle", "d": "kein äußerer Vorteil wie Geld oder Rente; das Motiv ist meist unbewusst" },
+            { "k": "Flucht", "t": "Abbruch bei Konfrontation", "d": "Entlassung gegen ärztlichen Rat, weiter zur nächsten Klinik" }
+          ],
+          "more": "Oft verbunden mit deutlichen Persönlichkeits- und Beziehungsstörungen. Im Umgang: nicht beschämend konfrontieren, Beziehung halten, Behandelnde absprechen, unnötige Eingriffe vermeiden."
+        },
+        {
+          "id": "F68-dd", "w": "dd",
+          "q": "Simulation, Aggravation, artifizielle und somatoforme Störung – wie unterscheidest du sie?",
+          "mnemo": { "kind": "Kernsatz", "text": "Wer weiß was? Simulation: Tun und Warum bewusst. Artifiziell: Tun bewusst, Warum unbewusst. Somatoform: beides unbewusst." },
+          "need": 4,
+          "points": [
+            { "k": "Simulation", "t": "Simulation: bewusst vorgetäuscht für einen äußeren Vorteil", "d": "Rente, Krankschreibung, Haft vermeiden – keine psychische Störung (ICD-10: Z76.5)" },
+            { "k": "Aggravation", "t": "Aggravation: echte Beschwerden werden übertrieben dargestellt" },
+            { "k": "Artifiziell", "t": "Artifizielle Störung (F68.1): bewusst erzeugt, Motiv unbewusst", "d": "Ziel ist die Krankenrolle" },
+            { "k": "Somatoform", "t": "Somatoforme (F45) oder dissoziative (F44) Störung: weder vorgetäuscht noch absichtlich erzeugt", "d": "die Beschwerden werden echt erlebt" },
+            { "k": "Gewinn", "t": "Krankheitsgewinn ist keine Täuschung", "d": "primär: innere Entlastung von Konflikten; sekundär: äußere Vorteile wie Zuwendung, Schonung, Rente – meist unbewusst" }
+          ]
+        },
+        {
+          "id": "F68-proxy", "w": "extra",
+          "q": "Was ist das Münchhausen-by-proxy-Syndrom (Münchhausen-Stellvertreter-Syndrom)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "„By proxy“ = über einen Stellvertreter: Die Bezugsperson erzeugt die Krankheit, das Kind trägt sie – und ohne die Bezugsperson ist das Kind gesund." },
+          "need": 3,
+          "points": [
+            { "k": "Stellvertreter", "t": "Eine Bezugsperson, meist die Mutter, erfindet oder erzeugt Symptome beim Kind" },
+            { "k": "Misshandlung", "t": "Eine Form der Kindesmisshandlung", "d": "Vergiften, Ersticken, Manipulieren von Proben – lebensgefährlich" },
+            { "k": "Nur mit ihr", "t": "Symptome treten nur in Anwesenheit der Bezugsperson auf", "d": "und verschwinden bei Trennung" },
+            { "k": "Fürsorglich", "t": "Die Bezugsperson wirkt besonders fürsorglich, aufopfernd und medizinisch interessiert", "d": "sucht viele Ärzt*innen auf" },
+            { "k": "Schutz", "t": "Kinderschutz", "d": "bei Verdacht nicht allein konfrontieren, sondern Kinderärzt*in, Klinik und Jugendamt einbeziehen" }
+          ]
+        }
+      ]
+    }
+  ]
+}

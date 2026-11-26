@@ -1,0 +1,494 @@
+{
+  "_info": "F2 Schizophrenie, schizotype und wahnhafte Störungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien) und gängigen Lehrbuchangaben; Merkhilfen selbst erstellt. F20 ist auf drei Themen verteilt (Symptome, Unterformen, Verlauf und Behandlung).",
+  "topics": [
+    {
+      "id": "F20", "block": "F2", "code": "F20", "codes": ["F20"], "name": "Schizophrenie – Symptome und Diagnose",
+      "ask": "Erzähl mir etwas zur Schizophrenie: Woran erkennst du sie?",
+      "short": "Psychose mit charakteristischen Störungen von Denken, Wahrnehmung, Ich-Erleben und Affekt bei klarem Bewusstsein. Diagnose nach ICD-10: 1 Symptom aus den Gruppen a–d oder 2 aus e–h, mindestens 1 Monat.",
+      "cards": [
+        {
+          "id": "F20-regel", "w": "woran",
+          "q": "Wie wird eine Schizophrenie nach ICD-10 diagnostiziert? Nenne die Regel mit Zeitkriterium und Ausschlüssen.",
+          "mnemo": { "kind": "Zahlenregel", "text": "1 starkes oder 2 schwächere Symptome, 1 Monat lang. Die starken (a–d) sind fast nur bei Schizophrenie zu finden, darum reicht eins; die schwächeren (e–h) gibt es auch anderswo, darum braucht es zwei. Vorher ausschließen, was die Psychose sonst erklärt: Körper, Substanzen, Stimmung." },
+          "need": 4,
+          "points": [
+            { "k": "1 × a–d", "t": "Mindestens 1 eindeutiges Symptom aus den Gruppen a–d", "d": "wenn weniger eindeutig: 2 Symptome" },
+            { "k": "2 × e–h", "t": "oder mindestens 2 Symptome aus den Gruppen e–h" },
+            { "k": "1 Monat", "t": "Fast ständig während mindestens 1 Monat", "d": "die Prodromalphase zählt nicht mit; kürzer: akute schizophreniforme Störung (F23.2)" },
+            { "k": "klares Bewusstsein", "t": "Bewusstsein und Intelligenz meist ungestört", "d": "im Verlauf können sich kognitive Defizite entwickeln" },
+            { "k": "Körper / Substanz", "t": "Nicht bei Hirnerkrankung, Intoxikation oder Entzug", "d": "dann organische (F06) oder substanzinduzierte Psychose (F1x.5)" },
+            { "k": "Stimmung", "t": "Nicht bei ausgeprägter Depression oder Manie, es sei denn, die schizophrenen Symptome waren vorher da", "d": "beides gleichzeitig und etwa gleich stark: schizoaffektive Störung (F25)" }
+          ],
+          "more": "Ausnahme Schizophrenia simplex (F20.6): keine Positivsymptome nötig, dafür eine schleichende Negativsymptomatik mit deutlicher Verhaltensänderung über mindestens 1 Jahr."
+        },
+        {
+          "id": "F20-ad", "w": "woran",
+          "q": "Nenne die vier Symptomgruppen a–d der ICD-10 – davon reicht schon ein eindeutiges Symptom.",
+          "mnemo": { "kind": "Kernsatz", "text": "Bei a–c verliert das Ich die Hoheit über sein Inneres: Gedanken werden hörbar, eingegeben oder entzogen (a), Handeln und Fühlen werden von außen gemacht (b), fremde Stimmen reden über einen (c). Bei d ist der Wahn so bizarr, dass er in keiner Kultur möglich wäre." },
+          "need": 4,
+          "points": [
+            { "k": "a · Gedanken", "t": "Gedankenlautwerden, Gedankeneingebung, Gedankenentzug, Gedankenausbreitung", "d": "Gedankenlautwerden: die eigenen Gedanken werden laut gehört" },
+            { "k": "b · Gemacht", "t": "Kontroll- und Beeinflussungswahn, Gefühl des Gemachten, Wahnwahrnehmung", "d": "bezogen auf Körper- oder Gliederbewegungen, Gedanken, Tätigkeiten oder Empfindungen" },
+            { "k": "c · Stimmen", "t": "Kommentierende oder dialogisierende Stimmen", "d": "die über die Person und ihr Verhalten sprechen; auch Stimmen aus einem Körperteil" },
+            { "k": "d · Bizarr", "t": "Anhaltender bizarrer Wahn", "d": "kulturell unangemessen oder völlig unrealistisch, z. B. das Wetter steuern können oder mit Außerirdischen in Verbindung stehen" }
+          ],
+          "more": "Die Gruppen a–d entsprechen weitgehend Kurt Schneiders Symptomen 1. Ranges."
+        },
+        {
+          "id": "F20-eh", "w": "woran",
+          "q": "Nenne die vier Symptomgruppen e–h – davon braucht es mindestens zwei.",
+          "mnemo": { "kind": "Kernsatz", "text": "e–h gehen von außen nach innen: Sinne (Halluzinationen) – Denken (zerfahren) – Motorik (Katatonie) – Antrieb und Gefühl (Negativsymptome). Jedes für sich kommt auch bei anderen Störungen vor, deshalb braucht es zwei." },
+          "need": 4,
+          "points": [
+            { "k": "e · Sinne", "t": "Anhaltende Halluzinationen jeder Sinnesmodalität", "d": "täglich über Wochen oder Monate, mit flüchtigem Wahn oder überwertigen Ideen" },
+            { "k": "f · Denken", "t": "Formale Denkstörungen", "d": "Gedankenabreißen oder Einschiebungen in den Gedankenfluss → Zerfahrenheit (Gedanken ohne logischen Zusammenhang), Danebenreden, Neologismen (neu erfundene Wörter)" },
+            { "k": "g · Motorik", "t": "Katatone Symptome", "d": "Erregung, Haltungsstereotypien, wächserne Biegsamkeit, Negativismus, Mutismus (Verstummen), Stupor (Erstarrung bei wachem Bewusstsein)" },
+            { "k": "h · Antrieb, Gefühl", "t": "Negative Symptome", "d": "Apathie, Sprachverarmung, verflachte Affekte (kaum Gefühlsausdruck) oder inadäquate Affekte, sozialer Rückzug – nicht durch Depression oder Neuroleptika verursacht" }
+          ]
+        },
+        {
+          "id": "F20-schneider", "w": "woran",
+          "q": "Was sind die Symptome 1. Ranges nach Kurt Schneider?",
+          "mnemo": { "kind": "Kernsatz", "text": "1. Rang ist alles, was von außen ins Ich eindringt: Stimmen, die über einen sprechen; Gedanken, die eingegeben, entzogen oder verbreitet werden; Wille, Gefühl und Körper, die gemacht werden. Dazu die Wahnwahrnehmung – Gegenstück: der Wahneinfall ist nur 2. Rang." },
+          "need": 4,
+          "points": [
+            { "k": "Stimmen", "t": "Gedankenlautwerden, dialogisierende und kommentierende Stimmen" },
+            { "k": "Gedanken", "t": "Gedankeneingebung, Gedankenentzug, Gedankenausbreitung" },
+            { "k": "Gemacht", "t": "Gefühle, Wille und Handlungen werden als von außen gemacht erlebt" },
+            { "k": "Körper", "t": "Leibliche Beeinflussungserlebnisse", "d": "z. B. „Man bestrahlt mich“" },
+            { "k": "Wahnwahrnehmung", "t": "Wahnwahrnehmung", "d": "eine reale Wahrnehmung bekommt eine abnorme, meist auf die eigene Person bezogene Bedeutung (die rote Ampel heißt: „Ich bin auserwählt“)" }
+          ],
+          "more": "Symptome 2. Ranges: Wahneinfall (Wahnidee ohne Wahrnehmungsanlass), sonstige Halluzinationen (z. B. optisch, Geruch, Geschmack), Ratlosigkeit, depressive oder frohe Verstimmung, erlebte Gefühlsverarmung. Kurt Schneiders Einteilung ist die Grundlage der heutigen ICD-10-Kriterien."
+        },
+        {
+          "id": "F20-bleuler", "w": "extra",
+          "q": "Was sind Eugen Bleulers Grundsymptome der Schizophrenie – und was sind die akzessorischen Symptome?",
+          "mnemo": { "kind": "Akronym", "text": "Bleulers klassische 4 A: Assoziationen, Affekt, Ambivalenz, Autismus. Was Laien für typisch halten – Wahn und Stimmen – war für Bleuler nur Beiwerk (akzessorisch)." },
+          "need": 4,
+          "points": [
+            { "k": "Assoziationen", "t": "Assoziationsstörung", "d": "die Gedanken hängen nicht mehr logisch zusammen (Zerfahrenheit)" },
+            { "k": "Affekt", "t": "Affektstörung", "d": "Affektverflachung (Gefühle kaum spürbar und kaum ausgedrückt) oder Parathymie (Gefühl passt nicht zum Inhalt, z. B. Lachen bei einer Todesnachricht)" },
+            { "k": "Ambivalenz", "t": "Ambivalenz", "d": "widersprüchliche Gefühle und Wünsche gleichzeitig, z. B. Liebe und Hass auf dieselbe Person; zählt zu den Störungen der Affektivität" },
+            { "k": "Autismus", "t": "Autismus", "d": "Rückzug in die eigene Innenwelt, Verlust des Bezugs zur Wirklichkeit – nicht zu verwechseln mit dem frühkindlichen Autismus (F84)" },
+            { "k": "Beiwerk", "t": "Akzessorische Symptome: Wahn, Halluzinationen, katatone Symptome" }
+          ],
+          "more": "Bleuler prägte 1911 den Begriff „Schizophrenie“ (Spaltung der Seele – nicht „gespaltene Persönlichkeit“!). Emil Kraepelin hatte die Krankheit vorher „Dementia praecox“ (vorzeitige Verblödung) genannt."
+        },
+        {
+          "id": "F20-ich", "w": "woran",
+          "q": "Was sind Ich-Störungen? Nenne Beispiele.",
+          "mnemo": { "kind": "Bild", "text": "Die Ich-Grenze ist eine Tür, die nicht mehr schließt: Gedanken kommen herein, gehen hinaus oder werden öffentlich, jemand anderes greift ans Steuer – und das eigene Ich oder die Welt wirken fremd." },
+          "need": 4,
+          "points": [
+            { "k": "herein", "t": "Gedankeneingebung: fremde Gedanken werden von außen eingegeben" },
+            { "k": "hinaus", "t": "Gedankenentzug: Gedanken werden weggenommen" },
+            { "k": "öffentlich", "t": "Gedankenausbreitung: andere wissen, was man denkt" },
+            { "k": "Steuer", "t": "Fremdbeeinflussung: Fühlen, Wollen oder Handeln werden von außen gesteuert", "d": "Gefühl des Gemachten" },
+            { "k": "Ich fremd", "t": "Depersonalisation: sich selbst fremd, unwirklich erleben" },
+            { "k": "Welt fremd", "t": "Derealisation: die Umgebung wirkt fremd, unwirklich" }
+          ],
+          "more": "Gedankeneingebung, -entzug, -ausbreitung und Fremdbeeinflussung sprechen stark für eine Schizophrenie; Depersonalisation und Derealisation kommen auch ohne Psychose vor (z. B. F48.1, Angst, Erschöpfung). Abgrenzung Zwang: Zwangsgedanken werden als eigene (wenn auch unsinnige) Gedanken erlebt."
+        },
+        {
+          "id": "F20-denken", "w": "woran",
+          "q": "Welche formalen Denkstörungen sind typisch für eine Schizophrenie?",
+          "mnemo": { "kind": "Kernsatz", "text": "Formal heißt: Gestört ist der Ablauf des Denkens, nicht der Inhalt. Der rote Faden zerfasert (Zerfahrenheit), reißt ab (Gedankenabreißen) oder läuft an der Frage vorbei (Vorbeireden) – und schließlich zerfällt die Sprache selbst (Neologismen, Kontamination)." },
+          "need": 3,
+          "points": [
+            { "k": "zerfasert", "t": "Zerfahrenheit (Inkohärenz)", "d": "Gedankengang ohne logischen Zusammenhang, bis zum „Wortsalat“" },
+            { "k": "reißt ab", "t": "Gedankenabreißen (Sperrung)", "d": "der Gedankengang bricht plötzlich ohne erkennbaren Grund ab" },
+            { "k": "vorbei", "t": "Vorbeireden (Danebenreden)", "d": "die Antwort geht an der Frage vorbei, obwohl sie verstanden wurde" },
+            { "k": "neue Wörter", "t": "Neologismen", "d": "neu erfundene Wörter, deren Bedeutung nur die Person kennt" },
+            { "k": "verschmolzen", "t": "Kontamination und Begriffszerfall", "d": "Wörter verschmelzen miteinander, Begriffe verlieren ihre klare Bedeutung" }
+          ],
+          "more": "Inhaltliche Denkstörungen betreffen dagegen WAS jemand denkt (Wahn, überwertige Ideen). Formale Denkstörungen gibt es auch bei anderen Störungen, z. B. Ideenflucht in der Manie, Denkhemmung in der Depression."
+        },
+        {
+          "id": "F20-minus", "w": "woran",
+          "q": "Was versteht man unter Negativ- (Minus-)Symptomatik? Nenne Beispiele und grenze sie von den Positivsymptomen ab.",
+          "mnemo": { "kind": "Akronym", "text": "Plus = etwas kommt hinzu (Wahn, Stimmen). Minus = etwas fehlt – und was fehlt, beginnt mit A: Affekt, Alogie, Apathie, Anhedonie, Asozialität, Aufmerksamkeit." },
+          "need": 4,
+          "points": [
+            { "k": "Affekt", "t": "Affektverflachung", "d": "Gefühle wirken abgeschwächt, kaum Schwingungsfähigkeit: wenig Mimik und Gestik, monotone Stimme" },
+            { "k": "Alogie", "t": "Alogie: Sprachverarmung", "d": "spricht wenig und inhaltsarm" },
+            { "k": "Apathie", "t": "Apathie: Antriebs- und Willensmangel", "d": "Passivität, Initiativemangel, psychomotorische Verlangsamung" },
+            { "k": "Anhedonie", "t": "Anhedonie: Unfähigkeit, Freude zu empfinden" },
+            { "k": "Asozialität", "t": "Sozialer Rückzug", "d": "auch Vernachlässigung von Körperpflege und Alltag" },
+            { "k": "Aufmerksamkeit", "t": "Aufmerksamkeitsstörung" }
+          ],
+          "more": "Plus- (Positiv-)Symptome: Wahn, Halluzinationen, Ich-Störungen, Zerfahrenheit, katatone Erregung. Sie prägen die akute Phase und sprechen gut auf Neuroleptika an. Minussymptome gehen der Psychose oft voraus (Prodrom), bleiben im Residuum bestehen, sind schwerer zu behandeln und prognostisch ungünstiger. Abzugrenzen sind eine Depression und Nebenwirkungen von Neuroleptika."
+        },
+        {
+          "id": "F20-dd", "w": "dd",
+          "q": "Womit kannst du eine Schizophrenie verwechseln? Was musst du ausschließen?",
+          "mnemo": { "kind": "Checkliste", "text": "Sechs Prüffragen vor der Diagnose: Körper? – Substanz? – Stimmung? – Dauer? – Persönlichkeit? – Nur Wahn?" },
+          "need": 4,
+          "points": [
+            { "k": "Körper?", "t": "Organische Psychose (F06) oder Delir", "d": "Hirntumor, Epilepsie, Enzephalitis, Schilddrüse; beim Delir ist das Bewusstsein getrübt, oft optische Halluzinationen" },
+            { "k": "Substanz?", "t": "Substanzinduzierte Psychose (F1x.5)", "d": "Cannabis, Amphetamine, Kokain, Halluzinogene, Alkoholhalluzinose; Medikamente wie Kortison oder L-Dopa" },
+            { "k": "Stimmung?", "t": "Psychotische Depression oder Manie, schizoaffektive Störung (F25)", "d": "bei affektiven Psychosen passt der Wahn zur Stimmung (synthym)" },
+            { "k": "Dauer?", "t": "Kürzer als 1 Monat: akute vorübergehende psychotische Störung (F23)" },
+            { "k": "Persönlichkeit?", "t": "Schizotype Störung (F21), schizoide oder paranoide Persönlichkeitsstörung (F60.1, F60.0)", "d": "eigenartig, misstrauisch oder distanziert – aber nie eindeutig psychotisch" },
+            { "k": "Nur Wahn?", "t": "Anhaltende wahnhafte Störung (F22)", "d": "Wahn ohne Stimmen, Ich-Störungen oder Negativsymptome" }
+          ],
+          "more": "Außerdem abgrenzen: Zwangsstörung (Gedanken werden als eigene erkannt), dissoziative Störungen und Autismus-Spektrum-Störungen."
+        }
+      ]
+    },
+    {
+      "id": "F20-unterformen", "block": "F2", "code": "F20.0–F20.6", "codes": ["F20"], "name": "Schizophrenie – Unterformen im Detail",
+      "ask": "Erzähl mir mehr über die Unterformen der Schizophrenie.",
+      "short": "Die Unterformen richten sich nach dem führenden Bild: paranoid (Wahn und Stimmen), hebephren (Affekt, Jugend), kataton (Psychomotorik), dazu undifferenziert, postschizophrene Depression, Residuum und Simplex.",
+      "cards": [
+        {
+          "id": "F20-paranoid", "w": "formen",
+          "q": "Woran erkennst du die paranoide Schizophrenie (F20.0)?",
+          "mnemo": { "kind": "Kernsatz", "text": "Bei der paranoiden Form ist das Weltbild verrückt, nicht der ganze Mensch: Wahn und Stimmen stehen vorn, Gefühl, Antrieb und Sprache bleiben weitgehend erhalten – deshalb ist sie auch am besten behandelbar." },
+          "need": 3,
+          "points": [
+            { "k": "häufigste", "t": "Häufigste Form der Schizophrenie" },
+            { "k": "Wahn", "t": "Wahn steht im Vordergrund", "d": "v. a. Verfolgungs-, Beziehungs-, Beeinträchtigungs-, Größen- oder Eifersuchtswahn" },
+            { "k": "Stimmen", "t": "Halluzinationen, v. a. akustisch", "d": "drohende, befehlende, kommentierende Stimmen; auch Geruch, Geschmack, Leibgefühle" },
+            { "k": "erhalten", "t": "Affekt, Antrieb und Sprache vergleichsweise wenig gestört", "d": "katatone und negative Symptome nicht im Vordergrund" },
+            { "k": "später, gut behandelbar", "t": "Beginn meist später als bei der hebephrenen Form", "d": "spricht oft gut auf Neuroleptika an" }
+          ]
+        },
+        {
+          "id": "F20-hebephren", "w": "formen",
+          "q": "Woran erkennst du die hebephrene Schizophrenie (F20.1)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Hebe ist die griechische Göttin der Jugend: Die hebephrene Form beginnt in der Jugend und wirkt wie eine entgleiste Pubertät – albern, ziellos, verantwortungslos, mit flachem Gefühl. Wahn und Stimmen bleiben im Hintergrund." },
+          "need": 4,
+          "points": [
+            { "k": "Jugend", "t": "Beginn meist zwischen 15 und 25 Jahren" },
+            { "k": "Affekt", "t": "Affektive Veränderungen stehen im Vordergrund", "d": "flach oder inadäquat, läppisch = albern-kindisch und unangemessen heiter, z. B. Kichern bei einem traurigen Thema; Grimassieren, Manierismen (gekünstelte, verschrobene Gesten)" },
+            { "k": "Denken", "t": "Ungeordnetes Denken, weitschweifige und zerfahrene Sprache" },
+            { "k": "ziellos", "t": "Antriebsverlust, zielloses, verantwortungsloses und unvorhersehbares Verhalten", "d": "Neigung zu sozialer Isolation" },
+            { "k": "kaum Wahn", "t": "Wahn und Halluzinationen flüchtig, nicht im Vordergrund" },
+            { "k": "ungünstig", "t": "Prognose eher ungünstig", "d": "rasch zunehmende Negativsymptome" }
+          ],
+          "more": "Die Diagnose soll in der Regel nur bei Jugendlichen und jungen Erwachsenen erstmals gestellt werden. Für eine sichere Diagnose wird der Verlauf meist 2–3 Monate beobachtet."
+        },
+        {
+          "id": "F20-kataton", "w": "formen",
+          "q": "Woran erkennst du die katatone Schizophrenie (F20.2) – und warum kann sie gefährlich werden?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Kata-tonie = gestörte Spannung: Die Psychomotorik schlägt in ein Extrem aus – Statue (Stupor, starre Haltungen) oder Sturm (Erregung). Starre plus Fieber ist ein Notfall." },
+          "need": 4,
+          "points": [
+            { "k": "Statue", "t": "Stupor und Mutismus", "d": "Stupor: wach, aber ohne Reaktion und Bewegung; Mutismus: spricht nicht" },
+            { "k": "Sturm", "t": "Katatone Erregung", "d": "heftige, ziellose motorische Unruhe" },
+            { "k": "starre Haltung", "t": "Haltungsstereotypien, wächserne Biegsamkeit (Flexibilitas cerea), Katalepsie", "d": "die Glieder bleiben in einer Stellung, in die man sie bringt, wie Wachs" },
+            { "k": "Nein / Echo", "t": "Negativismus und Befehlsautomatismus", "d": "tut das Gegenteil des Verlangten oder führt jede Aufforderung automatisch aus; Echolalie und Echopraxie (Nachsprechen, Nachmachen), Bewegungs- und Sprachstereotypien" },
+            { "k": "2 W", "t": "Katatone Symptome mindestens 2 Wochen" },
+            { "k": "Notfall", "t": "Lebensgefahr bei perniziöser (febriler) Katatonie", "d": "Fieber, Kreislaufstörungen, Austrocknung → sofort ärztlich bzw. Klinik" }
+          ],
+          "more": "Psychomotorische Störungen stehen im Vordergrund; Halluzinationen und Wahn können zusätzlich vorkommen. Katatone Symptome gibt es auch bei organischen Erkrankungen, schweren Depressionen und Autismus. Behandlung ärztlich (z. B. Benzodiazepine, im Notfall Elektrokrampftherapie). Prognose eher günstig; heute in Industrieländern selten."
+        },
+        {
+          "id": "F20-rest", "w": "formen",
+          "q": "Was unterscheidet schizophrenes Residuum (F20.5), Schizophrenia simplex (F20.6), postschizophrene Depression (F20.4) und undifferenzierte Schizophrenie (F20.3)?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Die Namen sagen es: Residuum = Rest (was nach den Psychosen bleibt). Simplex = einfach (nur Minus, nie Plus). Post-schizophren = nach der Schizophrenie kommt die Depression. Undifferenziert = nicht zuzuordnen." },
+          "need": 3,
+          "points": [
+            { "k": "Rest", "t": "Residuum: Negativsymptome bleiben nach früheren psychotischen Episoden", "d": "mindestens 1 Jahr kaum floride (akut blühende) Symptome; Verlangsamung, Affektverflachung, Passivität, Sprachverarmung, vernachlässigte Körperpflege" },
+            { "k": "einfach", "t": "Simplex: schleichender Beginn nur mit Negativsymptomen, nie Wahn oder Halluzinationen", "d": "Interessenverlust, Untätigkeit, sozialer Rückzug über mindestens 1 Jahr; schwer zu diagnostizieren, ungünstige Prognose" },
+            { "k": "nach", "t": "Postschizophrene Depression: depressive Episode im Anschluss an eine Schizophrenie", "d": "Schizophrenie in den letzten 12 Monaten, einige schizophrene Symptome noch vorhanden; erhöhtes Suizidrisiko" },
+            { "k": "nicht zuzuordnen", "t": "Undifferenziert: Kriterien der Schizophrenie erfüllt, aber keiner Unterform eindeutig zuzuordnen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F20-verlauf", "block": "F2", "code": "F20", "codes": ["F20"], "name": "Schizophrenie – Verlauf, Ursachen und Behandlung",
+      "ask": "Wie verläuft eine Schizophrenie, wen trifft sie, und was hilft?",
+      "short": "Beginn meist im jungen Erwachsenenalter, oft nach einem Prodrom. Entstehung nach dem Vulnerabilitäts-Stress-Modell. Behandlung: Neuroleptika (ärztlich) plus Psychoedukation, Psycho- und Soziotherapie.",
+      "cards": [
+        {
+          "id": "F20-prodrom", "w": "dauer",
+          "q": "Was ist die Prodromalphase einer Schizophrenie? Nenne typische Anzeichen.",
+          "mnemo": { "kind": "Wortherkunft", "text": "Prodrom = Vorläufer: Bevor die Psychose kommt, verliert der Mensch Schwung, Kontakt und Leistung – es beginnt mit Minus, nicht mit Plus. Meist erkennt man das erst im Rückblick." },
+          "need": 3,
+          "points": [
+            { "k": "Kontakt", "t": "Sozialer Rückzug und Interessenverlust", "d": "an Arbeit, Schule, Freunden, Hobbys" },
+            { "k": "Leistung", "t": "Leistungsknick", "d": "Konzentration und Leistung lassen nach" },
+            { "k": "Pflege", "t": "Vernachlässigung von Erscheinungsbild und Körperhygiene" },
+            { "k": "Stimmung", "t": "Depressivität, Ängstlichkeit, Reizbarkeit", "d": "auch Schlafstörungen" },
+            { "k": "seltsam", "t": "Selbstversunkenheit, eigenartige Gedanken und Wahrnehmungen", "d": "Misstrauen, Ratlosigkeit" }
+          ],
+          "more": "Das Prodrom kann Wochen bis Monate, manchmal Jahre dauern. Ein ausgestaltetes Wahnsystem gehört nicht dazu – das ist schon die Psychose. Typischer Ablauf: Prodrom → akute (floride) Phase → Remission oder Residuum."
+        },
+        {
+          "id": "F20-prognose", "w": "dauer",
+          "q": "Wie verläuft eine Schizophrenie langfristig? Nenne die Drittelregel und Faktoren für eine günstige Prognose.",
+          "mnemo": { "kind": "Zahlenregel", "text": "Drittelregel: ⅓ gesund, ⅓ Rückfälle mit Resten, ⅓ chronisch. Faustregel für die Prognose: Je plötzlicher und lauter die Erkrankung (akut, Plussymptome, klarer Auslöser) und je stabiler das Leben vorher, desto besser – je schleichender und leiser (Minussymptome), desto schlechter." },
+          "need": 4,
+          "points": [
+            { "k": "⅓ gesund", "t": "Ein Drittel: weitgehend vollständige Besserung", "d": "Lehrbuchzahl" },
+            { "k": "⅓ Rückfälle", "t": "Ein Drittel: wiederkehrende Episoden mit leichten Restsymptomen" },
+            { "k": "⅓ chronisch", "t": "Ein Drittel: chronischer Verlauf mit deutlichem Residuum" },
+            { "k": "plötzlich, laut", "t": "Günstig: weiblich, akuter Beginn mit Plussymptomen, klarer Auslöser", "d": "außerdem gute soziale Anpassung vorher, stabile Partnerschaft, affektive Symptome, kurze Episoden, gute Behandlungsbereitschaft" },
+            { "k": "schleichend, leise", "t": "Ungünstig: schleichender und früher Beginn, ausgeprägte Negativsymptome", "d": "außerdem Drogenkonsum, Schizophrenie in der Familie, soziale Isolation" }
+          ],
+          "more": "Das Suizidrisiko ist deutlich erhöht (Lehrbuchzahl: etwa 5–10 % sterben durch Suizid), besonders in der frühen Krankheitsphase und in depressiven Phasen. Krankheitseinsicht und Behandlungsbereitschaft sind oft gering."
+        },
+        {
+          "id": "F20-wen", "w": "wen",
+          "q": "Wen trifft die Schizophrenie? Häufigkeit, Geschlecht, Alter, Risikofaktoren.",
+          "mnemo": { "kind": "Merksatz", "text": "„1 von 100 – Männer und Frauen gleich oft, aber die Männer früher.“" },
+          "need": 4,
+          "points": [
+            { "k": "1 %", "t": "Lebenszeitprävalenz ca. 1 %", "d": "weltweit in allen Kulturen ähnlich" },
+            { "k": "M = F", "t": "Männer und Frauen etwa gleich häufig" },
+            { "k": "Männer früher", "t": "Männer erkranken früher als Frauen", "d": "Ersterkrankung meist zwischen Pubertät und 30; Frauen im Schnitt 3–4 Jahre später, mit zweitem Gipfel um die Wechseljahre" },
+            { "k": "Gene", "t": "Erbliche Belastung", "d": "Lehrbuchzahlen: Kind eines erkrankten Elternteils ca. 10–15 %, eineiige Zwillinge ca. 50 %" },
+            { "k": "Cannabis", "t": "Cannabis erhöht das Risiko", "d": "v. a. bei frühem und starkem Konsum; kann den Ausbruch vorverlegen" }
+          ]
+        },
+        {
+          "id": "F20-ursache", "w": "was",
+          "q": "Wie entsteht eine Schizophrenie? Erkläre das Vulnerabilitäts-Stress-Modell.",
+          "mnemo": { "kind": "Bild", "text": "Das Fass: Die Verletzlichkeit bestimmt, wie voll es schon ist; Stress und Drogen sind die Tropfen, die es überlaufen lassen. Schutzfaktoren vergrößern den Puffer." },
+          "need": 3,
+          "points": [
+            { "k": "Verletzlichkeit", "t": "Angeborene oder früh erworbene Vulnerabilität (Verletzlichkeit)", "d": "Gene, Schwangerschafts- und Geburtskomplikationen, Hirnentwicklung" },
+            { "k": "Stress", "t": "Belastungen als Auslöser", "d": "Lebensereignisse, Trennung, Umzug, Prüfungen, familiäre Spannungen" },
+            { "k": "Drogen", "t": "Drogen als Auslöser", "d": "v. a. Cannabis, Amphetamine, Halluzinogene" },
+            { "k": "Dopamin", "t": "Dopamin-Hypothese", "d": "zu viel Dopamin-Aktivität im limbischen System → Positivsymptome; deshalb wirken Dopamin-Blocker (Neuroleptika)" },
+            { "k": "Puffer", "t": "Schutzfaktoren", "d": "Medikamente, Bewältigungsstrategien, soziale Unterstützung, ruhiges Familienklima" }
+          ],
+          "more": "Expressed Emotion (EE): Leben Betroffene in einem Umfeld mit viel Kritik, Feindseligkeit oder emotionaler Überfürsorge, ist das Rückfallrisiko deutlich höher. Das heißt nicht, dass die Familie die Krankheit verursacht – die alte Idee der „schizophrenogenen Mutter“ gilt als widerlegt."
+        },
+        {
+          "id": "F20-hilft", "w": "hilft",
+          "q": "Wie wird eine Schizophrenie behandelt – akut und langfristig?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Medikamente holen aus der akuten Psychose heraus; alles andere verhindert den nächsten Rückfall – Wissen (Psychoedukation), Bewältigung (Verhaltenstherapie), ruhiges Umfeld (Familie), Alltag und Arbeit (Soziotherapie). Bei Gefahr: Klinik." },
+          "need": 4,
+          "points": [
+            { "k": "Medikamente", "t": "Neuroleptika (Antipsychotika) – ärztlich", "d": "zentral in der Akutbehandlung; danach Rückfallprophylaxe über mindestens 1 Jahr, oft länger, ggf. als Depotspritze" },
+            { "k": "Wissen", "t": "Psychoedukation", "d": "Krankheit, Frühwarnzeichen und Medikamente verstehen; auch in Gruppen und mit Angehörigen" },
+            { "k": "Bewältigung", "t": "Kognitive Verhaltenstherapie", "d": "stützend statt aufdeckend; Umgang mit Stimmen und Wahn, Stressbewältigung" },
+            { "k": "Familie", "t": "Familieninterventionen", "d": "senken Expressed Emotion und Rückfälle" },
+            { "k": "Alltag, Arbeit", "t": "Soziotherapie und Rehabilitation", "d": "Ergotherapie, soziales Kompetenztraining, kognitives Training, betreutes Wohnen, Arbeit" },
+            { "k": "Klinik", "t": "Akut oft stationär", "d": "bei Selbst- oder Fremdgefährdung Unterbringung nach PsychKG (Landesrecht) oder Betreuungsrecht" }
+          ],
+          "more": "Für Heilpraktiker*innen: Akute Psychosen gehören in ärztliche Behandlung. Psychotherapie ersetzt die Medikamente nicht, sondern ergänzt sie. Aufdeckende Verfahren können eine Psychose verschlechtern; mit dem Wahn zu diskutieren hilft nicht. Patienten mit Plussymptomen sind meist besser zu rehabilitieren als solche mit ausgeprägten Minussymptomen."
+        },
+        {
+          "id": "F20-neuroleptika", "w": "hilft",
+          "q": "Welche Gruppen von Neuroleptika gibt es, und welche Nebenwirkungen musst du kennen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Alten (typisch) machen steif, die Neuen (atypisch) machen dick. Die Bewegungsstörungen der Alten kommen nach der Uhr: Tage – Frühdyskinesien; Wochen – Parkinsonoid und Akathisie; Jahre – Spätdyskinesien. Fieber plus Starre ist ein Notfall." },
+          "need": 5,
+          "points": [
+            { "k": "Alt / Neu", "t": "Typische (klassische) und atypische Neuroleptika", "d": "typisch z. B. Haloperidol: viele extrapyramidale Nebenwirkungen; atypisch z. B. Clozapin, Olanzapin, Risperidon, Quetiapin, Aripiprazol: weniger davon, besser gegen Minussymptome" },
+            { "k": "Tage", "t": "Frühdyskinesien", "d": "Dyskinesie = unwillkürliche Bewegung; in den ersten Tagen: Zungen-Schlund-Krämpfe, Blickkrämpfe, Schiefhals" },
+            { "k": "Wochen: steif", "t": "Parkinsonoid", "d": "Rigor (Muskelsteifigkeit), Tremor, kleinschrittiger Gang, Maskengesicht" },
+            { "k": "Wochen: unruhig", "t": "Akathisie: quälende Sitz- und Bewegungsunruhe" },
+            { "k": "Jahre", "t": "Spätdyskinesien", "d": "nach Monaten bis Jahren, oft bleibend: Schmatzen, Kauen, Zungenbewegungen" },
+            { "k": "Fieber + Starre", "t": "Malignes neuroleptisches Syndrom", "d": "selten, lebensgefährlich: Fieber, Rigor, Bewusstseinsstörung → Notfall" },
+            { "k": "dick", "t": "Gewichtszunahme, Stoffwechsel- und Herz-Kreislauf-Störungen", "d": "v. a. bei Atypika; Blutdruckabfall, Herzrhythmusstörungen (EKG-Kontrollen); Clozapin: gefährliche Blutbildveränderung (Agranulozytose) → Blutbildkontrollen" }
+          ],
+          "more": "Neuroleptika blockieren Dopamin-Rezeptoren. Sie machen nicht abhängig. Hochpotente (z. B. Haloperidol) wirken stark antipsychotisch, niedrigpotente (z. B. Melperon, Pipamperon) eher beruhigend. Eingesetzt auch bei Manie, psychotischer Depression, Delir und starker Unruhe. Frühdyskinesien, Parkinsonoid, Akathisie und Spätdyskinesien heißen zusammen extrapyramidal-motorische Störungen (EPS)."
+        }
+      ]
+    },
+    {
+      "id": "F21", "block": "F2", "code": "F21", "codes": ["F21"], "name": "Schizotype Störung",
+      "ask": "Erzähl mir etwas zur schizotypen Störung.",
+      "short": "Exzentrisches Verhalten sowie Auffälligkeiten im Denken, Wahrnehmen und Fühlen, die an eine Schizophrenie erinnern – ohne dass je eindeutige schizophrene Symptome auftreten. Chronischer Verlauf wie bei einer Persönlichkeitsstörung.",
+      "cards": [
+        {
+          "id": "F21-woran", "w": "woran",
+          "q": "Woran erkennst du eine schizotype Störung?",
+          "mnemo": { "kind": "Kernsatz", "text": "Schizotyp = vom schizophrenen Typ, aber ohne Psychose: Kontakt, Denken und Wahrnehmung sind leicht verschoben – kühl und zurückgezogen, magisch und misstrauisch, mit seltsamen Erlebnissen – aber nie eindeutig psychotisch, dafür über Jahre." },
+          "need": 4,
+          "points": [
+            { "k": "kühl", "t": "Kalter, unnahbarer oder unpassender Affekt" },
+            { "k": "exzentrisch", "t": "Seltsames, exzentrisches Verhalten und Erscheinungsbild" },
+            { "k": "zurückgezogen", "t": "Wenig soziale Kontakte, Neigung zum Rückzug" },
+            { "k": "magisch", "t": "Seltsame Überzeugungen, magisches Denken", "d": "z. B. Gedankenlesen, Hellsehen; beeinflusst das Verhalten und passt nicht zur kulturellen Umgebung" },
+            { "k": "misstrauisch", "t": "Misstrauen und paranoide Ideen" },
+            { "k": "verschroben", "t": "Denken und Sprache vage, umständlich, gekünstelt", "d": "metaphorisch, stereotyp – aber nicht zerfahren" },
+            { "k": "Erlebnisse", "t": "Ungewöhnliche Wahrnehmungen", "d": "Körpergefühlsstörungen, Depersonalisation, Derealisation; gelegentlich kurze, fast psychotische Episoden" }
+          ],
+          "more": "Für die Diagnose: 3–4 typische Merkmale über mindestens 2 Jahre, ständig oder episodisch. Nie erfüllt sind die Kriterien einer Schizophrenie. Häufiger bei Verwandten von Menschen mit Schizophrenie (gehört zum „schizophrenen Spektrum“). Die ICD-10 empfiehlt, die Diagnose zurückhaltend zu stellen; im DSM-5 zählt sie zu den Persönlichkeitsstörungen. Prüfungsfalle: Ideenflucht oder Antriebsschwäche gehören nicht zu den typischen Merkmalen."
+        },
+        {
+          "id": "F21-dd", "w": "dd",
+          "q": "Wie grenzt du die schizotype Störung von Schizophrenie, schizoider Persönlichkeitsstörung und Asperger-Syndrom ab?",
+          "mnemo": { "kind": "Merksatz", "text": "„Schizotyp ist schräg, schizoid ist still, schizophren ist psychotisch – und Asperger war schon als Kind so.“" },
+          "need": 3,
+          "points": [
+            { "k": "schräg", "t": "Schizotyp (F21): seltsames Denken, magische Ideen, ungewöhnliche Wahrnehmungen", "d": "nie eindeutig psychotisch" },
+            { "k": "still", "t": "Schizoide Persönlichkeitsstörung (F60.1): distanziert, kühl, einzelgängerisch", "d": "aber ohne Denk- und Wahrnehmungsauffälligkeiten" },
+            { "k": "psychotisch", "t": "Schizophrenie (F20): eindeutige Symptome über mindestens 1 Monat", "d": "Schizophrenia simplex: Leistungsknick und Abbau statt stabiler Eigenart" },
+            { "k": "als Kind", "t": "Asperger-Syndrom (F84.5): von früher Kindheit an", "d": "Spezialinteressen, Schwierigkeiten in sozialer Interaktion, keine magischen Ideen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F22", "block": "F2", "code": "F22", "codes": ["F22"], "name": "Anhaltende wahnhafte Störungen",
+      "ask": "Erzähl mir etwas zur anhaltenden wahnhaften Störung.",
+      "short": "Ein lang anhaltender Wahn (mindestens 3 Monate) ist das einzige oder auffälligste Symptom. Außerhalb des Wahnthemas wirken die Betroffenen weitgehend unauffällig.",
+      "cards": [
+        {
+          "id": "F22-wahn", "w": "was",
+          "q": "Was ist ein Wahn? Nenne die Wahnkriterien nach Karl Jaspers.",
+          "mnemo": { "kind": "Kernsatz", "text": "Die drei Kriterien erklären, warum man mit einem Wahn nicht diskutieren kann: Die Person ist sich absolut sicher, nichts kann sie umstimmen – obwohl der Inhalt nicht stimmen kann." },
+          "points": [
+            { "k": "sicher", "t": "Subjektive Gewissheit", "d": "unerschütterliche Überzeugung, keine Zweifel" },
+            { "k": "nicht umzustimmen", "t": "Unkorrigierbarkeit", "d": "weder Erfahrung noch Argumente ändern etwas" },
+            { "k": "kann nicht stimmen", "t": "Unmöglichkeit (Falschheit) des Inhalts", "d": "der Inhalt ist falsch oder höchst unwahrscheinlich und wird von der Umgebung nicht geteilt" }
+          ],
+          "more": "Wahn ist eine inhaltliche Denkstörung. Wahnstimmung (alles wirkt unheimlich, bedeutungsvoll) → Wahnwahrnehmung (reale Wahrnehmung wird wahnhaft gedeutet) oder Wahneinfall (Idee kommt plötzlich) → Wahnsystem (alles wird logisch verknüpft, „Wahnarbeit“). Synthym = der Wahn passt zur Stimmung (Depression, Manie); parathym = passt nicht."
+        },
+        {
+          "id": "F22-woran", "w": "woran",
+          "q": "Woran erkennst du eine anhaltende wahnhafte Störung?",
+          "mnemo": { "kind": "Kernsatz", "text": "Bei der wahnhaften Störung ist nur der Wahn krank: eine fixe Idee über mindestens 3 Monate – sonst unauffällig, keine Stimmen, kein Abbau, keine körperliche Ursache." },
+          "need": 4,
+          "points": [
+            { "k": "fixe Idee", "t": "Ein Wahn oder Wahnsystem ist das einzige oder auffälligste Symptom", "d": "meist in sich logisch aufgebaut; Verfolgungsideen sind häufig" },
+            { "k": "3 Monate", "t": "Mindestens 3 Monate", "d": "nicht 12 Monate – Prüfungsfalle" },
+            { "k": "sonst unauffällig", "t": "Affekt, Sprache und Verhalten außerhalb des Wahns weitgehend normal", "d": "Leistungsfähigkeit oft erhalten" },
+            { "k": "keine Stimmen", "t": "Keine anhaltenden Stimmen und keine schizophrenen Symptome", "d": "höchstens gelegentlich flüchtige Stimmen; keine Ich-Störungen, keine Negativsymptome" },
+            { "k": "nicht körperlich", "t": "Keine Hirnerkrankung, keine Substanzen", "d": "eine hirnorganische Erkrankung schließt die Diagnose aus" },
+            { "k": "mittleres Alter", "t": "Beginn meist im mittleren Lebensalter" }
+          ],
+          "more": "Depressive Phasen können zwischendurch vorkommen, solange der Wahn auch außerhalb davon besteht."
+        },
+        {
+          "id": "F22-formen", "w": "formen",
+          "q": "Welche Wahnthemen und Formen der wahnhaften Störung kennst du?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Wahnthemen kreisen um das Verhältnis zu anderen Menschen und zum eigenen Körper: bedroht (Verfolgung), ungerecht behandelt (Querulanz), betrogen (Eifersucht), heimlich geliebt (Liebeswahn), krank oder entstellt (Körper), beschämt (sensitiver Beziehungswahn)." },
+          "need": 4,
+          "points": [
+            { "k": "bedroht", "t": "Verfolgungswahn (Paranoia)", "d": "häufigstes Thema" },
+            { "k": "ungerecht behandelt", "t": "Querulantenwahn", "d": "kämpft unbeirrbar um sein vermeintliches Recht, endlose Beschwerden und Prozesse" },
+            { "k": "betrogen", "t": "Eifersuchtswahn", "d": "„Othello-Syndrom“; kann auch alkoholbedingt sein (dann F10.5)" },
+            { "k": "heimlich geliebt", "t": "Liebeswahn (Erotomanie)", "d": "eine meist höhergestellte Person sei in einen verliebt" },
+            { "k": "krank, entstellt", "t": "Hypochondrischer oder dysmorpher Wahn", "d": "z. B. Ungeziefer unter der Haut (Dermatozoenwahn), Überzeugung, entstellt zu sein" },
+            { "k": "beschämt", "t": "Sensitiver Beziehungswahn (Kretschmer)", "d": "empfindsame Menschen beziehen nach einer beschämenden Erfahrung alles auf sich" }
+          ],
+          "more": "Auch Größenwahn ist möglich. Zu F22 zählen außerdem die Paranoia und die Spätparaphrenie (Wahn im höheren Alter)."
+        },
+        {
+          "id": "F22-hilft", "w": "hilft",
+          "q": "Wie gehst du mit einem Menschen mit wahnhafter Störung um, und was hilft?",
+          "mnemo": { "kind": "Merksatz", "text": "„Nicht dagegen, nicht dafür – sondern daneben.“ Den Wahn weder bestreiten noch bestätigen, sondern die Gefühle dahinter ernst nehmen." },
+          "need": 3,
+          "points": [
+            { "k": "nicht dagegen", "t": "Den Wahn nicht ausreden wollen", "d": "Diskutieren verstärkt den Wahn meist und kostet Vertrauen" },
+            { "k": "nicht dafür", "t": "Den Wahn auch nicht bestätigen", "d": "die eigene Sicht ehrlich, aber zurückhaltend äußern" },
+            { "k": "daneben", "t": "Auf Gefühle und Belastung eingehen", "d": "Angst, Kränkung, Wut ernst nehmen; tragfähige Beziehung aufbauen" },
+            { "k": "Medikamente", "t": "Neuroleptika (ärztlich)", "d": "Erfolg oft begrenzt, da Krankheitseinsicht meist fehlt" },
+            { "k": "Gefahr", "t": "Fremd- und Selbstgefährdung beachten", "d": "z. B. bei Eifersuchts- oder Verfolgungswahn; dann ärztlich, ggf. Unterbringung" }
+          ],
+          "more": "Der Verlauf ist oft chronisch. Kognitive Verhaltenstherapie kann helfen, die Belastung zu verringern und den Alltag zu stabilisieren."
+        }
+      ]
+    },
+    {
+      "id": "F23", "block": "F2", "code": "F23", "codes": ["F23"], "name": "Akute vorübergehende psychotische Störungen",
+      "ask": "Erzähl mir etwas zur akuten vorübergehenden psychotischen Störung.",
+      "short": "Psychose mit akutem Beginn (innerhalb von 2 Wochen), oft nach einer Belastung, mit vollständiger Rückbildung meist innerhalb von 2–3 Monaten.",
+      "cards": [
+        {
+          "id": "F23-woran", "w": "woran",
+          "q": "Woran erkennst du eine akute vorübergehende psychotische Störung?",
+          "mnemo": { "kind": "Bild", "text": "Wie ein Sommergewitter: zieht schnell auf, oft nach einer Belastung, wechselt ständig sein Gesicht – und ist nach wenigen Wochen vorbei." },
+          "need": 4,
+          "points": [
+            { "k": "schnell", "t": "Akuter Beginn: innerhalb von 2 Wochen von gesund zu psychotisch", "d": "abrupter Beginn: innerhalb von 48 Stunden" },
+            { "k": "Belastung", "t": "Oft nach akuter Belastung", "d": "z. B. Trauerfall, Trennung, Unfall – muss aber nicht sein" },
+            { "k": "wechselnd", "t": "Polymorph (vielgestaltig): rasch wechselnde Symptome", "d": "Wahn, Halluzinationen und Stimmung wechseln von Tag zu Tag oder sogar stündlich; Angst, Ratlosigkeit" },
+            { "k": "vorbei", "t": "Vollständige Rückbildung", "d": "meist innerhalb von 2–3 Monaten, oft schon nach Tagen oder Wochen" },
+            { "k": "nicht körperlich", "t": "Keine organische Ursache, keine Substanzen" }
+          ],
+          "more": "Behandlung ärztlich: Schutz, Reizabschirmung, vorübergehend Neuroleptika oder Benzodiazepine. Weitere Episoden sind möglich."
+        },
+        {
+          "id": "F23-formen", "w": "formen",
+          "q": "Welche Formen der akuten vorübergehenden psychotischen Störung gibt es, und wann ändert sich die Diagnose?",
+          "mnemo": { "kind": "Zahlenregel", "text": "Wie bei „1 – 3 – 24“: Halten schizophrene Symptome länger als 1 Monat an → F20. Hält ein Wahn länger als 3 Monate an → F22." },
+          "need": 3,
+          "points": [
+            { "k": "F23.0", "t": "Akute polymorphe psychotische Störung ohne Symptome einer Schizophrenie", "d": "bunt wechselnd; früher „Bouffée délirante“ oder „zykloide Psychose“" },
+            { "k": "F23.1", "t": "Akute polymorphe psychotische Störung mit Symptomen einer Schizophrenie", "d": "schizophrene Symptome länger als 1 Monat → F20" },
+            { "k": "F23.2", "t": "Akute schizophreniforme psychotische Störung", "d": "stabile schizophrene Symptome, aber kürzer als 1 Monat; länger → F20" },
+            { "k": "F23.3", "t": "Sonstige akute vorwiegend wahnhafte psychotische Störung", "d": "Wahn oder Halluzinationen relativ stabil; Wahn länger als 3 Monate → F22" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F24", "block": "F2", "code": "F24", "codes": ["F24"], "name": "Induzierte wahnhafte Störung (Folie à deux)",
+      "ask": "Erzähl mir etwas zur induzierten wahnhaften Störung.",
+      "short": "Zwei (selten mehr) Menschen in enger Beziehung teilen denselben Wahn; nur eine Person ist ursprünglich psychotisch, die andere übernimmt den Wahn.",
+      "cards": [
+        {
+          "id": "F24-woran", "w": "woran",
+          "q": "Was ist eine induzierte wahnhafte Störung, und woran erkennst du sie?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Folie à deux = „Wahnsinn zu zweit“: Ein Wahn wird in einer engen, abgeschotteten Beziehung übertragen – und klingt nach einer Trennung bei der übernehmenden Person oft ab." },
+          "need": 3,
+          "points": [
+            { "k": "zu zweit", "t": "Zwei oder mehr Menschen teilen denselben Wahn oder dasselbe Wahnsystem" },
+            { "k": "eng", "t": "Ungewöhnlich enge Beziehung, oft sozial isoliert", "d": "z. B. Ehepaar, Geschwister, Mutter und Kind" },
+            { "k": "übertragen", "t": "Nur eine Person (aktiv, dominant) ist ursprünglich psychotisch", "d": "die zweite (passiv, abhängig) übernimmt den Wahn durch den Kontakt" },
+            { "k": "Trennung", "t": "Nach Trennung klingt der Wahn bei der induzierten Person oft ab" }
+          ],
+          "more": "Die Wahninhalte sind meist chronisch und eher nachvollziehbar (z. B. Verfolgung, Größe). Prüfungsfalle: Die Störung wird nicht durch Drogen verursacht."
+        }
+      ]
+    },
+    {
+      "id": "F25", "block": "F2", "code": "F25", "codes": ["F25"], "name": "Schizoaffektive Störungen",
+      "ask": "Erzähl mir etwas zur schizoaffektiven Störung.",
+      "short": "Episoden, in denen eindeutig schizophrene und eindeutig affektive (manische oder depressive) Symptome gleichzeitig – oder höchstens wenige Tage versetzt – und etwa gleich stark auftreten.",
+      "cards": [
+        {
+          "id": "F25-woran", "w": "woran",
+          "q": "Wann diagnostizierst du eine schizoaffektive Störung – und wann nicht?",
+          "mnemo": { "kind": "Kernsatz", "text": "Schizo plus affektiv in derselben Episode, gleichzeitig und gleich stark. Kommen sie nacheinander oder passt der Wahn nur zur Stimmung, ist es nicht F25." },
+          "need": 3,
+          "points": [
+            { "k": "gleichzeitig", "t": "Schizophrene und affektive Symptome in derselben Episode", "d": "gleichzeitig oder höchstens wenige Tage versetzt" },
+            { "k": "gleich stark", "t": "Beide eindeutig und etwa gleich ausgeprägt", "d": "eindeutige manische oder depressive Episode plus mindestens 1, besser 2 typisch schizophrene Symptome" },
+            { "k": "nacheinander", "t": "Nicht, wenn die Symptome nacheinander in verschiedenen Episoden auftreten", "d": "z. B. Depression nach einer Schizophrenie = postschizophrene Depression (F20.4)" },
+            { "k": "passt zur Stimmung", "t": "Nicht, wenn der Wahn nur zur Stimmung passt", "d": "psychotische Depression (F32.3) oder Manie mit psychotischen Symptomen (F30.2)" }
+          ]
+        },
+        {
+          "id": "F25-formen", "w": "formen",
+          "q": "Welche Formen der schizoaffektiven Störung gibt es, und wie sind Verlauf und Behandlung?",
+          "mnemo": { "kind": "Merksatz", "text": "„Hoch, tief oder gemischt – und die Prognose liegt in der Mitte“: besser als bei Schizophrenie, schlechter als bei einer reinen Stimmungsstörung." },
+          "need": 3,
+          "points": [
+            { "k": "hoch", "t": "F25.0 gegenwärtig manisch (schizomanisch)", "d": "oft stürmisch, aber meist vollständige Besserung innerhalb weniger Wochen" },
+            { "k": "tief", "t": "F25.1 gegenwärtig depressiv (schizodepressiv)", "d": "dauert meist länger, Prognose weniger günstig; Restsymptome möglich" },
+            { "k": "gemischt", "t": "F25.2 gemischte Episode" },
+            { "k": "Mitte", "t": "Prognose besser als bei Schizophrenie, schlechter als bei rein affektiven Störungen" },
+            { "k": "Behandlung", "t": "Ärztlich: Neuroleptika plus Stimmungsstabilisierer bzw. Antidepressiva", "d": "dazu Psychoedukation und Psychotherapie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F28", "block": "F2", "code": "F28/F29", "codes": ["F28", "F29"], "name": "Sonstige und nicht näher bezeichnete nichtorganische Psychosen",
+      "ask": "Was gehört in die Restkategorien F28 und F29?",
+      "short": "Restkategorien für psychotische Bilder, die keiner der Störungen F20–F25 zuzuordnen sind oder (noch) nicht genauer beschrieben werden können.",
+      "cards": [
+        {
+          "id": "F28-was", "w": "formen",
+          "q": "Was verbirgt sich hinter F28 und F29, und was muss vorher ausgeschlossen sein?",
+          "mnemo": { "kind": "Kernsatz", "text": "F28 = beschreibbar, passt aber nirgends hinein; F29 = noch zu wenig bekannt. Beides nur, wenn Körper und Substanzen als Ursache ausgeschlossen sind." },
+          "need": 2,
+          "points": [
+            { "k": "beschreibbar", "t": "F28: sonstige nichtorganische psychotische Störungen", "d": "erfüllen nicht die Kriterien von F20–F25, z. B. chronische halluzinatorische Psychose" },
+            { "k": "zu wenig bekannt", "t": "F29: nicht näher bezeichnete nichtorganische Psychose", "d": "z. B. wenn die Informationen für eine genauere Diagnose noch nicht reichen" },
+            { "k": "nicht körperlich", "t": "Organische Ursachen und Substanzen müssen ausgeschlossen sein", "d": "sonst F06 bzw. F1x.5" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -107,7 +107,10 @@ def load_icd(report):
     """ICD-10 chapter F recall cards (authored content in pipeline/content/icd10). Fails loudly on broken content."""
     kap = json.load(open(os.path.join(ICD_DIR, "kapitel.json")))
     topics = list(kap["topics"])
+    only = os.environ.get("ICD_ONLY")  # e.g. ICD_ONLY=F1,F2 builds only finished blocks while others are drafted
     for fn in sorted(glob.glob(os.path.join(ICD_DIR, "F[0-9].json"))):
+        if only and os.path.basename(fn)[:-5] not in only.split(","):
+            continue
         topics += json.load(open(fn))["topics"]
     blocks = {b["id"] for b in kap["blocks"]} | {"F"}
     codes = {c["c"] for b in kap["blocks"] for c in b["codes"]}
@@ -131,6 +134,27 @@ def load_icd(report):
             if card.get("need", 0) > len(card.get("points", [])): errs.append(f"{cid}: need > points")
     if errs:
         raise SystemExit("ICD content errors:\n  " + "\n  ".join(errs))
+    # explanations for the overview (tap a category to unfold them): code -> text, "F1x.0" for the F1 4th digit
+    ep = os.path.join(ICD_DIR, "erklaerungen.json")
+    expl = json.load(open(ep)) if os.path.exists(ep) else {}
+    keys = set(codes) | {s[0] for b in kap["blocks"] for c in b["codes"] for s in c.get("sub", []) if s[0]} \
+        | {"F1x" + s[0] for b in kap["blocks"] for s in b.get("scheme", [])}
+    unknown = sorted(set(expl) - keys)
+    if unknown:
+        raise SystemExit("ICD erklaerungen.json: unknown codes " + " ".join(unknown))
+    def trim(name, text):  # the overview already shows the name: drop a leading "Name:" / "Name (…):"
+        m = re.match(re.escape(name) + r"\s*(?:\(([^)]*)\))?\s*:\s*", text, re.I)
+        if not m: return text
+        rest = text[m.end():]; rest = rest[:1].upper() + rest[1:]
+        g = m.group(1) or ""
+        return (g[:1].upper() + g[1:] + ". " + rest) if g else rest
+    for b in kap["blocks"]:
+        for c in b["codes"]:
+            if c["c"] in expl: c["d"] = trim(c["n"], expl[c["c"]])
+            c["sub"] = [[s[0], s[1], trim(s[1], expl.get(s[0], ""))] if s[0] else s for s in c.get("sub", [])]
+        if b.get("scheme"):
+            b["scheme"] = [[s[0], s[1], expl.get("F1x" + s[0], "")] for s in b["scheme"]]
+    report.append(f"icd: Erklärungen für {len(expl)}/{len(keys)} Codes")
     covered = {c for t in topics if not t.get("overview") for c in t.get("codes", [])}
     ncards = sum(len(t["cards"]) for t in topics)
     report.append(f"icd: {len(topics)} topics, {ncards} cards; Steckbriefe für {len(covered)}/{len(codes)} Kategorien")

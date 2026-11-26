@@ -1,0 +1,113 @@
+{
+  "_info": "F7 Intelligenzminderung – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien, ICD-10-GM) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F70", "block": "F7", "code": "F70–F73", "codes": ["F70", "F71", "F72", "F73"], "name": "Intelligenzminderung",
+      "ask": "Erzähl mir etwas zur Intelligenzminderung.",
+      "short": "Angeborene oder früh erworbene, stehen gebliebene oder unvollständige Entwicklung der geistigen Fähigkeiten (IQ unter 70) mit eingeschränkter Anpassung an den Alltag. Schweregrade nach IQ: leicht, mittelgradig, schwer, schwerste.",
+      "cards": [
+        {
+          "id": "F70-was", "w": "was",
+          "q": "Was versteht die ICD-10 unter einer Intelligenzminderung? Nenne die Kernmerkmale.",
+          "mnemo": { "kind": "Kontrast", "text": "„Intelligenzminderung: nie erreicht – Demenz: wieder verloren.“ Gemessen wird mit dem IQ, entscheidend ist aber, wie der Mensch im Alltag zurechtkommt." },
+          "need": 4,
+          "points": [
+            { "k": "nie erreicht", "t": "Entwicklung der geistigen Fähigkeiten bleibt stehen oder unvollständig", "d": "angeboren oder in der frühen Entwicklung erworben – die Fähigkeiten werden nie erreicht (bei der Demenz gehen erworbene verloren)" },
+            { "k": "IQ < 70", "t": "IQ unter 70 im standardisierten Intelligenztest", "d": "Mittelwert 100, Standardabweichung 15; der Schweregrad richtet sich nach dem IQ" },
+            { "k": "ganzheitlich", "t": "Betrifft die gesamte Entwicklung", "d": "Kognition, Sprache, Motorik und soziale Fähigkeiten" },
+            { "k": "Alltag", "t": "Anpassungsfähigkeit an die Anforderungen des Alltags eingeschränkt", "d": "Selbstversorgung, Schule, Beruf, soziales Leben" },
+            { "k": "Komorbidität", "t": "Andere psychische Störungen deutlich häufiger", "d": "laut ICD-10 mindestens drei- bis viermal so häufig wie in der Allgemeinbevölkerung; oft auch Mehrfachbehinderung (Epilepsie, Seh-, Hör- oder Körperbehinderung)" }
+          ],
+          "more": "Veraltete Begriffe: Debilität (leicht), Imbezillität (mittelgradig), Idiotie (schwerste). Eine Intelligenzminderung schließt Psychotherapie oder Medikamente nicht aus – und Menschen mit Intelligenzminderung können zusätzlich eine Demenz entwickeln (beim Down-Syndrom oft früh)."
+        },
+        {
+          "id": "F70-grade", "w": "formen",
+          "q": "Wie sieht der Alltag bei den vier Schweregraden aus? Beschreibe jeweils typische Fähigkeiten.",
+          "mnemo": { "kind": "Bild", "text": "Vier Orte: Schulbank (leicht) – Werkstatt (mittelgradig) – Wohngruppe mit ständiger Begleitung (schwer) – Pflegebett (schwerste)." },
+          "points": [
+            { "k": "Schulbank", "t": "Leicht (F70, IQ 50–69): Schwierigkeiten in der Schule, im Alltag weitgehend selbstständig", "d": "Alltagssprache meist gut, Selbstversorgung unabhängig, einfache praktische Arbeit oft möglich; eine organische Ursache findet sich nur bei einer Minderheit" },
+            { "k": "Werkstatt", "t": "Mittelgradig (F71, IQ 35–49): einfache Sprache, Selbstversorgung verzögert", "d": "einfache, gut strukturierte Tätigkeiten unter Anleitung; völlig unabhängiges Leben selten; meist organische Ursache erkennbar" },
+            { "k": "Wohngruppe", "t": "Schwer (F72, IQ 20–34): ausgeprägte Einschränkungen, ständige Unterstützung", "d": "häufig deutliche motorische Störungen und Zeichen einer Schädigung des Nervensystems" },
+            { "k": "Pflegebett", "t": "Schwerste (F73, IQ unter 20): kaum Selbstversorgung, Kommunikation rudimentär", "d": "meist nonverbal, oft inkontinent und stark in der Bewegung eingeschränkt; ständige Pflege" }
+          ],
+          "more": "Die leichte Intelligenzminderung macht den Großteil aus (Lehrbuchzahl: ca. 80 %). Bei Erwachsenen entspricht das einem Intelligenzalter von 9 bis unter 12 (leicht), 6 bis unter 9 (mittelgradig), 3 bis unter 6 (schwer) und unter 3 Jahren (schwerste)."
+        },
+        {
+          "id": "F70-ursachen", "w": "wen",
+          "q": "Wie häufig ist eine Intelligenzminderung, und welche Ursachen kennst du?",
+          "mnemo": { "kind": "Kernsatz", "text": "Ursachen nach dem Zeitpunkt ordnen: vor der Geburt (Gene, Gifte, Infekte), unter der Geburt (Sauerstoffmangel), nach der Geburt (Entzündung, Unfall, Vernachlässigung)." },
+          "need": 4,
+          "points": [
+            { "k": "Gene", "t": "Genetisch und chromosomal", "d": "Down-Syndrom (Trisomie 21, häufigste chromosomale Ursache), Fragiles-X-Syndrom, unbehandelte Stoffwechselstörungen wie Phenylketonurie" },
+            { "k": "Gifte", "t": "Schädigung in der Schwangerschaft durch Alkohol, Drogen oder Medikamente", "d": "fetale Alkoholspektrum-Störung (FASD) – eine der häufigsten angeborenen Ursachen und vermeidbar" },
+            { "k": "Infekte", "t": "Infektionen in der Schwangerschaft", "d": "Röteln, Toxoplasmose, Zytomegalie" },
+            { "k": "Geburt", "t": "Komplikationen rund um die Geburt", "d": "Sauerstoffmangel, extreme Frühgeburt, Hirnblutung" },
+            { "k": "danach", "t": "Erkrankungen und Verletzungen nach der Geburt", "d": "Hirnhaut- oder Gehirnentzündung, Schädelhirntrauma, unbehandelte Schilddrüsenunterfunktion" },
+            { "k": "Umwelt", "t": "Schwere Vernachlässigung und fehlende Anregung (Deprivation)", "d": "eher bei leichter Intelligenzminderung mitbeteiligt" }
+          ],
+          "more": "Lehrbuchzahl: ca. 1–2 % der Bevölkerung, etwa 80 % davon leicht. Gerade bei leichter Intelligenzminderung bleibt die Ursache oft unklar. Vorbeugung: Röteln-Impfung vor der Schwangerschaft, kein Alkohol in der Schwangerschaft, Neugeborenen-Screening (z. B. Phenylketonurie, Schilddrüse). Typische FASD-Zeichen: schmale Oberlippe, verstrichenes Philtrum, kleine Lidspalten, Minderwuchs, kleiner Kopf, Störungen der Exekutivfunktionen."
+        },
+        {
+          "id": "F70-dd", "w": "dd",
+          "q": "Wovon grenzt du eine Intelligenzminderung ab?",
+          "mnemo": { "kind": "Kernsatz", "text": "Drei Fragen: Nie erreicht oder verloren (Demenz)? Alles betroffen oder nur ein Bereich (F8)? Liegt es am Kind – oder an Ohren, Augen und Umgebung?" },
+          "need": 4,
+          "points": [
+            { "k": "verloren", "t": "Demenz (F00–F03)", "d": "Verlust bereits erworbener Fähigkeiten; bei Intelligenzminderung wurden sie nie erreicht" },
+            { "k": "ein Bereich", "t": "Umschriebene Entwicklungsstörungen (F80–F83)", "d": "nur ein Teilbereich betroffen (Sprache, Lesen, Rechnen, Motorik), Intelligenz sonst normal" },
+            { "k": "70–84", "t": "Unterdurchschnittliche Intelligenz (IQ 70–84)", "d": "Grenzbereich, im Lehrbuch oft „Lernbehinderung“ – nach ICD-10 keine Intelligenzminderung" },
+            { "k": "Sinne", "t": "Hör- und Sehstörungen", "d": "können eine Intelligenzminderung vortäuschen – immer zuerst prüfen" },
+            { "k": "Umgebung", "t": "Deprivation und Vernachlässigung", "d": "der Rückstand kann sich bei Förderung deutlich bessern" },
+            { "k": "Autismus", "t": "Tiefgreifende Entwicklungsstörung (F84)", "d": "kann zusätzlich bestehen – dann wird beides kodiert" }
+          ],
+          "more": "Prüfungsfalle: Eine leichte Intelligenzminderung beginnt erst unter IQ 70. IQ 85–115 ist der Durchschnittsbereich (etwa zwei Drittel der Bevölkerung)."
+        },
+        {
+          "id": "F70-hilft", "w": "hilft",
+          "q": "Was hilft Menschen mit Intelligenzminderung? Nenne Förderung und Behandlung.",
+          "mnemo": { "kind": "Kernsatz", "text": "Heilen geht nicht, fördern schon: früh, mit mehreren Fachrichtungen und der Familie – und Begleitstörungen werden genauso behandelt wie bei allen anderen." },
+          "need": 3,
+          "points": [
+            { "k": "früh", "t": "Frühförderung und heilpädagogische Förderung", "d": "so früh wie möglich; Förderschule oder inklusive Beschulung" },
+            { "k": "Therapien", "t": "Logopädie, Ergotherapie, Physiotherapie", "d": "je nach Schwerpunkt der Einschränkung" },
+            { "k": "Familie", "t": "Beratung und Entlastung der Eltern", "d": "Psychoedukation, Selbsthilfe, Entlastungsangebote" },
+            { "k": "Begleitstörungen", "t": "Psychische Begleitstörungen behandeln", "d": "Verhaltenstherapie in einfacher, gut strukturierter Form; Medikamente ärztlich" },
+            { "k": "Teilhabe", "t": "Teilhabe und Schutz", "d": "Eingliederungshilfe, Werkstatt, betreutes Wohnen; ggf. rechtliche Betreuung" }
+          ],
+          "more": "Die Intelligenzminderung selbst ist nicht heilbar, Fähigkeiten lassen sich aber fördern. Menschen mit Intelligenzminderung sind besonders gefährdet, ausgenutzt oder missbraucht zu werden."
+        },
+        {
+          "id": "F70-vierte", "w": "extra",
+          "q": "Was gibt die 4. Stelle bei F70–F79 an?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die 4. Stelle sagt nur, ob zusätzlich das Verhalten auffällt: .0 kaum, .1 deutlich – .8 und .9 wie überall „sonstige“ und „ohne Angabe“." },
+          "need": 2,
+          "points": [
+            { "k": ".0", "t": "Keine oder geringfügige Verhaltensstörung" },
+            { "k": ".1", "t": "Deutliche Verhaltensstörung, die Beobachtung oder Behandlung erfordert" },
+            { "k": ".8", "t": "Sonstige Verhaltensstörung" },
+            { "k": ".9", "t": "Ohne Angabe einer Verhaltensstörung" }
+          ],
+          "more": "Beispiel: F71.1 = mittelgradige Intelligenzminderung mit deutlicher Verhaltensstörung. Begleitende Störungen wie Autismus oder Epilepsie werden zusätzlich kodiert."
+        }
+      ]
+    },
+    {
+      "id": "F74", "block": "F7", "code": "F74/F78/F79", "codes": ["F74", "F78", "F79"], "name": "Dissoziierte, andere und nicht näher bezeichnete Intelligenzminderung",
+      "ask": "Was verbirgt sich hinter F74, F78 und F79?",
+      "short": "Sonder- und Restkategorien: auffällig ungleiches Intelligenzprofil (F74, nur ICD-10-GM), nicht sicher einstufbare (F78) und nicht näher bezeichnete Intelligenzminderung (F79).",
+      "cards": [
+        {
+          "id": "F74-was", "w": "formen",
+          "q": "Was bedeuten F74, F78 und F79?",
+          "mnemo": { "kind": "Kernsatz", "text": "Drei Sonderfälle beim IQ-Test: Das Profil ist schief (F74), der Test ist nicht durchführbar (F78), die Informationen fehlen (F79)." },
+          "points": [
+            { "k": "schief", "t": "F74 Dissoziierte Intelligenz", "d": "deutliche Diskrepanz (laut ICD-10-GM mindestens 15 IQ-Punkte), z. B. zwischen Sprach- und Handlungs-IQ" },
+            { "k": "geht nicht", "t": "F78 Andere Intelligenzminderung", "d": "Einstufung wegen Blindheit, Taubheit, schwerer Körperbehinderung oder schwerer Verhaltensstörung nicht sicher möglich" },
+            { "k": "fehlt", "t": "F79 Nicht näher bezeichnete Intelligenzminderung", "d": "Hinweise auf eine Intelligenzminderung, aber zu wenige Informationen für die Einstufung" }
+          ],
+          "more": "F74 gibt es nur in der deutschen Fassung (ICD-10-GM), nicht in der WHO-Version."
+        }
+      ]
+    }
+  ]
+}

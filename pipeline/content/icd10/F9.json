@@ -1,0 +1,397 @@
+{
+  "_info": "F9 Verhaltens- und emotionale Störungen mit Beginn in Kindheit und Jugend (plus F99) – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien, ICD-10-GM) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F90", "block": "F9", "code": "F90", "codes": ["F90"], "name": "Hyperkinetische Störungen (ADHS)",
+      "ask": "Erzähl mir etwas zu ADHS.",
+      "short": "Früh beginnende, situationsübergreifende Unaufmerksamkeit, Überaktivität und Impulsivität über mindestens 6 Monate. Bei vielen bleibt ein Teil der Symptome bis ins Erwachsenenalter.",
+      "cards": [
+        {
+          "id": "F90-woran", "w": "woran",
+          "q": "Woran erkennst du eine ADHS? Nenne die drei Kernbereiche mit Beispielen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Der Name sagt es: Aufmerksamkeitsdefizit + Hyperaktivität. Die Impulsivität verbindet beides: erst handeln, dann denken." },
+          "points": [
+            { "k": "Aufmerksamkeit", "t": "Unaufmerksamkeit", "d": "leicht ablenkbar, Flüchtigkeitsfehler, bringt Aufgaben nicht zu Ende, verliert Dinge, vergesslich, scheint nicht zuzuhören" },
+            { "k": "Hyperaktivität", "t": "Überaktivität", "d": "zappelt, steht im Unterricht auf, rennt und klettert herum, ist laut, kann nicht ruhig spielen" },
+            { "k": "Impulsivität", "t": "Impulsivität", "d": "platzt mit Antworten heraus, kann nicht warten, unterbricht und stört andere, redet übermäßig" }
+          ],
+          "more": "Forschungskriterien der ICD-10: mindestens 6 von 9 Symptomen der Unaufmerksamkeit, 3 von 5 der Überaktivität und 1 von 4 der Impulsivität. Typische Folgen: Unfälle, Schulprobleme, Ablehnung durch Gleichaltrige, geringes Selbstwertgefühl."
+        },
+        {
+          "id": "F90-dauer", "w": "dauer",
+          "q": "Welche Zeit- und Situationskriterien gelten für die Diagnose einer ADHS?",
+          "mnemo": { "kind": "Kernsatz", "text": "Früh begonnen, mindestens 6 Monate, in mehr als einer Situation – erst dann ist es mehr als ein lebhaftes Kind oder eine schwierige Klasse." },
+          "need": 4,
+          "points": [
+            { "k": "früh", "t": "Früher Beginn", "d": "meist in den ersten 5 Lebensjahren; laut Forschungskriterien vor dem 7. Lebensjahr" },
+            { "k": "6 Monate", "t": "Symptome bestehen mindestens 6 Monate" },
+            { "k": "überall", "t": "In mehr als einer Situation", "d": "z. B. zu Hause, in der Schule, in der Freizeit – nicht nur in einem Lebensbereich" },
+            { "k": "Leiden", "t": "Deutliches Leiden oder Beeinträchtigung", "d": "sozial, schulisch oder beruflich" },
+            { "k": "Ausschluss", "t": "Nicht besser durch eine andere Störung erklärt", "d": "z. B. tiefgreifende Entwicklungsstörung, manische oder depressive Episode, Angststörung" }
+          ],
+          "more": "Die Symptome müssen deutlich über das hinausgehen, was für Alter und Entwicklungsstand normal ist."
+        },
+        {
+          "id": "F90-formen", "w": "formen",
+          "q": "Welche Formen der hyperkinetischen Störung gibt es in der ICD-10, und wo steht ADS ohne Hyperaktivität?",
+          "mnemo": { "kind": "Kernsatz", "text": "F90 ist „hyperkinetisch“ – wer nicht hyperaktiv ist, gehört nicht hierher: ADS ohne Hyperaktivität steht unter F98.80." },
+          "need": 3,
+          "points": [
+            { "k": "F90.0", "t": "Einfache Aktivitäts- und Aufmerksamkeitsstörung", "d": "ADHS ohne Störung des Sozialverhaltens" },
+            { "k": "F90.1", "t": "Hyperkinetische Störung des Sozialverhaltens", "d": "Kriterien für ADHS und für eine Störung des Sozialverhaltens (F91) erfüllt" },
+            { "k": "F98.80", "t": "Aufmerksamkeitsstörung ohne Hyperaktivität (ADS)", "d": "nur in der ICD-10-GM; bei Mädchen relativ häufiger, wird oft spät erkannt (Lehrbuch)" },
+            { "k": "Erwachsene", "t": "ADHS im Erwachsenenalter", "d": "wird ebenfalls mit F90 kodiert, wenn die Störung schon in der Kindheit bestand" }
+          ],
+          "more": "Hyperkinetisch = übermäßig bewegt (griech. hyper, über + kinesis, Bewegung)."
+        },
+        {
+          "id": "F90-erwachsen", "w": "extra",
+          "q": "Wie zeigt sich ADHS im Erwachsenenalter, und was gehört zur Diagnose?",
+          "mnemo": { "kind": "Kernsatz", "text": "Bei Erwachsenen wandert die Unruhe nach innen: Aus dem Zappeln wird Getriebenheit, aus der Unaufmerksamkeit Chaos im Alltag." },
+          "need": 4,
+          "points": [
+            { "k": "innen", "t": "Innere Unruhe statt sichtbarer Hyperaktivität", "d": "kann schlecht still sitzen oder entspannen" },
+            { "k": "Chaos", "t": "Desorganisation und fehlendes Durchhaltevermögen", "d": "Aufgaben werden begonnen, aber nicht beendet; Probleme mit Zeitmanagement" },
+            { "k": "vergesslich", "t": "Vergesslichkeit und Ablenkbarkeit", "d": "verliert Gegenstände, vergisst Termine" },
+            { "k": "Unfälle", "t": "Erhöhtes Unfallrisiko", "d": "z. B. selbst verschuldete Verkehrsunfälle" },
+            { "k": "impulsiv", "t": "Impulsivität und Stimmungsschwankungen", "d": "vorschnelle Entscheidungen, häufige Job- und Beziehungswechsel, geringe Frustrationstoleranz" },
+            { "k": "Kindheit", "t": "Beginn schon in der Kindheit", "d": "Diagnose nur, wenn die Symptome schon damals bestanden – z. B. Hinweise in Grundschulzeugnissen; familiäre Häufung stützt den Verdacht" }
+          ],
+          "more": "Häufige Begleiterkrankungen bei Erwachsenen: Sucht, Depression, Angststörungen, dissoziale Persönlichkeitsstörung. Das Bild unterscheidet sich oft deutlich von dem in der Kindheit. Methylphenidat ist auch bei Erwachsenen zugelassen."
+        },
+        {
+          "id": "F90-wen", "w": "wen",
+          "q": "Wen trifft ADHS? Häufigkeit, Geschlecht, Ursachen, Begleitstörungen, Verlauf.",
+          "mnemo": { "kind": "Kernsatz", "text": "Häufig, meist Jungen, stark erblich, selten allein – und bei vielen bis ins Erwachsenenalter." },
+          "need": 4,
+          "points": [
+            { "k": "häufig", "t": "Ca. 2–6 % der Kinder und Jugendlichen", "d": "Lehrbuchzahl" },
+            { "k": "Jungen", "t": "Jungen deutlich häufiger als Mädchen", "d": "Lehrbuchzahl ca. 3 : 1" },
+            { "k": "erblich", "t": "Stark genetisch mitbedingt", "d": "familiäre Häufung; Botenstoffe Dopamin und Noradrenalin beteiligt; weitere Risiken: Rauchen oder Alkohol in der Schwangerschaft, Frühgeburt" },
+            { "k": "selten allein", "t": "Häufig Begleitstörungen", "d": "Störung des Sozialverhaltens, Tics, Lese-Rechtschreib-Störung, Angst; auch bei Tourette und Autismus oft ADHS-Symptome" },
+            { "k": "bleibt", "t": "Bei vielen bleiben Symptome bis ins Erwachsenenalter", "d": "die Hyperaktivität nimmt oft ab, Unaufmerksamkeit und innere Unruhe bleiben" }
+          ]
+        },
+        {
+          "id": "F90-dd", "w": "dd",
+          "q": "Womit kann man ADHS verwechseln? Was klärst du ab?",
+          "mnemo": { "kind": "Kernsatz", "text": "Unruhe und Unaufmerksamkeit sind Symptome, keine Diagnose: erst Körper, Begabung, Stimmung und Umfeld prüfen." },
+          "need": 4,
+          "points": [
+            { "k": "Körper", "t": "Organische Ursachen", "d": "Schilddrüsenüberfunktion, Hör- oder Sehstörung, Epilepsie (Absencen), Schädelhirntrauma, Hirnentzündung, Medikamente, Schlafmangel" },
+            { "k": "Begabung", "t": "Über- oder Unterforderung", "d": "Intelligenzminderung, Hochbegabung, Lese-Rechtschreib- oder Rechenstörung" },
+            { "k": "Stimmung", "t": "Emotionale Störungen", "d": "Angst, Depression, Manie" },
+            { "k": "Umfeld", "t": "Belastungen und Vernachlässigung", "d": "familiäre Krisen, Misshandlung, Bindungsstörung, inkonsequente Erziehung" },
+            { "k": "Kontakt", "t": "Autismus und Störung des Sozialverhaltens", "d": "können auch zusätzlich vorliegen" }
+          ],
+          "more": "Vor der Diagnose muss eine organische Ursache ausgeschlossen werden. Und: Ein altersgemäß lebhaftes Kind ist nicht krank."
+        },
+        {
+          "id": "F90-hilft", "w": "hilft",
+          "q": "Wie wird ADHS behandelt? Was darfst du als Heilpraktiker*in – und was nicht?",
+          "mnemo": { "kind": "Kernsatz", "text": "Multimodal heißt: an mehreren Stellen gleichzeitig ansetzen – Wissen, Eltern, Schule, Kind und bei Bedarf Medikament." },
+          "need": 4,
+          "points": [
+            { "k": "Wissen", "t": "Psychoedukation", "d": "Aufklärung von Kind, Eltern und Umfeld" },
+            { "k": "Eltern", "t": "Elterntraining", "d": "klare Regeln, Lob und Verstärkung, konsequente Strukturen" },
+            { "k": "Schule", "t": "Kita und Schule einbeziehen", "d": "Sitzplatz, Pausen, Verstärkerpläne, Absprachen mit Lehrkräften" },
+            { "k": "Kind", "t": "Verhaltenstherapie mit dem Kind", "d": "Selbstinstruktions-, Selbstmanagement- und Konzentrationstraining; bei Erwachsenen KVT und Coaching" },
+            { "k": "Medikament", "t": "Medikamente (ärztlich)", "d": "Stimulanzien wie Methylphenidat oder Lisdexamfetamin (Betäubungsmittel), Nicht-Stimulans Atomoxetin; auch bei Erwachsenen" }
+          ],
+          "more": "Bei leichter ADHS zuerst Psychoedukation und Verhaltenstherapie, bei schwerer meist Kombination mit Medikamenten (Leitlinie). Verhaltenstherapie allein ist der medikamentösen Therapie nicht überlegen. Beruhigungsmittel sind keine Therapie der Wahl. Heilpraktiker*innen für Psychotherapie dürfen Kinder und Erwachsene mit ADHS psychotherapeutisch behandeln, aber keine Betäubungsmittel verordnen."
+        }
+      ]
+    },
+    {
+      "id": "F91", "block": "F9", "code": "F91", "codes": ["F91"], "name": "Störungen des Sozialverhaltens",
+      "ask": "Erzähl mir etwas zur Störung des Sozialverhaltens.",
+      "short": "Wiederholtes, anhaltendes Muster dissozialen, aggressiven oder aufsässigen Verhaltens über mindestens 6 Monate, das deutlich über normalen kindlichen Unfug oder jugendliche Aufmüpfigkeit hinausgeht.",
+      "cards": [
+        {
+          "id": "F91-woran", "w": "woran",
+          "q": "Woran erkennst du eine Störung des Sozialverhaltens? Nenne typische Verhaltensweisen und das Zeitkriterium.",
+          "mnemo": { "kind": "Kernsatz", "text": "Nicht die einzelne Tat zählt, sondern das Muster: wiederholt, mindestens 6 Monate, deutlich jenseits normaler Aufmüpfigkeit – und es verletzt grob, was in dem Alter sozial erwartet wird." },
+          "need": 4,
+          "points": [
+            { "k": "Aggression", "t": "Aggression gegen Menschen", "d": "häufiges Streiten, Tyrannisieren, Schlägereien, Waffengebrauch, schwere Wutausbrüche" },
+            { "k": "Grausamkeit", "t": "Grausamkeit gegenüber Menschen oder Tieren" },
+            { "k": "Zerstörung", "t": "Zerstörung von Eigentum", "d": "auch Feuerlegen" },
+            { "k": "Lügen, Stehlen", "t": "Stehlen, häufiges Lügen, Betrügen", "d": "auch Einbruch" },
+            { "k": "Regelbruch", "t": "Schwere Regelverstöße", "d": "Schuleschwänzen, Weglaufen von zu Hause, ausgeprägter Ungehorsam" },
+            { "k": "6 Monate", "t": "Anhaltendes Muster über mindestens 6 Monate", "d": "einzelne dissoziale Handlungen reichen nicht" }
+          ],
+          "more": "Normale jugendliche Aufmüpfigkeit oder ein paar Wochen Schuleschwänzen reichen für die Diagnose nicht aus. Dissozial = gegen die sozialen Regeln gerichtet."
+        },
+        {
+          "id": "F91-formen", "w": "formen",
+          "q": "Welche Formen der Störung des Sozialverhaltens unterscheidet die ICD-10?",
+          "mnemo": { "kind": "Kernsatz", "text": "Die Formen fragen: Wo und mit wem? Nur zu Hause – allein – in der Gruppe – oder „nur“ trotzig." },
+          "need": 3,
+          "points": [
+            { "k": "zu Hause", "t": "F91.0 Auf den familiären Rahmen beschränkt", "d": "dissoziales Verhalten nur zu Hause bzw. gegenüber Familienmitgliedern" },
+            { "k": "allein", "t": "F91.1 Bei fehlenden sozialen Bindungen", "d": "keine Freundschaften, von Gleichaltrigen abgelehnt, meist allein handelnd" },
+            { "k": "Gruppe", "t": "F91.2 Bei vorhandenen sozialen Bindungen", "d": "gut in eine Gruppe Gleichaltriger eingebunden, oft gemeinsam delinquent" },
+            { "k": "trotzig", "t": "F91.3 Mit oppositionellem, aufsässigem Verhalten", "d": "typisch bei Kindern unter 9–10 Jahren: ungehorsam, trotzig, provokativ – aber keine schweren dissozialen oder aggressiven Handlungen" }
+          ]
+        },
+        {
+          "id": "F91-wen", "w": "wen",
+          "q": "Wen trifft die Störung des Sozialverhaltens, und wie ist der Verlauf?",
+          "mnemo": { "kind": "Kernsatz", "text": "Je früher der Beginn und je isolierter das Kind, desto ungünstiger – unbehandelt droht die dissoziale Persönlichkeitsstörung." },
+          "need": 3,
+          "points": [
+            { "k": "Jungen", "t": "Jungen deutlich häufiger als Mädchen" },
+            { "k": "früh", "t": "Früher Beginn (vor dem 10. Lebensjahr) bedeutet eine ungünstigere Prognose", "d": "Lehrbuch" },
+            { "k": "Risiken", "t": "Risikofaktoren", "d": "inkonsistente oder harte Erziehung, Vernachlässigung, Gewalt in der Familie, Armut, dissoziale Eltern; ADHS als Begleitstörung" },
+            { "k": "Verlauf", "t": "Übergang in eine dissoziale Persönlichkeitsstörung möglich", "d": "außerdem Sucht und Straffälligkeit" }
+          ]
+        },
+        {
+          "id": "F91-hilft", "w": "hilft",
+          "q": "Was hilft bei einer Störung des Sozialverhaltens?",
+          "mnemo": { "kind": "Kernsatz", "text": "Nicht Tabletten, sondern das Umfeld verändern: Eltern, Kind, Schule und Jugendhilfe – Medikamente höchstens für Begleitstörungen." },
+          "need": 3,
+          "points": [
+            { "k": "Eltern", "t": "Elterntraining", "d": "klare Regeln, positive Verstärkung, konsequente gewaltfreie Grenzen" },
+            { "k": "Kind", "t": "Verhaltenstherapie mit dem Kind", "d": "soziales Kompetenztraining, Problemlöse- und Ärgerkontrolltraining" },
+            { "k": "Umfeld", "t": "Schule, Jugendhilfe und Familie einbeziehen", "d": "multimodal bzw. multisystemisch, ggf. Maßnahmen der Jugendhilfe" },
+            { "k": "Medikamente", "t": "Medikamente sind nicht vorrangig", "d": "nur für Begleitstörungen wie ADHS (ärztlich)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F92", "block": "F9", "code": "F92", "codes": ["F92"], "name": "Kombinierte Störung des Sozialverhaltens und der Emotionen",
+      "ask": "Was ist eine kombinierte Störung des Sozialverhaltens und der Emotionen?",
+      "short": "Aggressives, dissoziales oder aufsässiges Verhalten zusammen mit deutlicher Depression, Angst oder anderen emotionalen Störungen; die Kriterien beider Bereiche sind erfüllt.",
+      "cards": [
+        {
+          "id": "F92-was", "w": "was",
+          "q": "Was kennzeichnet die kombinierte Störung des Sozialverhaltens und der Emotionen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Beide Kriterien erfüllt: Störung des Sozialverhaltens plus Depression oder Angst. Hinter Aggression kann Traurigkeit stecken." },
+          "need": 3,
+          "points": [
+            { "k": "Sozialverhalten", "t": "Kriterien einer Störung des Sozialverhaltens (F91) erfüllt" },
+            { "k": "Emotionen", "t": "Gleichzeitig deutliche emotionale Störung", "d": "Depression, Angst, Zwang, Phobien, Hypochondrie, Depersonalisation" },
+            { "k": "F92.0", "t": "Störung des Sozialverhaltens mit depressiver Störung", "d": "wichtigste Unterform" },
+            { "k": "F92.8", "t": "Sonstige kombinierte Störungen", "d": "z. B. mit Angst oder anderen emotionalen Störungen" }
+          ],
+          "more": "Bei aggressiven Kindern und Jugendlichen immer auch nach Stimmung und Suizidgedanken fragen."
+        }
+      ]
+    },
+    {
+      "id": "F93", "block": "F9", "code": "F93", "codes": ["F93"], "name": "Emotionale Störungen des Kindesalters",
+      "ask": "Erzähl mir etwas zu den emotionalen Störungen des Kindesalters.",
+      "short": "Übersteigerte Formen normaler kindlicher Entwicklungsängste und -gefühle: Trennungsangst, Phobien, soziale Ängstlichkeit, Geschwisterrivalität. Meist gute Prognose.",
+      "cards": [
+        {
+          "id": "F93-formen", "w": "formen",
+          "q": "Welche emotionalen Störungen des Kindesalters kennst du, und was haben sie gemeinsam?",
+          "mnemo": { "kind": "Kernsatz", "text": "Normale kindliche Ängste – nur zu stark: Trennung von Mama, Dunkelheit und Tiere, Fremde, das neue Geschwisterchen." },
+          "need": 3,
+          "points": [
+            { "k": "Trennung", "t": "F93.0 Emotionale Störung mit Trennungsangst" },
+            { "k": "Phobie", "t": "F93.1 Phobische Störung des Kindesalters", "d": "entwicklungstypische Ängste (Dunkelheit, Tiere, Gewitter) in ungewöhnlicher Stärke" },
+            { "k": "Fremde", "t": "F93.2 Störung mit sozialer Ängstlichkeit", "d": "übermäßige Scheu vor Fremden bei normaler Bindung an vertraute Menschen" },
+            { "k": "Geschwister", "t": "F93.3 Emotionale Störung mit Geschwisterrivalität", "d": "nach der Geburt eines jüngeren Geschwisters: starke Eifersucht, Rivalität, Rückfall in frühere Verhaltensweisen (Regression)" }
+          ],
+          "more": "Das Besondere: keine qualitativ neuen Symptome, sondern übersteigerte normale Entwicklungsphänomene. Die meisten Kinder entwickeln später keine Angststörung im Erwachsenenalter (Lehrbuch)."
+        },
+        {
+          "id": "F93-trennung", "w": "woran",
+          "q": "Woran erkennst du eine emotionale Störung mit Trennungsangst?",
+          "mnemo": { "kind": "Kernsatz", "text": "Hinter allem steht eine Sorge: „Mama könnte etwas passieren.“ Daraus folgen Schulverweigerung, nicht allein schlafen, Albträume, Bauchweh und Kummer beim Abschied." },
+          "need": 4,
+          "points": [
+            { "k": "Sorge", "t": "Unrealistische Sorge, der Bezugsperson könnte etwas zustoßen oder sie könnte verloren gehen" },
+            { "k": "Schule", "t": "Weigerung, in Kita oder Schule zu gehen", "d": "um bei der Bezugsperson zu bleiben" },
+            { "k": "Schlaf", "t": "Will nicht allein schlafen, Albträume über Trennung" },
+            { "k": "Bauchweh", "t": "Körperliche Beschwerden vor Trennungen", "d": "Bauch- und Kopfschmerzen, Übelkeit" },
+            { "k": "Abschied", "t": "Starker Kummer bei oder vor Trennungen", "d": "Weinen, Wutanfälle, Anklammern" },
+            { "k": "früh", "t": "Beginn in der frühen Kindheit", "d": "laut Forschungskriterien vor dem 6. Lebensjahr, Dauer mindestens 4 Wochen" }
+          ],
+          "more": "Trennungsangst ist im Kleinkindalter normal. Eine Störung liegt vor, wenn sie ungewöhnlich stark ist, über das typische Alter hinaus anhält und den Alltag beeinträchtigt. Hilfe: Verhaltenstherapie mit schrittweiser Trennung (Exposition) und Elternarbeit."
+        }
+      ]
+    },
+    {
+      "id": "F94", "block": "F9", "code": "F94", "codes": ["F94"], "name": "Störungen sozialer Funktionen (Mutismus, Bindungsstörungen)",
+      "ask": "Erzähl mir etwas zum elektiven Mutismus und zu den Bindungsstörungen.",
+      "short": "Auffälligkeiten im sozialen Funktionieren mit Beginn in Kindheit und Jugend: emotional bedingtes Schweigen in bestimmten Situationen (elektiver Mutismus) sowie Bindungsstörungen nach schwerer Vernachlässigung oder Misshandlung.",
+      "cards": [
+        {
+          "id": "F94-mutismus", "w": "woran",
+          "q": "Woran erkennst du einen elektiven Mutismus?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Mutismus von lat. mutus, „stumm“; elektiv heißt „auswählend“: Das Kind kann sprechen, wählt aber aus, wo und mit wem." },
+          "need": 3,
+          "points": [
+            { "k": "wählt aus", "t": "Spricht in bestimmten Situationen nicht, in anderen schon", "d": "meist zu Hause mit Vertrauten normal, in der Schule oder mit Fremden stumm" },
+            { "k": "kann sprechen", "t": "Sprachfähigkeit und Sprachverständnis normal oder fast normal" },
+            { "k": "emotional", "t": "Emotional bedingt", "d": "oft mit sozialer Ängstlichkeit, Rückzug, Empfindsamkeit oder Widerstand verbunden" },
+            { "k": "anhaltend", "t": "Anhaltend", "d": "laut Forschungskriterien länger als 4 Wochen" },
+            { "k": "früh", "t": "Beginn meist in der frühen Kindheit", "d": "oft beim Eintritt in Kita oder Schule auffällig; Mädchen etwas häufiger (Lehrbuch)" }
+          ],
+          "more": "Heute meist „selektiver Mutismus“ genannt. Abgrenzung: Sprachentwicklungsstörung, Autismus, Schizophrenie, vorübergehendes Schweigen bei Trennungsangst oder in den ersten Wochen nach Schulbeginn. Hilfe: Verhaltenstherapie mit schrittweiser Annäherung ans Sprechen, kein Druck, Eltern und Schule einbeziehen."
+        },
+        {
+          "id": "F94-bindung", "w": "formen",
+          "q": "Welche zwei Bindungsstörungen unterscheidet die ICD-10, und was ist ihre Ursache?",
+          "mnemo": { "kind": "Kontrast", "text": "„Das reaktive Kind hält Abstand – das enthemmte geht mit jedem mit.“ Beide hatten keine verlässliche Bezugsperson, beide beginnen vor dem 5. Geburtstag." },
+          "need": 4,
+          "points": [
+            { "k": "reaktiv", "t": "F94.1 Reaktive Bindungsstörung", "d": "widersprüchliche Reaktionen auf Bezugspersonen, Furchtsamkeit und Übervorsicht („eingefrorene Wachsamkeit“), Rückzug, wenig emotionale Ansprechbarkeit, auch Aggression" },
+            { "k": "enthemmt", "t": "F94.2 Bindungsstörung mit Enthemmung", "d": "wahllose, distanzlose Freundlichkeit auch gegenüber Fremden, nicht-selektives Bindungsverhalten, sucht Aufmerksamkeit" },
+            { "k": "Ursache", "t": "Folge schwerer Vernachlässigung, Misshandlung oder ständig wechselnder Bezugspersonen", "d": "z. B. nach Heimaufenthalten" },
+            { "k": "vor 5", "t": "Beginn in den ersten 5 Lebensjahren" },
+            { "k": "Verlauf", "t": "Die reaktive Form bessert sich deutlich in fürsorglicher Umgebung", "d": "die enthemmte Form bleibt oft trotz Umgebungswechsel bestehen" }
+          ],
+          "more": "Wichtigste Abgrenzung: Autismus. Bei der Bindungsstörung ist die Fähigkeit zu sozialer Gegenseitigkeit grundsätzlich vorhanden, es gibt keine autismustypischen kognitiven Defizite, und die Auffälligkeiten bessern sich in liebevoller Umgebung. Hilfe: stabile, verlässliche Bezugsperson, Jugendhilfe, Beratung der (Pflege-)Eltern."
+        }
+      ]
+    },
+    {
+      "id": "F95", "block": "F9", "code": "F95", "codes": ["F95"], "name": "Ticstörungen",
+      "ask": "Erzähl mir etwas zu Ticstörungen und zum Tourette-Syndrom.",
+      "short": "Plötzliche, unwillkürliche, rasche, wiederholte, nichtrhythmische Bewegungen oder Lautäußerungen. Je nach Dauer und Art: vorübergehende oder chronische Ticstörung, Tourette-Syndrom.",
+      "cards": [
+        {
+          "id": "F95-was", "w": "was",
+          "q": "Was ist ein Tic? Beschreibe die Merkmale und Arten.",
+          "mnemo": { "kind": "Bild", "text": "Ein Tic ist wie ein Niesreiz: Er kommt plötzlich, lässt sich kurz zurückhalten, muss dann aber raus – danach ist kurz Ruhe." },
+          "need": 4,
+          "points": [
+            { "k": "plötzlich", "t": "Plötzlich, rasch, wiederholt, nichtrhythmisch, ohne Zweck", "d": "wird als unwiderstehlich erlebt" },
+            { "k": "unterdrückbar", "t": "Kurzzeitig willentlich unterdrückbar", "d": "oft mit Vorgefühl (Drang) davor und Erleichterung danach" },
+            { "k": "motorisch", "t": "Motorische Tics", "d": "einfach: Blinzeln, Kopfrucken, Schulterzucken, Grimassieren; komplex: Springen, Berühren, Echopraxie" },
+            { "k": "vokal", "t": "Vokale Tics", "d": "einfach: Räuspern, Schniefen, Bellen, Zischen; komplex: Wörter, Echolalie, Koprolalie" },
+            { "k": "Stress", "t": "Stärker bei Stress und Aufregung, schwächer bei Konzentration, im Schlaf deutlich seltener" }
+          ],
+          "more": "Echolalie = Nachsprechen, Echopraxie = Nachahmen von Bewegungen, Koprolalie = Ausstoßen obszöner Wörter (griech. kópros, Kot), Kopropraxie = obszöne Gesten."
+        },
+        {
+          "id": "F95-formen", "w": "dauer",
+          "q": "Welche Ticstörungen unterscheidet die ICD-10, und welche Zeitkriterien gelten?",
+          "mnemo": { "kind": "Zahlenregel", "text": "Die Grenze ist ein Jahr: kürzer = vorübergehend. Länger mit Bewegung ODER Stimme = chronisch. Länger mit Bewegung UND Stimme = Tourette. Beginn vor dem 18. Geburtstag." },
+          "points": [
+            { "k": "< 1 Jahr", "t": "F95.0 Vorübergehende Ticstörung: höchstens 12 Monate", "d": "Forschungskriterien: mindestens 4 Wochen; häufigste Form, meist einfache motorische Tics wie Blinzeln" },
+            { "k": "> 1 Jahr, oder", "t": "F95.1 Chronische motorische oder vokale Ticstörung: länger als 1 Jahr", "d": "entweder motorische oder vokale Tics, nicht beides" },
+            { "k": "> 1 Jahr, und", "t": "F95.2 Tourette-Syndrom: mehrere motorische und mindestens ein vokaler Tic, länger als 1 Jahr", "d": "motorische und vokale Tics müssen nicht gleichzeitig auftreten" },
+            { "k": "< 18", "t": "Beginn in Kindheit oder Jugend", "d": "laut Forschungskriterien vor dem 18. Lebensjahr" }
+          ]
+        },
+        {
+          "id": "F95-tourette", "w": "woran",
+          "q": "Was weißt du über das Tourette-Syndrom? Beschreibe Beginn, Verlauf, Häufigkeit und Begleiterkrankungen.",
+          "mnemo": { "kind": "Kernsatz", "text": "Tourette = Bewegung plus Stimme über ein Jahr. Die Koprolalie ist das bekannteste Zeichen – und eines der seltensten." },
+          "need": 4,
+          "points": [
+            { "k": "Kriterium", "t": "Mehrere motorische und mindestens ein vokaler Tic über mehr als 1 Jahr" },
+            { "k": "Beginn", "t": "Beginn meist im Grundschulalter", "d": "Lehrbuch: um 6–7 Jahre, nicht im Kleinkindalter" },
+            { "k": "Verlauf", "t": "Oft am stärksten in der Pubertät, im Erwachsenenalter häufig Besserung" },
+            { "k": "Jungen", "t": "Jungen deutlich häufiger", "d": "Lehrbuchzahl ca. 3–4 : 1" },
+            { "k": "Koprolalie selten", "t": "Koprolalie nur bei einer Minderheit", "d": "Lehrbuch: ca. 10–20 %; auch Echolalie und Echopraxie kommen vor" },
+            { "k": "Begleiter", "t": "Häufig ADHS und Zwangssymptome", "d": "außerdem Angst, Depression, Schlafstörungen" }
+          ],
+          "more": "Tourette ist keine Epilepsie und keine Folge der Erziehung, sondern eine genetisch mitbedingte neurobiologische Störung (Dopaminsystem der Basalganglien, Lehrbuch)."
+        },
+        {
+          "id": "F95-hilft", "w": "hilft",
+          "q": "Was hilft bei Ticstörungen?",
+          "mnemo": { "kind": "Kernsatz", "text": "Aufklären, Druck herausnehmen, Gegenbewegung trainieren – Medikamente nur bei hohem Leidensdruck." },
+          "need": 3,
+          "points": [
+            { "k": "aufklären", "t": "Psychoedukation für Kind, Eltern und Schule", "d": "vorübergehende Tics verschwinden oft von selbst" },
+            { "k": "Druck raus", "t": "Tics nicht ermahnen, kommentieren oder bestrafen", "d": "Stress und Aufmerksamkeit verstärken sie" },
+            { "k": "Gegenbewegung", "t": "Habit-Reversal-Training (Verhaltenstherapie)", "d": "Vorgefühl wahrnehmen und eine unvereinbare Gegenbewegung einüben; auch Exposition mit Reaktionsverhinderung" },
+            { "k": "Medikamente", "t": "Medikamente bei starkem Leidensdruck (ärztlich)", "d": "z. B. Tiaprid, Aripiprazol, Risperidon" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F98", "block": "F9", "code": "F98", "codes": ["F98"], "name": "Andere Verhaltens- und emotionale Störungen mit Beginn in Kindheit und Jugend",
+      "ask": "Erzähl mir etwas zu Einnässen, Einkoten, Stottern und den anderen Störungen unter F98.",
+      "short": "Sammelgruppe: nichtorganische Enuresis und Enkopresis, Fütterstörung, Pica, stereotype Bewegungsstörungen, Stottern, Poltern sowie (in der ICD-10-GM) die Aufmerksamkeitsstörung ohne Hyperaktivität.",
+      "cards": [
+        {
+          "id": "F98-formen", "w": "formen",
+          "q": "Welche Störungen gehören zu F98?",
+          "mnemo": { "kind": "Wortherkunft", "text": "Die Fachwörter erklären sich selbst: Enuresis (griech. enurein, einnässen) · Enkopresis (griech. kópros, Kot) · Pica (lat. Elster, die alles aufpickt) · Stereotypie (griech. stereós, starr)." },
+          "need": 5,
+          "points": [
+            { "k": "F98.0", "t": "Nichtorganische Enuresis (Einnässen)" },
+            { "k": "F98.1", "t": "Nichtorganische Enkopresis (Einkoten)" },
+            { "k": "F98.2", "t": "Fütterstörung im frühen Kindesalter", "d": "Nahrungsverweigerung oder extrem wählerisches Essen trotz ausreichendem Angebot und kompetenter Bezugsperson, ohne organische Ursache; auch Rumination (Hochwürgen und erneutes Kauen)" },
+            { "k": "F98.3", "t": "Pica im Kindesalter", "d": "anhaltendes Essen nicht essbarer Dinge wie Erde, Farbe, Papier oder Haare" },
+            { "k": "F98.4", "t": "Stereotype Bewegungsstörungen", "d": "willkürliche, wiederholte, zwecklose Bewegungen wie Körperschaukeln oder Kopfanschlagen, teils selbstverletzend; oft bei Intelligenzminderung" },
+            { "k": "F98.5/.6", "t": "Stottern und Poltern" },
+            { "k": "F98.80", "t": "Aufmerksamkeitsstörung ohne Hyperaktivität (ADS)", "d": "nur ICD-10-GM; unter F98.8 außerdem Daumenlutschen, Nägelkauen, Nasebohren in übermäßiger Form" }
+          ],
+          "more": "Pica ist bei Intelligenzminderung und Autismus häufiger; körperlich an Eisenmangel und Vergiftungen (z. B. Blei) denken."
+        },
+        {
+          "id": "F98-enuresis", "w": "woran",
+          "q": "Was ist eine Enuresis, und welche Formen unterscheidet man?",
+          "mnemo": { "kind": "Zahlenregel", "text": "„Einkoten ab 4, Einnässen ab 5“ – der Darm wird früher kontrolliert als die Blase. Primär = nie trocken gewesen, sekundär = nach mindestens 6 trockenen Monaten wieder nass." },
+          "need": 4,
+          "points": [
+            { "k": "ab 5", "t": "Unwillkürliches Einnässen ab einem Lebensalter von 5 Jahren", "d": "Intelligenzalter mindestens 4 Jahre" },
+            { "k": "3 Monate", "t": "Über mindestens 3 Monate", "d": "Forschungskriterien: unter 7 Jahren mindestens 2-mal, ab 7 Jahren mindestens 1-mal im Monat" },
+            { "k": "primär", "t": "Primäre Enuresis: das Kind war noch nie längere Zeit trocken", "d": "häufigste Form; oft familiär gehäuft, Reifungsverzögerung" },
+            { "k": "sekundär", "t": "Sekundäre Enuresis: erneutes Einnässen nach mindestens 6 trockenen Monaten", "d": "oft nach Belastungen (Geschwistergeburt, Trennung der Eltern); häufiger mit anderen psychischen Störungen verbunden" },
+            { "k": "nachts", "t": "Enuresis nocturna (nachts) häufiger als Enuresis diurna (tagsüber)" },
+            { "k": "organisch?", "t": "Organische Ursachen ausschließen", "d": "Harnwegsinfekt, Diabetes, Fehlbildungen, Epilepsie, Verstopfung" }
+          ],
+          "more": "Hohe Spontanheilungsrate (Lehrbuch: ca. 15 % pro Jahr), Jungen häufiger. Hilfe: Aufklärung und Entlastung, Kalender mit Belohnung, apparative Verhaltenstherapie (Klingelhose oder Weckapparat), Blasentraining; Desmopressin ärztlich. Niemals strafen."
+        },
+        {
+          "id": "F98-enkopresis", "w": "woran",
+          "q": "Was ist eine Enkopresis, und was hilft?",
+          "mnemo": { "kind": "Zahlenregel", "text": "„Einkoten ab 4, Einnässen ab 5“ – und beim Einkoten steckt oft eine Verstopfung dahinter." },
+          "need": 3,
+          "points": [
+            { "k": "ab 4", "t": "Wiederholtes Absetzen von Stuhl an nicht dafür vorgesehenen Stellen ab 4 Jahren", "d": "willkürlich oder unwillkürlich; Intelligenzalter mindestens 4 Jahre" },
+            { "k": "6 Monate", "t": "Mindestens einmal im Monat über mindestens 6 Monate", "d": "Forschungskriterien" },
+            { "k": "Verstopfung", "t": "Häufig mit chronischer Verstopfung", "d": "Überlaufenkopresis: weicher Stuhl drückt am verhärteten Stuhl vorbei" },
+            { "k": "Belastung", "t": "Oft mit emotionalen Problemen oder Belastungen verbunden", "d": "z. B. Konflikte, strafende Sauberkeitserziehung; Jungen häufiger" },
+            { "k": "Hilfe", "t": "Toilettentraining mit festen Zeiten und Belohnung", "d": "Stuhlregulierung ärztlich, Entlastung der Familie, Verhaltenstherapie" }
+          ],
+          "more": "Organische Ursachen ärztlich abklären lassen (z. B. Morbus Hirschsprung, Analfissur). Einkoten ist stark schambesetzt – betroffene Kinder werden oft gehänselt und ziehen sich zurück."
+        },
+        {
+          "id": "F98-sprechen", "w": "dd",
+          "q": "Stottern oder Poltern – woran unterscheidest du sie?",
+          "mnemo": { "kind": "Kontrast", "text": "„Der Stotterer bleibt hängen und weiß es – der Polterer überschlägt sich und merkt es kaum.“" },
+          "need": 4,
+          "points": [
+            { "k": "hängen", "t": "Stottern (F98.5): häufige Wiederholungen oder Dehnungen von Lauten, Silben oder Wörtern, Blockaden", "d": "z. B. „K-k-k-katze“, „Mmmmama“" },
+            { "k": "weiß es", "t": "Stottern: hohes Störungsbewusstsein", "d": "Sprechangst, Vermeiden bestimmter Wörter, Mitbewegungen in Gesicht oder Körper" },
+            { "k": "überschlägt sich", "t": "Poltern (F98.6): hohe, unregelmäßige Sprechgeschwindigkeit", "d": "Silben und Wörter werden verschluckt, Satzbau gestört, schwer verständlich" },
+            { "k": "merkt kaum", "t": "Poltern: wenig Störungsbewusstsein" },
+            { "k": "Hilfe", "t": "Logopädie bzw. Sprachtherapie", "d": "früh beginnen; psychotherapeutische Unterstützung bei Sprechangst und Rückzug" }
+          ],
+          "more": "Lehrbuch: Stottern beginnt meist im Vorschulalter, Jungen sind häufiger betroffen, viele Kinder verlieren das Stottern bis zur Pubertät. Ängste sind eher Folge als Ursache des Stotterns."
+        }
+      ]
+    },
+    {
+      "id": "F99", "block": "F9", "code": "F99", "codes": ["F99"], "name": "Psychische Störung ohne nähere Angabe",
+      "ask": "Wofür steht F99?",
+      "short": "Restkategorie für das ganze Kapitel F: Es liegt eine psychische Störung vor, die sich keiner genaueren Kategorie zuordnen lässt.",
+      "cards": [
+        {
+          "id": "F99-was", "w": "was",
+          "q": "Wofür steht F99, und wann wird es verwendet?",
+          "mnemo": { "kind": "Kernsatz", "text": "F99 ist der letzte Ausweg des Kapitels: sicher psychisch krank, aber keine Kategorie passt." },
+          "need": 2,
+          "points": [
+            { "k": "Rest", "t": "Restkategorie des gesamten Kapitels F", "d": "nicht nur für Kinder und Jugendliche" },
+            { "k": "sicher", "t": "Eine psychische Störung liegt vor" },
+            { "k": "unklar", "t": "Keine Zuordnung zu F00–F98 möglich", "d": "nur verwenden, wenn wirklich keine andere Kategorie passt" }
+          ]
+        }
+      ]
+    }
+  ]
+}
