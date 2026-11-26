@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = 'cfc4333f16';
+const DATA_V = '41f633b661';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -75,27 +75,52 @@ async function decrypt(enc, raw) {
   return JSON.parse(new TextDecoder().decode(pt));
 }
 // second copy of the cached key in IndexedDB (localStorage alone can be cleared by the browser)
-function idb() { return new Promise((res, rej) => { const r = indexedDB.open('hpp', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
-async function idbGet(k) { try { const db = await idb(); return await new Promise((res) => { const t = db.transaction('kv').objectStore('kv').get(k); t.onsuccess = () => res(t.result || null); t.onerror = () => res(null); }); } catch (e) { return null; } }
-async function idbSet(k, v) { try { const db = await idb(); db.transaction('kv', 'readwrite').objectStore('kv').put(v, k); } catch (e) { /* ignore */ } }
-async function storeKey(raw) { const b = btoa(String.fromCharCode(...raw)); try { localStorage.setItem(LS_KEY, b); } catch (e) { /* ignore */ } await idbSet('key', b); try { await navigator.storage?.persist?.(); } catch (e) { /* ignore */ } }
+// IndexedDB can stall on iOS (open never answers): every call has a time limit and nothing waits for it before rendering
+const withTimeout = (p, ms, fallback) => Promise.race([p, new Promise((res) => setTimeout(() => res(fallback), ms))]);
+function idb() { return new Promise((res, rej) => { const r = indexedDB.open('hpp', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error('blocked')); }); }
+function idbGet(k) { return withTimeout((async () => { try { const db = await idb(); return await new Promise((res) => { const t = db.transaction('kv').objectStore('kv').get(k); t.onsuccess = () => res(t.result || null); t.onerror = () => res(null); }); } catch (e) { return null; } })(), 1500, null); }
+function idbSet(k, v) { return withTimeout((async () => { try { const db = await idb(); db.transaction('kv', 'readwrite').objectStore('kv').put(v, k); } catch (e) { /* ignore */ } })(), 1500); }
+function storeKey(raw) {  // fire and forget: localStorage now, IndexedDB and persist() in the background
+  const b = btoa(String.fromCharCode(...raw)); let same = false;
+  try { same = localStorage.getItem(LS_KEY) === b; localStorage.setItem(LS_KEY, b); } catch (e) { /* ignore */ }
+  if (same) return;
+  idbSet('key', b);
+  try { navigator.storage?.persist?.().catch(() => {}); } catch (e) { /* ignore */ }
+}
 async function fetchEnc() { const r = await fetch('data.enc?v=' + DATA_V, { cache: 'force-cache' }); if (!r.ok) throw new Error('data.enc fehlt'); return r.json(); }
 function setData(d) {
   DATA = d; Q = d.questions; QBY = {}; Q.forEach((q) => { QBY[q.id] = q; }); VOCAB = d.vocab || []; buildVocab(); buildTF(); buildIcd(); SIDX = null; SUGG = null;
 }
+// Updates: look for a new version on start and whenever the app comes back to the foreground (iOS rarely relaunches PWAs).
+// A new version takes over right away; the page reloads at once, or after a running round has ended.
+const BUSY = new Set(['quiz', 'iself', 'ipruef', 'tf', 'vsession']);
+let swReload = false;
+const routeName = () => location.hash.replace(/^#\/?/, '').split('/')[0];
+function registerSW() {
+  if (!('serviceWorker' in navigator)) return;
+  const had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+  }).catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!had || swReload) return;  // first install: nothing to replace
+    swReload = true;
+    if (!BUSY.has(routeName())) location.reload(); else toast('Neue Version geladen – sie startet nach dieser Runde.');
+  });
+}
 async function boot() {
   applyTheme();
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  registerSW();
   let enc; try { enc = await fetchEnc(); } catch (e) { app.innerHTML = `<div class="view"><div class="center"><p>Daten konnten nicht geladen werden.</p><button class="btn primary" onclick="location.reload()">Neu laden</button></div></div>`; return; }
   // a link can carry the code once (?k=code); it is removed from the address right away
   const url = new URL(location.href);
   const kParam = url.searchParams.get('k') || (location.hash.match(/[#&?]k=([^&]+)/) || [])[1];
   if (kParam) {
-    try { const raw = await deriveKey(decodeURIComponent(kParam).trim(), enc.salt); setData(await decrypt(enc, raw)); await storeKey(raw);
+    try { const raw = await deriveKey(decodeURIComponent(kParam).trim(), enc.salt); setData(await decrypt(enc, raw)); storeKey(raw);
       url.searchParams.delete('k'); history.replaceState(null, '', url.pathname + url.search + '#/home'); route(); return; } catch (e) { /* fall through to unlock */ }
   }
   const saved = localStorage.getItem(LS_KEY) || await idbGet('key');
-  if (saved) { try { setData(await decrypt(enc, b64(saved))); await storeKey(b64(saved)); route(); return; } catch (e) { localStorage.removeItem(LS_KEY); await idbSet('key', null); } }
+  if (saved) { try { setData(await decrypt(enc, b64(saved))); storeKey(b64(saved)); route(); return; } catch (e) { localStorage.removeItem(LS_KEY); idbSet('key', null); } }
   renderUnlock(enc);
 }
 function renderUnlock(enc, err) {
@@ -110,7 +135,7 @@ function renderUnlock(enc, err) {
   $('#unlock').onsubmit = async (e) => {
     e.preventDefault();
     const btn = $('#unlock button'); btn.disabled = true; btn.textContent = 'Prüfe…';
-    try { const raw = await deriveKey($('#pass').value.trim(), enc.salt); setData(await decrypt(enc, raw)); await storeKey(raw); go('#/home'); }
+    try { const raw = await deriveKey($('#pass').value.trim(), enc.salt); setData(await decrypt(enc, raw)); storeKey(raw); go('#/home'); }
     catch (er) { renderUnlock(enc, 'Code stimmt nicht.'); }
   };
   setTimeout(() => $('#pass')?.focus(), 50);
@@ -121,6 +146,7 @@ function go(hash) { if (location.hash === hash) route(); else location.hash = ha
 window.addEventListener('hashchange', route);
 function route() {
   if (!DATA) return;
+  if (swReload && !BUSY.has(routeName())) { location.reload(); return; }
   const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
   window.scrollTo(0, 0);
   const views = { '': renderHome, home: renderHome, quiz: renderQuiz, result: renderResult, history: renderHistory, session: () => renderSession(arg), stats: renderStats, topics: renderTopics, vocab: renderVocab, vsession: renderVSession, search: renderSearch, trends: renderTrends, tf: renderTF, icd: renderIcd, icdb: () => renderIcdBlock(arg), icdmap: renderIcdMap, iself: renderISelf, ipruef: renderIPruef, settings: renderSettings, about: renderAbout, review: () => renderReview(arg), flagged: renderFlagged };
