@@ -99,6 +99,48 @@ def other_keys():
     return res
 
 
+ICD_DIR = os.path.join(HERE, "content", "icd10")
+ICD_W = {"was", "woran", "dauer", "formen", "dd", "wen", "hilft", "gliederung", "extra"}
+
+
+def load_icd(report):
+    """ICD-10 chapter F recall cards (authored content in pipeline/content/icd10). Fails loudly on broken content."""
+    kap = json.load(open(os.path.join(ICD_DIR, "kapitel.json")))
+    topics = list(kap["topics"])
+    for fn in sorted(glob.glob(os.path.join(ICD_DIR, "F[0-9].json"))):
+        topics += json.load(open(fn))["topics"]
+    blocks = {b["id"] for b in kap["blocks"]} | {"F"}
+    codes = {c["c"] for b in kap["blocks"] for c in b["codes"]}
+    errs, tids, cids = [], set(), set()
+    for t in topics:
+        if t["id"] in tids: errs.append(f"topic id twice: {t['id']}")
+        tids.add(t["id"])
+        if t["block"] not in blocks: errs.append(f"{t['id']}: unknown block {t['block']}")
+        for c in t.get("codes", []):
+            if c not in codes: errs.append(f"{t['id']}: unknown code {c}")
+        for k in ("name", "ask", "short", "cards"):
+            if not t.get(k): errs.append(f"{t['id']}: missing {k}")
+        for card in t.get("cards", []):
+            cid = card.get("id", "?")
+            if cid in cids: errs.append(f"card id twice: {cid}")
+            cids.add(cid)
+            if card.get("w") not in ICD_W: errs.append(f"{cid}: bad w {card.get('w')}")
+            if not card.get("q") or not card.get("points"): errs.append(f"{cid}: missing q/points")
+            if not (card.get("mnemo") or {}).get("text"): errs.append(f"{cid}: missing mnemo")
+            if any(not p.get("t") for p in card.get("points", [])): errs.append(f"{cid}: point without text")
+            if card.get("need", 0) > len(card.get("points", [])): errs.append(f"{cid}: need > points")
+    if errs:
+        raise SystemExit("ICD content errors:\n  " + "\n  ".join(errs))
+    covered = {c for t in topics if not t.get("overview") for c in t.get("codes", [])}
+    ncards = sum(len(t["cards"]) for t in topics)
+    report.append(f"icd: {len(topics)} topics, {ncards} cards; Steckbriefe für {len(covered)}/{len(codes)} Kategorien")
+    for b in kap["blocks"]:
+        bc = [c["c"] for c in b["codes"]]
+        miss = [c for c in bc if c not in covered]
+        report.append(f"   {b['id']}: {len(bc) - len(miss)}/{len(bc)}" + (f"  offen: {' '.join(miss)}" if miss else ""))
+    return {"blocks": kap["blocks"], "topics": topics}
+
+
 def encrypt(data_bytes, passphrase):
     # fixed salt: the app caches the derived key, so it must stay valid across data rebuilds
     salt = hashlib.sha256(b"hpp-trainer-static-salt-v1").digest()[:16]
@@ -221,9 +263,11 @@ def main():
                           "category": b.get("Kategorie/Bereich", ""), "mnemonic": b.get("Merkhilfe", ""), "seealso": b.get("siehe auch", "")})
     report.append(f"vocab: {len(vocab)} terms, cards: {len(cards)}")
 
-    data = {"meta": {"built": __import__("datetime").date.today().isoformat(), "counts": {"official": len(official), "husum": len(husum), "likamundi": len(lika_out), "vocab": len(vocab), "cards": len(cards), "statements": len(statements)},
+    icd = load_icd(report)
+    data = {"meta": {"built": __import__("datetime").date.today().isoformat(), "counts": {"official": len(official), "husum": len(husum), "likamundi": len(lika_out), "vocab": len(vocab), "cards": len(cards), "statements": len(statements),
+                                                                                         "icd_cards": sum(len(t["cards"]) for t in icd["topics"])},
                      "pass_mark": 21, "exam_size": 28},
-            "questions": allq, "vocab": vocab, "cards": cards, "statements": statements}
+            "questions": allq, "vocab": vocab, "cards": cards, "statements": statements, "icd": icd}
     raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
     json.dump(data, open(os.path.join(OUT, "data.json"), "w"), ensure_ascii=False)
     pp = open(os.path.join(HERE, ".passphrase")).read().strip()

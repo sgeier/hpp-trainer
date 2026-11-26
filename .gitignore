@@ -4,3 +4,4 @@ pipeline/tessdata/
 pipeline/out/
 .DS_Store
 node_modules/
+.venv/

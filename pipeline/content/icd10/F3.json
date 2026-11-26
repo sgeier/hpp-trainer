@@ -1,0 +1,363 @@
+{
+  "_info": "F3 Affektive Störungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "topics": [
+    {
+      "id": "F30", "block": "F3", "code": "F30", "codes": ["F30"], "name": "Manische Episode",
+      "ask": "Erzähl mir etwas zur Manie.",
+      "short": "Mindestens 1 Woche gehobene oder gereizte Stimmung mit gesteigertem Antrieb, Rededrang, vermindertem Schlafbedürfnis, Selbstüberschätzung und Enthemmung. Leichtere Form: Hypomanie.",
+      "cards": [
+        {
+          "id": "F30-woran", "w": "woran",
+          "q": "Woran erkennst du eine Manie? Nenne die typischen Symptome.",
+          "mnemo": { "kind": "Akronym", "text": "Die Manie ist eine RAKETE: Rasende Gedanken und Rede · Antrieb hoch · Kein Schlafbedürfnis · Euphorie (oder Gereiztheit) · Tolle Ideen über sich selbst · Enthemmung." },
+          "need": 5,
+          "points": [
+            { "k": "R", "t": "Rasende Gedanken und Rede", "d": "Rededrang (Logorrhö), Ideenflucht, starke Ablenkbarkeit" },
+            { "k": "A", "t": "Antrieb und Aktivität gesteigert", "d": "Überaktivität, Ruhelosigkeit, viele Projekte gleichzeitig" },
+            { "k": "K", "t": "Kein (vermindertes) Schlafbedürfnis", "d": "fühlt sich trotzdem fit" },
+            { "k": "E", "t": "Euphorie: Stimmung situationsinadäquat gehoben", "d": "kann auch gereizt und misstrauisch sein" },
+            { "k": "T", "t": "Tolle Ideen über sich selbst", "d": "Selbstüberschätzung, Größenideen, maßloser Optimismus" },
+            { "k": "E", "t": "Enthemmung", "d": "Verlust sozialer Hemmungen: Geld ausgeben, sexuelle Taktlosigkeit, Distanzlosigkeit" }
+          ],
+          "more": "Klassische „Manie-Trias“: gehobene Stimmung, Ideenflucht, Antriebssteigerung. Typisch ist fehlende Krankheitseinsicht."
+        },
+        {
+          "id": "F30-formen", "w": "formen",
+          "q": "Welche drei Schweregrade der manischen Episode gibt es – und wie lange muss jede bestehen?",
+          "mnemo": { "kind": "Bild", "text": "Drei Stufen der RAKETE: Zündung (Hypomanie, 4 Tage) – Start (Manie, 1 Woche) – Weltall (Manie mit Wahn)." },
+          "points": [
+            { "k": "F30.0", "t": "Hypomanie: leichter, mindestens 4 Tage", "d": "leicht gehobene Stimmung, gesteigerter Antrieb, Alltag nicht völlig unterbrochen, kein Wahn" },
+            { "k": "F30.1", "t": "Manie ohne psychotische Symptome: mindestens 1 Woche", "d": "berufliche und soziale Funktion schwer gestört" },
+            { "k": "F30.2", "t": "Manie mit psychotischen Symptomen", "d": "Größenwahn (oder Verfolgungswahn), Halluzinationen, Ideenflucht bis zur Unverständlichkeit" }
+          ],
+          "more": "Eine einzelne manische Episode wird als F30 kodiert. Sobald eine zweite Episode auftritt (manisch oder depressiv), wird es F31 (bipolar)."
+        },
+        {
+          "id": "F30-dd", "w": "dd",
+          "q": "Womit kann man eine Manie verwechseln? Was musst du abklären?",
+          "mnemo": { "kind": "Checkliste", "text": "Startcheck vor dem RAKETEN-Start: Schon mal? – Körper? – Stoff? – Stimmen?" },
+          "need": 3,
+          "points": [
+            { "k": "Schon mal?", "t": "Bipolare Störung (F31)", "d": "frühere manische oder depressive Episoden erfragen" },
+            { "k": "Körper?", "t": "Organische Ursache (F06.3)", "d": "Schilddrüsenüberfunktion, Hirntumor, Frontalhirn, Multiple Sklerose" },
+            { "k": "Stoff?", "t": "Substanzen und Medikamente", "d": "Kokain, Amphetamine, Kortison; Antidepressiva können in die Manie „kippen“ lassen" },
+            { "k": "Stimmen?", "t": "Schizophrenie oder schizoaffektive Störung (F25)", "d": "schizophrene Symptome gleichzeitig mit den affektiven?" }
+          ]
+        },
+        {
+          "id": "F30-hilft", "w": "hilft",
+          "q": "Was hilft bei einer akuten Manie, und worauf musst du als Heilpraktiker*in achten?",
+          "mnemo": { "kind": "Bild", "text": "Die RAKETE landen: bremsen (Medikamente vom Arzt), in den Hangar (Klinik, Reize abschirmen), Motor aus (Schlaf), Flugschule (Psychoedukation)." },
+          "need": 3,
+          "points": [
+            { "k": "Klinik", "t": "Oft stationäre Behandlung", "d": "fehlende Krankheitseinsicht; bei Selbst- oder Fremdgefährdung Unterbringung nach PsychKG" },
+            { "k": "Medis", "t": "Medikamente (ärztlich)", "d": "atypische Neuroleptika, Lithium, Valproat" },
+            { "k": "Ruhe", "t": "Reizabschirmung, klare Struktur, Schlaf", "d": "keine Diskussionen, ruhig und klar bleiben" },
+            { "k": "Schutz", "t": "Vor Folgen schützen", "d": "Schulden, Kündigung, Beziehungen – ggf. rechtliche Betreuung" },
+            { "k": "Danach", "t": "Psychoedukation und Phasenprophylaxe", "d": "Frühwarnzeichen erkennen, Rückfall vorbeugen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F31", "block": "F3", "code": "F31", "codes": ["F31"], "name": "Bipolare affektive Störung",
+      "ask": "Erzähl mir etwas zur bipolaren Störung.",
+      "short": "Wiederholte Episoden (mindestens 2), davon mindestens eine manisch, hypomanisch oder gemischt. Zwischen den Episoden meist vollständige Besserung.",
+      "cards": [
+        {
+          "id": "F31-woran", "w": "woran",
+          "q": "Wann diagnostiziert man eine bipolare affektive Störung? Nenne die Kriterien und den typischen Verlauf.",
+          "mnemo": { "kind": "Bild", "text": "Bi-polar = zwei Pole wie Nord- und Südpol: mindestens 2 Reisen, mindestens einmal zum Nordpol (Hoch) – und zuhause ist dazwischen wieder alles normal." },
+          "need": 3,
+          "points": [
+            { "k": "2×", "t": "Mindestens 2 Episoden", "d": "mit deutlich gestörter Stimmung und Aktivität" },
+            { "k": "Hoch", "t": "Mindestens eine davon manisch, hypomanisch oder gemischt" },
+            { "k": "Pause", "t": "Zwischen den Episoden meist vollständige Besserung" },
+            { "k": "Dauer", "t": "Manie beginnt abrupt, dauert 2 Wochen bis 4–5 Monate", "d": "Depressionen dauern länger, selten über 1 Jahr" }
+          ],
+          "more": "Kodiert wird nach der aktuellen Episode (F31.0 hypomanisch … F31.6 gemischt, F31.7 remittiert)."
+        },
+        {
+          "id": "F31-formen", "w": "formen",
+          "q": "Welche Formen und Verläufe der bipolaren Störung kennst du?",
+          "mnemo": { "kind": "Bild", "text": "I = ganz nach oben (Manie). II = zweite Klasse, nur halb so hoch (Hypomanie). Mix = Achterbahn am selben Tag. Rapid = 4 Runden im Jahr." },
+          "points": [
+            { "k": "I", "t": "Bipolar I: Manie und Depression" },
+            { "k": "II", "t": "Bipolar II: Hypomanie und Depression, nie eine volle Manie", "d": "in der ICD-10 unter F31.8" },
+            { "k": "Mix", "t": "Gemischte Episode (F31.6)", "d": "manische und depressive Symptome gleichzeitig oder im Wechsel innerhalb von Stunden, mindestens 2 Wochen" },
+            { "k": "Rapid", "t": "Rapid Cycling: mindestens 4 Episoden pro Jahr" }
+          ]
+        },
+        {
+          "id": "F31-wen", "w": "wen",
+          "q": "Wen trifft die bipolare Störung? Häufigkeit, Geschlecht, Ersterkrankung, Risiken.",
+          "mnemo": { "kind": "Merksatz", "text": "„Gleichberechtigt und früh dran“: Männer = Frauen, Beginn um die 20, ca. 1–3 von 100." },
+          "need": 4,
+          "points": [
+            { "k": "1–3 %", "t": "Lebenszeitprävalenz ca. 1–3 %" },
+            { "k": "M = F", "t": "Männer und Frauen etwa gleich häufig" },
+            { "k": "früh", "t": "Beginn früher als bei der unipolaren Depression", "d": "meist zwischen 15 und 30 Jahren" },
+            { "k": "Gene", "t": "Starke erbliche Komponente", "d": "erhöhtes Risiko bei Verwandten ersten Grades" },
+            { "k": "Suizid", "t": "Sehr hohes Suizidrisiko", "d": "besonders in depressiven und gemischten Phasen" }
+          ]
+        },
+        {
+          "id": "F31-hilft", "w": "hilft",
+          "q": "Wie wird die bipolare Störung behandelt? Nenne Akut- und Langzeittherapie.",
+          "mnemo": { "kind": "Bild", "text": "Lithium ist der Anker, der das Schiff zwischen den Polen ruhig hält. Dazu ein Logbuch (Stimmungstagebuch) und feste Wachzeiten an Deck (Schlafrhythmus)." },
+          "need": 4,
+          "points": [
+            { "k": "Li", "t": "Phasenprophylaxe mit Lithium (Mittel der 1. Wahl)", "d": "enge therapeutische Breite, regelmäßige Spiegelkontrollen; senkt das Suizidrisiko" },
+            { "k": "AK", "t": "Andere Stimmungsstabilisierer (Antikonvulsiva)", "d": "Valproat, Lamotrigin, Carbamazepin" },
+            { "k": "NL", "t": "Akute Manie: atypische Neuroleptika" },
+            { "k": "AD!", "t": "Antidepressiva nur zusammen mit einem Stimmungsstabilisierer", "d": "sonst Gefahr des Umkippens in die Manie (Switch)" },
+            { "k": "PE", "t": "Psychoedukation", "d": "Frühwarnzeichen, Stimmungstagebuch, regelmäßiger Schlaf-Wach-Rhythmus" }
+          ],
+          "more": "Zeichen einer Lithiumvergiftung: grobschlägiger Tremor, Übelkeit, Erbrechen, Durchfall, Schwindel, Gangunsicherheit (Ataxie), Verwirrtheit – sofort zum Arzt."
+        },
+        {
+          "id": "F31-dd", "w": "dd",
+          "q": "Womit kann man eine bipolare Störung verwechseln?",
+          "mnemo": { "kind": "Merksatz", "text": "„Echte Pole halten Tage bis Monate – Borderline wechselt in Stunden, Zyklothymia macht nur kleine Wellen.“" },
+          "need": 3,
+          "points": [
+            { "k": "F33", "t": "Rezidivierende (unipolare) Depression", "d": "immer nach früheren Hochphasen fragen!" },
+            { "k": "F34.0", "t": "Zyklothymia", "d": "nur leichte Schwankungen, chronisch über mindestens 2 Jahre" },
+            { "k": "F25", "t": "Schizoaffektive Störung", "d": "schizophrene und affektive Symptome gleichzeitig in derselben Episode" },
+            { "k": "F60.31", "t": "Borderline-Persönlichkeitsstörung", "d": "Stimmungswechsel innerhalb von Stunden, reaktiv auf Beziehungen" },
+            { "k": "Stoff", "t": "Substanzen und organische Ursachen", "d": "Kokain, Amphetamine, Kortison, Schilddrüse" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F32", "block": "F3", "code": "F32", "codes": ["F32"], "name": "Depressive Episode",
+      "ask": "Erzähl mir etwas zur Depression.",
+      "short": "Mindestens 2 Wochen gedrückte Stimmung, Freud- und Interessenverlust und verminderter Antrieb, dazu Zusatzsymptome. Der Schweregrad ergibt sich aus der Anzahl der Symptome.",
+      "cards": [
+        {
+          "id": "F32-haupt", "w": "woran",
+          "q": "Was sind die Hauptsymptome einer depressiven Episode – und wie lange müssen sie mindestens bestehen?",
+          "mnemo": { "kind": "Akronym", "text": "„Bei einer Depression ist der SAFT raus.“ Stimmung · Antrieb · Freude · Tage (14)" },
+          "points": [
+            { "k": "S", "t": "Stimmung gedrückt", "d": "depressiv, die meiste Zeit des Tages, kaum beeinflussbar" },
+            { "k": "A", "t": "Antrieb vermindert", "d": "erhöhte Ermüdbarkeit, schnell erschöpft" },
+            { "k": "F", "t": "Freude und Interesse verloren", "d": "auch an Dingen, die früher Spaß gemacht haben" },
+            { "k": "T", "t": "Tage: mindestens 14 (2 Wochen)" }
+          ]
+        },
+        {
+          "id": "F32-zusatz", "w": "woran",
+          "q": "Nenne die sieben Zusatzsymptome der depressiven Episode.",
+          "mnemo": { "kind": "Bild", "text": "Vier zischende Schlangen und eine KAZe: S-S-S-S = Selbstwert, Schuld, Suizidgedanken, Schlaf · K-A-Z = Konzentration, Appetit, Zukunft schwarz." },
+          "points": [
+            { "k": "S", "t": "Selbstwertgefühl und Selbstvertrauen vermindert" },
+            { "k": "S", "t": "Schuldgefühle, Gefühle von Wertlosigkeit" },
+            { "k": "S", "t": "Suizidgedanken oder -handlungen", "d": "auch Selbstverletzung" },
+            { "k": "S", "t": "Schlafstörungen" },
+            { "k": "K", "t": "Konzentration und Aufmerksamkeit vermindert" },
+            { "k": "A", "t": "Appetit vermindert" },
+            { "k": "Z", "t": "Zukunft schwarz", "d": "negative und pessimistische Zukunftsperspektiven" }
+          ]
+        },
+        {
+          "id": "F32-grade", "w": "formen",
+          "q": "Wie unterscheidet die ICD-10 leichte, mittelgradige und schwere depressive Episoden?",
+          "mnemo": { "kind": "Zahlenregel", "text": "Treppe zählen: 2+2 – 2+3 – 3+4 (Haupt- plus Zusatzsymptome). Ganz oben wartet der Wahn (F32.3)." },
+          "points": [
+            { "k": "F32.0", "t": "Leicht: 2 Haupt- + 2 Zusatzsymptome", "d": "Alltag mit Mühe zu bewältigen" },
+            { "k": "F32.1", "t": "Mittelgradig: 2 Haupt- + 3–4 Zusatzsymptome", "d": "Alltag nur unter erheblichen Schwierigkeiten" },
+            { "k": "F32.2", "t": "Schwer: alle 3 Haupt- + mindestens 4 Zusatzsymptome", "d": "ohne psychotische Symptome; meist Suizidgedanken" },
+            { "k": "F32.3", "t": "Schwer mit psychotischen Symptomen", "d": "Wahn, Halluzinationen oder depressiver Stupor" }
+          ],
+          "more": "Bei leichter und mittelgradiger Episode gibt die 5. Stelle an, ob ein somatisches Syndrom vorliegt (.x0 ohne, .x1 mit)."
+        },
+        {
+          "id": "F32-soma", "w": "formen",
+          "q": "Was ist das somatische Syndrom? Nenne seine Merkmale – und wie viele müssen vorliegen?",
+          "mnemo": { "kind": "Geschichte", "text": "Um 4 Uhr früh ist sie wach (Früherwachen), morgens ist es am schlimmsten (Morgentief). Kein Appetit, das Gewicht sinkt, keine Lust auf Sex, keine Lust auf irgendwas – nichts kann sie aufheitern. Sie ist wie versteinert oder rastlos. Regel: mindestens 4 von 8, wie die 4 Uhr früh." },
+          "need": 6,
+          "points": [
+            { "k": "1", "t": "Interessen- oder Freudverlust an sonst angenehmen Aktivitäten" },
+            { "k": "2", "t": "Mangelnde emotionale Reaktion", "d": "auf freundliche Umgebung oder freudige Ereignisse" },
+            { "k": "3", "t": "Frühmorgendliches Erwachen", "d": "2 Stunden oder mehr vor der gewohnten Zeit" },
+            { "k": "4", "t": "Morgentief" },
+            { "k": "5", "t": "Psychomotorische Hemmung oder Agitiertheit", "d": "von außen beobachtbar" },
+            { "k": "6", "t": "Deutlicher Appetitverlust" },
+            { "k": "7", "t": "Gewichtsverlust", "d": "häufig 5 % oder mehr im letzten Monat" },
+            { "k": "8", "t": "Deutlicher Libidoverlust" }
+          ],
+          "more": "Mindestens 4 der 8 Merkmale müssen vorliegen. Früher hieß das „endogene“, „vitale“ oder „melancholische“ Depression."
+        },
+        {
+          "id": "F32-psychot", "w": "formen",
+          "q": "Welche psychotischen Symptome können bei einer schweren Depression (F32.3) auftreten?",
+          "mnemo": { "kind": "Merksatz", "text": "Die drei Urängste des Menschen – Seele, Körper, Geld – plus Schuld: Versündigung, Krankheit, Armut, Schuld. Der Wahn passt immer zur Stimmung (synthym)." },
+          "need": 4,
+          "points": [
+            { "k": "Schuld", "t": "Schuldwahn", "d": "„Ich habe alles verschuldet“" },
+            { "k": "Geld", "t": "Verarmungswahn", "d": "„Wir sind ruiniert“" },
+            { "k": "Körper", "t": "Hypochondrischer Wahn", "d": "„Ich habe eine unheilbare Krankheit“" },
+            { "k": "Seele", "t": "Versündigungswahn", "d": "„Ich habe gegen Gott gesündigt“" },
+            { "k": "Nichts", "t": "Nihilistischer Wahn", "d": "„Ich existiere nicht mehr“" },
+            { "k": "Stimmen", "t": "Halluzinationen", "d": "anklagende, beschimpfende Stimmen; Fäulnisgeruch" },
+            { "k": "Stupor", "t": "Depressiver Stupor", "d": "völlige Erstarrung, keine Reaktion" }
+          ]
+        },
+        {
+          "id": "F32-dd", "w": "dd",
+          "q": "Womit kann man eine depressive Episode verwechseln? Was klärst du ab, bevor du „Depression“ sagst?",
+          "mnemo": { "kind": "Akronym", "text": "Bevor du jemanden in den HADES (die Unterwelt) schickst: Hochs? · Auslöser? · Dauer? · Erkrankung des Körpers? · Substanzen?" },
+          "need": 4,
+          "points": [
+            { "k": "H", "t": "Hochs: bipolare Störung (F31)", "d": "nach früheren manischen oder hypomanen Phasen fragen" },
+            { "k": "A", "t": "Auslöser: Anpassungsstörung (F43.2) oder normale Trauer", "d": "klare Belastung als Ursache, zeitlich begrenzt" },
+            { "k": "D", "t": "Dauer: Dysthymia (F34.1)", "d": "leichter, aber mindestens 2 Jahre" },
+            { "k": "E", "t": "Erkrankung des Körpers: organische Depression (F06.3)", "d": "Schilddrüsenunterfunktion, Demenz, Parkinson, Multiple Sklerose, Hirntumor" },
+            { "k": "S", "t": "Substanzen: Alkohol, Drogen, Medikamente", "d": "z. B. Betablocker, Kortison, Interferon; Entzug" }
+          ],
+          "more": "Außerdem: Negativsymptomatik oder postschizophrene Depression (F20.4) bei Schizophrenie sowie die depressive Pseudodemenz."
+        },
+        {
+          "id": "F32-pseudo", "w": "dd",
+          "q": "Depressive Pseudodemenz oder echte Demenz – woran unterscheidest du sie?",
+          "mnemo": { "kind": "Merksatz", "text": "„Die Depressive jammert, die Demente lächelt.“ Die eine klagt über ihr Gedächtnis, die andere überspielt es." },
+          "need": 4,
+          "points": [
+            { "k": "Klage", "t": "Pseudodemenz klagt über Defizite, Demenz überspielt sie", "d": "Fassade wahren, Ausreden" },
+            { "k": "Beginn", "t": "Pseudodemenz: rascher, datierbarer Beginn · Demenz: schleichend" },
+            { "k": "Antwort", "t": "Pseudodemenz: „Weiß nicht“ · Demenz: Beinahe-Antworten, Konfabulationen" },
+            { "k": "Reihenfolge", "t": "Pseudodemenz: erst die Stimmung, dann das Gedächtnis · Demenz: umgekehrt" },
+            { "k": "Tageszeit", "t": "Pseudodemenz: Morgentief · Demenz: abends schlechter (Sundowning)" },
+            { "k": "Verlauf", "t": "Pseudodemenz bessert sich mit Behandlung der Depression, Demenz schreitet fort" }
+          ]
+        },
+        {
+          "id": "F32-wen", "w": "wen",
+          "q": "Wen trifft die Depression? Häufigkeit, Geschlecht, Alter, Risiken.",
+          "mnemo": { "kind": "Merksatz", "text": "„Jede fünfte Person – und Frauen doppelt so oft.“" },
+          "need": 4,
+          "points": [
+            { "k": "1/5", "t": "Sehr häufig: Lebenszeitprävalenz ca. 16–20 %", "d": "in Deutschland ca. 5 Millionen Betroffene pro Jahr" },
+            { "k": "2:1", "t": "Frauen etwa doppelt so häufig wie Männer" },
+            { "k": "Alter", "t": "Ersterkrankung in jedem Alter möglich, gehäuft im mittleren Erwachsenenalter" },
+            { "k": "Suizid", "t": "Stark erhöhtes Suizidrisiko", "d": "Lehrbuchzahl: 10–15 % bei schweren, wiederkehrenden Verläufen" },
+            { "k": "Rückfall", "t": "Häufig Wiederkehr", "d": "über die Hälfte erlebt weitere Episoden (dann F33)" }
+          ]
+        },
+        {
+          "id": "F32-hilft", "w": "hilft",
+          "q": "Was hilft bei einer Depression? Nenne die Behandlungsmöglichkeiten.",
+          "mnemo": { "kind": "Geschichte", "text": "Ein Tag gegen die Depression: Morgens Licht, dann Bewegung, mittags ein Gespräch, abends die Tablette, nachts wach bleiben – und wenn gar nichts hilft: Strom." },
+          "need": 5,
+          "points": [
+            { "k": "Licht", "t": "Lichttherapie", "d": "v. a. bei saisonaler (Winter-)Depression" },
+            { "k": "Bewegung", "t": "Sport und Aktivierung", "d": "Aktivitätenaufbau aus der Verhaltenstherapie" },
+            { "k": "Gespräch", "t": "Psychotherapie", "d": "KVT, interpersonelle Therapie, psychodynamische Verfahren" },
+            { "k": "Tablette", "t": "Antidepressiva (ärztlich)", "d": "ab mittelgradiger Episode; bei schwerer Episode Kombination mit Psychotherapie" },
+            { "k": "Wach", "t": "Wachtherapie (Schlafentzug)" },
+            { "k": "Strom", "t": "Elektrokrampftherapie (EKT)", "d": "bei Therapieresistenz oder psychotischer Depression" },
+            { "k": "Suizid", "t": "Suizidalität immer abklären", "d": "bei schwerer Depression oder Suizidgefahr ärztlich und ggf. stationär behandeln lassen" }
+          ],
+          "more": "Antidepressiva wirken erst nach etwa 2–4 Wochen. Der Antrieb kann sich vor der Stimmung bessern: Zu Beginn der Behandlung steigt deshalb das Suizidrisiko."
+        }
+      ]
+    },
+    {
+      "id": "F33", "block": "F3", "code": "F33", "codes": ["F33"], "name": "Rezidivierende depressive Störung",
+      "ask": "Erzähl mir etwas zur rezidivierenden depressiven Störung.",
+      "short": "Wiederholte depressive Episoden ohne manische oder hypomanische Episoden in der Vorgeschichte.",
+      "cards": [
+        {
+          "id": "F33-woran", "w": "woran",
+          "q": "Wann spricht man von einer rezidivierenden depressiven Störung? Nenne die Kriterien.",
+          "mnemo": { "kind": "Merksatz", "text": "„Re“ wie Repeat: mindestens zweimal runter – nie rauf." },
+          "need": 3,
+          "points": [
+            { "k": "2×", "t": "Mindestens 2 depressive Episoden" },
+            { "k": "nie rauf", "t": "Keine manische oder hypomanische Episode in der Vorgeschichte", "d": "sonst F31 bipolar" },
+            { "k": "Pause", "t": "Dazwischen mehrere Monate ohne deutliche Symptome", "d": "laut Forschungskriterien mindestens 2 Monate" },
+            { "k": "Dauer", "t": "Episoden dauern meist 3–12 Monate (im Mittel ca. 6)" },
+            { "k": "Code", "t": "Kodiert nach der aktuellen Episode", "d": "F33.0 leicht, .1 mittelgradig, .2 schwer, .3 schwer mit psychotischen Symptomen, .4 remittiert" }
+          ],
+          "more": "Auch nach vielen depressiven Episoden kann noch eine Manie auftreten – dann ändert sich die Diagnose zu F31."
+        },
+        {
+          "id": "F33-hilft", "w": "hilft",
+          "q": "Wie beugt man bei rezidivierender Depression Rückfällen vor?",
+          "mnemo": { "kind": "Bild", "text": "Nach dem Sturm nicht gleich das Dach abbauen: Medikament weiter (Erhaltung), langfristig sichern (Prophylaxe), Wetterbericht lesen (Frühwarnzeichen), Haus stabiler bauen (Psychotherapie)." },
+          "need": 3,
+          "points": [
+            { "k": "Erhaltung", "t": "Erhaltungstherapie", "d": "Antidepressivum nach Besserung noch mehrere Monate weiter (ca. 4–9 Monate)" },
+            { "k": "Prophylaxe", "t": "Langfristige Rezidivprophylaxe", "d": "Antidepressivum oder Lithium über Jahre" },
+            { "k": "Therapie", "t": "Psychotherapie zur Rückfallvorbeugung", "d": "KVT, achtsamkeitsbasierte kognitive Therapie (MBCT)" },
+            { "k": "Frühwarn", "t": "Psychoedukation: Frühwarnzeichen kennen", "d": "Schlaf, Rückzug, Grübeln" }
+          ],
+          "more": "Faustregel aus der Lehre: Das Rückfallrisiko steigt mit jeder Episode (nach 1 Episode ca. 50 %, nach 3 Episoden ca. 90 %)."
+        }
+      ]
+    },
+    {
+      "id": "F34", "block": "F3", "code": "F34", "codes": ["F34"], "name": "Anhaltende affektive Störungen (Zyklothymia, Dysthymia)",
+      "ask": "Erzähl mir etwas zu den anhaltenden affektiven Störungen.",
+      "short": "Chronische (mindestens 2 Jahre), meist leichtere Stimmungsstörungen: Dysthymia (dauerhaft leicht gedrückt) und Zyklothymia (dauerhaft leicht schwankend).",
+      "cards": [
+        {
+          "id": "F34-was", "w": "was",
+          "q": "Was haben die anhaltenden affektiven Störungen gemeinsam, und welche zwei Formen gibt es?",
+          "mnemo": { "kind": "Bild", "text": "Wetter statt Sturm: Die Dysthymia ist Dauer-Nieselregen, die Zyklothymia ist Aprilwetter – beides mindestens 2 Jahre, aber nie ein richtiger Sturm." },
+          "points": [
+            { "k": "2 J", "t": "Anhaltend: mindestens 2 Jahre" },
+            { "k": "leicht", "t": "Leichter als eine depressive oder manische Episode", "d": "erfüllt deren Kriterien nicht (oder kaum)" },
+            { "k": "F34.0", "t": "Zyklothymia: anhaltend instabile Stimmung", "d": "viele Phasen leichter Depression und leicht gehobener Stimmung" },
+            { "k": "F34.1", "t": "Dysthymia: chronisch leicht depressive Verstimmung" }
+          ],
+          "more": "Beide beginnen oft früh (Jugend, frühes Erwachsenenalter) und verursachen trotz der leichten Ausprägung viel Leid."
+        },
+        {
+          "id": "F34-dysthymia", "w": "woran",
+          "q": "Woran erkennst du eine Dysthymia?",
+          "mnemo": { "kind": "Bild", "text": "Dauer-Nieselregen: nie Sturm, aber zwei Jahre kein Sonnenschein. Und manchmal zieht doch ein Gewitter auf (Double Depression)." },
+          "need": 3,
+          "points": [
+            { "k": "2 J", "t": "Chronisch depressive Verstimmung über mindestens 2 Jahre" },
+            { "k": "leicht", "t": "Nie schwer genug für eine rezidivierende depressive Störung" },
+            { "k": "Alltag", "t": "Müde, freudlos, grübelnd, alles ist Anstrengung – der Alltag wird aber meist bewältigt", "d": "zwischendurch Tage oder Wochen, an denen es besser geht" },
+            { "k": "Double", "t": "Double Depression", "d": "auf die Dysthymia setzt eine depressive Episode auf" }
+          ],
+          "more": "Alte Begriffe: „neurotische Depression“, „depressive Neurose“, „depressive Persönlichkeit“. Behandlung: Psychotherapie (z. B. CBASP, speziell für chronische Depression) und Antidepressiva."
+        },
+        {
+          "id": "F34-zyklothymia", "w": "woran",
+          "q": "Woran erkennst du eine Zyklothymia, und wie grenzt du sie von der bipolaren Störung ab?",
+          "mnemo": { "kind": "Bild", "text": "Zyklus mit kleinen Wellen: Mini-Hochs und Mini-Tiefs über 2 Jahre – nie eine Sturmflut (sonst bipolar)." },
+          "need": 3,
+          "points": [
+            { "k": "Wellen", "t": "Anhaltende Instabilität der Stimmung", "d": "zahlreiche Phasen leichter Depression und leicht gehobener Stimmung" },
+            { "k": "2 J", "t": "Mindestens 2 Jahre" },
+            { "k": "nie voll", "t": "Keine Phase erfüllt die Kriterien einer Manie oder depressiven Episode", "d": "sonst bipolare Störung" },
+            { "k": "Verlauf", "t": "Beginn meist im frühen Erwachsenenalter, chronischer Verlauf", "d": "häufig bei Verwandten von Menschen mit bipolarer Störung; Übergang in eine bipolare Störung möglich" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F38", "block": "F3", "code": "F38/F39", "codes": ["F38", "F39"], "name": "Andere affektive Störungen",
+      "ask": "Welche anderen affektiven Störungen kennst du?",
+      "short": "Restkategorien: gemischte affektive Episode, rezidivierende kurze depressive Störung, nicht näher bezeichnete affektive Störung.",
+      "cards": [
+        {
+          "id": "F38-was", "w": "formen",
+          "q": "Was verbirgt sich hinter F38 und F39?",
+          "mnemo": { "kind": "Bild", "text": "Die Resteschublade: einmal gemischt (F38.0), immer wieder kurz (F38.1), unklar (F39)." },
+          "need": 2,
+          "points": [
+            { "k": "F38.0", "t": "Gemischte affektive Episode", "d": "einzelne Episode mit gemischten oder rasch wechselnden Symptomen, mindestens 2 Wochen" },
+            { "k": "F38.1", "t": "Rezidivierende kurze depressive Störung", "d": "etwa einmal im Monat über ein Jahr kurze depressive Episoden, meist 2–3 Tage (unter 2 Wochen)" },
+            { "k": "F39", "t": "Nicht näher bezeichnete affektive Störung" }
+          ]
+        }
+      ]
+    }
+  ]
+}

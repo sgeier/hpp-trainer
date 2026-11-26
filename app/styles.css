@@ -212,3 +212,63 @@ a { color: var(--primary); }
 .tfcard.swipe-l { transform: translateX(-90px) rotate(-6deg); opacity: 0; }
 .tfcard.swipe-r { transform: translateX(90px) rotate(6deg); opacity: 0; }
 .tfverdict { min-height: 22px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+/* ICD-10 Abfragen */
+.codebadge { min-width: 44px; height: 32px; padding: 0 8px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); font-family: var(--serif); font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; white-space: nowrap; }
+.codebadge.ov { background: var(--line-soft); color: var(--muted); }
+.iblock-title { font-family: var(--serif); font-weight: 700; font-size: 20px; line-height: 1.2; margin-top: 4px; }
+.wtag { font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); }
+.icard { background: var(--card); border-radius: 24px; box-shadow: var(--shadow); padding: 20px 18px; display: flex; flex-direction: column; gap: 10px; }
+.iq { font-family: var(--serif); font-size: 22px; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; }
+.imnemo { background: var(--warn-soft); border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.imnemo-head { display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--warn); }
+.imnemo-text { font-size: 15.5px; font-weight: 600; line-height: 1.45; }
+.imnemo-own { font-size: 14.5px; line-height: 1.45; padding-top: 6px; border-top: 1px dashed var(--line); }
+.linkbtn { align-self: flex-start; border: 0; background: none; padding: 2px 0; color: var(--primary); font-weight: 700; font-size: 13px; cursor: pointer; }
+.ownedit textarea { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--text); resize: vertical; -webkit-user-select: text; user-select: text; }
+.ownbtns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 6px; }
+.ipts { display: flex; flex-direction: column; gap: 6px; }
+.ipt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 9px 12px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: var(--text); text-align: left; cursor: pointer; transition: background .12s, border-color .12s; }
+.ipt .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ipt b { font-size: 15.5px; font-weight: 700; line-height: 1.35; }
+.ipt small { font-size: 13px; font-weight: 500; color: var(--muted); line-height: 1.35; }
+.ipt .ik { flex: 0 0 auto; min-width: 34px; max-width: 92px; height: 30px; padding: 0 6px; border-radius: 9px; background: var(--letter-bg); display: inline-flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; }
+.ipt .itick { flex: 0 0 26px; height: 26px; border-radius: 50%; border: 2px solid var(--line); display: inline-flex; align-items: center; justify-content: center; color: transparent; }
+.ipt.on { border-color: var(--ok); background: var(--ok-soft); }
+.ipt.on .ik { background: var(--ok); color: #fff; }
+.ipt.on .itick { background: var(--ok); border-color: var(--ok); color: #fff; }
+.imore { font-size: 14px; line-height: 1.45; color: var(--muted); padding: 2px 4px; }
+.imore b { color: var(--text); }
+.pruef { gap: 14px; }
+.phead { background: var(--card); border-radius: 24px; box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+.pname { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
+.pask { font-size: 18px; font-weight: 700; line-height: 1.35; }
+.plabel { display: block; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin-bottom: 2px; }
+.pshort { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.psec { background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 14px; display: flex; flex-direction: column; gap: 10px; border: 2px solid transparent; }
+.psec.asked { border-color: var(--ok); }
+.psec.none { border-color: var(--bad); }
+.psec-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pscore { font-family: var(--serif); font-weight: 700; font-size: 14px; color: var(--muted); text-align: right; }
+.psec.asked .pscore { color: var(--text); }
+.psec-q { font-size: 16px; font-weight: 700; line-height: 1.4; }
+.psec-foot { display: flex; gap: 8px; flex-wrap: wrap; }
+.psec-foot .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+.chip.on.bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+.missing { margin-top: 4px; font-size: 12.5px; font-weight: 600; color: var(--bad); }
+.badge.warn { background: var(--warn-soft); color: var(--warn); font-weight: 800; }
+.codes { display: flex; flex-direction: column; gap: 6px; }
+.coderow { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; background: var(--card); border-radius: 14px; box-shadow: var(--shadow); }
+.coderow.has { cursor: pointer; }
+.coderow .cc { flex: 0 0 40px; font-family: var(--serif); font-weight: 700; color: var(--primary); font-size: 15px; padding-top: 1px; }
+.coderow .grow { flex: 1; min-width: 0; }
+.cn { font-weight: 700; font-size: 14.5px; line-height: 1.35; }
+.csub { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; font-size: 13px; color: var(--muted); line-height: 1.35; }
+.csub b { color: var(--text); font-weight: 700; }
+.scheme { padding: 10px 12px; background: var(--line-soft); border-radius: 14px; }
+.mapblock { margin-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+.maphead { display: flex; align-items: center; gap: 10px; width: 100%; padding: 4px 2px; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; }
+.maphead .grow { flex: 1; display: flex; flex-direction: column; }
+.maphead b { font-family: var(--serif); font-size: 17px; line-height: 1.2; }
+.maphead small { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.pruef > .topbar { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px; padding: calc(env(safe-area-inset-top) + 4px) 16px 4px; }
+.pruef .bottombar { position: static; }
