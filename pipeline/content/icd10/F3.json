@@ -1,363 +1,4468 @@
 {
-  "_info": "F3 Affektive Störungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
-  "topics": [
+ "_info": "F3 Affektive Störungen – Abfragekarten ausschließlich aus belegten Quellen: amtlicher Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit Lösungsschlüssel (Schlüssel von Schulen, nicht amtlich). Jeder Punkt trägt ein wörtliches Zitat; Eselsbrücken sind Merkhilfen, keine Quelle.",
+ "topics": [
+  {
+   "id": "F3-ueberblick",
+   "block": "F3",
+   "code": "F30–F39",
+   "codes": [],
+   "name": "Affektive Störungen – Überblick",
+   "ask": "Gib mir einen Überblick über die affektiven Störungen (F30–F39).",
+   "short": "Störungen, deren Hauptsymptome in einer Veränderung der Stimmung oder Affektivität bestehen – zur Depression oder zur gehobenen Stimmung. Die meisten neigen zu Rückfällen.",
+   "short_src": [
     {
-      "id": "F30", "block": "F3", "code": "F30", "codes": ["F30"], "name": "Manische Episode",
-      "ask": "Erzähl mir etwas zur Manie.",
-      "short": "Mindestens 1 Woche gehobene oder gereizte Stimmung mit gesteigertem Antrieb, Rededrang, vermindertem Schlafbedürfnis, Selbstüberschätzung und Enthemmung. Leichtere Form: Hypomanie.",
-      "cards": [
-        {
-          "id": "F30-woran", "w": "woran",
-          "q": "Woran erkennst du eine Manie? Nenne die typischen Symptome.",
-          "mnemo": { "kind": "Akronym", "text": "Die Manie ist eine RAKETE: Rasende Gedanken und Rede · Antrieb hoch · Kein Schlafbedürfnis · Euphorie (oder Gereiztheit) · Tolle Ideen über sich selbst · Enthemmung." },
-          "need": 5,
-          "points": [
-            { "k": "R", "t": "Rasende Gedanken und Rede", "d": "Rededrang (Logorrhö), Ideenflucht, starke Ablenkbarkeit" },
-            { "k": "A", "t": "Antrieb und Aktivität gesteigert", "d": "Überaktivität, Ruhelosigkeit, viele Projekte gleichzeitig" },
-            { "k": "K", "t": "Kein (vermindertes) Schlafbedürfnis", "d": "fühlt sich trotzdem fit" },
-            { "k": "E", "t": "Euphorie: Stimmung situationsinadäquat gehoben", "d": "kann auch gereizt und misstrauisch sein" },
-            { "k": "T", "t": "Tolle Ideen über sich selbst", "d": "Selbstüberschätzung, Größenideen, maßloser Optimismus" },
-            { "k": "E", "t": "Enthemmung", "d": "Verlust sozialer Hemmungen: Geld ausgeben, sexuelle Taktlosigkeit, Distanzlosigkeit" }
-          ],
-          "more": "Klassische „Manie-Trias“: gehobene Stimmung, Ideenflucht, Antriebssteigerung. Typisch ist fehlende Krankheitseinsicht."
-        },
-        {
-          "id": "F30-formen", "w": "formen",
-          "q": "Welche drei Schweregrade der manischen Episode gibt es – und wie lange muss jede bestehen?",
-          "mnemo": { "kind": "Bild", "text": "Drei Stufen der RAKETE: Zündung (Hypomanie, 4 Tage) – Start (Manie, 1 Woche) – Weltall (Manie mit Wahn)." },
-          "points": [
-            { "k": "F30.0", "t": "Hypomanie: leichter, mindestens 4 Tage", "d": "leicht gehobene Stimmung, gesteigerter Antrieb, Alltag nicht völlig unterbrochen, kein Wahn" },
-            { "k": "F30.1", "t": "Manie ohne psychotische Symptome: mindestens 1 Woche", "d": "berufliche und soziale Funktion schwer gestört" },
-            { "k": "F30.2", "t": "Manie mit psychotischen Symptomen", "d": "Größenwahn (oder Verfolgungswahn), Halluzinationen, Ideenflucht bis zur Unverständlichkeit" }
-          ],
-          "more": "Eine einzelne manische Episode wird als F30 kodiert. Sobald eine zweite Episode auftritt (manisch oder depressiv), wird es F31 (bipolar)."
-        },
-        {
-          "id": "F30-dd", "w": "dd",
-          "q": "Womit kann man eine Manie verwechseln? Was musst du abklären?",
-          "mnemo": { "kind": "Checkliste", "text": "Vier Fragen, bevor du „Manie“ sagst: Schon mal? – Körper? – Stoff? – Stimmen?" },
-          "need": 3,
-          "points": [
-            { "k": "Schon mal?", "t": "Bipolare Störung (F31)", "d": "frühere manische oder depressive Episoden erfragen" },
-            { "k": "Körper?", "t": "Organische Ursache (F06.3)", "d": "Schilddrüsenüberfunktion, Hirntumor, Frontalhirn, Multiple Sklerose" },
-            { "k": "Stoff?", "t": "Substanzen und Medikamente", "d": "Kokain, Amphetamine, Kortison; Antidepressiva können in die Manie „kippen“ lassen" },
-            { "k": "Stimmen?", "t": "Schizophrenie oder schizoaffektive Störung (F25)", "d": "schizophrene Symptome gleichzeitig mit den affektiven?" }
-          ]
-        },
-        {
-          "id": "F30-hilft", "w": "hilft",
-          "q": "Was hilft bei einer akuten Manie, und worauf musst du als Heilpraktiker*in achten?",
-          "mnemo": { "kind": "Kernsatz", "text": "„Bremsen, abschirmen, schützen, vorbeugen“: Medikamente bremsen, Klinik und Ruhe schirmen ab, Betreuung schützt vor den Folgen, Psychoedukation beugt der nächsten Phase vor." },
-          "need": 3,
-          "points": [
-            { "k": "Klinik", "t": "Oft stationäre Behandlung", "d": "fehlende Krankheitseinsicht; bei Selbst- oder Fremdgefährdung Unterbringung nach PsychKG" },
-            { "k": "Medis", "t": "Medikamente (ärztlich)", "d": "atypische Neuroleptika, Lithium, Valproat" },
-            { "k": "Ruhe", "t": "Reizabschirmung, klare Struktur, Schlaf", "d": "keine Diskussionen, ruhig und klar bleiben" },
-            { "k": "Schutz", "t": "Vor Folgen schützen", "d": "Schulden, Kündigung, Beziehungen – ggf. rechtliche Betreuung" },
-            { "k": "Danach", "t": "Psychoedukation und Phasenprophylaxe", "d": "Frühwarnzeichen erkennen, Rückfall vorbeugen" }
-          ]
-        }
-      ]
+     "ref": "ICD-10-GM F30-F39",
+     "zitat": "Diese Gruppe enthält Störungen deren Hauptsymptome in einer Veränderung der Stimmung oder der Affektivität entweder zur Depression - mit oder ohne begleitende(r) Angst - oder zur gehobenen Stimmung bestehen"
     },
     {
-      "id": "F31", "block": "F3", "code": "F31", "codes": ["F31"], "name": "Bipolare affektive Störung",
-      "ask": "Erzähl mir etwas zur bipolaren Störung.",
-      "short": "Wiederholte Episoden (mindestens 2), davon mindestens eine manisch, hypomanisch oder gemischt. Zwischen den Episoden meist vollständige Besserung.",
-      "cards": [
-        {
-          "id": "F31-woran", "w": "woran",
-          "q": "Wann diagnostiziert man eine bipolare affektive Störung? Nenne die Kriterien und den typischen Verlauf.",
-          "mnemo": { "kind": "Bild", "text": "Bi-polar = zwei Pole wie Nord- und Südpol: mindestens 2 Reisen, mindestens einmal zum Nordpol (Hoch) – und zuhause ist dazwischen wieder alles normal." },
-          "need": 3,
-          "points": [
-            { "k": "2×", "t": "Mindestens 2 Episoden", "d": "mit deutlich gestörter Stimmung und Aktivität" },
-            { "k": "Hoch", "t": "Mindestens eine davon manisch, hypomanisch oder gemischt" },
-            { "k": "Pause", "t": "Zwischen den Episoden meist vollständige Besserung" },
-            { "k": "Dauer", "t": "Manie beginnt abrupt, dauert 2 Wochen bis 4–5 Monate", "d": "Depressionen dauern länger, selten über 1 Jahr" }
-          ],
-          "more": "Kodiert wird nach der aktuellen Episode (F31.0 hypomanisch … F31.6 gemischt, F31.7 remittiert)."
-        },
-        {
-          "id": "F31-formen", "w": "formen",
-          "q": "Welche Formen und Verläufe der bipolaren Störung kennst du?",
-          "mnemo": { "kind": "Bild", "text": "I = ganz nach oben (Manie). II = zweite Klasse, nur halb so hoch (Hypomanie). Mix = Achterbahn am selben Tag. Rapid = 4 Runden im Jahr." },
-          "points": [
-            { "k": "I", "t": "Bipolar I: Manie und Depression" },
-            { "k": "II", "t": "Bipolar II: Hypomanie und Depression, nie eine volle Manie", "d": "in der ICD-10 unter F31.8" },
-            { "k": "Mix", "t": "Gemischte Episode (F31.6)", "d": "manische und depressive Symptome gleichzeitig oder im Wechsel innerhalb von Stunden, mindestens 2 Wochen" },
-            { "k": "Rapid", "t": "Rapid Cycling: mindestens 4 Episoden pro Jahr" }
-          ]
-        },
-        {
-          "id": "F31-wen", "w": "wen",
-          "q": "Wen trifft die bipolare Störung? Häufigkeit, Geschlecht, Ersterkrankung, Risiken.",
-          "mnemo": { "kind": "Merksatz", "text": "„Gleichberechtigt und früh dran“: Männer = Frauen, Beginn um die 20, ca. 1–3 von 100." },
-          "need": 4,
-          "points": [
-            { "k": "1–3 %", "t": "Lebenszeitprävalenz ca. 1–3 %" },
-            { "k": "M = F", "t": "Männer und Frauen etwa gleich häufig" },
-            { "k": "früh", "t": "Beginn früher als bei der unipolaren Depression", "d": "meist zwischen 15 und 30 Jahren" },
-            { "k": "Gene", "t": "Starke erbliche Komponente", "d": "erhöhtes Risiko bei Verwandten ersten Grades" },
-            { "k": "Suizid", "t": "Sehr hohes Suizidrisiko", "d": "besonders in depressiven und gemischten Phasen" }
-          ]
-        },
-        {
-          "id": "F31-hilft", "w": "hilft",
-          "q": "Wie wird die bipolare Störung behandelt? Nenne Akut- und Langzeittherapie.",
-          "mnemo": { "kind": "Bild", "text": "Lithium ist der Anker, der das Schiff zwischen den Polen ruhig hält. Dazu ein Logbuch (Stimmungstagebuch) und feste Wachzeiten an Deck (Schlafrhythmus)." },
-          "need": 4,
-          "points": [
-            { "k": "Li", "t": "Phasenprophylaxe mit Lithium (Mittel der 1. Wahl)", "d": "enge therapeutische Breite, regelmäßige Spiegelkontrollen; senkt das Suizidrisiko" },
-            { "k": "AK", "t": "Andere Stimmungsstabilisierer (Antikonvulsiva)", "d": "Valproat, Lamotrigin, Carbamazepin" },
-            { "k": "NL", "t": "Akute Manie: atypische Neuroleptika" },
-            { "k": "AD!", "t": "Antidepressiva nur zusammen mit einem Stimmungsstabilisierer", "d": "sonst Gefahr des Umkippens in die Manie (Switch)" },
-            { "k": "PE", "t": "Psychoedukation", "d": "Frühwarnzeichen, Stimmungstagebuch, regelmäßiger Schlaf-Wach-Rhythmus" }
-          ],
-          "more": "Zeichen einer Lithiumvergiftung: grobschlägiger Tremor, Übelkeit, Erbrechen, Durchfall, Schwindel, Gangunsicherheit (Ataxie), Verwirrtheit – sofort zum Arzt."
-        },
-        {
-          "id": "F31-dd", "w": "dd",
-          "q": "Womit kann man eine bipolare Störung verwechseln?",
-          "mnemo": { "kind": "Merksatz", "text": "„Echte Pole halten Tage bis Monate – Borderline wechselt in Stunden, Zyklothymia macht nur kleine Wellen.“" },
-          "need": 3,
-          "points": [
-            { "k": "F33", "t": "Rezidivierende (unipolare) Depression", "d": "immer nach früheren Hochphasen fragen!" },
-            { "k": "F34.0", "t": "Zyklothymia", "d": "nur leichte Schwankungen, chronisch über mindestens 2 Jahre" },
-            { "k": "F25", "t": "Schizoaffektive Störung", "d": "schizophrene und affektive Symptome gleichzeitig in derselben Episode" },
-            { "k": "F60.31", "t": "Borderline-Persönlichkeitsstörung", "d": "Stimmungswechsel innerhalb von Stunden, reaktiv auf Beziehungen" },
-            { "k": "Stoff", "t": "Substanzen und organische Ursachen", "d": "Kokain, Amphetamine, Kortison, Schilddrüse" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F32", "block": "F3", "code": "F32", "codes": ["F32"], "name": "Depressive Episode",
-      "ask": "Erzähl mir etwas zur Depression.",
-      "short": "Mindestens 2 Wochen gedrückte Stimmung, Freud- und Interessenverlust und verminderter Antrieb, dazu Zusatzsymptome. Der Schweregrad ergibt sich aus der Anzahl der Symptome.",
-      "cards": [
-        {
-          "id": "F32-haupt", "w": "woran",
-          "q": "Was sind die Hauptsymptome einer depressiven Episode – und wie lange müssen sie mindestens bestehen?",
-          "mnemo": { "kind": "Akronym", "text": "„Bei einer Depression ist der SAFT raus.“ Stimmung · Antrieb · Freude · Tage (14)" },
-          "points": [
-            { "k": "S", "t": "Stimmung gedrückt", "d": "depressiv, die meiste Zeit des Tages, kaum beeinflussbar" },
-            { "k": "A", "t": "Antrieb vermindert", "d": "erhöhte Ermüdbarkeit, schnell erschöpft" },
-            { "k": "F", "t": "Freude und Interesse verloren", "d": "auch an Dingen, die früher Spaß gemacht haben" },
-            { "k": "T", "t": "Tage: mindestens 14 (2 Wochen)" }
-          ]
-        },
-        {
-          "id": "F32-zusatz", "w": "woran",
-          "q": "Nenne die sieben Zusatzsymptome der depressiven Episode.",
-          "mnemo": { "kind": "Kernsatz", "text": "Sieben Zusatzsymptome in vier Bereichen: das Denken (Konzentration), das Ich (Selbstwert, Schuld), die Zukunft (schwarz, Suizidgedanken) und der Körper (Schlaf, Appetit)." },
-          "points": [
-            { "k": "Ich", "t": "Selbstwertgefühl und Selbstvertrauen vermindert" },
-            { "k": "Ich", "t": "Schuldgefühle, Gefühle von Wertlosigkeit" },
-            { "k": "Zukunft", "t": "Suizidgedanken oder -handlungen", "d": "auch Selbstverletzung" },
-            { "k": "Körper", "t": "Schlafstörungen" },
-            { "k": "Denken", "t": "Konzentration und Aufmerksamkeit vermindert" },
-            { "k": "Körper", "t": "Appetit vermindert" },
-            { "k": "Zukunft", "t": "Zukunft schwarz", "d": "negative und pessimistische Zukunftsperspektiven" }
-          ]
-        },
-        {
-          "id": "F32-grade", "w": "formen",
-          "q": "Wie unterscheidet die ICD-10 leichte, mittelgradige und schwere depressive Episoden?",
-          "mnemo": { "kind": "Zahlenregel", "text": "Treppe zählen: 2+2 – 2+3 – 3+4 (Haupt- plus Zusatzsymptome). Ganz oben wartet der Wahn (F32.3)." },
-          "points": [
-            { "k": "F32.0", "t": "Leicht: 2 Haupt- + 2 Zusatzsymptome", "d": "Alltag mit Mühe zu bewältigen" },
-            { "k": "F32.1", "t": "Mittelgradig: 2 Haupt- + 3–4 Zusatzsymptome", "d": "Alltag nur unter erheblichen Schwierigkeiten" },
-            { "k": "F32.2", "t": "Schwer: alle 3 Haupt- + mindestens 4 Zusatzsymptome", "d": "ohne psychotische Symptome; meist Suizidgedanken" },
-            { "k": "F32.3", "t": "Schwer mit psychotischen Symptomen", "d": "Wahn, Halluzinationen oder depressiver Stupor" }
-          ],
-          "more": "Bei leichter und mittelgradiger Episode gibt die 5. Stelle an, ob ein somatisches Syndrom vorliegt (.x0 ohne, .x1 mit)."
-        },
-        {
-          "id": "F32-soma", "w": "formen",
-          "q": "Was ist das somatische Syndrom? Nenne seine Merkmale – und wie viele müssen vorliegen?",
-          "mnemo": { "kind": "Geschichte", "text": "Um 4 Uhr früh ist sie wach (Früherwachen), morgens ist es am schlimmsten (Morgentief). Kein Appetit, das Gewicht sinkt, keine Lust auf Sex, keine Lust auf irgendwas – nichts kann sie aufheitern. Sie ist wie versteinert oder rastlos. Regel: mindestens 4 von 8, wie die 4 Uhr früh." },
-          "need": 6,
-          "points": [
-            { "k": "1", "t": "Interessen- oder Freudverlust an sonst angenehmen Aktivitäten" },
-            { "k": "2", "t": "Mangelnde emotionale Reaktion", "d": "auf freundliche Umgebung oder freudige Ereignisse" },
-            { "k": "3", "t": "Frühmorgendliches Erwachen", "d": "2 Stunden oder mehr vor der gewohnten Zeit" },
-            { "k": "4", "t": "Morgentief" },
-            { "k": "5", "t": "Psychomotorische Hemmung oder Agitiertheit", "d": "von außen beobachtbar" },
-            { "k": "6", "t": "Deutlicher Appetitverlust" },
-            { "k": "7", "t": "Gewichtsverlust", "d": "häufig 5 % oder mehr im letzten Monat" },
-            { "k": "8", "t": "Deutlicher Libidoverlust" }
-          ],
-          "more": "Mindestens 4 der 8 Merkmale müssen vorliegen. Früher hieß das „endogene“, „vitale“ oder „melancholische“ Depression."
-        },
-        {
-          "id": "F32-psychot", "w": "formen",
-          "q": "Welche psychotischen Symptome können bei einer schweren Depression (F32.3) auftreten?",
-          "mnemo": { "kind": "Merksatz", "text": "Die drei Urängste des Menschen – Seele, Körper, Geld – plus Schuld: Versündigung, Krankheit, Armut, Schuld. Der Wahn passt immer zur Stimmung (synthym)." },
-          "need": 4,
-          "points": [
-            { "k": "Schuld", "t": "Schuldwahn", "d": "„Ich habe alles verschuldet“" },
-            { "k": "Geld", "t": "Verarmungswahn", "d": "„Wir sind ruiniert“" },
-            { "k": "Körper", "t": "Hypochondrischer Wahn", "d": "„Ich habe eine unheilbare Krankheit“" },
-            { "k": "Seele", "t": "Versündigungswahn", "d": "„Ich habe gegen Gott gesündigt“" },
-            { "k": "Nichts", "t": "Nihilistischer Wahn", "d": "„Ich existiere nicht mehr“" },
-            { "k": "Stimmen", "t": "Halluzinationen", "d": "anklagende, beschimpfende Stimmen; Fäulnisgeruch" },
-            { "k": "Stupor", "t": "Depressiver Stupor", "d": "völlige Erstarrung, keine Reaktion" }
-          ]
-        },
-        {
-          "id": "F32-dd", "w": "dd",
-          "q": "Womit kann man eine depressive Episode verwechseln? Was klärst du ab, bevor du „Depression“ sagst?",
-          "mnemo": { "kind": "Akronym", "text": "Bevor du jemanden in den HADES (die Unterwelt) schickst: Hochs? · Auslöser? · Dauer? · Erkrankung des Körpers? · Substanzen?" },
-          "need": 4,
-          "points": [
-            { "k": "H", "t": "Hochs: bipolare Störung (F31)", "d": "nach früheren manischen oder hypomanen Phasen fragen" },
-            { "k": "A", "t": "Auslöser: Anpassungsstörung (F43.2) oder normale Trauer", "d": "klare Belastung als Ursache, zeitlich begrenzt" },
-            { "k": "D", "t": "Dauer: Dysthymia (F34.1)", "d": "leichter, aber mindestens 2 Jahre" },
-            { "k": "E", "t": "Erkrankung des Körpers: organische Depression (F06.3)", "d": "Schilddrüsenunterfunktion, Demenz, Parkinson, Multiple Sklerose, Hirntumor" },
-            { "k": "S", "t": "Substanzen: Alkohol, Drogen, Medikamente", "d": "z. B. Betablocker, Kortison, Interferon; Entzug" }
-          ],
-          "more": "Außerdem: Negativsymptomatik oder postschizophrene Depression (F20.4) bei Schizophrenie sowie die depressive Pseudodemenz."
-        },
-        {
-          "id": "F32-pseudo", "w": "dd",
-          "q": "Depressive Pseudodemenz oder echte Demenz – woran unterscheidest du sie?",
-          "mnemo": { "kind": "Merksatz", "text": "„Die Depressive jammert, die Demente lächelt.“ Die eine klagt über ihr Gedächtnis, die andere überspielt es." },
-          "need": 4,
-          "points": [
-            { "k": "Klage", "t": "Pseudodemenz klagt über Defizite, Demenz überspielt sie", "d": "Fassade wahren, Ausreden" },
-            { "k": "Beginn", "t": "Pseudodemenz: rascher, datierbarer Beginn · Demenz: schleichend" },
-            { "k": "Antwort", "t": "Pseudodemenz: „Weiß nicht“ · Demenz: Beinahe-Antworten, Konfabulationen" },
-            { "k": "Reihenfolge", "t": "Pseudodemenz: erst die Stimmung, dann das Gedächtnis · Demenz: umgekehrt" },
-            { "k": "Tageszeit", "t": "Pseudodemenz: Morgentief · Demenz: abends schlechter (Sundowning)" },
-            { "k": "Verlauf", "t": "Pseudodemenz bessert sich mit Behandlung der Depression, Demenz schreitet fort" }
-          ]
-        },
-        {
-          "id": "F32-wen", "w": "wen",
-          "q": "Wen trifft die Depression? Häufigkeit, Geschlecht, Alter, Risiken.",
-          "mnemo": { "kind": "Merksatz", "text": "„Jede fünfte Person – und Frauen doppelt so oft.“" },
-          "need": 4,
-          "points": [
-            { "k": "1/5", "t": "Sehr häufig: Lebenszeitprävalenz ca. 16–20 %", "d": "in Deutschland ca. 5 Millionen Betroffene pro Jahr" },
-            { "k": "2:1", "t": "Frauen etwa doppelt so häufig wie Männer" },
-            { "k": "Alter", "t": "Ersterkrankung in jedem Alter möglich, gehäuft im mittleren Erwachsenenalter" },
-            { "k": "Suizid", "t": "Stark erhöhtes Suizidrisiko", "d": "Lehrbuchzahl: 10–15 % bei schweren, wiederkehrenden Verläufen" },
-            { "k": "Rückfall", "t": "Häufig Wiederkehr", "d": "über die Hälfte erlebt weitere Episoden (dann F33)" }
-          ]
-        },
-        {
-          "id": "F32-hilft", "w": "hilft",
-          "q": "Was hilft bei einer Depression? Nenne die Behandlungsmöglichkeiten.",
-          "mnemo": { "kind": "Geschichte", "text": "Ein Tag gegen die Depression: Morgens Licht, dann Bewegung, mittags ein Gespräch, abends die Tablette, nachts wach bleiben – und wenn gar nichts hilft: Strom." },
-          "need": 5,
-          "points": [
-            { "k": "Licht", "t": "Lichttherapie", "d": "v. a. bei saisonaler (Winter-)Depression" },
-            { "k": "Bewegung", "t": "Sport und Aktivierung", "d": "Aktivitätenaufbau aus der Verhaltenstherapie" },
-            { "k": "Gespräch", "t": "Psychotherapie", "d": "KVT, interpersonelle Therapie, psychodynamische Verfahren" },
-            { "k": "Tablette", "t": "Antidepressiva (ärztlich)", "d": "ab mittelgradiger Episode; bei schwerer Episode Kombination mit Psychotherapie" },
-            { "k": "Wach", "t": "Wachtherapie (Schlafentzug)" },
-            { "k": "Strom", "t": "Elektrokrampftherapie (EKT)", "d": "bei Therapieresistenz oder psychotischer Depression" },
-            { "k": "Suizid", "t": "Suizidalität immer abklären", "d": "bei schwerer Depression oder Suizidgefahr ärztlich und ggf. stationär behandeln lassen" }
-          ],
-          "more": "Antidepressiva wirken erst nach etwa 2–4 Wochen. Der Antrieb kann sich vor der Stimmung bessern: Zu Beginn der Behandlung steigt deshalb das Suizidrisiko."
-        }
-      ]
-    },
-    {
-      "id": "F33", "block": "F3", "code": "F33", "codes": ["F33"], "name": "Rezidivierende depressive Störung",
-      "ask": "Erzähl mir etwas zur rezidivierenden depressiven Störung.",
-      "short": "Wiederholte depressive Episoden ohne manische oder hypomanische Episoden in der Vorgeschichte.",
-      "cards": [
-        {
-          "id": "F33-woran", "w": "woran",
-          "q": "Wann spricht man von einer rezidivierenden depressiven Störung? Nenne die Kriterien.",
-          "mnemo": { "kind": "Merksatz", "text": "„Re“ wie Repeat: mindestens zweimal runter – nie rauf." },
-          "need": 3,
-          "points": [
-            { "k": "2×", "t": "Mindestens 2 depressive Episoden" },
-            { "k": "nie rauf", "t": "Keine manische oder hypomanische Episode in der Vorgeschichte", "d": "sonst F31 bipolar" },
-            { "k": "Pause", "t": "Dazwischen mehrere Monate ohne deutliche Symptome", "d": "laut Forschungskriterien mindestens 2 Monate" },
-            { "k": "Dauer", "t": "Episoden dauern meist 3–12 Monate (im Mittel ca. 6)" },
-            { "k": "Code", "t": "Kodiert nach der aktuellen Episode", "d": "F33.0 leicht, .1 mittelgradig, .2 schwer, .3 schwer mit psychotischen Symptomen, .4 remittiert" }
-          ],
-          "more": "Auch nach vielen depressiven Episoden kann noch eine Manie auftreten – dann ändert sich die Diagnose zu F31."
-        },
-        {
-          "id": "F33-hilft", "w": "hilft",
-          "q": "Wie beugt man bei rezidivierender Depression Rückfällen vor?",
-          "mnemo": { "kind": "Bild", "text": "Nach dem Sturm nicht gleich das Dach abbauen: Medikament weiter (Erhaltung), langfristig sichern (Prophylaxe), Wetterbericht lesen (Frühwarnzeichen), Haus stabiler bauen (Psychotherapie)." },
-          "need": 3,
-          "points": [
-            { "k": "Erhaltung", "t": "Erhaltungstherapie", "d": "Antidepressivum nach Besserung noch mehrere Monate weiter (ca. 4–9 Monate)" },
-            { "k": "Prophylaxe", "t": "Langfristige Rezidivprophylaxe", "d": "Antidepressivum oder Lithium über Jahre" },
-            { "k": "Therapie", "t": "Psychotherapie zur Rückfallvorbeugung", "d": "KVT, achtsamkeitsbasierte kognitive Therapie (MBCT)" },
-            { "k": "Frühwarn", "t": "Psychoedukation: Frühwarnzeichen kennen", "d": "Schlaf, Rückzug, Grübeln" }
-          ],
-          "more": "Faustregel aus der Lehre: Das Rückfallrisiko steigt mit jeder Episode (nach 1 Episode ca. 50 %, nach 3 Episoden ca. 90 %)."
-        }
-      ]
-    },
-    {
-      "id": "F34", "block": "F3", "code": "F34", "codes": ["F34"], "name": "Anhaltende affektive Störungen (Zyklothymia, Dysthymia)",
-      "ask": "Erzähl mir etwas zu den anhaltenden affektiven Störungen.",
-      "short": "Chronische (mindestens 2 Jahre), meist leichtere Stimmungsstörungen: Dysthymia (dauerhaft leicht gedrückt) und Zyklothymia (dauerhaft leicht schwankend).",
-      "cards": [
-        {
-          "id": "F34-was", "w": "was",
-          "q": "Was haben die anhaltenden affektiven Störungen gemeinsam, und welche zwei Formen gibt es?",
-          "mnemo": { "kind": "Bild", "text": "Wetter statt Sturm: Die Dysthymia ist Dauer-Nieselregen, die Zyklothymia ist Aprilwetter – beides mindestens 2 Jahre, aber nie ein richtiger Sturm." },
-          "points": [
-            { "k": "2 J", "t": "Anhaltend: mindestens 2 Jahre" },
-            { "k": "leicht", "t": "Leichter als eine depressive oder manische Episode", "d": "erfüllt deren Kriterien nicht (oder kaum)" },
-            { "k": "F34.0", "t": "Zyklothymia: anhaltend instabile Stimmung", "d": "viele Phasen leichter Depression und leicht gehobener Stimmung" },
-            { "k": "F34.1", "t": "Dysthymia: chronisch leicht depressive Verstimmung" }
-          ],
-          "more": "Beide beginnen oft früh (Jugend, frühes Erwachsenenalter) und verursachen trotz der leichten Ausprägung viel Leid."
-        },
-        {
-          "id": "F34-dysthymia", "w": "woran",
-          "q": "Woran erkennst du eine Dysthymia?",
-          "mnemo": { "kind": "Bild", "text": "Dauer-Nieselregen: nie Sturm, aber zwei Jahre kein Sonnenschein. Und manchmal zieht doch ein Gewitter auf (Double Depression)." },
-          "need": 3,
-          "points": [
-            { "k": "2 J", "t": "Chronisch depressive Verstimmung über mindestens 2 Jahre" },
-            { "k": "leicht", "t": "Nie schwer genug für eine rezidivierende depressive Störung" },
-            { "k": "Alltag", "t": "Müde, freudlos, grübelnd, alles ist Anstrengung – der Alltag wird aber meist bewältigt", "d": "zwischendurch Tage oder Wochen, an denen es besser geht" },
-            { "k": "Double", "t": "Double Depression", "d": "auf die Dysthymia setzt eine depressive Episode auf" }
-          ],
-          "more": "Alte Begriffe: „neurotische Depression“, „depressive Neurose“, „depressive Persönlichkeit“. Behandlung: Psychotherapie (z. B. CBASP, speziell für chronische Depression) und Antidepressiva."
-        },
-        {
-          "id": "F34-zyklothymia", "w": "woran",
-          "q": "Woran erkennst du eine Zyklothymia, und wie grenzt du sie von der bipolaren Störung ab?",
-          "mnemo": { "kind": "Bild", "text": "Zyklus mit kleinen Wellen: Mini-Hochs und Mini-Tiefs über 2 Jahre – nie eine Sturmflut (sonst bipolar)." },
-          "need": 3,
-          "points": [
-            { "k": "Wellen", "t": "Anhaltende Instabilität der Stimmung", "d": "zahlreiche Phasen leichter Depression und leicht gehobener Stimmung" },
-            { "k": "2 J", "t": "Mindestens 2 Jahre" },
-            { "k": "nie voll", "t": "Keine Phase erfüllt die Kriterien einer Manie oder depressiven Episode", "d": "sonst bipolare Störung" },
-            { "k": "Verlauf", "t": "Beginn meist im frühen Erwachsenenalter, chronischer Verlauf", "d": "häufig bei Verwandten von Menschen mit bipolarer Störung; Übergang in eine bipolare Störung möglich" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F38", "block": "F3", "code": "F38/F39", "codes": ["F38", "F39"], "name": "Andere affektive Störungen",
-      "ask": "Welche anderen affektiven Störungen kennst du?",
-      "short": "Restkategorien: gemischte affektive Episode, rezidivierende kurze depressive Störung, nicht näher bezeichnete affektive Störung.",
-      "cards": [
-        {
-          "id": "F38-was", "w": "formen",
-          "q": "Was verbirgt sich hinter F38 und F39?",
-          "mnemo": { "kind": "Bild", "text": "Die Resteschublade: einmal gemischt (F38.0), immer wieder kurz (F38.1), unklar (F39)." },
-          "need": 2,
-          "points": [
-            { "k": "F38.0", "t": "Gemischte affektive Episode", "d": "einzelne Episode mit gemischten oder rasch wechselnden Symptomen, mindestens 2 Wochen" },
-            { "k": "F38.1", "t": "Rezidivierende kurze depressive Störung", "d": "etwa einmal im Monat über ein Jahr kurze depressive Episoden, meist 2–3 Tage (unter 2 Wochen)" },
-            { "k": "F39", "t": "Nicht näher bezeichnete affektive Störung" }
-          ]
-        }
-      ]
+     "ref": "ICD-10-GM F30-F39",
+     "zitat": "Die meisten dieser Störungen neigen zu Rückfällen"
     }
-  ]
+   ],
+   "cards": [
+    {
+     "id": "F3-gliederung",
+     "w": "gliederung",
+     "q": "Welche Kategorien gehören zum Block F30–F39?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Reihenfolge erzählt eine Geschichte: einmal hoch (F30), hoch und runter (F31), einmal runter (F32), immer wieder runter (F33), jahrelang (F34) – und der Rest (F38, F39)."
+     },
+     "need": 6,
+     "points": [
+      {
+       "k": "F30",
+       "t": "Manische Episode – nur für eine einzelne Episode",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30",
+         "zitat": "Manische Episode … Alle Untergruppen dieser Kategorie dürfen nur für eine einzelne Episode verwendet werden"
+        }
+       ]
+      },
+      {
+       "k": "F31",
+       "t": "Bipolare affektive Störung – mindestens zwei Episoden, mal gehoben, mal gesenkt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "Bipolare affektive Störung … wenigstens zwei Episoden … einmal in gehobener Stimmung … dann wieder in einer Stimmungssenkung"
+        }
+       ]
+      },
+      {
+       "k": "F32",
+       "t": "Depressive Episode – die rezidivierende Störung ist hier ausgeschlossen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Depressive Episode … rezidivierende depressive Störung"
+        }
+       ]
+      },
+      {
+       "k": "F33",
+       "t": "Rezidivierende depressive Störung – wiederholte depressive Episoden",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Rezidivierende depressive Störung … wiederholte depressive Episoden"
+        }
+       ]
+      },
+      {
+       "k": "F34",
+       "t": "Anhaltende affektive Störungen – jahrelang",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "Anhaltende affektive Störungen … jahrelang"
+        }
+       ]
+      },
+      {
+       "k": "F38",
+       "t": "Andere affektive Störungen – Restkategorie",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38",
+         "zitat": "Andere affektive Störungen … Restkategorie"
+        }
+       ]
+      },
+      {
+       "k": "F39",
+       "t": "Nicht näher bezeichnete affektive Störung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F39",
+         "zitat": "Nicht näher bezeichnete affektive Störung"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F3-gemeinsam",
+     "w": "was",
+     "q": "Was haben die affektiven Störungen laut ICD-10-GM gemeinsam?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Stimmung kippt – nach unten oder oben –, die Aktivität zieht meist mit, das meiste andere folgt daraus. Es kommt oft wieder, und der Beginn hängt oft mit Belastungen zusammen. Und die ICD trennt einzelne Episoden von Störungen."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Stimmung",
+       "t": "Hauptsymptom: Veränderung von Stimmung oder Affektivität – zur Depression (mit oder ohne Angst) oder zur gehobenen Stimmung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30-F39",
+         "zitat": "deren Hauptsymptome in einer Veränderung der Stimmung oder der Affektivität entweder zur Depression - mit oder ohne begleitende(r) Angst - oder zur gehobenen Stimmung bestehen"
+        }
+       ]
+      },
+      {
+       "k": "Aktivität",
+       "t": "Meist begleitet von einer Veränderung des allgemeinen Aktivitätsniveaus",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30-F39",
+         "zitat": "Dieser Stimmungswechsel wird meist von einer Veränderung des allgemeinen Aktivitätsniveaus begleitet"
+        }
+       ]
+      },
+      {
+       "k": "Folge",
+       "t": "Die meisten anderen Symptome beruhen darauf oder sind daraus leicht zu verstehen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30-F39",
+         "zitat": "Die meisten anderen Symptome beruhen hierauf oder sind im Zusammenhang mit dem Stimmungs- und Aktivitätswechsel leicht zu verstehen"
+        }
+       ]
+      },
+      {
+       "k": "Rückfall",
+       "t": "Die meisten neigen zu Rückfällen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30-F39",
+         "zitat": "Die meisten dieser Störungen neigen zu Rückfällen"
+        }
+       ]
+      },
+      {
+       "k": "Belastung",
+       "t": "Der Beginn einer Episode hängt oft mit belastenden Ereignissen oder Situationen zusammen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30-F39",
+         "zitat": "Der Beginn der einzelnen Episoden ist oft mit belastenden Ereignissen oder Situationen in Zusammenhang zu bringen"
+        }
+       ]
+      },
+      {
+       "k": "Episode/Störung",
+       "t": "Unterschieden werden einzelne Episoden und Störungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "Es wird zwischen einzelnen Episoden und Störungen unterschieden",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F3-zugehoerig",
+     "w": "gliederung",
+     "q": "Gehören diese Diagnosen zu den affektiven Störungen: Hypomanie, Zyklothymia, ADHS, Entzugssyndrom mit Delir, Somatisierungsstörung?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Hypomanie und Zyklothymia sind Stimmungsstörungen und gehören dazu – ADHS, Entzugssyndrom mit Delir und Somatisierungsstörung nicht."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Hypomanie",
+       "t": "Hypomanie: ja",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 8",
+         "zitat": "Hypomanie",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "Hypomanie"
+        }
+       ]
+      },
+      {
+       "k": "Zyklothymia",
+       "t": "Zyklothymia: ja",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 8",
+         "zitat": "Zyklothymia",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "Zyklothymia"
+        }
+       ]
+      },
+      {
+       "k": "ADHS",
+       "t": "ADHS: nein",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 8",
+         "zitat": "Aufmerksamkeitsdefizit/Hyperaktivitätsstörung (ADHS)",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Entzug",
+       "t": "Entzugssyndrom mit Delir: nein",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 8",
+         "zitat": "Entzugssyndrom mit Delir",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Somatisierung",
+       "t": "Somatisierungsstörung: nein",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 8",
+         "zitat": "Somatisierungsstörung",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F3-dauer",
+     "w": "dauer",
+     "q": "Welche Zeitangaben macht die ICD-10-GM bei den affektiven Störungen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Episoden der rezidivierenden Depression dauern Wochen bis Monate, anhaltende Störungen Jahre, für die Remission zählen die letzten Monate. Mindestens drei Monate verlangt die depressive Episode nicht."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Wochen–Monate",
+       "t": "Episoden der rezidivierenden depressiven Störung: wenige Wochen bis viele Monate",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "die Dauer reicht von wenigen Wochen bis zu vielen Monaten"
+        }
+       ]
+      },
+      {
+       "k": "Jahre",
+       "t": "Anhaltende affektive Störungen: jahrelang, manchmal den größeren Teil des Erwachsenenlebens",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "Da sie jahrelang, manchmal den größeren Teil des Erwachsenenlebens, andauern"
+        }
+       ]
+      },
+      {
+       "k": "Dysthymia",
+       "t": "Dysthymia: wenigstens mehrere Jahre",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "eine chronische, wenigstens mehrere Jahre andauernde depressive Verstimmung"
+        }
+       ]
+      },
+      {
+       "k": "Remission",
+       "t": "Remittiert: in den letzten Monaten keine deutliche Stimmungsstörung (bipolar) bzw. keine depressiven Symptome (rezidivierend)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.7",
+         "zitat": "in den letzten Monaten und gegenwärtig besteht keine deutliche Störung der Stimmung"
+        },
+        {
+         "ref": "ICD-10-GM F33.4",
+         "zitat": "in den letzten Monaten bestehen keine depressiven Symptome"
+        }
+       ]
+      },
+      {
+       "k": "nicht 3 Monate",
+       "t": "Depressive Episode: Für die Diagnose werden nicht mindestens drei Monate verlangt",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 17",
+         "zitat": "Für die Diagnose einer depressiven Episode wird eine Dauer von mindestens drei Monaten verlangt",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "overview": true
+  },
+  {
+   "id": "F30-manie",
+   "block": "F3",
+   "code": "F30",
+   "codes": [
+    "F30"
+   ],
+   "name": "Manische Episode",
+   "ask": "Erzähl mir etwas zur manischen Episode.",
+   "short": "Einzelne Episode mit gehobener Stimmung und vermehrtem Antrieb – als Hypomanie, Manie ohne oder Manie mit psychotischen Symptomen. Wer früher schon eine affektive Episode hatte, wird unter bipolarer Störung (F31) kodiert.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F30",
+     "zitat": "Alle Untergruppen dieser Kategorie dürfen nur für eine einzelne Episode verwendet werden"
+    },
+    {
+     "ref": "ICD-10-GM F30.1",
+     "zitat": "Die gehobene Stimmung ist mit vermehrtem Antrieb verbunden"
+    },
+    {
+     "ref": "ICD-10-GM F30.0",
+     "zitat": "Hypomanie"
+    },
+    {
+     "ref": "ICD-10-GM F30.1",
+     "zitat": "Manie ohne psychotische Symptome"
+    },
+    {
+     "ref": "ICD-10-GM F30.2",
+     "zitat": "Manie mit psychotischen Symptomen"
+    },
+    {
+     "ref": "ICD-10-GM F30",
+     "zitat": "Hypomanische oder manische Episoden bei Betroffenen, die früher eine oder mehrere affektive (depressive, hypomanische, manische oder gemischte) Episoden hatten, sind unter bipolarer affektiver Störung (F31.-) zu klassifizieren"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F30-woran",
+     "w": "woran",
+     "q": "Woran erkennst du eine Manie (ohne psychotische Symptome)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Alles läuft nach oben und nach außen: Die Stimmung hebt ab, der Antrieb zieht nach, die Aufmerksamkeit fliegt davon, das Selbstbild bläht sich auf, die Hemmungen fallen."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Stimmung",
+       "t": "Stimmung situationsinadäquat gehoben – zwischen sorgloser Heiterkeit und fast unkontrollierbarer Erregung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Die Stimmung ist situationsinadäquat gehoben und kann zwischen sorgloser Heiterkeit und fast unkontrollierbarer Erregung schwanken"
+        }
+       ]
+      },
+      {
+       "k": "Antrieb",
+       "t": "Vermehrter Antrieb – Überaktivität, Rededrang, vermindertes Schlafbedürfnis",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Die gehobene Stimmung ist mit vermehrtem Antrieb verbunden, dies führt zu Überaktivität, Rededrang und vermindertem Schlafbedürfnis"
+        }
+       ]
+      },
+      {
+       "k": "Aufmerksamkeit",
+       "t": "Aufmerksamkeit lässt sich nicht aufrechterhalten, oft starke Ablenkbarkeit",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Die Aufmerksamkeit kann nicht mehr aufrechterhalten werden, es kommt oft zu starker Ablenkbarkeit"
+        }
+       ]
+      },
+      {
+       "k": "Selbstbild",
+       "t": "Selbsteinschätzung oft weit überhöht – Größenideen, übertriebener Optimismus",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Die Selbsteinschätzung ist mit Größenideen oder übertriebenem Optimismus häufig weit überhöht"
+        }
+       ]
+      },
+      {
+       "k": "Hemmungen",
+       "t": "Verlust sozialer Hemmungen – leichtsinniges, rücksichtsloses, unpassendes, persönlichkeitsfremdes Verhalten",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Der Verlust normaler sozialer Hemmungen kann zu einem leichtsinnigen, rücksichtslosen oder in Bezug auf die Umstände unpassenden und persönlichkeitsfremden Verhalten führen"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F30-typisch",
+     "w": "woran",
+     "q": "Welche Symptome sind laut Prüfung typisch für eine Manie – und welche nicht?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Die Manie zieht nach oben und nach außen: getrieben, distanzlos, redselig, im Denken formal gestört, wenig Schlaf. Was nach unten zieht (Verzweiflung, Panik) oder mehr Schlaf verlangt, gehört nicht dazu."
+     },
+     "need": 5,
+     "points": [
+      {
+       "k": "Getrieben",
+       "t": "Typisch: innere Getriebenheit, vermehrte Aktivität, psychomotorische Unruhe",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 25",
+         "zitat": "Innere Getriebenheit, vermehrte Aktivität",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 10",
+         "zitat": "Psychomotorische Unruhe",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Distanzlos",
+       "t": "Typisch: unangepasstes, distanzloses Verhalten",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 25",
+         "zitat": "Unangepasstes, distanzloses Verhalten",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 10",
+         "zitat": "Distanzloses Verhalten",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Rededrang",
+       "t": "Typisch: ausgeprägter Rededrang",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 25",
+         "zitat": "Ausgeprägter Rededrang",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Denken",
+       "t": "Typisch: formale Denkstörungen treten in manischen Phasen häufig auf",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 24",
+         "zitat": "Formale Denkstörungen treten häufig in manischen Phasen auf",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Schlaf",
+       "t": "Nicht typisch: gesteigertes Schlafbedürfnis mit Tag-Nacht-Umkehr – das Schlafbedürfnis ist vermindert",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 25",
+         "zitat": "Gesteigertes Schlafbedürfnis mit Tag-Nacht-Umkehr",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 10",
+         "zitat": "Tag-Nacht-Umkehr mit gesteigertem Schlafbedürfnis am Tag",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "vermindertem Schlafbedürfnis"
+        }
+       ]
+      },
+      {
+       "k": "Tief",
+       "t": "Nicht typisch: Stimmungsschwankungen mit Niedergeschlagenheit und Verzweiflung („himmelhochjauchzend, zu Tode betrübt“)",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 25",
+         "zitat": "Stimmungsschwankungen mit Niedergeschlagenheit und Verzweiflung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 10",
+         "zitat": "Stimmungsschwankungen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Panik",
+       "t": "Nicht typisch: Panikattacken",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 10",
+         "zitat": "Panikattacken",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F30-formen",
+     "w": "formen",
+     "q": "Welche Formen der manischen Episode unterscheidet die ICD-10-GM?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Hypo heißt „unter“: Die Hypomanie bleibt unter der Manie – nur leicht gehoben. Darüber die Manie, und ganz oben kommen Wahn oder Halluzinationen dazu. Alle drei gelten nur für eine einzelne Episode."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Hypo",
+       "t": "F30.0 Hypomanie: anhaltend leicht gehobene Stimmung, gesteigerter Antrieb und Aktivität",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "Hypomanie … eine anhaltende, leicht gehobene Stimmung, gesteigerten Antrieb und Aktivität"
+        }
+       ]
+      },
+      {
+       "k": "ohne",
+       "t": "F30.1 Manie ohne psychotische Symptome: situationsinadäquat gehobene Stimmung mit vermehrtem Antrieb",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.1",
+         "zitat": "Manie ohne psychotische Symptome … Die Stimmung ist situationsinadäquat gehoben … Die gehobene Stimmung ist mit vermehrtem Antrieb verbunden"
+        }
+       ]
+      },
+      {
+       "k": "mit",
+       "t": "F30.2 Manie mit psychotischen Symptomen: zusätzlich Wahn (zumeist Größenwahn) oder Halluzinationen (zumeist Stimmen)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.2",
+         "zitat": "Manie mit psychotischen Symptomen … Zusätzlich zu dem unter F30.1 beschriebenen klinischen Bild treten Wahn (zumeist Größenwahn) oder Halluzinationen (zumeist Stimmen, die unmittelbar zum Betroffenen sprechen) auf"
+        }
+       ]
+      },
+      {
+       "k": "einzeln",
+       "t": "Alle Unterformen nur für eine einzelne Episode",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30",
+         "zitat": "Alle Untergruppen dieser Kategorie dürfen nur für eine einzelne Episode verwendet werden"
+        }
+       ]
+      }
+     ],
+     "more": "Daneben gibt es F30.8 „Sonstige manische Episoden“ und F30.9 „Manische Episode, nicht näher bezeichnet“ (inkl. Manie o.n.A.).",
+     "more_src": [
+      {
+       "ref": "ICD-10-GM F30.8",
+       "zitat": "Sonstige manische Episoden"
+      },
+      {
+       "ref": "ICD-10-GM F30.9",
+       "zitat": "Manische Episode, nicht näher bezeichnet … Manie o.n.A."
+      }
+     ]
+    },
+    {
+     "id": "F30-hypomanie",
+     "w": "woran",
+     "q": "Was kennzeichnet die Hypomanie (F30.0), und wo liegt die Grenze zur Manie?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Hypomanie ist die Manie mit angezogener Handbremse: gehoben, gesellig, gesprächig oder gereizt – aber Beruf und soziales Umfeld halten noch, und Wahn oder Halluzinationen fehlen."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "leicht gehoben",
+       "t": "Anhaltend leicht gehobene Stimmung, gesteigerter Antrieb und Aktivität, in der Regel auffallendes Wohlbefinden und Leistungsfähigkeit",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "eine anhaltende, leicht gehobene Stimmung, gesteigerten Antrieb und Aktivität und in der Regel auch ein auffallendes Gefühl von Wohlbefinden und körperlicher und seelischer Leistungsfähigkeit"
+        }
+       ]
+      },
+      {
+       "k": "gesellig",
+       "t": "Häufig: gesellig, gesprächig, übermäßig vertraulich, gesteigerte Libido, vermindertes Schlafbedürfnis",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "Gesteigerte Geselligkeit, Gesprächigkeit, übermäßige Vertraulichkeit, gesteigerte Libido und vermindertes Schlafbedürfnis sind häufig vorhanden"
+        }
+       ]
+      },
+      {
+       "k": "Grenze",
+       "t": "Aber nicht so ausgeprägt, dass es zum Abbruch der Berufstätigkeit oder zu sozialer Ablehnung führt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "aber nicht in dem Ausmaß, dass sie zu einem Abbruch der Berufstätigkeit oder zu sozialer Ablehnung führen"
+        }
+       ]
+      },
+      {
+       "k": "gereizt",
+       "t": "Statt euphorischer Geselligkeit auch möglich: Reizbarkeit, Selbstüberschätzung, flegelhaftes Verhalten",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "Reizbarkeit, Selbstüberschätzung und flegelhaftes Verhalten können an die Stelle der häufigen euphorischen Geselligkeit treten"
+        }
+       ]
+      },
+      {
+       "k": "kein Wahn",
+       "t": "Keine Halluzinationen, kein Wahn",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.0",
+         "zitat": "Die Störungen der Stimmung und des Verhaltens werden nicht von Halluzinationen oder Wahn begleitet"
+        }
+       ]
+      },
+      {
+       "k": "nicht traurig",
+       "t": "Eine hypomanische Phase ist nicht von Traurigkeit geprägt",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 23",
+         "zitat": "Eine hypomanische Phase ist von Traurigkeit geprägt",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F30-psychotisch",
+     "w": "woran",
+     "q": "Was kennzeichnet die Manie mit psychotischen Symptomen (F30.2)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Psychotisch wird die Manie, wenn Wahn (meist Größenwahn) oder Halluzinationen (meist Stimmen, die direkt zum Betroffenen sprechen) dazukommen – im Extrem ist keine normale Kommunikation mehr möglich. Größenwahn ist häufig, aber kein Muss."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Größenwahn",
+       "t": "Zusätzlich zum Bild der Manie: Wahn, zumeist Größenwahn",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.2",
+         "zitat": "Zusätzlich zu dem unter F30.1 beschriebenen klinischen Bild treten Wahn (zumeist Größenwahn)"
+        }
+       ]
+      },
+      {
+       "k": "Stimmen",
+       "t": "Oder Halluzinationen, zumeist Stimmen, die unmittelbar zum Betroffenen sprechen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.2",
+         "zitat": "oder Halluzinationen (zumeist Stimmen, die unmittelbar zum Betroffenen sprechen)"
+        }
+       ]
+      },
+      {
+       "k": "unzugänglich",
+       "t": "Erregung, körperliche Aktivität und Ideenflucht können so extrem sein, dass der Betroffene für normale Kommunikation unzugänglich wird",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.2",
+         "zitat": "Die Erregung, die ausgeprägte körperliche Aktivität und die Ideenflucht können so extrem sein, dass der Betroffene für eine normale Kommunikation unzugänglich wird"
+        }
+       ]
+      },
+      {
+       "k": "Inkl.",
+       "t": "Eingeschlossen: synthyme und parathyme psychotische Symptome, manischer Stupor",
+       "src": [
+        {
+         "ref": "ICD-10-GM F30.2",
+         "zitat": "Manie mit parathymen psychotischen Symptomen … Manie mit synthymen psychotischen Symptomen … Manischer Stupor"
+        }
+       ]
+      },
+      {
+       "k": "kein Muss",
+       "t": "Größenwahn muss bei einer manischen Episode nicht auftreten",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 27",
+         "zitat": "Bei einer manischen Episode muss Größenwahn auftreten",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F30-dd",
+     "w": "dd",
+     "q": "Ein Mensch ist überaktiv, sorglos heiter, distanzlos und unkonzentriert – ohne Krankheitsgefühl. Woran musst du differenzialdiagnostisch denken?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Bevor du „Manie“ sagst: Kopf (Stirnhirntumor), Körper (neurologische oder Stoffwechselerkrankung), Stoff (Kokain, Amphetamine) – und die Vorgeschichte (frühere Episode → bipolar)."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Vorgeschichte",
+       "t": "Manische Episode im Rahmen einer bipolaren Störung – gab es früher schon eine affektive Episode, wird unter F31 kodiert",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 17",
+         "zitat": "Manische Episode im Rahmen einer bipolaren affektiven Störung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F30",
+         "zitat": "Hypomanische oder manische Episoden bei Betroffenen, die früher eine oder mehrere affektive (depressive, hypomanische, manische oder gemischte) Episoden hatten, sind unter bipolarer affektiver Störung (F31.-) zu klassifizieren"
+        }
+       ]
+      },
+      {
+       "k": "Kopf",
+       "t": "Hirntumor im Bereich des Stirnhirns",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 17",
+         "zitat": "Hirntumor (im Bereich des Stirnhirns)",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Körper",
+       "t": "Neurologische System- oder Stoffwechselerkrankung",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 17",
+         "zitat": "Neurologische System- oder Stoffwechselerkrankung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Stoff",
+       "t": "Stimulanzienmissbrauch (Kokain- oder Amphetamintyp)",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 17",
+         "zitat": "Stimulanzienmissbrauch (Drogenmissbrauch vom Kokain- oder Amphetamintyp)",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F30-antrieb",
+     "w": "extra",
+     "q": "Wo wird laut Prüfung eine Antriebsenthemmung (unkontrollierte Steigerung des Antriebs) beobachtet – und wo nicht?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Enthemmen können die Krankheit selbst (Manie), das Gehirn (organisch) und Stoffe (Amphetamine, Alkohol) – die Dysthymia gehört nicht dazu."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Manie",
+       "t": "Bei Manie",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 17",
+         "zitat": "bei Manie",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "organisch",
+       "t": "Bei organischen psychischen Störungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 17",
+         "zitat": "bei organischen psychischen Störungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Amphetamine",
+       "t": "Nach Einnahme von Substanzen des Amphetamintyps",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 17",
+         "zitat": "nach Einnahme von Substanzen des Amphetamintyps",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Alkohol",
+       "t": "Nach Einnahme von Alkohol",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 17",
+         "zitat": "nach Einnahme von Alkohol",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht Dysthymia",
+       "t": "Nicht bei Dysthymia",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 17",
+         "zitat": "bei Dysthymia",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F31-bipolar",
+   "block": "F3",
+   "code": "F31",
+   "codes": [
+    "F31"
+   ],
+   "name": "Bipolare affektive Störung",
+   "ask": "Erzähl mir etwas zur bipolaren affektiven Störung.",
+   "short": "Mindestens zwei Episoden mit deutlich gestörter Stimmung und Aktivität: einmal gehoben (Hypomanie oder Manie), dann wieder gesenkt (Depression). Auch wiederholte hypomanische oder manische Episoden gelten als bipolar.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F31",
+     "zitat": "wenigstens zwei Episoden charakterisiert ist, in denen Stimmung und Aktivitätsniveau des Betroffenen deutlich gestört sind … einmal in gehobener Stimmung, vermehrtem Antrieb und Aktivität (Hypomanie oder Manie), dann wieder in einer Stimmungssenkung und vermindertem Antrieb und Aktivität (Depression) … Wiederholte hypomanische oder manische Episoden sind ebenfalls als bipolar zu klassifizieren"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F31-was",
+     "w": "was",
+     "q": "Was ist eine bipolare affektive Störung nach ICD-10-GM?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Bi-polar = zwei Pole: mindestens zwei Episoden, oben (Hypomanie/Manie) und unten (Depression). Auch wer immer wieder nur nach oben ausschlägt, gilt als bipolar."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "2 Episoden",
+       "t": "Mindestens zwei Episoden mit deutlich gestörter Stimmung und Aktivität",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "wenigstens zwei Episoden charakterisiert ist, in denen Stimmung und Aktivitätsniveau des Betroffenen deutlich gestört sind"
+        }
+       ]
+      },
+      {
+       "k": "oben",
+       "t": "Einmal gehoben: Stimmung, Antrieb und Aktivität gesteigert (Hypomanie oder Manie)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "einmal in gehobener Stimmung, vermehrtem Antrieb und Aktivität (Hypomanie oder Manie)"
+        }
+       ]
+      },
+      {
+       "k": "unten",
+       "t": "Dann wieder gesenkt: Stimmung, Antrieb und Aktivität vermindert (Depression)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "dann wieder in einer Stimmungssenkung und vermindertem Antrieb und Aktivität (Depression)"
+        }
+       ]
+      },
+      {
+       "k": "nur oben",
+       "t": "Auch wiederholte hypomanische oder manische Episoden gelten als bipolar",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "Wiederholte hypomanische oder manische Episoden sind ebenfalls als bipolar zu klassifizieren"
+        }
+       ]
+      },
+      {
+       "k": "Diagnose",
+       "t": "Die Diagnose kann nach je einer depressiven und einer manischen oder hypomanischen Phase gestellt werden",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 17",
+         "zitat": "Die Diagnose einer bipolaren Störung kann nach Feststellung je einer depressiven und einer manischen oder hypomanischen Phase gestellt werden",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-anamnese",
+     "w": "woran",
+     "q": "Was muss in der Vorgeschichte stehen, damit eine aktuelle Episode als bipolar kodiert wird?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Oben reicht irgendeine frühere Episode. Unten muss früher schon ein Hoch eindeutig diagnostiziert sein – also bei jeder Depression nach Hochs fragen. Und wer bei rezidivierender Depression eine Manie bekommt, wird umkodiert."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "jetzt oben",
+       "t": "Gegenwärtig (hypo)manisch: mindestens eine weitere affektive Episode in der Anamnese – hypomanisch, manisch, depressiv oder gemischt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.0",
+         "zitat": "hatte wenigstens eine weitere affektive Episode (hypomanisch, manisch, depressiv oder gemischt) in der Anamnese"
+        },
+        {
+         "ref": "ICD-10-GM F30",
+         "zitat": "Hypomanische oder manische Episoden bei Betroffenen, die früher eine oder mehrere affektive (depressive, hypomanische, manische oder gemischte) Episoden hatten, sind unter bipolarer affektiver Störung (F31.-) zu klassifizieren"
+        }
+       ]
+      },
+      {
+       "k": "jetzt unten",
+       "t": "Gegenwärtig depressiv: mindestens eine eindeutig diagnostizierte hypomanische, manische oder gemischte Episode in der Anamnese",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.3",
+         "zitat": "hatte wenigstens eine eindeutig diagnostizierte hypomanische, manische oder gemischte Episode in der Anamnese"
+        }
+       ]
+      },
+      {
+       "k": "fragen",
+       "t": "Bei jeder Depression nach einer früheren (hypo)manischen Episode fragen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 3",
+         "zitat": "Bei jeder Depression sollte nach einer vorherigen (hypo-)manischen Episode gefragt werden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "umkodieren",
+       "t": "Tritt bei rezidivierender depressiver Störung eine manische Episode auf: Diagnose in bipolar ändern",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Bei Auftreten einer manischen Episode ist die Diagnose in bipolare affektive Störung zu ändern (F31.-)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-formen",
+     "w": "formen",
+     "q": "Wie unterteilt die ICD-10-GM die bipolare Störung nach der gegenwärtigen Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die vierte Stelle sagt, wo der Patient gerade steht: oben (.0–.2, von hypomanisch bis psychotisch-manisch), unten (.3–.5, von leicht bis psychotisch-depressiv), beides zugleich (.6), ruhig (.7)."
+     },
+     "need": 5,
+     "points": [
+      {
+       "k": ".0",
+       "t": "F31.0 gegenwärtig hypomanisch",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.0",
+         "zitat": "Bipolare affektive Störung, gegenwärtig hypomanische Episode"
+        }
+       ]
+      },
+      {
+       "k": ".1/.2",
+       "t": "F31.1/F31.2 gegenwärtig manisch – ohne bzw. mit psychotischen Symptomen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.1",
+         "zitat": "gegenwärtig manische Episode ohne psychotische Symptome"
+        },
+        {
+         "ref": "ICD-10-GM F31.2",
+         "zitat": "gegenwärtig manische Episode mit psychotischen Symptomen"
+        }
+       ]
+      },
+      {
+       "k": ".3",
+       "t": "F31.3 gegenwärtig leicht oder mittelgradig depressiv",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.3",
+         "zitat": "gegenwärtig leichte oder mittelgradige depressive Episode"
+        }
+       ]
+      },
+      {
+       "k": ".4/.5",
+       "t": "F31.4/F31.5 gegenwärtig schwer depressiv – ohne bzw. mit psychotischen Symptomen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.4",
+         "zitat": "gegenwärtig schwere depressive Episode ohne psychotische Symptome"
+        },
+        {
+         "ref": "ICD-10-GM F31.5",
+         "zitat": "gegenwärtig schwere depressive Episode mit psychotischen Symptomen"
+        }
+       ]
+      },
+      {
+       "k": ".6",
+       "t": "F31.6 gegenwärtig gemischt: Kombination oder rascher Wechsel manischer und depressiver Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.6",
+         "zitat": "zeigt gegenwärtig entweder eine Kombination oder einen raschen Wechsel von manischen und depressiven Symptomen"
+        }
+       ]
+      },
+      {
+       "k": ".7",
+       "t": "F31.7 gegenwärtig remittiert – auch Remission unter prophylaktischer Behandlung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.7",
+         "zitat": "gegenwärtig remittiert … Auch Remissionen während einer prophylaktischen Behandlung sollen hier kodiert werden"
+        }
+       ]
+      },
+      {
+       "k": ".8",
+       "t": "F31.8 Sonstige – u. a. Bipolar-II-Störung, rezidivierende manische Episoden o.n.A.",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.8",
+         "zitat": "Bipolar-II-Störung … Rezidivierende manische Episoden o.n.A."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-abgrenzen",
+     "w": "dd",
+     "q": "Was schließt eine bipolare Störung aus – und was nicht?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Psychotische Symptome (auch Stimmen), psychosomatische Beschwerden oder eine Persönlichkeitsstörung schließen die bipolare Störung nicht aus, und parathyme Inhalte grenzen die bipolare nicht von der unipolaren Depression ab. Ausgeschlossen (anders kodiert) sind die einzelne manische Episode (F30) und die Zyklothymia (F34.0)."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Psychose",
+       "t": "Psychotische Symptome sind an beiden Polen möglich – akustische Halluzinationen sind mit einer manischen Episode bei bipolarer Störung vereinbar",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 23",
+         "zitat": "Bei beiden Polen der Erkrankung können psychotische Symptome auftreten",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 25",
+         "zitat": "Akustische Halluzinationen sind mit der Diagnose einer manischen Episode im Rahmen einer bipolaren affektiven Störung nicht vereinbar",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Persönlichkeit",
+       "t": "Eine Persönlichkeitsstörung schließt die bipolare Störung nicht aus",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 23",
+         "zitat": "Die Diagnose einer Persönlichkeitsstörung schließt die Diagnose einer bipolaren affektiven Störung aus",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Körper",
+       "t": "Psychosomatische Beschwerden sind nicht ausgeschlossen",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 23",
+         "zitat": "Im Zusammenhang mit dieser Störung treten keine psychosomatischen Beschwerden auf",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "parathym",
+       "t": "Parathyme Gedankeninhalte unterscheiden die bipolare Depression nicht von der unipolaren",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 25",
+         "zitat": "Die depressive Episode im Rahmen einer bipolaren affektiven Störung unterscheidet sich von der unipolaren Störung durch das Vorliegen parathymer Gedankeninhalte",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Exkl.",
+       "t": "Ausgeschlossen: einzelne manische Episode (→ F30) und Zyklothymia (→ F34.0)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31",
+         "zitat": "Bipolare affektive Störung, einzelne manische Episode … Zyklothymia"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-wen",
+     "w": "wen",
+     "q": "Was weißt du laut Prüfung zu Beginn, Geschlechterverteilung und Häufigkeit der bipolaren Störung?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Bipolar beginnt in der Regel früher als unipolar – Frauen erkranken aber nicht öfter, und bipolare Verläufe sind nicht wesentlich häufiger als unipolare."
+     },
+     "points": [
+      {
+       "k": "früh",
+       "t": "Beginnt in der Regel früher als die unipolare Depression",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 3",
+         "zitat": "Bipolare affektive Störungen beginnen in der Regel früher als unipolare Depressionen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht weiblich",
+       "t": "Nicht richtig: Frauen erkranken öfter als Männer",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 3",
+         "zitat": "Frauen erkranken öfter an einer bipolaren affektiven Störung als Männer",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht häufiger",
+       "t": "Bipolare Verläufe sind nicht wesentlich häufiger als unipolare depressive Verläufe",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 16",
+         "zitat": "Bei den affektiven Störungen kommen bipolare Verläufe wesentlich häufiger vor als unipolare depressive Verläufe",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-verlauf",
+     "w": "dauer",
+     "q": "Was stimmt zum Verlauf der bipolaren Störung – und was nicht?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Bipolar kommt wieder – das Rezidivrisiko ist hoch bis sehr hoch. Dass Betroffene insgesamt längere Zeit manisch seien, stimmt nicht, und Rapid Cycling meint weder Umherlaufen noch eine Serie von Depressionen."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Rezidiv",
+       "t": "Das Rezidivrisiko ist generell hoch bis sehr hoch",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 17",
+         "zitat": "Das Rezidivrisiko ist bei der bipolaren Störung generell als hoch bis sehr hoch einzustufen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht länger manisch",
+       "t": "Nicht richtig: Betroffene seien insgesamt längere Zeit manisch",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 3",
+         "zitat": "Personen mit bipolarer affektiver Störung sind insgesamt längere Zeit manisch",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Rapid Cycling",
+       "t": "„Rapid Cycling“ bezeichnet weder das ständige Umherlaufen manischer Patienten noch schnell aufeinanderfolgende depressive Episoden",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 25",
+         "zitat": "Unter Rapid Cycling versteht man das ständige Umherlaufen manischer Patienten",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 17",
+         "zitat": "bezeichnet schnell aufeinanderfolgende depressive Episoden",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "remittiert",
+       "t": "Remittiert (F31.7): in den letzten Monaten und gegenwärtig keine deutliche Stimmungsstörung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.7",
+         "zitat": "in den letzten Monaten und gegenwärtig besteht keine deutliche Störung der Stimmung"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-hilft",
+     "w": "hilft",
+     "q": "Was gilt laut Prüfung für die Behandlung der bipolaren Störung?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Behandlung nur in den akuten Phasen reicht nicht: Phasenprophylaxe erwägen – eine Remission unter prophylaktischer Behandlung wird als F31.7 kodiert."
+     },
+     "points": [
+      {
+       "k": "Prophylaxe",
+       "t": "Eine medikamentöse Phasenprophylaxe sollte erwogen werden",
+       "src": [
+        {
+         "ref": "Prüfung März 2025, Frage 23",
+         "zitat": "Eine medikamentöse Phasenprophylaxe sollte erwogen werden",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 17",
+         "zitat": "Der Einsatz einer sogenannten … sollte erwogen werden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht nur akut",
+       "t": "Eine Behandlung nur in den akuten Phasen reicht nicht aus",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 17",
+         "zitat": "Eine Behandlung in den akuten Phasen der Erkrankung ist ausreichend",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "remittiert",
+       "t": "Wer unter prophylaktischer Behandlung remittiert, wird als F31.7 kodiert",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.7",
+         "zitat": "Auch Remissionen während einer prophylaktischen Behandlung sollen hier kodiert werden"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-lithium",
+     "w": "extra",
+     "q": "Was weißt du laut Prüfung über Lithium?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Lithium wirkt antimanisch, antidepressiv und antisuizidal, hat aber keine hohe therapeutische Breite und zeigt sich am Körper: Zittern, Durst, Gewicht."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Wirkung",
+       "t": "Wirkt antimanisch, antidepressiv und antisuizidal",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 19",
+         "zitat": "Lithium wirkt antimanisch, antidepressiv und antisuizidal",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Breite",
+       "t": "Keine hohe therapeutische Breite",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 19",
+         "zitat": "Lithium hat eine hohe therapeutische Breite",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Zittern",
+       "t": "Kann einen Tremor verursachen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 19",
+         "zitat": "Lithium kann zu einem Tremor führen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Durst",
+       "t": "Kann gesteigertes Durstempfinden (Polydipsie) verursachen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 19",
+         "zitat": "Lithium kann zu einem gesteigertem Durstempfinden (=Polydipsie) führen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Gewicht",
+       "t": "Kann zu Gewichtszunahme führen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 19",
+         "zitat": "Unter Lithium kann es zu einer Gewichtszunahme kommen",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F32-depression",
+   "block": "F3",
+   "code": "F32",
+   "codes": [
+    "F32"
+   ],
+   "name": "Depressive Episode",
+   "ask": "Erzähl mir etwas zur depressiven Episode.",
+   "short": "Gedrückte Stimmung, verminderter Antrieb und verminderte Aktivität; Freude, Interesse und Konzentration sind vermindert. Je nach Anzahl und Schwere der Symptome leicht, mittelgradig oder schwer.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F32",
+     "zitat": "leidet der betroffene Patient unter einer gedrückten Stimmung und einer Verminderung von Antrieb und Aktivität. Die Fähigkeit zu Freude, das Interesse und die Konzentration sind vermindert … Abhängig von Anzahl und Schwere der Symptome ist eine depressive Episode als leicht, mittelgradig oder schwer zu bezeichnen"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F32-woran",
+     "w": "woran",
+     "q": "Woran erkennst du eine depressive Episode? Nenne die Symptome aus der Definition der ICD-10-GM.",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Drei Ebenen sinken: was antreibt (Stimmung, Antrieb, Freude, Interesse, Konzentration), der Körper (Müdigkeit, Schlaf, Appetit) und das Bild von sich selbst (Selbstwert, Schuld) – und die Stimmung ändert sich von Tag zu Tag wenig und reagiert nicht auf Lebensumstände."
+     },
+     "need": 5,
+     "points": [
+      {
+       "k": "Stimmung",
+       "t": "Gedrückte Stimmung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "leidet der betroffene Patient unter einer gedrückten Stimmung"
+        }
+       ]
+      },
+      {
+       "k": "Antrieb",
+       "t": "Verminderung von Antrieb und Aktivität",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "einer Verminderung von Antrieb und Aktivität"
+        }
+       ]
+      },
+      {
+       "k": "Freude",
+       "t": "Fähigkeit zu Freude, Interesse und Konzentration vermindert",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Die Fähigkeit zu Freude, das Interesse und die Konzentration sind vermindert"
+        }
+       ]
+      },
+      {
+       "k": "Müdigkeit",
+       "t": "Ausgeprägte Müdigkeit kann schon nach kleinster Anstrengung auftreten",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Ausgeprägte Müdigkeit kann nach jeder kleinsten Anstrengung auftreten"
+        }
+       ]
+      },
+      {
+       "k": "Schlaf/Appetit",
+       "t": "Schlaf meist gestört, Appetit vermindert",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Der Schlaf ist meist gestört, der Appetit vermindert"
+        }
+       ]
+      },
+      {
+       "k": "Selbstwert",
+       "t": "Selbstwertgefühl und Selbstvertrauen fast immer beeinträchtigt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Selbstwertgefühl und Selbstvertrauen sind fast immer beeinträchtigt"
+        }
+       ]
+      },
+      {
+       "k": "Schuld",
+       "t": "Schuldgefühle oder Gedanken über eigene Wertlosigkeit – sogar bei der leichten Form",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Sogar bei der leichten Form kommen Schuldgefühle oder Gedanken über eigene Wertlosigkeit vor"
+        }
+       ]
+      },
+      {
+       "k": "starr",
+       "t": "Stimmung verändert sich von Tag zu Tag wenig und reagiert nicht auf Lebensumstände",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Die gedrückte Stimmung verändert sich von Tag zu Tag wenig, reagiert nicht auf Lebensumstände"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-haupt",
+     "w": "woran",
+     "q": "Was gilt laut Prüfung für die Hauptsymptome der depressiven Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Hauptsymptome sind der Kern, der die Diagnose trägt: mindestens zwei müssen da sein, Freud- und Interessenverlust gehört dazu, und mit den Zusatzsymptomen bestimmt ihre Zahl den Schweregrad. Suizidgedanken, Schlaflosigkeit und Appetitmangel zählen nicht zum Kern."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "mind. 2",
+       "t": "Für die Diagnose müssen mindestens zwei Hauptsymptome vorliegen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Zur Diagnose einer depressiven Störung gemäß ICD-10 müssen mindestens zwei Hauptsymptome vorliegen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Freude",
+       "t": "Interessenverlust oder Freudlosigkeit gehört zu den Hauptsymptomen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Interessenverlust oder Freudlosigkeit gehören zu den Hauptsymptomen der Depression",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "zählen",
+       "t": "Der Schweregrad wird anhand der Anzahl der Haupt- und Zusatzsymptome bestimmt",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Der Schweregrad einer Depression wird anhand der Anzahl der Haupt- und Zusatzsymptome bestimmt",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht Suizid",
+       "t": "Suizidgedanken oder -handlungen gehören nicht zu den Hauptsymptomen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Suizidgedanken oder -handlungen gehören zu den Hauptsymptomen der Depression",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht Schlaf/Appetit",
+       "t": "Nicht richtig: „Schlaflosigkeit und Appetitmangel zählen zu den Hauptsymptomen“",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 14",
+         "zitat": "Zu den sogenannten Hauptsymptomen einer depressiven Episode zählen die Schlaflosigkeit und der Appetitmangel",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-typisch",
+     "w": "woran",
+     "q": "Welche Symptome sind laut Prüfung typisch für eine depressive Episode – und welches nicht?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Depression bremst: Interesse, Antrieb und Selbstbewusstsein sinken, Suizidgedanken sind typisch – Ideenflucht passt nicht dazu. Der Appetit kann in beide Richtungen ausschlagen."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Interesse/Antrieb",
+       "t": "Typisch: Interessenverlust und verminderter Antrieb",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 4",
+         "zitat": "Interessenverlust",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 4",
+         "zitat": "verminderter Antrieb",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Selbstbewusstsein",
+       "t": "Typisch: vermindertes Selbstbewusstsein",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 4",
+         "zitat": "Vermindertes Selbstbewusstsein",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Suizidgedanken",
+       "t": "Typisch: Suizidgedanken",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 4",
+         "zitat": "Suizidgedanken",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "keine Ideenflucht",
+       "t": "Nicht typisch: Ideenflucht",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 4",
+         "zitat": "Ideenflucht",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2025, Frage 24",
+         "zitat": "Ideenflucht findet man häufig bei Erkrankten in einer depressiven Episode",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Appetit",
+       "t": "Appetit meist vermindert – aber auch gesteigerter Appetit ist möglich",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "der Appetit vermindert"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Neben einem verminderten Appetit kann bei der Depression auch ein gesteigerter Appetit auftreten",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-kann",
+     "w": "woran",
+     "q": "Was kann laut Prüfung im Rahmen einer depressiven Episode zusätzlich auftreten?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Eine Depression ist nicht immer still: Sie kann unruhig werden (Agitiertheit), sich gegen sich selbst richten (autoaggressive Handlungen), um den Körper kreisen (hypochondrische Grübeleien), Zwangssymptome zeigen – und bis zu Wahn und Halluzinationen reichen."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Unruhe",
+       "t": "Agitiertheit",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 6",
+         "zitat": "Agitiertheit",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Psychose",
+       "t": "Halluzinationen und Wahnvorstellungen – inhaltliche Denkstörungen kommen bei depressiven Störungen vor",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 6",
+         "zitat": "Halluzinationen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2021, Frage 6",
+         "zitat": "Wahnvorstellungen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Inhaltliche Denkstörungen treten bei depressiven Störungen nicht auf",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "gegen sich",
+       "t": "Autoaggressive Handlungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 6",
+         "zitat": "Autoaggressive Handlungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Körpersorgen",
+       "t": "Hypochondrische Grübeleien",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 6",
+         "zitat": "Hypochondrische Grübeleien",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Zwang",
+       "t": "Zwangssymptome",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 2",
+         "zitat": "Zwangssymptome können bei einer Depression auftreten",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 9",
+         "zitat": "Depressive Episode",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-somatisch",
+     "w": "formen",
+     "q": "Was sind die sogenannten „somatischen“ Symptome der depressiven Episode?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Soma heißt Körper: Gemeint ist, was man an Körper und Tagesrhythmus sieht – früh wach, morgens am tiefsten, gehemmt oder getrieben, Appetit, Gewicht und Libido weg, die Freude auch. Konzentration und Suizidgedanken gehören nicht in diese Liste."
+     },
+     "need": 5,
+     "points": [
+      {
+       "k": "Freude",
+       "t": "Interessenverlust oder Verlust der Freude",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Interessenverlust oder Verlust der Freude"
+        }
+       ]
+      },
+      {
+       "k": "früh wach",
+       "t": "Früherwachen (frühmorgendliches Erwachen)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Früherwachen"
+        },
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "frühmorgendliches Erwachen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Morgentief",
+       "t": "Morgentief",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Morgentief"
+        },
+        {
+         "ref": "Prüfung März 2018, Frage 22",
+         "zitat": "Morgentief",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "gehemmt/getrieben",
+       "t": "Deutliche psychomotorische Hemmung oder Agitiertheit",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "deutliche psychomotorische Hemmung, Agitiertheit"
+        },
+        {
+         "ref": "Prüfung März 2018, Frage 22",
+         "zitat": "Psychomotorische Hemmung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Appetit/Gewicht",
+       "t": "Appetit- und Gewichtsverlust",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Appetitverlust, Gewichtsverlust"
+        },
+        {
+         "ref": "Prüfung März 2018, Frage 22",
+         "zitat": "Deutlicher Appetitverlust",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Libido",
+       "t": "Libidoverlust",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Libidoverlust"
+        },
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "Libidoverlust",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht dabei",
+       "t": "Nicht dazu: Verminderung von Konzentration und Aufmerksamkeit, Suizidgedanken",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 22",
+         "zitat": "Verminderung von Konzentration und Aufmerksamkeit",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2018, Frage 22",
+         "zitat": "Suizidgedanken",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "mit/ohne",
+       "t": "Die depressive Episode kann mit oder ohne somatisches Syndrom auftreten",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "Die depressive Episode kann mit oder ohne somatisches Syndrom auftreten",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "kann von so genannten \"somatischen\" Symptomen begleitet werden"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-grade",
+     "w": "formen",
+     "q": "Wie unterscheidet die ICD-10-GM die Schweregrade der depressiven Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Stufe richtet sich nach Anzahl und Schwere der Symptome, und man sieht sie im Alltag: leicht – die meisten Aktivitäten gehen oft noch; mittelgradig – meist große Schwierigkeiten im Alltag; schwer – mehrere quälende Symptome; mit psychotischen Symptomen – alltägliche soziale Aktivitäten unmöglich."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Prinzip",
+       "t": "Nach Anzahl und Schwere der Symptome: leicht, mittelgradig, schwer",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Abhängig von Anzahl und Schwere der Symptome ist eine depressive Episode als leicht, mittelgradig oder schwer zu bezeichnen"
+        },
+        {
+         "ref": "Prüfung Oktober 2024, Frage 14",
+         "zitat": "Bei einer depressiven Episode unterscheidet man leichte, mittelschwere und schwere Ausprägungen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "Der Schweregrad wird unter anderem in leicht, mittelgradig und schwer eingeteilt",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "leicht",
+       "t": "F32.0 leicht: gewöhnlich mindestens zwei oder drei Symptome; beeinträchtigt, aber oft noch in der Lage, die meisten Aktivitäten fortzusetzen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.0",
+         "zitat": "Gewöhnlich sind mindestens zwei oder drei der oben angegebenen Symptome vorhanden. Der betroffene Patient ist im Allgemeinen davon beeinträchtigt, aber oft in der Lage, die meisten Aktivitäten fortzusetzen"
+        }
+       ]
+      },
+      {
+       "k": "mittel",
+       "t": "F32.1 mittelgradig: gewöhnlich vier oder mehr Symptome; meist große Schwierigkeiten, alltägliche Aktivitäten fortzusetzen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.1",
+         "zitat": "Gewöhnlich sind vier oder mehr der oben angegebenen Symptome vorhanden, und der betroffene Patient hat meist große Schwierigkeiten, alltägliche Aktivitäten fortzusetzen"
+        }
+       ]
+      },
+      {
+       "k": "schwer",
+       "t": "F32.2 schwer ohne psychotische Symptome: mehrere quälende Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "Eine depressive Episode mit mehreren oben angegebenen, quälenden Symptomen"
+        }
+       ]
+      },
+      {
+       "k": "psychotisch",
+       "t": "F32.3 schwer mit psychotischen Symptomen: Halluzinationen, Wahnideen, psychomotorische Hemmung oder Stupor so schwer, dass alltägliche soziale Aktivitäten unmöglich sind",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "bei der aber Halluzinationen, Wahnideen, psychomotorische Hemmung oder ein Stupor so schwer ausgeprägt sind, dass alltägliche soziale Aktivitäten unmöglich sind"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-leicht",
+     "w": "woran",
+     "q": "Welche Symptome passen laut Prüfung zu einer leichten depressiven Episode – und welche nicht?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Auch leicht depressiv: Grübeln, Antriebs- und Schlafstörungen, sogar Schuldgefühle kommen vor – aber Verarmungswahn und Bewusstseinsstörung passen nicht."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Grübeln",
+       "t": "Kreisende Gedanken",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 13",
+         "zitat": "Kreisende Gedanken",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Antrieb",
+       "t": "Antriebsstörung",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 13",
+         "zitat": "Antriebsstörung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Schlaf",
+       "t": "Schlafstörungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 13",
+         "zitat": "Schlafstörungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Schuld",
+       "t": "Schuldgefühle oder Gedanken über eigene Wertlosigkeit – sogar schon bei der leichten Form",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Sogar bei der leichten Form kommen Schuldgefühle oder Gedanken über eigene Wertlosigkeit vor"
+        }
+       ]
+      },
+      {
+       "k": "passt nicht",
+       "t": "Passt nicht: Verarmungswahn, Bewusstseinsstörung",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 13",
+         "zitat": "Verarmungswahn",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2019, Frage 13",
+         "zitat": "Bewusstseinsstörung",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-schwer",
+     "w": "woran",
+     "q": "Was kennzeichnet die schwere depressive Episode ohne psychotische Symptome (F32.2)?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Schwer heißt: mehrere quälende Symptome, typischerweise Wertlosigkeit und Schuld, häufig Suizidgedanken, meist körperliche Symptome wie psychomotorische Hemmung – Agitiertheit spricht nicht dagegen. Gedankenausbreitung, Verarmungswahn und anhaltende Halluzinationen gehören nicht dazu."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "quälend",
+       "t": "Mehrere quälende Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "mehreren oben angegebenen, quälenden Symptomen"
+        }
+       ]
+      },
+      {
+       "k": "Wert/Schuld",
+       "t": "Typisch: Verlust des Selbstwertgefühls, Gefühle von Wertlosigkeit und Schuld",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "Typischerweise bestehen ein Verlust des Selbstwertgefühls und Gefühle von Wertlosigkeit und Schuld"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 3",
+         "zitat": "Schuldgefühle",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Suizid",
+       "t": "Suizidgedanken und -handlungen sind häufig",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "Suizidgedanken und -handlungen sind häufig"
+        }
+       ]
+      },
+      {
+       "k": "Körper",
+       "t": "Meist einige somatische Symptome, etwa psychomotorische Hemmung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "meist liegen einige somatische Symptome vor"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 3",
+         "zitat": "Psychomotorische Hemmung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "agitiert",
+       "t": "Agitiertheit spricht nicht dagegen – die agitierte Depression ist eingeschlossen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 17",
+         "zitat": "Agitiertheit spricht gegen eine schwere depressive Episode",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "Einzelne Episode einer agitierten Depression"
+        }
+       ]
+      },
+      {
+       "k": "nicht psychotisch",
+       "t": "Gehört nicht dazu: Gedankenausbreitung, Verarmungswahn, anhaltende Halluzinationen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 3",
+         "zitat": "Gedankenausbreitung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 3",
+         "zitat": "Verarmungswahn",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 3",
+         "zitat": "Anhaltende Halluzinationen",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-psychotisch",
+     "w": "woran",
+     "q": "Was kennzeichnet die schwere depressive Episode mit psychotischen Symptomen (F32.3)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Psychotisch ist bei der Depression immer schwer: Wahn, Halluzinationen, Hemmung oder Stupor machen alltägliche soziale Aktivitäten unmöglich, und es kann lebensgefährlich werden – durch Suizid oder weil jemand nicht mehr genug trinkt und isst."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Psychose",
+       "t": "Schwere Episode wie F32.2, zusätzlich Halluzinationen, Wahnideen, psychomotorische Hemmung oder Stupor in schwerer Ausprägung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "Eine schwere depressive Episode, wie unter F32.2 beschrieben, bei der aber Halluzinationen, Wahnideen, psychomotorische Hemmung oder ein Stupor so schwer ausgeprägt sind"
+        }
+       ]
+      },
+      {
+       "k": "Alltag",
+       "t": "Alltägliche soziale Aktivitäten sind unmöglich",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "dass alltägliche soziale Aktivitäten unmöglich sind"
+        }
+       ]
+      },
+      {
+       "k": "Lebensgefahr",
+       "t": "Lebensgefahr durch Suizid und mangelhafte Flüssigkeits- und Nahrungsaufnahme möglich",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "Lebensgefahr durch Suizid und mangelhafte Flüssigkeits- und Nahrungsaufnahme bestehen kann"
+        }
+       ]
+      },
+      {
+       "k": "synthym",
+       "t": "Halluzinationen und Wahn können, müssen aber nicht synthym sein",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "Halluzinationen und Wahn können, müssen aber nicht, synthym sein"
+        }
+       ]
+      },
+      {
+       "k": "immer schwer",
+       "t": "Treten bei einer Depression wahnhafte oder psychotische Symptome auf, ist sie stets als schwergradig einzustufen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 19",
+         "zitat": "Wenn bei einer Depression wahnhafte oder psychotische Symptome auftreten, ist diese stets als schwergradig einzustufen",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-wahnhaft",
+     "w": "extra",
+     "q": "Was gilt laut Prüfung für Häufigkeit, Symptome, Wahnthema und Behandlung der wahnhaften Depression?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Nicht die Regel, nicht nur Stimmen, kein Größenwahn als typisches Thema – aber eine medikamentöse Behandlung ist indiziert."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "nicht die Regel",
+       "t": "Nicht die große Mehrheit der schweren Depressionen ist psychotisch; eine schwere Episode geht nicht in der Regel mit einer Psychose einher",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 19",
+         "zitat": "Die große Mehrheit der schwergradigen Depressionen gehen mit psychotischen Symptomen einher",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2024, Frage 14",
+         "zitat": "Eine schwere depressive Episode geht in der Regel mit einer Psychose einher",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht nur Stimmen",
+       "t": "Psychotische Symptome zeigen sich nicht ausschließlich als akustische Halluzinationen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 19",
+         "zitat": "Psychotische Symptome im Rahmen einer Depression treten ausschließlich in Form von akustischen Halluzinationen auf",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "kein Größenwahn",
+       "t": "Größenwahn ist kein typisches Wahnthema der wahnhaften Depression",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 19",
+         "zitat": "Ein typisches Wahnthema bei der wahnhaften Depression ist der Größenwahn",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Medikamente",
+       "t": "Eine medikamentöse Behandlung ist indiziert",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 19",
+         "zitat": "Eine medikamentöse Behandlung ist bei einer wahnhaften Depression nicht indiziert",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-inkl",
+     "w": "formen",
+     "q": "Welche älteren oder anderen Depressionsbegriffe ordnet die ICD-10-GM unter F32 ein – und wo?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die alten Namen leben als Inklusiva weiter: nach Auslöser (reaktiv, psychogen) unter F32, nach Schwere (agitiert, major, vital) unter F32.2, psychotisch unter F32.3, ungewöhnlich (atypisch, larviert) unter F32.8, unklar unter F32.9."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "reaktiv",
+       "t": "F32: einzelne Episoden von depressiver Reaktion, psychogener und reaktiver Depression",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Einzelne Episoden von: depressiver Reaktion … psychogener Depression … reaktiver Depression"
+        }
+       ]
+      },
+      {
+       "k": "schwer",
+       "t": "F32.2: agitierte, majore und vitale Depression (einzelne Episode, ohne psychotische Symptome)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.2",
+         "zitat": "agitierten Depression … majoren Depression [major depression] ohne psychotische Symptome … vitalen Depression ohne psychotische Symptome"
+        }
+       ]
+      },
+      {
+       "k": "psychotisch",
+       "t": "F32.3: psychotische Depression, psychogene und reaktive depressive Psychose, majore Depression mit psychotischen Symptomen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.3",
+         "zitat": "psychotische Depression … psychogene depressive Psychose … reaktive depressive Psychose … majore Depression [major depression] mit psychotischen Symptomen"
+        }
+       ]
+      },
+      {
+       "k": "atypisch",
+       "t": "F32.8: atypische Depression, „larvierte“ Depression",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.8",
+         "zitat": "Atypische Depression … Einzelne Episoden der \"larvierten\" Depression o.n.A."
+        }
+       ]
+      },
+      {
+       "k": "o.n.A.",
+       "t": "F32.9: Depression o.n.A., depressive Störung o.n.A.",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32.9",
+         "zitat": "Depression o.n.A. … Depressive Störung o.n.A."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-allgemein",
+     "w": "extra",
+     "q": "Was stimmt laut Prüfung allgemein zur depressiven Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Depression hat viele Gesichter, wirkt je nach Umfeld verschieden stark, kann das selbständige Leben einschränken und erhöht das Herzrisiko – aber auf sie folgt ohne Behandlung nicht meist eine Manie."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "vielgestaltig",
+       "t": "Breites Bild unterschiedlicher Symptome und Ausprägung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 17",
+         "zitat": "Sie zeigt ein breites Bild unterschiedlicher Symptome und Ausprägung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Umfeld",
+       "t": "In ihrer Auswirkung vom sozialen Umfeld abhängig",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 17",
+         "zitat": "Sie ist in ihrer Auswirkung vom sozialen Umfeld abhängig",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Lebensführung",
+       "t": "Kann die selbständige Lebensführung beeinträchtigen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 17",
+         "zitat": "Sie beeinträchtigt die selbständige Lebensführung nicht",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "keine Manie",
+       "t": "Auf eine unbehandelte depressive Episode folgt nicht meist eine Manie",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Ohne Behandlung folgt auf eine depressive Episode meist eine Manie",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Herz",
+       "t": "Eine depressive Störung erhöht das Risiko für eine Herzerkrankung",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 25",
+         "zitat": "Eine depressive Störung erhöht das Risiko für eine Herzerkrankung",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-fragebogen",
+     "w": "extra",
+     "q": "Welche Bereiche sollte ein Selbstbeurteilungsbogen abbilden, um Verlauf und Schweregrad einer Depression abzuschätzen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Der Bogen bildet unter anderem ab: Kopf (Konzentration), Gefühl (Hoffnungslosigkeit), Körper (Schlaf), Selbstbild (Selbstablehnung)."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Kopf",
+       "t": "Kognitive Symptome, z. B. Konzentrationsschwierigkeiten",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 2",
+         "zitat": "Kognitive Symptome wie z.B. Konzentrationsschwierigkeiten",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Gefühl",
+       "t": "Emotionale Symptome, z. B. Hoffnungslosigkeit",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 2",
+         "zitat": "Emotionale Symptome wie z.B. Hoffnungslosigkeit",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Körper",
+       "t": "Physische Symptome, z. B. veränderte Schlafgewohnheiten",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 2",
+         "zitat": "Physische Symptome wie z.B. Veränderung der Schlafgewohnheiten",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Selbstbild",
+       "t": "Selbstwertgefühl, z. B. Selbstablehnung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 2",
+         "zitat": "Selbstwertgefühl wie z.B. Selbstablehnung",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-dd",
+     "w": "dd",
+     "q": "Was musst du bei einer depressiven Episode differenzialdiagnostisch bedenken?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Bevor du „depressive Episode“ sagst, prüfe: organisch? (Hypothyreose) – Anpassungsstörung? – Dysthymia? (Schweregrad, Verlauf) – schon früher Episoden? (rezidivierend) – je ein Hoch? (bipolar)."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Körper",
+       "t": "Organisch bedingte depressive Symptomatik, z. B. Hypothyreose",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 4",
+         "zitat": "Organisch bedingte depressive Symptomatik",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2019, Frage 4",
+         "zitat": "Hypothyreose",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Anpassung",
+       "t": "Anpassungsstörung – bei F32 ausgeschlossen (→ F43.2)",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 4",
+         "zitat": "Anpassungsstörung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "Anpassungsstörungen"
+        }
+       ]
+      },
+      {
+       "k": "Dauerzustand",
+       "t": "Dysthymia – Unterschied im Wesentlichen im Schweregrad und im zeitlichen Verlauf",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 4",
+         "zitat": "Dysthymia",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Der Unterschied zwischen depressiver Episode und Dysthymie liegt im Wesentlichen im Schweregrad und im zeitlichen Verlauf der Beschwerden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "schon mal",
+       "t": "Wiederholte Episoden: rezidivierende depressive Störung (F33) – bei F32 ausgeschlossen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "rezidivierende depressive Störung"
+        }
+       ]
+      },
+      {
+       "k": "Hoch",
+       "t": "Früher eine (hypo)manische Episode? Dann bipolar – bei jeder Depression danach fragen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2025, Frage 3",
+         "zitat": "Bei jeder Depression sollte nach einer vorherigen (hypo-)manischen Episode gefragt werden",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "ICD-10-GM F31.3",
+         "zitat": "Der betroffene Patient ist gegenwärtig depressiv … und hatte wenigstens eine eindeutig diagnostizierte hypomanische, manische oder gemischte Episode in der Anamnese"
+        }
+       ]
+      },
+      {
+       "k": "nicht",
+       "t": "Keine typische Differenzialdiagnose: paranoide Persönlichkeitsstörung",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 4",
+         "zitat": "Paranoide Persönlichkeitsstörung",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-organisch",
+     "w": "dd",
+     "q": "Welche körperlichen Ursachen können laut Prüfung depressive Symptome auslösen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Vor der Seele den Körper prüfen: Drüse (Schilddrüse), Vitamin (B12), Hormone (Wechseljahre), Gehirn (Tumor, maligne Erkrankung), Nerven (Parkinson), Tablette (Kortikosteroide)."
+     },
+     "need": 5,
+     "points": [
+      {
+       "k": "abklären",
+       "t": "Bei neu aufgetretener affektiver Störung vor Behandlungsbeginn eine organische Ursache abklären",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 16",
+         "zitat": "Vor Beginn der Behandlung einer neu aufgetretenen affektiven Störung muss eine organische Ursache abgeklärt werden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Drüse",
+       "t": "Schilddrüsenunterfunktion – mit depressiver Verstimmung, Antriebsmangel, leichter Ermüdbarkeit",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 6",
+         "zitat": "Schilddrüsenunterfunktion (Hypothyreose)",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 28",
+         "zitat": "Hypothyreose",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 26",
+         "zitat": "Depressive Verstimmung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 26",
+         "zitat": "Antriebsmangel",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 26",
+         "zitat": "Leichte Ermüdbarkeit",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Vitamin",
+       "t": "Vitamin-B12-Mangel",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 6",
+         "zitat": "Vitamin-B12-Mangel",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Hormone",
+       "t": "Wechseljahre (Klimakterium)",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 6",
+         "zitat": "Wechseljahre (Klimakterium)",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Gehirn",
+       "t": "Gehirntumore, maligne Hirnerkrankungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 6",
+         "zitat": "Gehirntumore",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 28",
+         "zitat": "Maligne Hirnerkrankungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Parkinson",
+       "t": "Morbus Parkinson – Depression schon im Anfangsstadium möglich",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 28",
+         "zitat": "Morbus Parkinson",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2025, Frage 8",
+         "zitat": "Bei Morbus Parkinson kann es schon im Anfangsstadium zu psychischen Begleitsymptomen wie Angst, Depression und Affektlabilität kommen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Tablette",
+       "t": "Medikamente, z. B. Kortikosteroide",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Medikamente können Depressionen auslösen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2024, Frage 6",
+         "zitat": "Einnahme von Kortikosteroiden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "keine Ursache",
+       "t": "Keine Ursachen einer organischen depressiven Störung: Zwangsstörung, hypochondrische Störung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 28",
+         "zitat": "Zwangsstörung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 28",
+         "zitat": "Hypochondrische Störung",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-alter",
+     "w": "dd",
+     "q": "Was gilt laut Prüfung für Depressionen im höheren Lebensalter und die Abgrenzung zur Demenz?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Im Alter ist die Depression teils schwer von einer Demenz abzugrenzen und geht häufig mit Körpersymptomen einher. Sie ist aber keine normale Alterserscheinung, führt nicht „so gut wie nie“ zu Suizidgefährdung, ist psychotherapeutisch behandelbar – und Depressive überspielen ihre Unsicherheiten typischerweise nicht."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Demenz?",
+       "t": "Teilweise schwer von Demenzen abzugrenzen – eine Depression kann Merkmale einer frühen Demenz zeigen; bei Demenz auch an Depression denken",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 4",
+         "zitat": "Sind teilweise schwer von Demenzen abzugrenzen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 2",
+         "zitat": "Eine depressive Störung kann Merkmale einer frühen Demenz zeigen",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2021, Frage 28",
+         "zitat": "Differentialdiagnostisch ist bei einer Demenz auch an eine Depression zu denken",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Körper",
+       "t": "Gehen häufig mit somatischen Symptomen einher",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 4",
+         "zitat": "Gehen häufig mit somatischen Symptomen einher",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht normal",
+       "t": "Keine normale Alterserscheinung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 4",
+         "zitat": "Sind normale Alterserscheinungen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Therapie",
+       "t": "Einer psychotherapeutischen Behandlung zugänglich",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 4",
+         "zitat": "Sind einer psychotherapeutischen Behandlung nicht zugänglich",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Suizid",
+       "t": "Führen nicht „so gut wie nie“ zu einer Suizidgefährdung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 4",
+         "zitat": "Führen so gut wie nie zu einer Suizidgefährdung",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "kein Überspielen",
+       "t": "Der typische depressive Patient überspielt seine Unsicherheiten nicht, um kompetent zu wirken",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 23",
+         "zitat": "depressive Patient überspielt seine Unsicherheiten um kompetent zu wirken",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-komorbid",
+     "w": "extra",
+     "q": "Bei welchen anderen Störungen treten laut Prüfung depressive Symptome gehäuft oder begleitend auf?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Schau bei diesen Störungen auch auf die Stimmung: Körperbeschwerden (somatoform), Zwang, Trauma (PTBS), ADHS bei Erwachsenen, Essstörung (Bulimie), Opioide – und eine Schizophrenie kann depressiv beginnen."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "somatoform",
+       "t": "Somatoforme Störungen – häufig Komorbidität mit depressiven Störungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 28",
+         "zitat": "Depressive Störungen können begleitend auftreten",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 5",
+         "zitat": "Besteht häufig eine Komorbidität mit depressiven Störungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Zwang",
+       "t": "Zwangsstörung – überzufällig häufig mit depressivem Syndrom",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 6",
+         "zitat": "ist überzufällig häufig mit einem depressivem Syndrom vergesellschaftet",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Trauma",
+       "t": "PTBS – Depression tritt gehäuft auf und erschwert die Diagnose",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 9",
+         "zitat": "Depression",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2025, Frage 27",
+         "zitat": "Die Diagnose einer PTBS ist erschwert bei Vorliegen einer Depression",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "ADHS",
+       "t": "ADHS im Erwachsenenalter – depressive Störungen häufig komorbid",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 7",
+         "zitat": "Häufige komorbide Störungen bei ADHS im Erwachsenenalter sind Abhängigkeitserkrankungen, depressive Störungen und Angststörungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Bulimie",
+       "t": "Bulimia nervosa – häufig depressive Symptome",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 24",
+         "zitat": "Die Betroffenen zeigen häufig depressive Symptome",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Opioide",
+       "t": "Opioid-/Heroinkonsum – depressive Verstimmung als möglicher Folgeschaden",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2023, Frage 7",
+         "zitat": "Depressive Verstimmung, Antriebs- und Konzentrationsstörungen, Schlafstörungen und Persönlichkeitsveränderungen können als psychische Folgeschäden eines Opioid-/Heroinkonsums auftreten",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Schizophrenie",
+       "t": "Schizophrenie – Depressivität kann zur Prodromalphase gehören",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 4",
+         "zitat": "Depressivität",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-postpartal",
+     "w": "extra",
+     "q": "Was gilt laut Prüfung für die postpartale Depression (Wochenbett)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Im Wochenbett treten psychische Erkrankungen gehäuft auf – eine Depression kann schon nach Stunden beginnen. Meist ist die Prognose günstig, bei schweren Fällen empfiehlt sich ein Antidepressivum, und Mutter und Kind werden nicht schon bei ersten Anzeichen getrennt."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "gehäuft",
+       "t": "Im Wochenbett treten psychische Erkrankungen gehäuft auf",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 20",
+         "zitat": "Im Wochenbett treten psychische Erkrankungen gehäuft auf",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Stunden",
+       "t": "Kann sich innerhalb von Stunden nach der Entbindung entwickeln",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 20",
+         "zitat": "Eine postpartale Depression kann sich innerhalb von Stunden nach der Entbindung entwickeln",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "günstig",
+       "t": "Meist günstige Prognose",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 20",
+         "zitat": "Die postpartale Depression hat meist eine günstige Prognose",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Antidepressivum",
+       "t": "Bei schwerer postpartaler Depression empfiehlt sich ein Antidepressivum",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 20",
+         "zitat": "Bei einer schweren postpartalen Depression empfiehlt sich eine Behandlung mit einem Antidepressivum",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "zusammen",
+       "t": "Mutter und Kind nicht schon bei ersten Anzeichen trennen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 20",
+         "zitat": "Bei ersten Anzeichen für eine postpartale Depression sollte die Mutter vom Kind getrennt werden",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2023, Frage 2",
+         "zitat": "deswegen sollte die Mutter bei ersten Anzeichen vom Kind getrennt werden",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht Wunschkind",
+       "t": "Nicht richtig: „Sie tritt in der Regel auf, wenn das Kind unerwünscht ist“",
+       "src": [
+        {
+         "ref": "Prüfung März 2023, Frage 2",
+         "zitat": "Eine postpartale Depression trifft in der Regel auf, wenn das Kind unerwünscht ist",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Heilpraktiker",
+       "t": "Kein Behandlungsverbot für Heilpraktiker",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 16",
+         "zitat": "Die sog. Wochenbett-Depression darf von einem Heilpraktiker nicht behandelt werden",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F32-behandlung",
+   "block": "F3",
+   "code": "F32",
+   "codes": [
+    "F32",
+    "F33"
+   ],
+   "name": "Depression: Behandlung und Suizidalität",
+   "ask": "Was weißt du über die Behandlung der Depression und den Umgang mit Suizidalität?",
+   "short": "Bei schwerer Episode: ärztliche Akutbehandlung und Kombination aus Medikamenten und Psychotherapie; nachweislich wirksam sind auch Wachtherapie, Lichttherapie und EKT. Nach Suizidalität wird gefragt, um die Gefährdung abzuschätzen.",
+   "short_src": [
+    {
+     "ref": "Prüfung März 2022, Frage 5",
+     "zitat": "sollte die Akutbehandlung von einem Arzt durchgeführt werden",
+     "wertung": "richtig"
+    },
+    {
+     "ref": "Prüfung März 2022, Frage 5",
+     "zitat": "ist eine kombinierte Behandlung, bestehend aus medikamentöser Behandlung und Psychotherapie, angezeigt",
+     "wertung": "richtig"
+    },
+    {
+     "ref": "Prüfung März 2019, Frage 3",
+     "zitat": "Wachtherapie (Schlafentzugstherapie)",
+     "wertung": "richtig"
+    },
+    {
+     "ref": "Prüfung März 2019, Frage 3",
+     "zitat": "Lichttherapie",
+     "wertung": "richtig"
+    },
+    {
+     "ref": "Prüfung März 2019, Frage 3",
+     "zitat": "Elektrokonvulsive Therapie (EKT)",
+     "wertung": "richtig"
+    },
+    {
+     "ref": "Prüfung März 2019, Frage 7",
+     "zitat": "den Grad der suizidalen Gefährdung abschätzen zu können",
+     "wertung": "richtig"
+    }
+   ],
+   "cards": [
+    {
+     "id": "B3-verfahren",
+     "w": "hilft",
+     "q": "Welche Behandlungsverfahren sind laut Prüfung neben Medikamenten und Psychotherapie bei einer depressiven Episode nachweislich wirksam – und welche nicht?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Diese drei wirken laut Prüfung nachweislich: Licht, Wachbleiben, Strom (Licht-, Wach-, Elektrokonvulsionstherapie). Sauerstoffkammer und Aderlass gehören nicht dazu."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Wachen",
+       "t": "Wachtherapie (Schlafentzugstherapie)",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Wachtherapie (Schlafentzugstherapie)",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Licht",
+       "t": "Lichttherapie – wirksam, aber nicht notwendig",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Lichttherapie",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2024, Frage 14",
+         "zitat": "Bei einer depressiven Episode ist eine Lichttherapie notwendig",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Strom",
+       "t": "Elektrokonvulsive Therapie (EKT)",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Elektrokonvulsive Therapie (EKT)",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht",
+       "t": "Nicht nachgewiesen wirksam: hyperbare Oxygenierung, Aderlass",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Hyperbare Oxygenierung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Aderlass",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-schwer",
+     "w": "hilft",
+     "q": "Was gilt laut Prüfung für die Behandlung einer schweren depressiven Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Schwer depressiv heißt: Akutbehandlung durch einen Arzt und Kombination (Medikament plus Psychotherapie). Dass Psychotherapie allein meist reiche, eine Krankschreibung den Antrieb in der Regel deutlich bessere oder immer die beschützende Station nötig sei, stimmt nicht."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Arzt",
+       "t": "Die Akutbehandlung sollte ein Arzt durchführen",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 5",
+         "zitat": "sollte die Akutbehandlung von einem Arzt durchgeführt werden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Kombi",
+       "t": "Kombinierte Behandlung aus Medikamenten und Psychotherapie",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 5",
+         "zitat": "ist eine kombinierte Behandlung, bestehend aus medikamentöser Behandlung und Psychotherapie, angezeigt",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht allein",
+       "t": "Nicht richtig: „Psychotherapie allein ist meist ausreichend erfolgversprechend“; bei akuter schwerer Episode ist ambulante psychodynamisch orientierte Psychotherapie nicht Therapie der ersten Wahl",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 5",
+         "zitat": "ist eine alleinige psychotherapeutische Behandlung meist ausreichend erfolgversprechend",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 21",
+         "zitat": "Bei einer akuten schweren depressiven Episode ist eine ambulante psychodynamisch orientierte Psychotherapie Therapie der ersten Wahl",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht immer Station",
+       "t": "Nicht zwingend immer auf einer beschützenden Station",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 5",
+         "zitat": "muss die Behandlung wegen einer möglichen Suizidgefahr immer auf einer beschützenden Station eines psychiatrischen Fachkrankenhauses durchgeführt werden",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Krankschreibung",
+       "t": "Eine Krankschreibung führt nicht in der Regel zu einer deutlichen Verbesserung der Antriebshemmung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Bei einer akuten schweren depressiven Episode führt eine Krankschreibung in der Regel zu einer deutlichen Verbesserung der Antriebshemmung",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-medikamente",
+     "w": "hilft",
+     "q": "Was gilt laut Prüfung für Medikamente bei Depression?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Ein Antipsychotikum kann zum Antidepressivum dazukommen, ist bei schwerer Episode aber nicht Medikament der Wahl. Johanniskraut darf angewendet werden, ist aber nicht mit allen Arzneimitteln unbedenklich; Ketamin kann bei Therapieresistenz eingesetzt werden."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Antipsychotikum",
+       "t": "Ein Neuroleptikum (Antipsychotikum) kann zusätzlich zum Antidepressivum erforderlich sein; Antipsychotika werden auch bei schweren depressiven Episoden eingesetzt",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 16",
+         "zitat": "Im Rahmen der Behandlung einer Depression kann auch die zusätzliche Gabe eines Neuroleptikums zu einem Antidepressivum erforderlich sein",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2019, Frage 23",
+         "zitat": "Antipsychotika werden auch zur Behandlung schwerer depressiver Episoden eingesetzt",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht Mittel der Wahl",
+       "t": "Bei schwerer Episode ist ein Antipsychotikum nicht das Medikament der Wahl",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 5",
+         "zitat": "ist bei Entscheidung für eine medikamentöse Behandlung ein Antipsychotikum das Medikament der Wahl",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Johanniskraut",
+       "t": "Johanniskraut darf bei depressiven Episoden angewendet werden – aber nicht unbedenklich mit allen anderen Arzneimitteln",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 9",
+         "zitat": "Echtes Johanniskraut darf bei depressiven Episoden angewendet werden",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2024, Frage 9",
+         "zitat": "Echtes Johanniskraut kann als nicht verschreibungspflichtiges Präparat unbedenklich mit allen anderen Arzneimitteln zusammen eingenommen werden",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Ketamin",
+       "t": "Ketamin kann bei therapieresistenten Depressionen eingesetzt werden",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 3",
+         "zitat": "Ketamine kann bei therapieresistenten Depressionen eingesetzt werden",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-ekt",
+     "w": "hilft",
+     "q": "Was weißt du laut Prüfung über die Elektrokrampftherapie (EKT)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "EKT: Strom löst einen Anfall aus – wirksam, bei Depression einsetzbar, nicht wegen Risiken aufgegeben und nicht zu verwechseln mit dem EEG."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Anfall",
+       "t": "Elektrische Reizung des Gehirns löst einen (epileptischen) Krampfanfall aus",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 11",
+         "zitat": "Durch elektrische Reizung des Gehirns wird ein Krampfanfall ausgelöst",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2023, Frage 1",
+         "zitat": "Durch elektrische Reizung des Gehirns wird ein epileptischer Anfall ausgelöst",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "wirksam",
+       "t": "Wirksame Behandlungsmethode",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 11",
+         "zitat": "Die EKT ist eine wirksame Behandlungsmethode",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Depression",
+       "t": "Bei Depressionen einsetzbar",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 11",
+         "zitat": "Die EKT kann bei Depressionen eingesetzt werden",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2019, Frage 3",
+         "zitat": "Elektrokonvulsive Therapie (EKT)",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "kein EEG",
+       "t": "Keine Sonderform der Elektroenzephalografie (EEG)",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 11",
+         "zitat": "Die EKT ist eine Sonderform der Elektroenzephalografie (EEG)",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht aufgegeben",
+       "t": "Nicht richtig: „wird wegen hoher Risiken nicht mehr angewendet“",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 11",
+         "zitat": "Die EKT wird aufgrund der hohen Risiken nicht mehr angewendet",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-suizid",
+     "w": "extra",
+     "q": "Was gilt laut Prüfung für die Frage nach Suizidalität bei depressiven Patienten?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Auch schon im Erstgespräch nach Suizidalität fragen – Fragen zu meiden ist falsch. Und wirkt jemand nach Verzweiflung plötzlich ruhig und gelöst: kein Zeichen, dass die Gefahr nachlässt."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Risiko",
+       "t": "Bei Depression ist das Suizidrisiko gegenüber der Normalbevölkerung erhöht",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 10",
+         "zitat": "Depression",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "fragen",
+       "t": "Die Frage nach Suizidalität ist Pflicht – um den Grad der suizidalen Gefährdung abzuschätzen",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 7",
+         "zitat": "den Grad der suizidalen Gefährdung abschätzen zu können",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht meiden",
+       "t": "Nicht richtig: „Fragen nach Suizidgedanken meiden, weil sie das Risiko in der Regel erhöhen“",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 18",
+         "zitat": "Bei depressiven Patienten sollte man Fragen nach Suizidgedanken meiden, da diese das Suizidrisiko in der Regel erhöhen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Erstgespräch",
+       "t": "Nicht richtig: „im Erstgespräch nicht nach Suizidalität fragen, weil noch keine Vertrauensbasis besteht“",
+       "src": [
+        {
+         "ref": "Prüfung März 2019, Frage 12",
+         "zitat": "Nach Suizidalität sollte nicht im Erstgespräch gefragt werden",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2023, Frage 11",
+         "zitat": "Nach Suizidalität sollte nicht im Erstgespräch gefragt werden",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "plötzliche Ruhe",
+       "t": "Wirkt ein suizidaler Patient nach Verzweiflung plötzlich ruhig und gelöst, ist das kein Zeichen, dass die Suizidgefahr nachlässt",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 18",
+         "zitat": "Wenn suizidale Patienten nach vorheriger Verzweiflung, plötzlich ruhig und gelöst wirken, ist dies ein Zeichen von Besserung, die Suizidgefahr lässt nach",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Ankündigung",
+       "t": "Nicht richtig: „Nur wenige Patienten mit Suizidgedanken kündigen geplante Suizidhandlungen an“",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 18",
+         "zitat": "Nur wenige Patienten mit Suizidgedanken kündigen geplante Suizidhandlungen an",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-stationaer",
+     "w": "hilft",
+     "q": "Wann sollte bei einem suizidalen Patienten mit depressiver Episode unbedingt eine stationäre Einweisung erwogen werden?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Klinik unbedingt erwägen, wenn die Störung intensive psychiatrische und psychotherapeutische Behandlung braucht oder der Patient nicht absprachefähig ist. Tragfähige Beziehung, Bündnisfähigkeit oder glaubhafte Distanzierung von chronischer Suizidalität sind für sich kein Grund dafür."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "intensiv",
+       "t": "Wenn die depressive Störung einer intensiven psychiatrischen und psychotherapeutischen Behandlung bedarf",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 9",
+         "zitat": "Wenn die zugrundeliegende depressive Störung einer intensiven psychiatrischen und psychotherapeutischen Behandlung bedarf",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Absprache",
+       "t": "Bei mangelnder Absprachefähigkeit",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 9",
+         "zitat": "Bei mangelnder Absprachefähigkeit",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "kein Grund",
+       "t": "Für sich kein Grund: tragfähige therapeutische Beziehung, vorhandene Bündnis- und Beziehungsfähigkeit, chronische latente Suizidalität mit glaubhafter Distanzierung",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2021, Frage 9",
+         "zitat": "Bei tragfähiger therapeutischer Beziehung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 9",
+         "zitat": "Bei vorhandener Bündnis- und Beziehungsfähigkeit",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2021, Frage 9",
+         "zitat": "Bei Patienten mit chronischer, latenter Suizidalität, von der diese sich glaubhaft distanzieren können",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-beck",
+     "w": "hilft",
+     "q": "Was gehört laut Prüfung zur kognitiven Therapie der Depression nach Beck?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Beck will umstrukturieren, nicht überzeugen: Die Therapie sucht Denkfehler (verallgemeinern, katastrophisieren, schwarz-weiß), erfragt im sokratischen Dialog geduldig die Widersprüche und verzichtet nicht auf Verhaltensexperimente."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Ziel",
+       "t": "Ziel: kognitive Umstrukturierung",
+       "src": [
+        {
+         "ref": "Prüfung März 2023, Frage 7",
+         "zitat": "Ziel der kognitiven Therapie nach Beck ist die sogenannte kognitive Umstrukturierung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Denkfehler",
+       "t": "Denkfehler: Generalisierung, Katastrophisierung, Schwarz-Weiß-Denken",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 20",
+         "zitat": "Generalisierung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 20",
+         "zitat": "Katastrophisierung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 20",
+         "zitat": "Schwarz-Weiß-Denken",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "keine Denkfehler",
+       "t": "Keine Denkfehler in diesem Sinn: Wahngedanken, Vermeidungsverhalten",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2018, Frage 20",
+         "zitat": "Wahngedanken",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2018, Frage 20",
+         "zitat": "Vermeidungsverhalten",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "sokratisch",
+       "t": "Sokratischer Dialog: zurückhaltend und geduldig fragen, Widersprüche erfragen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2019, Frage 21",
+         "zitat": "In der kognitiven Therapie wird der sokratische Dialog angewendet",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2021, Frage 24",
+         "zitat": "Im sokratischen Dialog stellt der Therapeut seine Fragen zurückhaltend und geduldig und erfragt Widersprüche",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht überzeugen",
+       "t": "Nicht: den Patienten von der objektiven Wahrheit überzeugen oder ihm Gegenargumente als Beweis vorhalten",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 24",
+         "zitat": "Im sokratischen Dialog versucht der Therapeut seinen Patienten von der objektiven Wahrheit zu überzeugen",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung Oktober 2020, Frage 23",
+         "zitat": "Der Therapeut sollte ihm gezielt Gegenargumente nenne, die beweisen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Experimente",
+       "t": "Kein Verzicht auf Verhaltensexperimente",
+       "src": [
+        {
+         "ref": "Prüfung März 2021, Frage 24",
+         "zitat": "Der Therapeut verzichtet auf Verhaltensexperimente",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-vt",
+     "w": "hilft",
+     "q": "Ein depressiver Patient grübelt, ist antriebslos und meidet andere Menschen. Was gehört laut Prüfung zum verhaltenstherapeutischen Vorgehen – und was gilt für Gruppentherapie?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Nicht vor allem große Ziele (Marathon) und kein Angstmodell: Grübeln unterbrechen und umstrukturieren, soziale Fertigkeiten üben, Ressourcen aktivieren – und Gruppentherapie ist bei Depression nicht kontraindiziert."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "Grübeln",
+       "t": "Techniken einüben, um Grübelgedanken zu unterbrechen und umzustrukturieren",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 23",
+         "zitat": "Der Therapeut sollte mit ihm Techniken einüben, seine Grübelgedanken und -inhalte zu unterbrechen und umzustrukturieren",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Ressourcen",
+       "t": "Soziale Fertigkeiten trainieren und Ressourcen aktivieren",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 23",
+         "zitat": "Der Therapeut sollte im Verlauf auch soziale Fertigkeiten trainieren und Ressourcen aktivieren",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "kein Marathon",
+       "t": "Nicht vor allem herausfordernde, große, besondere Aktivitäten (etwa Marathon) planen",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 23",
+         "zitat": "Der Therapeut sollte ihn vor allem in Planung und Aufbau von herausforderndem, großen und besonderen Aktivitäten (z.B. Marathon laufen) unterstützen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "kein Angstmodell",
+       "t": "Nicht das Teufelskreismodell der Angst erarbeiten",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2020, Frage 23",
+         "zitat": "Der Therapeut sollte mit ihm das sogenannte Teufelskreismodell der Angst erarbeiten",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Gruppe",
+       "t": "Gruppentherapie ist bei depressiven Störungen nicht kontraindiziert",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 11",
+         "zitat": "Gruppentherapien sind bei depressiven Störungen kontraindiziert",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B3-chronisch",
+     "w": "extra",
+     "q": "Was gilt laut Prüfung für chronische Depressionen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Chronisch heißt nicht „ab drei Monaten“ und ist nicht dasselbe wie therapieresistent. Frühe negative Erfahrungen sind nicht selten, Persönlichkeitsakzentuierungen und -störungen gehäuft – in Betracht kommen Psychotherapie (z. B. CBASP) und Medikamente."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "nicht 3 Monate",
+       "t": "Chronisch heißt nicht: Symptomdauer ab 3 Monaten",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 19",
+         "zitat": "Als chronisch wird eine Depression mit einer Symptomdauer ab 3 Monaten bezeichnet",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Persönlichkeit",
+       "t": "Erhöhte Raten an Persönlichkeitsakzentuierungen und -störungen",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 19",
+         "zitat": "Bei chronischen Formen der Depression finden sich erhöhte Raten an Persönlichkeitsakzentuierungen und -störungen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "frühe Erfahrungen",
+       "t": "Frühe negative Erfahrungen kommen nicht selten vor",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 19",
+         "zitat": "Bei chronischen Verläufen der Depression kommen frühe negative Erfahrungen selten vor",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "nicht resistent",
+       "t": "Nicht deckungsgleich mit therapieresistenten Depressionen",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 19",
+         "zitat": "Chronische Depressionen sind deckungsgleich mit therapieresistenten Depressionen",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Behandlung",
+       "t": "Psychotherapie und Pharmakotherapie kommen beide in Betracht; CBASP ist speziell auf chronisch depressive Patienten zugeschnitten",
+       "src": [
+        {
+         "ref": "Prüfung März 2022, Frage 19",
+         "zitat": "Zur Behandlung von Patienten mit chronischer Depression kommen sowohl Psychotherapie als auch Pharmakotherapie in Betracht",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung Oktober 2025, Frage 15",
+         "zitat": "CBASP ist speziell auf die Bedürfnisse und Erfordernisse chronisch depressiver Patienten und Patientinnen zugeschnitten",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F33-rezidivierend",
+   "block": "F3",
+   "code": "F33",
+   "codes": [
+    "F33"
+   ],
+   "name": "Rezidivierende depressive Störung",
+   "ask": "Erzähl mir etwas zur rezidivierenden depressiven Störung.",
+   "short": "Wiederholte depressive Episoden ohne unabhängige manische Episoden in der Anamnese. Tritt eine manische Episode auf, wird die Diagnose in bipolare affektive Störung geändert.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F33",
+     "zitat": "durch wiederholte depressive Episoden (F32.-) charakterisiert ist. In der Anamnese finden sich dabei keine unabhängigen Episoden mit gehobener Stimmung und vermehrtem Antrieb (Manie) … Bei Auftreten einer manischen Episode ist die Diagnose in bipolare affektive Störung zu ändern"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F33-was",
+     "w": "was",
+     "q": "Was ist eine rezidivierende depressive Störung?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Rezidivierend heißt: immer wieder nach unten, nie unabhängig nach oben. Ein kurzes Hoch direkt nach der Depression zählt nicht – eine echte Manie macht daraus jederzeit eine bipolare Störung."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "wiederholt",
+       "t": "Wiederholte depressive Episoden",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "durch wiederholte depressive Episoden (F32.-) charakterisiert"
+        }
+       ]
+      },
+      {
+       "k": "nie Manie",
+       "t": "Keine unabhängigen Episoden mit gehobener Stimmung und vermehrtem Antrieb (Manie) in der Anamnese",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "In der Anamnese finden sich dabei keine unabhängigen Episoden mit gehobener Stimmung und vermehrtem Antrieb (Manie)"
+        }
+       ]
+      },
+      {
+       "k": "kurzes Hoch",
+       "t": "Möglich: kurze Hypomanie unmittelbar nach einer depressiven Episode, manchmal durch antidepressive Behandlung mitbedingt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Kurze Episoden von leicht gehobener Stimmung und Überaktivität (Hypomanie) können allerdings unmittelbar nach einer depressiven Episode, manchmal durch eine antidepressive Behandlung mitbedingt, aufgetreten sein"
+        }
+       ]
+      },
+      {
+       "k": "Restrisiko",
+       "t": "Das Risiko einer manischen Episode wird nie ganz aufgehoben – tritt eine auf, wird zu bipolar (F31) umkodiert",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Das Risiko, dass ein Patient mit rezidivierender depressiver Störung eine manische Episode entwickelt, wird niemals vollständig aufgehoben, gleichgültig, wie viele depressive Episoden aufgetreten sind … Bei Auftreten einer manischen Episode ist die Diagnose in bipolare affektive Störung zu ändern (F31.-)"
+        }
+       ]
+      },
+      {
+       "k": "saisonal",
+       "t": "Eingeschlossen: saisonale depressive Störung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Saisonale depressive Störung"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F33-formen",
+     "w": "formen",
+     "q": "Wie unterteilt die ICD-10-GM die rezidivierende depressive Störung nach der gegenwärtigen Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Gleiche Stufen wie bei der einzelnen Episode – leicht, mittelgradig, schwer ohne, schwer mit psychotischen Symptomen (.0–.3) –, dazu .4 für die Zeit dazwischen (remittiert)."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": ".0/.1",
+       "t": "F33.0/F33.1 gegenwärtig leichte bzw. mittelgradige Episode (Schweregrad wie bei F32.0/F32.1)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33.0",
+         "zitat": "gegenwärtig leichte Episode … wobei die gegenwärtige Episode leicht ist (siehe F32.0)"
+        },
+        {
+         "ref": "ICD-10-GM F33.1",
+         "zitat": "gegenwärtig mittelgradige Episode … wobei die gegenwärtige Episode mittelgradig ist (siehe F32.1)"
+        }
+       ]
+      },
+      {
+       "k": ".2",
+       "t": "F33.2 gegenwärtig schwer ohne psychotische Symptome – inkl. endogene Depression ohne psychotische Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33.2",
+         "zitat": "gegenwärtig schwere Episode ohne psychotische Symptome … Endogene Depression ohne psychotische Symptome"
+        }
+       ]
+      },
+      {
+       "k": ".3",
+       "t": "F33.3 gegenwärtig schwer mit psychotischen Symptomen – inkl. endogene Depression mit psychotischen Symptomen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33.3",
+         "zitat": "gegenwärtig schwere Episode mit psychotischen Symptomen … Endogene Depression mit psychotischen Symptomen"
+        }
+       ]
+      },
+      {
+       "k": ".4",
+       "t": "F33.4 gegenwärtig remittiert: Kriterien früher erfüllt, in den letzten Monaten keine depressiven Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33.4",
+         "zitat": "Die Kriterien für eine der oben beschriebenen Störungen F33.0-F33.3 sind in der Anamnese erfüllt, aber in den letzten Monaten bestehen keine depressiven Symptome"
+        }
+       ]
+      },
+      {
+       "k": ".9",
+       "t": "F33.9 nicht näher bezeichnet – inkl. monopolare Depression o.n.A.",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33.9",
+         "zitat": "Monopolare Depression o.n.A."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F33-verlauf",
+     "w": "dauer",
+     "q": "Was sagt die ICD-10-GM zu Beginn und Dauer der Episoden bei der rezidivierenden depressiven Störung?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Keine feste Regel: jedes Alter, jeder Beginn (akut oder schleichend), jede Länge von Wochen bis Monaten."
+     },
+     "points": [
+      {
+       "k": "Alter",
+       "t": "Erste Episode in jedem Alter zwischen Kindheit und Senium",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Die erste Episode kann in jedem Alter zwischen Kindheit und Senium auftreten"
+        }
+       ]
+      },
+      {
+       "k": "Beginn",
+       "t": "Beginn akut oder schleichend",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "der Beginn kann akut oder schleichend sein"
+        }
+       ]
+      },
+      {
+       "k": "Dauer",
+       "t": "Dauer von wenigen Wochen bis zu vielen Monaten",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "die Dauer reicht von wenigen Wochen bis zu vielen Monaten"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F33-konzepte",
+     "w": "extra",
+     "q": "Mit welchen früheren Konzepten haben die schwereren Formen (F33.2 und F33.3) viel gemeinsam?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Endogen heißt „von innen entstanden“, Melancholie „schwarze Galle“ – alte Namen, die viel mit der schweren, wiederkehrenden Depression unter F33.2/F33.3 gemeinsam haben, ebenso die vitale Depression und die manisch-depressive Krankheit."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "manisch-depressiv",
+       "t": "Manisch-depressive Krankheit",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "der manisch-depressiven Krankheit"
+        }
+       ]
+      },
+      {
+       "k": "Melancholie",
+       "t": "Melancholie",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "der Melancholie"
+        }
+       ]
+      },
+      {
+       "k": "vital",
+       "t": "Vitale Depression",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "der vitalen Depression"
+        }
+       ]
+      },
+      {
+       "k": "endogen",
+       "t": "Endogene Depression",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "der endogenen Depression"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F33-dd",
+     "w": "dd",
+     "q": "Wovon grenzt du die rezidivierende depressive Störung ab?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Einmal → F32, immer wieder → F33, mit echtem Hoch → F31, zu kurz → F38.1, zu leicht und dauerhaft → F34."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "einmal",
+       "t": "Nur eine Episode: depressive Episode (F32) – dort ist F33 ausgeschlossen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F32",
+         "zitat": "rezidivierende depressive Störung"
+        }
+       ]
+      },
+      {
+       "k": "Hoch",
+       "t": "Tritt eine manische Episode auf: bipolare Störung (F31)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Bei Auftreten einer manischen Episode ist die Diagnose in bipolare affektive Störung zu ändern (F31.-)"
+        }
+       ]
+      },
+      {
+       "k": "zu kurz",
+       "t": "Rezidivierende kurze depressive Episoden: F38.1 (bei F33 ausgeschlossen)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Rezidivierende kurze depressive Episoden"
+        },
+        {
+         "ref": "ICD-10-GM F38.1",
+         "zitat": "Rezidivierende kurze depressive Episoden"
+        }
+       ]
+      },
+      {
+       "k": "zu leicht",
+       "t": "Chronische Verstimmung, die die Kriterien von F33 nicht erfüllt: Dysthymia (F34.1)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "chronische, wenigstens mehrere Jahre andauernde depressive Verstimmung, die weder schwer noch hinsichtlich einzelner Episoden anhaltend genug ist, um die Kriterien einer schweren, mittelgradigen oder leichten rezidivierenden depressiven Störung (F33.-) zu erfüllen"
+        }
+       ]
+      },
+      {
+       "k": "Wellen",
+       "t": "Zahlreiche Perioden von Depression und Hypomanie, keine schwer und anhaltend genug für F31 oder F33: Zyklothymia (F34.0)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "zahlreichen Perioden von Depression und leicht gehobener Stimmung (Hypomanie), von denen aber keine ausreichend schwer und anhaltend genug ist, um die Kriterien für eine bipolare affektive Störung (F31.-) oder rezidivierende depressive Störung (F33.-) zu erfüllen"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F34-anhaltend",
+   "block": "F3",
+   "code": "F34",
+   "codes": [
+    "F34"
+   ],
+   "name": "Anhaltende affektive Störungen (Zyklothymia, Dysthymia)",
+   "ask": "Erzähl mir etwas zu den anhaltenden affektiven Störungen.",
+   "short": "Anhaltende, meist fluktuierende Stimmungsstörungen über Jahre, deren einzelne Episoden meist nicht schwer genug für eine hypomanische oder auch nur leichte depressive Episode sind. Dazu gehören Zyklothymia und Dysthymia.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F34",
+     "zitat": "Hierbei handelt es sich um anhaltende und meist fluktuierende Stimmungsstörungen, bei denen die Mehrzahl der einzelnen Episoden nicht ausreichend schwer genug sind, um als hypomanische oder auch nur leichte depressive Episoden gelten zu können … jahrelang"
+    },
+    {
+     "ref": "ICD-10-GM F34.0",
+     "zitat": "Zyklothymia"
+    },
+    {
+     "ref": "ICD-10-GM F34.1",
+     "zitat": "Dysthymia"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F34-was",
+     "w": "was",
+     "q": "Was sind anhaltende affektive Störungen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Anhaltend heißt: meist zu leicht für eine Episode, aber so lang, dass es beträchtliches Leiden macht – jahrelang. Gelegentlich setzt sich eine richtige Episode obendrauf."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "anhaltend",
+       "t": "Anhaltende, meist fluktuierende Stimmungsstörungen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "anhaltende und meist fluktuierende Stimmungsstörungen"
+        }
+       ]
+      },
+      {
+       "k": "zu leicht",
+       "t": "Die einzelnen Episoden sind meist nicht schwer genug für eine hypomanische oder auch nur leichte depressive Episode",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "bei denen die Mehrzahl der einzelnen Episoden nicht ausreichend schwer genug sind, um als hypomanische oder auch nur leichte depressive Episoden gelten zu können"
+        }
+       ]
+      },
+      {
+       "k": "Jahre",
+       "t": "Dauer: jahrelang, manchmal den größeren Teil des Erwachsenenlebens",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "Da sie jahrelang, manchmal den größeren Teil des Erwachsenenlebens, andauern"
+        }
+       ]
+      },
+      {
+       "k": "Leiden",
+       "t": "Beträchtliches subjektives Leiden und Beeinträchtigungen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "ziehen sie beträchtliches subjektives Leiden und Beeinträchtigungen nach sich"
+        }
+       ]
+      },
+      {
+       "k": "überlagert",
+       "t": "Gelegentlich überlagern einzelne oder rezidivierende manische oder depressive Episoden die anhaltende Störung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34",
+         "zitat": "Gelegentlich können rezidivierende oder einzelne manische oder depressive Episoden eine anhaltende affektive Störung überlagern"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F34-gliederung",
+     "w": "gliederung",
+     "q": "Welche Störungen gehören zu den anhaltenden affektiven Störungen – und welche nicht?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Anhaltend heißt Dauerzustand statt Episode: Zyklothymia und Dysthymia gehören dazu. Depressive Episode, Manie und bipolare Störung stehen in eigenen Kategorien."
+     },
+     "points": [
+      {
+       "k": "Zyklothymia",
+       "t": "Zyklothymia (F34.0)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "Zyklothymia"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 18",
+         "zitat": "Zyklothymie",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Dysthymia",
+       "t": "Dysthymia (F34.1)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "Dysthymia"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 18",
+         "zitat": "Dysthymie",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "nicht",
+       "t": "Nicht dazu: depressive Episode, bipolare Störung, Manie",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 18",
+         "zitat": "Depressive Episode",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 18",
+         "zitat": "Bipolare Störung",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 18",
+         "zitat": "Manie",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ],
+     "more": "Daneben gibt es F34.8 „Sonstige anhaltende affektive Störungen“ und F34.9 „Anhaltende affektive Störung, nicht näher bezeichnet“.",
+     "more_src": [
+      {
+       "ref": "ICD-10-GM F34.8",
+       "zitat": "Sonstige anhaltende affektive Störungen"
+      },
+      {
+       "ref": "ICD-10-GM F34.9",
+       "zitat": "Anhaltende affektive Störung, nicht näher bezeichnet"
+      }
+     ]
+    },
+    {
+     "id": "F34-dysthymia",
+     "w": "woran",
+     "q": "Was ist eine Dysthymia?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Dys = gestört, thymos = Gemüt: das Dauergrau – eher leicht, aber über Jahre. Man kommt mit dem Alltag in der Regel zurecht, fühlt sich aber vor allem erschöpft und depressiv."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "chronisch",
+       "t": "Chronische depressive Verstimmung über wenigstens mehrere Jahre",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "eine chronische, wenigstens mehrere Jahre andauernde depressive Verstimmung"
+        },
+        {
+         "ref": "Prüfung März 2018, Frage 11",
+         "zitat": "chronische depressive Verstimmung",
+         "wertung": "richtig"
+        },
+        {
+         "ref": "Prüfung März 2024, Frage 24",
+         "zitat": "mehrere Jahre anhaltende depressive Verstimmung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "leicht",
+       "t": "Eher leichte Ausprägung – weder schwer noch in einzelnen Episoden anhaltend genug für eine rezidivierende depressive Störung (F33)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "die weder schwer noch hinsichtlich einzelner Episoden anhaltend genug ist, um die Kriterien einer schweren, mittelgradigen oder leichten rezidivierenden depressiven Störung (F33.-) zu erfüllen"
+        },
+        {
+         "ref": "Prüfung März 2023, Frage 28",
+         "zitat": "Eine chronische depressive Verstimmung eher leichter Ausprägung",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Alltag",
+       "t": "Betroffene fühlen sich vor allem erschöpft und depressiv, kommen aber in der Regel mit den wesentlichen Anforderungen des täglichen Lebens zurecht",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 14",
+         "zitat": "Bei einer Dysthymia fühlen Sie sich die Patientinnen und Patienten vornehmlich erschöpft und depressiv, sind aber in der Regel fähig, mit den wesentlichen Anforderungen des täglichen Lebens zurechtzukommen",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Unterschied",
+       "t": "Unterschied zur depressiven Episode: im Wesentlichen Schweregrad und zeitlicher Verlauf",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2022, Frage 15",
+         "zitat": "Der Unterschied zwischen depressiver Episode und Dysthymie liegt im Wesentlichen im Schweregrad und im zeitlichen Verlauf der Beschwerden",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "Inkl.",
+       "t": "Eingeschlossen: neurotische Depression, depressive Neurose, depressive Persönlichkeit(sstörung), anhaltende ängstliche Depression",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "Anhaltende ängstliche Depression … Depressiv: Neurose … Depressiv: Persönlichkeit(sstörung) … Neurotische Depression"
+        }
+       ]
+      },
+      {
+       "k": "Exkl.",
+       "t": "Ausgeschlossen: ängstliche Depression, die leicht, aber nicht anhaltend ist (→ F41.2)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.1",
+         "zitat": "Ängstliche Depression (leicht, aber nicht anhaltend)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F34-dysthymia-nicht",
+     "w": "dd",
+     "q": "Was ist eine Dysthymia nicht? Nenne die typischen Verwechslungen aus den Prüfungen.",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die Dysthymia ist eine chronische depressive Verstimmung: kein Wechsel mit manischen Episoden, kein häufiges Pendeln zwischen leichter Depression und Hypomanie (Zyklothymia), keine saisonal wiederkehrende Episode (F33), keine larvierte oder atypische Depression (F32.8), keine schwere Episode."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "kein Wechsel",
+       "t": "Bei Dysthymia wechseln sich nicht depressive und manische Episoden ab",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 20",
+         "zitat": "Bei einer Dysthymie können sich depressive und manische Episoden abwechseln",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Zyklothymia",
+       "t": "Keine häufigen Stimmungswechsel zwischen leichter Depression und Hypomanie – zahlreiche Perioden von Depression und Hypomanie kennzeichnen die Zyklothymia",
+       "src": [
+        {
+         "ref": "Prüfung März 2023, Frage 28",
+         "zitat": "Eine affektive Störung mit häufigen Stimmungswechseln zwischen leichter Depression und Hypomanie",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "andauernde Instabilität der Stimmung mit zahlreichen Perioden von Depression und leicht gehobener Stimmung (Hypomanie)"
+        }
+       ]
+      },
+      {
+       "k": "saisonal",
+       "t": "Kein rezidivierendes, jahreszeitlich gebundenes Auftreten einer depressiven Episode – die saisonale depressive Störung gehört zu F33",
+       "src": [
+        {
+         "ref": "Prüfung März 2024, Frage 24",
+         "zitat": "rezidivierendes, jahreszeitlich gebundenes Auftreten einer depressiven Episode",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Saisonale depressive Störung"
+        }
+       ]
+      },
+      {
+       "k": "Maske",
+       "t": "Keine larvierte oder atypische Depression – diese stehen unter F32.8",
+       "src": [
+        {
+         "ref": "Prüfung März 2023, Frage 28",
+         "zitat": "Eine larvierte Depression",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2024, Frage 24",
+         "zitat": "Depression mit atypischer Symptomatik: gesteigerter Appetit und Schlafbedürfnis",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "ICD-10-GM F32.8",
+         "zitat": "Atypische Depression … \"larvierten\" Depression"
+        }
+       ]
+      },
+      {
+       "k": "nicht schwer",
+       "t": "Keine schwere depressive Episode",
+       "src": [
+        {
+         "ref": "Prüfung März 2018, Frage 11",
+         "zitat": "schwere depressive Episode",
+         "wertung": "falsch"
+        },
+        {
+         "ref": "Prüfung März 2024, Frage 24",
+         "zitat": "schwerste depressive Episode, mit somatischem Syndrom",
+         "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F34-zyklothymia",
+     "w": "woran",
+     "q": "Was ist eine Zyklothymia?",
+     "mnemo": {
+      "kind": "Wortherkunft",
+      "text": "Zyklo-thymia = das Gemüt im Kreis: rauf, runter, rauf – aber jede Welle bleibt zu klein für F31 oder F33. Die Nähe zur bipolaren Störung zeigt sich in der Familie und im späteren Verlauf."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "instabil",
+       "t": "Andauernde Instabilität der Stimmung mit zahlreichen Perioden von Depression und leicht gehobener Stimmung (Hypomanie)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "eine andauernde Instabilität der Stimmung mit zahlreichen Perioden von Depression und leicht gehobener Stimmung (Hypomanie)"
+        }
+       ]
+      },
+      {
+       "k": "zu klein",
+       "t": "Keine Periode schwer und anhaltend genug für eine bipolare Störung (F31) oder rezidivierende depressive Störung (F33)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "von denen aber keine ausreichend schwer und anhaltend genug ist, um die Kriterien für eine bipolare affektive Störung (F31.-) oder rezidivierende depressive Störung (F33.-) zu erfüllen"
+        }
+       ]
+      },
+      {
+       "k": "Familie",
+       "t": "Häufig bei Verwandten von Patienten mit bipolarer Störung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "Diese Störung kommt häufig bei Verwandten von Patienten mit bipolarer affektiver Störung vor"
+        }
+       ]
+      },
+      {
+       "k": "Übergang",
+       "t": "Einige Betroffene entwickeln schließlich selbst eine bipolare Störung",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "Einige Patienten mit Zyklothymia entwickeln schließlich selbst eine bipolare affektive Störung"
+        }
+       ]
+      },
+      {
+       "k": "Inkl.",
+       "t": "Eingeschlossen: affektive, zykloide und zyklothyme Persönlichkeit",
+       "src": [
+        {
+         "ref": "ICD-10-GM F34.0",
+         "zitat": "Affektive Persönlichkeit(sstörung) … Zykloide Persönlichkeit … Zyklothyme Persönlichkeit"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F38-andere",
+   "block": "F3",
+   "code": "F38",
+   "codes": [
+    "F38",
+    "F39"
+   ],
+   "name": "Andere und nicht näher bezeichnete affektive Störungen",
+   "ask": "Erzähl mir etwas zu den anderen affektiven Störungen (F38, F39).",
+   "short": "F38 ist eine Restkategorie für Stimmungsstörungen, die die Kriterien von F30–F34 in Ausprägung und Dauer nicht erfüllen; F39 ist die nicht näher bezeichnete affektive Störung.",
+   "short_src": [
+    {
+     "ref": "ICD-10-GM F38",
+     "zitat": "Hierbei handelt es sich um eine Restkategorie für Stimmungsstörungen, die die Kriterien der oben genannten Kategorien F30-F34 in Bezug auf Ausprägung und Dauer nicht erfüllen"
+    },
+    {
+     "ref": "ICD-10-GM F39",
+     "zitat": "Nicht näher bezeichnete affektive Störung"
+    }
+   ],
+   "cards": [
+    {
+     "id": "F38-formen",
+     "w": "formen",
+     "q": "Was steht unter F38 und F39?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "F38 ist die Restkategorie für Stimmungsstörungen, die F30–F34 in Ausprägung und Dauer nicht erfüllen: einzeln (.0, z. B. gemischte Episode), rezidivierend (.1, z. B. kurze depressive Episoden), sonstige (.8). Ganz ohne nähere Angabe: F39."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "Rest",
+       "t": "F38: Restkategorie – Kriterien von F30–F34 in Ausprägung und Dauer nicht erfüllt",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38",
+         "zitat": "Restkategorie für Stimmungsstörungen, die die Kriterien der oben genannten Kategorien F30-F34 in Bezug auf Ausprägung und Dauer nicht erfüllen"
+        }
+       ]
+      },
+      {
+       "k": ".0",
+       "t": "F38.0 andere einzelne affektive Störungen – inkl. gemischte affektive Episode",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38.0",
+         "zitat": "Andere einzelne affektive Störungen … Gemischte affektive Episode"
+        }
+       ]
+      },
+      {
+       "k": ".1",
+       "t": "F38.1 andere rezidivierende affektive Störungen – inkl. rezidivierende kurze depressive Episoden",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38.1",
+         "zitat": "Andere rezidivierende affektive Störungen … Rezidivierende kurze depressive Episoden"
+        }
+       ]
+      },
+      {
+       "k": ".8",
+       "t": "F38.8 sonstige näher bezeichnete affektive Störungen",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38.8",
+         "zitat": "Sonstige näher bezeichnete affektive Störungen"
+        }
+       ]
+      },
+      {
+       "k": "F39",
+       "t": "F39 nicht näher bezeichnete affektive Störung – inkl. affektive Psychose o.n.A.",
+       "src": [
+        {
+         "ref": "ICD-10-GM F39",
+         "zitat": "Nicht näher bezeichnete affektive Störung … Affektive Psychose o.n.A."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F38-gemischt",
+     "w": "dd",
+     "q": "Wohin gehören eine gemischte affektive Episode und rezidivierende kurze depressive Episoden?",
+     "mnemo": {
+      "kind": "Gegensatzpaar",
+      "text": "Gemischt zum ersten Mal → F38.0, gemischt mit Vorgeschichte → F31.6. Kurz und wiederkehrend depressiv → F38.1 statt F33."
+     },
+     "points": [
+      {
+       "k": "einzeln",
+       "t": "Einzelne gemischte affektive Episode → F38.0 (bei F31.6 ausgeschlossen)",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38.0",
+         "zitat": "Gemischte affektive Episode"
+        },
+        {
+         "ref": "ICD-10-GM F31.6",
+         "zitat": "Einzelne gemischte affektive Episode"
+        }
+       ]
+      },
+      {
+       "k": "Vorgeschichte",
+       "t": "Mit früherer eindeutig diagnostizierter affektiver Episode → F31.6: Kombination oder rascher Wechsel manischer und depressiver Symptome",
+       "src": [
+        {
+         "ref": "ICD-10-GM F31.6",
+         "zitat": "Der betroffene Patient hatte wenigstens eine eindeutig diagnostizierte hypomanische, manische, depressive oder gemischte affektive Episode in der Anamnese und zeigt gegenwärtig entweder eine Kombination oder einen raschen Wechsel von manischen und depressiven Symptomen"
+        }
+       ]
+      },
+      {
+       "k": "kurz",
+       "t": "Rezidivierende kurze depressive Episoden → F38.1, nicht F33",
+       "src": [
+        {
+         "ref": "ICD-10-GM F38.1",
+         "zitat": "Rezidivierende kurze depressive Episoden"
+        },
+        {
+         "ref": "ICD-10-GM F33",
+         "zitat": "Rezidivierende kurze depressive Episoden"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
