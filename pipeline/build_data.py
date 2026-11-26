@@ -103,26 +103,111 @@ ICD_DIR = os.path.join(HERE, "content", "icd10")
 ICD_W = {"was", "woran", "dauer", "formen", "dd", "wen", "hilft", "gliederung", "extra"}
 
 
-def load_icd(report):
-    """ICD-10 chapter F recall cards (authored content in pipeline/content/icd10). Fails loudly on broken content."""
+SRC_DIR = os.path.join(HERE, "sources")
+GM_JSON = os.path.join(SRC_DIR, "icd10gm2026", "kapitel5_F.json")  # from extract_icd_gm.py (official BfArM text)
+GM_NOTE = "ICD-10-GM Version 2026, Systematisches Verzeichnis, BfArM (amtlicher Text, unverändert)"
+# stems that ask for the wrong statement ("Welche Aussage trifft nicht zu?"); not "nicht zugenommen" / "nicht zu wissen" in vignettes
+NEG_STEM = re.compile(r"(trifft|treffen|gehört|gehören|zählt|zählen|passt|passen)\b[^?.:]*\bnicht\s+zu\b|nicht\s+zutreff|\b(ist|sind)\s+falsch\b|\b(ist|sind)\s+nicht\s+richtig\b|gehören\s+nicht\b|gehört\s+nicht\b|typischerweise\s+nicht\b|nicht\s+typisch", re.I)
+
+
+def _norm(s):
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def exam_parts(q):
+    """Statements/options of an original exam question with their truth according to the answer key (keys come from schools)."""
+    neg = bool(NEG_STEM.search(q["stem"]))
+    if q["type"] == "kombination" and q.get("statements"):
+        chosen = " ".join(q["options"].get(a, "") for a in q["answer"])
+        true = set(range(1, len(q["statements"]) + 1)) if re.search(r"Alle Aussagen", chosen) else {int(d) for d in re.findall(r"\b([1-9])\b", chosen)}
+        return [(_norm(t), (i in true) != neg) for i, t in enumerate(q["statements"], 1)]
+    return [(_norm(v), (k in q["answer"]) != neg) for k, v in (q.get("options") or {}).items()]
+
+
+def icd_sources(questions=None):
+    gm = json.load(open(GM_JSON))
+    idx = {"ICD-10-GM " + c["code"]: {"text": _norm(" ".join(v for vs in c["rubrics"].values() for v in vs))} for c in gm}
+    if questions is None:
+        questions = json.load(open(os.path.join(OUT, "data.json")))["questions"]
+    for q in questions:
+        if q.get("pool") == "official":
+            idx[f"Prüfung {q['exam']}, Frage {q['nr']}"] = {"parts": exam_parts(q), "disputed": bool(q.get("disputed"))}
+    return gm, idx
+
+
+def check_src(where, srcs, idx, errs):
+    """Every quote must appear word for word in the cited source; quotes from exams must match the answer key."""
+    if not srcs:
+        errs.append(f"{where}: keine Quelle"); return
+    for s in srcs:
+        ref, z = s.get("ref", ""), s.get("zitat", "")
+        frags = [_norm(f) for f in re.split(r"…|\.\.\.", z) if _norm(f)]
+        if ref not in idx: errs.append(f"{where}: unbekannte Quelle '{ref}'"); continue
+        if not frags: errs.append(f"{where}: leeres Zitat ({ref})"); continue
+        src = idx[ref]
+        if "text" in src:
+            bad = [f for f in frags if f not in src["text"]]
+            if bad: errs.append(f"{where}: Zitat steht nicht in {ref}: „{bad[0][:80]}“")
+            continue
+        if src["disputed"]: errs.append(f"{where}: {ref} hat eine umstrittene Lösung"); continue
+        hit = [t for (txt, t) in src["parts"] if all(f in txt for f in frags)]
+        if not hit: errs.append(f"{where}: Zitat ist keine Aussage/Antwort von {ref}: „{frags[0][:80]}“"); continue
+        w = s.get("wertung")
+        if w not in ("richtig", "falsch"): errs.append(f"{where}: {ref} ohne wertung richtig/falsch")
+        elif (w == "richtig") != hit[0]: errs.append(f"{where}: {ref} laut Lösungsschlüssel {'richtig' if hit[0] else 'falsch'}, nicht {w}")
+
+
+def gm_blocks(kap, gm):
+    """Overview straight from the official text: every category of a block with all subcodes, titles and definitions."""
+    by = {c["code"]: c for c in gm}
+    title = lambda c: (c["rubrics"].get("preferred") or [""])[0]
+    desc = lambda c: _norm(" ".join(c["rubrics"].get("definition", [])))
+    inkl = lambda c: "; ".join(_norm(x).replace("\n", " ") for x in c["rubrics"].get("inclusion", []))
+    out = []
+    for b in kap["blocks"]:
+        lo, hi = b["range"].replace("–", "-").split("-")
+        cats = [c for c in gm if c["kind"] == "category" and re.fullmatch(r"F\d\d", c["code"]) and lo <= c["code"] <= hi]
+        codes = []
+        for c in cats:
+            subs = [x for x in gm if x["kind"] == "category" and x["code"].startswith(c["code"] + ".")]
+            codes.append({"c": c["code"], "n": title(c), "d": desc(c), "i": inkl(c),
+                          "sub": [[x["code"], title(x), desc(x) + (f" Inkl.: {inkl(x)}" if inkl(x) else "")] for x in subs]})
+        nb = {k: b[k] for k in ("id", "range", "short")}
+        blk = next((x for x in gm if x["kind"] == "block" and x["code"].split("-")[0] == lo), None)
+        nb["title"] = title(blk) if blk else b.get("title", "")
+        nb["codes"] = codes
+        mod = {"F1": "F1x", "F7": "F7x"}.get(b["id"])
+        if mod:
+            nb["scheme"] = [["." + x["code"][-1], title(x), desc(x)] for x in gm if x["kind"] == "modifier" and x["code"].startswith(mod)]
+            nb["schemeLabel"] = f"4. Stelle bei {mod}"
+        out.append(nb)
+    return out
+
+
+def load_icd(report, questions=None):
+    """ICD-10 chapter F recall cards. Every point needs a source quote that is checked word for word against
+    the official ICD-10-GM text or an original exam question (with the schools' answer key; disputed keys are rejected). Fails loudly otherwise."""
     kap = json.load(open(os.path.join(ICD_DIR, "kapitel.json")))
+    gm, idx = icd_sources(questions)
     topics = list(kap["topics"])
-    only = os.environ.get("ICD_ONLY")  # e.g. ICD_ONLY=F1,F2 builds only finished blocks while others are drafted
+    only = os.environ.get("ICD_ONLY")  # e.g. ICD_ONLY=F1,F2 builds only finished blocks while others are rebuilt
     for fn in sorted(glob.glob(os.path.join(ICD_DIR, "F[0-9].json"))):
         if only and os.path.basename(fn)[:-5] not in only.split(","):
             continue
         topics += json.load(open(fn))["topics"]
-    blocks = {b["id"] for b in kap["blocks"]} | {"F"}
-    codes = {c["c"] for b in kap["blocks"] for c in b["codes"]}
+    blocks = gm_blocks(kap, gm)
+    bids = {b["id"] for b in blocks} | {"F"}
+    codes = {c["c"] for b in blocks for c in b["codes"]}
     errs, tids, cids = [], set(), set()
     for t in topics:
         if t["id"] in tids: errs.append(f"topic id twice: {t['id']}")
         tids.add(t["id"])
-        if t["block"] not in blocks: errs.append(f"{t['id']}: unknown block {t['block']}")
+        if t["block"] not in bids: errs.append(f"{t['id']}: unknown block {t['block']}")
         for c in t.get("codes", []):
             if c not in codes: errs.append(f"{t['id']}: unknown code {c}")
         for k in ("name", "ask", "short", "cards"):
             if not t.get(k): errs.append(f"{t['id']}: missing {k}")
+        check_src(f"{t['id']} short", t.get("short_src"), idx, errs)
         for card in t.get("cards", []):
             cid = card.get("id", "?")
             if cid in cids: errs.append(f"card id twice: {cid}")
@@ -130,39 +215,22 @@ def load_icd(report):
             if card.get("w") not in ICD_W: errs.append(f"{cid}: bad w {card.get('w')}")
             if not card.get("q") or not card.get("points"): errs.append(f"{cid}: missing q/points")
             if not (card.get("mnemo") or {}).get("text"): errs.append(f"{cid}: missing mnemo")
-            if any(not p.get("t") for p in card.get("points", [])): errs.append(f"{cid}: point without text")
             if card.get("need", 0) > len(card.get("points", [])): errs.append(f"{cid}: need > points")
+            for i, p in enumerate(card.get("points", []), 1):
+                if not p.get("t"): errs.append(f"{cid}: point without text")
+                check_src(f"{cid} Punkt {i}", p.get("src"), idx, errs)
+            if card.get("more"): check_src(f"{cid} more", card.get("more_src"), idx, errs)
     if errs:
-        raise SystemExit("ICD content errors:\n  " + "\n  ".join(errs))
-    # explanations for the overview (tap a category to unfold them): code -> text, "F1x.0" for the F1 4th digit
-    ep = os.path.join(ICD_DIR, "erklaerungen.json")
-    expl = json.load(open(ep)) if os.path.exists(ep) else {}
-    keys = set(codes) | {s[0] for b in kap["blocks"] for c in b["codes"] for s in c.get("sub", []) if s[0]} \
-        | {"F1x" + s[0] for b in kap["blocks"] for s in b.get("scheme", [])}
-    unknown = sorted(set(expl) - keys)
-    if unknown:
-        raise SystemExit("ICD erklaerungen.json: unknown codes " + " ".join(unknown))
-    def trim(name, text):  # the overview already shows the name: drop a leading "Name:" / "Name (…):"
-        m = re.match(re.escape(name) + r"\s*(?:\(([^)]*)\))?\s*:\s*", text, re.I)
-        if not m: return text
-        rest = text[m.end():]; rest = rest[:1].upper() + rest[1:]
-        g = m.group(1) or ""
-        return (g[:1].upper() + g[1:] + ". " + rest) if g else rest
-    for b in kap["blocks"]:
-        for c in b["codes"]:
-            if c["c"] in expl: c["d"] = trim(c["n"], expl[c["c"]])
-            c["sub"] = [[s[0], s[1], trim(s[1], expl.get(s[0], ""))] if s[0] else s for s in c.get("sub", [])]
-        if b.get("scheme"):
-            b["scheme"] = [[s[0], s[1], expl.get("F1x" + s[0], "")] for s in b["scheme"]]
-    report.append(f"icd: Erklärungen für {len(expl)}/{len(keys)} Codes")
+        raise SystemExit(f"ICD content errors ({len(errs)}):\n  " + "\n  ".join(errs))
     covered = {c for t in topics if not t.get("overview") for c in t.get("codes", [])}
     ncards = sum(len(t["cards"]) for t in topics)
-    report.append(f"icd: {len(topics)} topics, {ncards} cards; Steckbriefe für {len(covered)}/{len(codes)} Kategorien")
-    for b in kap["blocks"]:
+    nsrc = sum(len(p.get("src", [])) for t in topics for c in t["cards"] for p in c["points"])
+    report.append(f"icd: {len(topics)} topics, {ncards} cards, {nsrc} geprüfte Quellenzitate; Steckbriefe für {len(covered)}/{len(codes)} Kategorien")
+    for b in blocks:
         bc = [c["c"] for c in b["codes"]]
         miss = [c for c in bc if c not in covered]
         report.append(f"   {b['id']}: {len(bc) - len(miss)}/{len(bc)}" + (f"  offen: {' '.join(miss)}" if miss else ""))
-    return {"blocks": kap["blocks"], "topics": topics}
+    return {"blocks": blocks, "topics": topics, "source": GM_NOTE}
 
 
 def encrypt(data_bytes, passphrase):
@@ -287,7 +355,7 @@ def main():
                           "category": b.get("Kategorie/Bereich", ""), "mnemonic": b.get("Merkhilfe", ""), "seealso": b.get("siehe auch", "")})
     report.append(f"vocab: {len(vocab)} terms, cards: {len(cards)}")
 
-    icd = load_icd(report)
+    icd = load_icd(report, allq)
     data = {"meta": {"built": __import__("datetime").date.today().isoformat(), "counts": {"official": len(official), "husum": len(husum), "likamundi": len(lika_out), "vocab": len(vocab), "cards": len(cards), "statements": len(statements),
                                                                                          "icd_cards": sum(len(t["cards"]) for t in icd["topics"])},
                      "pass_mark": 21, "exam_size": 28},

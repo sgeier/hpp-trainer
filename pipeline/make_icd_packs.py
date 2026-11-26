@@ -1,5 +1,5 @@
 """Build one source pack per ICD block (F0..F9) for authoring cards:
-the official ICD-10-GM 2026 text of that block plus every original exam question about it, with the answer key.
+the official ICD-10-GM 2026 text of that block plus every original exam question about it, with the answer key (keys come from schools, not from the authorities).
 Input: sources/icd10gm2026/kapitel5_F.md (from the BfArM ClaML file) and out/data.json. Output: sources/packs/F<n>.md"""
 import json, os, re
 
@@ -18,9 +18,8 @@ def gm_block(b):
     for line in md.split("\n"):
         m = re.match(r"^#{2,3} (F\d\d)", line)
         if m: on = lo <= m.group(1) <= hi
-        if line.startswith("## Modifikator S05F10") and b == "F1": on = True
-        elif line.startswith("## Modifikator S05F70") and b == "F7": on = True
-        elif line.startswith("## Modifikator"): on = on and False
+        if re.match(r"^### F1x", line): on = b == "F1"
+        if re.match(r"^### F7x", line): on = b == "F7"
         if b == "F9" and re.match(r"^#{2,3} F99", line): on = True
         if on: out.append(line)
     return "\n".join(out)
@@ -45,7 +44,8 @@ def fmt(q):
     lines = [f"### Prüfung {q['exam']}, Frage {q['nr']}" + ("  (Lösung umstritten)" if q.get("disputed") else ""), q["stem"].strip()]
     for i, s in enumerate(q.get("statements") or [], 1): lines.append(f"  Aussage {i}: {s}")
     for k, v in (q.get("options") or {}).items(): lines.append(f"  {k}) {v}")
-    lines.append(f"  Amtliche Lösung: {', '.join(q.get('answer') or [])}")
+    keys = "; ".join(f"{k}: {v}" for k, v in (q.get("keys") or {}).items())
+    lines.append(f"  Lösung: {', '.join(q.get('answer') or [])}  (Lösungsschlüssel von Schulen, nicht amtlich – {keys})")
     return "\n".join(lines)
 
 for b in BLOCKS:
@@ -53,5 +53,5 @@ for b in BLOCKS:
     sel = [q for q in qs if (q.get("topic") or "").startswith(TOPIC[b]) or rx.search(qtext(q).lower())]
     with open(os.path.join(SRC, "packs", f"{b}.md"), "w") as f:
         f.write(f"# Quellenpaket {b} ({BLOCKS[b]})\n\n## Teil 1 – ICD-10-GM Version 2026 (BfArM), amtlicher Text\n\n{gm}\n\n")
-        f.write(f"## Teil 2 – Originalprüfungsfragen mit amtlicher Lösung ({len(sel)} Fragen)\n\n" + "\n\n".join(fmt(q) for q in sel) + "\n")
+        f.write(f"## Teil 2 – Originalprüfungsfragen mit Lösung laut Lösungsschlüssel ({len(sel)} Fragen; Fragen original, Lösungen von Schulen)\n\n" + "\n\n".join(fmt(q) for q in sel) + "\n")
     print(b, "GM chars", len(gm), "questions", len(sel))

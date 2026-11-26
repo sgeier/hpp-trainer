@@ -1,231 +1,789 @@
 {
-  "_info": "F8 Entwicklungsstörungen – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien, ICD-10-GM) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "_info": "F8 Entwicklungsstörungen (F80–F89). Neu aufgebaut nur aus belegten Quellen: amtlicher Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit dem Lösungsschlüssel einer Schule (Quellenpaket sources/packs/F8.md). Jeder Punkt trägt ein wörtliches Zitat; Aussagen aus laut Lösungsschlüssel falschen Prüfungsoptionen sind nur verneint übernommen. Eselsbrücken selbst formuliert, ohne zusätzliche Fakten.",
   "topics": [
     {
-      "id": "F80", "block": "F8", "code": "F80", "codes": ["F80"], "name": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache",
-      "ask": "Erzähl mir etwas zu den Sprachentwicklungsstörungen.",
-      "short": "Der Spracherwerb ist von frühen Entwicklungsstadien an beeinträchtigt, ohne dass Hörstörung, neurologische Erkrankung, Intelligenzminderung oder Vernachlässigung das erklären. Formen: Artikulationsstörung, expressive und rezeptive Sprachstörung.",
+      "id": "F8-ueberblick", "block": "F8", "code": "F80–F89", "codes": [], "overview": true,
+      "name": "Überblick F80–F89 Entwicklungsstörungen",
+      "ask": "Gib mir einen Überblick über den Block F80–F89.",
+      "short": "Entwicklungsstörungen beginnen ausnahmslos im Kleinkindalter oder in der Kindheit, betreffen Funktionen, die eng mit der biologischen Reifung des Zentralnervensystems verknüpft sind, und verlaufen stetig ohne Remissionen und Rezidive.",
+      "short_src": [{"ref": "ICD-10-GM F80-F89", "zitat": "Beginn ausnahmslos im Kleinkindalter oder in der Kindheit; … eine Entwicklungseinschränkung oder -verzögerung von Funktionen, die eng mit der biologischen Reifung des Zentralnervensystems verknüpft sind; … stetiger Verlauf ohne Remissionen und Rezidive."}],
       "cards": [
         {
-          "id": "F80-woran", "w": "woran",
-          "q": "Wann spricht man von einer umschriebenen Entwicklungsstörung des Sprechens und der Sprache?",
-          "mnemo": { "kind": "Kernsatz", "text": "„Umschrieben“ heißt: Nur die Sprache hinkt hinterher, alles andere ist altersgemäß – und keine andere Ursache (Gehör, Nerven, Intelligenz, Umgebung) erklärt es." },
-          "need": 4,
+          "id": "F8-ueberblick-gliederung", "w": "gliederung",
+          "q": "Welche Kategorien gehören zum Block F80–F89?",
+          "mnemo": {"kind": "Kernsatz", "text": "Erst das Umschriebene – Sprache (F80), Schule (F81), Motorik (F82), gemischt (F83) –, dann das tief Greifende (F84), zum Schluss „andere“ (F88) und „nicht näher bezeichnet“ (F89)."},
+          "need": 5,
           "points": [
-            { "k": "nur Sprache", "t": "Sprachfähigkeit deutlich unter dem Niveau, das nach Alter und Intelligenz zu erwarten ist" },
-            { "k": "von Anfang an", "t": "Von frühen Entwicklungsstadien an gestört", "d": "nicht nach normaler Entwicklung verloren (Ausnahme: Landau-Kleffner-Syndrom)" },
-            { "k": "Gehör", "t": "Nicht durch eine Hörstörung erklärbar", "d": "ein Hörtest gehört immer zur Abklärung" },
-            { "k": "Nerven", "t": "Nicht durch eine neurologische Erkrankung oder Fehlbildung erklärbar" },
-            { "k": "Intelligenz", "t": "Nicht durch eine Intelligenzminderung erklärbar" },
-            { "k": "Umgebung", "t": "Nicht durch Vernachlässigung oder fehlende Anregung erklärbar" }
-          ],
-          "more": "Häufige Folgen: Lese-Rechtschreib-Störung, Probleme mit Gleichaltrigen, emotionale und Verhaltensauffälligkeiten. Jungen sind häufiger betroffen (Lehrbuch)."
-        },
-        {
-          "id": "F80-formen", "w": "formen",
-          "q": "Welche Formen der Sprachentwicklungsstörung unterscheidet F80?",
-          "mnemo": { "kind": "Wortherkunft", "text": "Vom Laut über das Sprechen zum Verstehen: Artikulation = Laute formen · expressiv (lat. exprimere, ausdrücken) = selbst sprechen · rezeptiv (lat. recipere, aufnehmen) = verstehen. Dazu der Sonderfall, bei dem Sprache mit einer Epilepsie wieder verloren geht." },
-          "need": 3,
-          "points": [
-            { "k": "Laut", "t": "F80.0 Artikulationsstörung", "d": "Laute werden falsch gebildet, ausgelassen oder ersetzt, z. B. Lispeln (Sigmatismus); Sprachverständnis und Ausdruck sonst altersgemäß" },
-            { "k": "Ausdruck", "t": "F80.1 Expressive Sprachstörung", "d": "Wortschatz und Satzbau deutlich unter dem Altersniveau; Sprachverständnis normal, Intelligenz in der Regel nicht gestört" },
-            { "k": "Verstehen", "t": "F80.2 Rezeptive Sprachstörung", "d": "Sprachverständnis unter dem Altersniveau; fast immer ist auch der sprachliche Ausdruck gestört; oft soziale und emotionale Probleme" },
-            { "k": "Verlust", "t": "F80.3 Erworbene Aphasie mit Epilepsie (Landau-Kleffner-Syndrom)", "d": "nach normaler Sprachentwicklung Verlust von Sprachverständnis und Sprache, dazu EEG-Veränderungen oder Krampfanfälle; Beginn meist zwischen 3 und 7 Jahren" }
+            {"k": "F80", "t": "F80 Umschriebene Entwicklungsstörungen des Sprechens und der Sprache", "src": [{"ref": "ICD-10-GM F80", "zitat": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache"}]},
+            {"k": "F81", "t": "F81 Umschriebene Entwicklungsstörungen schulischer Fertigkeiten", "src": [{"ref": "ICD-10-GM F81", "zitat": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten"}]},
+            {"k": "F82", "t": "F82 Umschriebene Entwicklungsstörung der motorischen Funktionen", "src": [{"ref": "ICD-10-GM F82", "zitat": "Umschriebene Entwicklungsstörung der motorischen Funktionen"}]},
+            {"k": "F83", "t": "F83 Kombinierte umschriebene Entwicklungsstörungen", "src": [{"ref": "ICD-10-GM F83", "zitat": "Kombinierte umschriebene Entwicklungsstörungen"}]},
+            {"k": "F84", "t": "F84 Tief greifende Entwicklungsstörungen", "src": [{"ref": "ICD-10-GM F84", "zitat": "Tief greifende Entwicklungsstörungen"}]},
+            {"k": "F88", "t": "F88 Andere Entwicklungsstörungen", "src": [{"ref": "ICD-10-GM F88", "zitat": "Andere Entwicklungsstörungen"}]},
+            {"k": "F89", "t": "F89 Nicht näher bezeichnete Entwicklungsstörung", "src": [{"ref": "ICD-10-GM F89", "zitat": "Nicht näher bezeichnete Entwicklungsstörung"}]}
           ]
         },
         {
-          "id": "F80-hilft", "w": "hilft",
-          "q": "Was ist bei einer Sprachentwicklungsstörung zu tun?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst das Gehör prüfen, dann die Sprache behandeln – und die Folgen für Lesen, Freundschaften und Selbstwert im Blick behalten." },
+          "id": "F8-ueberblick-gemeinsam", "w": "was",
+          "q": "Welche drei Gemeinsamkeiten haben die Störungen in F80–F89?",
+          "mnemo": {"kind": "Kernsatz", "text": "Früh – Reifung – stetig: Die Störung beginnt früh, hängt an der Reifung des Zentralnervensystems und verläuft ohne Auf und Ab."},
           "need": 3,
           "points": [
-            { "k": "Gehör", "t": "Abklärung: Hörtest, kinderärztliche und neurologische Untersuchung" },
-            { "k": "Logo", "t": "Logopädie (Sprachtherapie)", "d": "möglichst früh beginnen" },
-            { "k": "Eltern", "t": "Eltern anleiten", "d": "sprachanregender Alltag: vorlesen, nachfragen, Fehler beiläufig richtig wiederholen statt tadeln" },
-            { "k": "Folgen", "t": "Folgeprobleme beachten", "d": "Lese-Rechtschreib-Störung, Hänseleien, Rückzug, geringer Selbstwert" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F81", "block": "F8", "code": "F81", "codes": ["F81"], "name": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten",
-      "ask": "Erzähl mir etwas zu Lese-Rechtschreib-Störung und Rechenstörung.",
-      "short": "Lesen, Rechtschreiben oder Rechnen liegen deutlich unter dem Niveau, das nach Alter, Intelligenz und Beschulung zu erwarten wäre – von Beginn der Schulzeit an. Formen: Lese-Rechtschreib-Störung, isolierte Rechtschreibstörung, Rechenstörung, kombinierte Störung.",
-      "cards": [
-        {
-          "id": "F81-woran", "w": "woran",
-          "q": "Wann diagnostiziert man eine umschriebene Entwicklungsstörung schulischer Fertigkeiten? Nenne die Kriterien.",
-          "mnemo": { "kind": "Kernsatz", "text": "Die Leistung passt nicht zum Kind: Sie liegt deutlich unter dem, was Alter, Intelligenz und Unterricht erwarten lassen – und nichts anderes erklärt die Lücke." },
-          "need": 4,
-          "points": [
-            { "k": "Diskrepanz", "t": "Leistung deutlich unter dem Erwartbaren (Diskrepanzkriterium)", "d": "gemessen an Alter, allgemeiner Intelligenz und Beschulung" },
-            { "k": "IQ", "t": "Keine Intelligenzminderung", "d": "Forschungskriterien: IQ nicht unter 70" },
-            { "k": "Schule", "t": "Nicht durch fehlende oder unzureichende Beschulung erklärbar" },
-            { "k": "Sinne", "t": "Nicht durch Seh- oder Hörstörung oder neurologische Erkrankung erklärbar" },
-            { "k": "Anfang", "t": "Von Anfang an: in den ersten Schuljahren erkennbar", "d": "nicht später erworben, z. B. durch eine Hirnschädigung" }
+            {"k": "früh", "t": "Beginn ausnahmslos im Kleinkindalter oder in der Kindheit",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "Beginn ausnahmslos im Kleinkindalter oder in der Kindheit"}]},
+            {"k": "Reifung", "t": "Einschränkung oder Verzögerung von Funktionen, die eng mit der biologischen Reifung des Zentralnervensystems verknüpft sind",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "eine Entwicklungseinschränkung oder -verzögerung von Funktionen, die eng mit der biologischen Reifung des Zentralnervensystems verknüpft sind"}]},
+            {"k": "stetig", "t": "Stetiger Verlauf ohne Remissionen und Rezidive",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "stetiger Verlauf ohne Remissionen und Rezidive"}]}
           ],
-          "more": "Einer Lese-Rechtschreib-Störung geht häufig eine Sprachentwicklungsstörung voraus. Emotionale Probleme und Verhaltensauffälligkeiten sind häufig – meist als Folge, nicht als Ursache. Dyskalkulie und Legasthenie sind keine Formen der Intelligenzminderung."
+          "more": "In den meisten Fällen sind unter anderem Sprache, visuell-räumliche Fertigkeiten und Bewegungskoordination betroffen.",
+          "more_src": [{"ref": "ICD-10-GM F80-F89", "zitat": "In den meisten Fällen sind unter anderem die Sprache, die visuellräumlichen Fertigkeiten und die Bewegungskoordination betroffen."}]
         },
         {
-          "id": "F81-formen", "w": "formen",
-          "q": "Welche Formen umschriebener Entwicklungsstörungen schulischer Fertigkeiten kennst du?",
-          "mnemo": { "kind": "Wortherkunft", "text": "Legasthenie = Leseschwäche (griech. légein, lesen + asthéneia, Schwäche) · Dyskalkulie = gestörtes Rechnen (lat. calculare, rechnen). Die Reihenfolge der Codes: Lesen und Schreiben – nur Schreiben – nur Rechnen – alles zusammen." },
-          "need": 3,
-          "points": [
-            { "k": "F81.0", "t": "Lese- und Rechtschreibstörung (Legasthenie)", "d": "Lesegenauigkeit, Lesetempo und Leseverständnis beeinträchtigt: Wörter auslassen, vertauschen, hinzufügen; meist zusätzlich Rechtschreibfehler" },
-            { "k": "F81.1", "t": "Isolierte Rechtschreibstörung", "d": "Rechtschreibung gestört, Lesen nicht" },
-            { "k": "F81.2", "t": "Rechenstörung (Dyskalkulie)", "d": "Grundrechenarten (Addition, Subtraktion, Multiplikation, Division) betroffen, weniger die höhere Mathematik; Lesen und Schreiben im Normbereich" },
-            { "k": "F81.3", "t": "Kombinierte Störung schulischer Fertigkeiten", "d": "Rechnen sowie Lesen und Rechtschreiben deutlich beeinträchtigt" }
-          ]
-        },
-        {
-          "id": "F81-hilft", "w": "hilft",
-          "q": "Was hilft bei Lese-Rechtschreib-Störung oder Rechenstörung, und wen trifft es?",
-          "mnemo": { "kind": "Kernsatz", "text": "Die Schwäche gezielt üben, in der Schule ausgleichen – und den Frust behandeln, bevor er zum eigentlichen Problem wird." },
-          "need": 3,
-          "points": [
-            { "k": "üben", "t": "Spezifisches Training", "d": "Lese-Rechtschreib- oder Rechentraining, früh und regelmäßig" },
-            { "k": "ausgleichen", "t": "Nachteilsausgleich in der Schule", "d": "z. B. mehr Zeit, Rechtschreibung nicht bewerten" },
-            { "k": "aufklären", "t": "Eltern und Lehrkräfte aufklären", "d": "weder Faulheit noch Dummheit – Druck herausnehmen" },
-            { "k": "Frust", "t": "Sekundäre Probleme behandeln", "d": "Schulangst, geringer Selbstwert, depressive oder Verhaltensprobleme – hier setzt Psychotherapie an" }
-          ],
-          "more": "Lehrbuch: Jungen sind von der Lese-Rechtschreib-Störung häufiger betroffen, es gibt eine familiäre Häufung, und Rechtschreibprobleme bleiben oft bis ins Erwachsenenalter."
-        }
-      ]
-    },
-    {
-      "id": "F82", "block": "F8", "code": "F82", "codes": ["F82"], "name": "Umschriebene Entwicklungsstörung der motorischen Funktionen",
-      "ask": "Was ist eine umschriebene Entwicklungsstörung der motorischen Funktionen?",
-      "short": "Deutliche Ungeschicklichkeit in Grob- und Feinmotorik, die nicht durch Intelligenzminderung oder eine neurologische Erkrankung erklärt ist.",
-      "cards": [
-        {
-          "id": "F82-woran", "w": "woran",
-          "q": "Woran erkennst du eine umschriebene Entwicklungsstörung der Motorik?",
-          "mnemo": { "kind": "Bild", "text": "Das ungeschickte Kind: stolpert beim Laufen, kämpft mit Schleife und Stift – ist aber geistig altersgemäß, und neurologisch findet sich nichts." },
-          "need": 3,
-          "points": [
-            { "k": "Grobmotorik", "t": "Grobmotorik deutlich unter dem Altersniveau", "d": "Laufen, Hüpfen, Ballfangen, Gleichgewicht; oft spät laufen gelernt" },
-            { "k": "Feinmotorik", "t": "Feinmotorik beeinträchtigt", "d": "Schleife binden, Knöpfen, Schreiben, Malen, Schneiden" },
-            { "k": "Intelligenz", "t": "Nicht durch eine Intelligenzminderung erklärbar" },
-            { "k": "Neurologie", "t": "Keine neurologische Erkrankung", "d": "z. B. keine Zerebralparese oder Muskelerkrankung" }
-          ],
-          "more": "Auch „Entwicklungsdyspraxie“, „entwicklungsbedingte Koordinationsstörung“ oder „Syndrom des ungeschickten Kindes“. Häufig zusammen mit Sprach- oder Schulleistungsstörungen und ADHS. Hilfe: Ergotherapie, Psychomotorik, Physiotherapie."
-        }
-      ]
-    },
-    {
-      "id": "F83", "block": "F8", "code": "F83/F88/F89", "codes": ["F83", "F88", "F89"], "name": "Kombinierte, andere und nicht näher bezeichnete Entwicklungsstörungen",
-      "ask": "Was verbirgt sich hinter F83, F88 und F89?",
-      "short": "Restkategorien: Mischung aus Sprach-, Schul- und Motorikstörungen ohne klaren Schwerpunkt (F83), andere (F88) und nicht näher bezeichnete Entwicklungsstörungen (F89).",
-      "cards": [
-        {
-          "id": "F83-was", "w": "formen",
-          "q": "Was bedeuten F83, F88 und F89?",
-          "mnemo": { "kind": "Kernsatz", "text": "Restkategorien: von allem etwas ohne Schwerpunkt (F83), etwas anderes (F88), unklar (F89)." },
+          "id": "F8-ueberblick-verlauf", "w": "dauer",
+          "q": "Wie verlaufen Entwicklungsstörungen über die Zeit?",
+          "mnemo": {"kind": "Kernsatz", "text": "In der Regel von Anfang an da, mit dem Älterwerden weniger – ein kleiner Rest bleibt oft bis ins Erwachsenenalter."},
           "need": 2,
           "points": [
-            { "k": "F83", "t": "Kombinierte umschriebene Entwicklungsstörungen", "d": "Mischung aus Sprach-, Schulleistungs- und Motorikstörung, keine überwiegt; oft mit einer gewissen allgemeinen Beeinträchtigung kognitiver Funktionen" },
-            { "k": "F88", "t": "Andere Entwicklungsstörungen", "d": "z. B. entwicklungsbedingte Agnosie" },
-            { "k": "F89", "t": "Nicht näher bezeichnete Entwicklungsstörung" }
+            {"k": "von Anfang an", "t": "Die Verzögerung oder Schwäche bestand in der Regel vom frühestmöglichen Erkennungszeitpunkt an",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "In der Regel bestand die Verzögerung oder Schwäche vom frühestmöglichen Erkennungszeitpunkt an."}]},
+            {"k": "weniger", "t": "Mit dem Älterwerden der Kinder vermindern sich die Störungen zunehmend",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "Mit dem Älterwerden der Kinder vermindern sich die Störungen zunehmend"}]},
+            {"k": "Rest", "t": "Geringere Defizite bleiben oft im Erwachsenenalter zurück",
+             "src": [{"ref": "ICD-10-GM F80-F89", "zitat": "wenn auch geringere Defizite oft im Erwachsenenalter zurückbleiben"}]}
           ]
         }
       ]
     },
     {
-      "id": "F84", "block": "F8", "code": "F84", "codes": ["F84"], "name": "Tiefgreifende Entwicklungsstörungen (Autismus)",
-      "ask": "Erzähl mir etwas zum Autismus.",
-      "short": "Qualitative Beeinträchtigungen der sozialen Interaktion und der Kommunikation sowie eingeschränkte, stereotype, repetitive Interessen und Aktivitäten. Beginn in der frühen Kindheit; die Auffälligkeiten zeigen sich in allen Situationen.",
+      "id": "F80-sprache", "block": "F8", "code": "F80", "codes": ["F80"],
+      "name": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache",
+      "ask": "Erzähl mir etwas zu den umschriebenen Entwicklungsstörungen des Sprechens und der Sprache.",
+      "short": "Die normalen Muster des Spracherwerbs sind von frühen Entwicklungsstadien an beeinträchtigt, ohne dass sich die Störung direkt neurologischen Störungen, sensorischen Beeinträchtigungen, einer Intelligenzminderung oder Umweltfaktoren zuordnen lässt.",
+      "short_src": [{"ref": "ICD-10-GM F80", "zitat": "bei denen die normalen Muster des Spracherwerbs von frühen Entwicklungsstadien an beeinträchtigt sind. Die Störungen können nicht direkt neurologischen Störungen oder Veränderungen des Sprachablaufs, sensorischen Beeinträchtigungen, Intelligenzminderung oder Umweltfaktoren zugeordnet werden."}],
       "cards": [
         {
-          "id": "F84-woran", "w": "woran",
-          "q": "Woran erkennst du einen frühkindlichen Autismus? Nenne die drei Kernbereiche und das Zeitkriterium.",
-          "mnemo": { "kind": "Wortherkunft", "text": "Autismus kommt von griech. autós, „selbst“: in sich selbst zurückgezogen. Daraus folgt alles: wenig Kontakt, wenig gemeinsame Sprache, viel Gleichförmigkeit – sichtbar schon vor dem 3. Geburtstag." },
-          "points": [
-            { "k": "Kontakt", "t": "Qualitativ beeinträchtigte soziale Interaktion", "d": "wenig Blickkontakt, Mimik und Gestik; kaum geteilte Freude oder Aufmerksamkeit; keine Freundschaften mit Gleichaltrigen" },
-            { "k": "Sprache", "t": "Qualitativ beeinträchtigte Kommunikation", "d": "verzögerte oder fehlende Sprache, Echolalie (Nachsprechen), Pronomenumkehr („du“ statt „ich“), kaum Fantasie- und Rollenspiel" },
-            { "k": "Gleichförmigkeit", "t": "Eingeschränkte, stereotype, repetitive Verhaltensmuster und Interessen", "d": "Rituale, Bestehen auf Gleichförmigkeit, Spezialinteressen, Stereotypien wie Wedeln oder Schaukeln, Fixierung auf Teile von Gegenständen" },
-            { "k": "unter 3", "t": "Auffällige Entwicklung vor dem 3. Lebensjahr" }
-          ],
-          "more": "Die Auffälligkeiten zeigen sich in allen Situationen. Häufig zusätzlich: Ängste, Schlaf- und Essprobleme, Wutausbrüche, Selbstverletzung. Laut ICD-10 besteht bei etwa drei Vierteln der Kinder mit frühkindlichem Autismus eine deutliche Intelligenzminderung."
-        },
-        {
-          "id": "F84-asperger", "w": "formen",
-          "q": "Asperger-Syndrom oder frühkindlicher Autismus – worin unterscheiden sie sich, was haben sie gemeinsam?",
-          "mnemo": { "kind": "Merksatz", "text": "„Kanner kommt früh und spricht spät – Asperger spricht früh und fällt spät auf.“" },
+          "id": "F80-sprache-woran", "w": "woran",
+          "q": "Wann spricht man von einer umschriebenen Entwicklungsstörung des Sprechens und der Sprache?",
+          "mnemo": {"kind": "Kernsatz", "text": "Von Anfang an – und nicht direkt zuzuordnen: weder Nerven noch Sinne, weder Intelligenz noch Umwelt."},
           "need": 4,
           "points": [
-            { "k": "Sprache", "t": "Asperger: keine Verzögerung der Sprachentwicklung", "d": "Kanner: Sprache verzögert oder fehlt; Asperger spricht oft auffällig förmlich, „wie ein kleiner Professor“" },
-            { "k": "Intelligenz", "t": "Asperger: Intelligenz meist normal", "d": "Kanner: oft Intelligenzminderung" },
-            { "k": "spät", "t": "Asperger fällt meist später auf, oft erst im Kindergarten- oder Schulalter", "d": "Kanner: Auffälligkeiten vor dem 3. Lebensjahr" },
-            { "k": "gemeinsam", "t": "Gemeinsam: gestörte soziale Interaktion und stereotype, repetitive Interessen", "d": "bei Asperger oft ausgeprägte Spezialinteressen" },
-            { "k": "Motorik", "t": "Asperger: häufig motorische Ungeschicklichkeit" },
-            { "k": "Jungen", "t": "Asperger: Jungen stark überwiegend", "d": "laut ICD-10 etwa 8 : 1" }
-          ],
-          "more": "Das Asperger-Syndrom bleibt meist bis ins Erwachsenenalter bestehen. In ICD-11 und DSM-5 werden alle Formen zur „Autismus-Spektrum-Störung“ zusammengefasst."
+            {"k": "von Anfang an", "t": "Die normalen Muster des Spracherwerbs sind von frühen Entwicklungsstadien an beeinträchtigt",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "bei denen die normalen Muster des Spracherwerbs von frühen Entwicklungsstadien an beeinträchtigt sind"}]},
+            {"k": "Nerven", "t": "Nicht direkt neurologischen Störungen oder Veränderungen des Sprachablaufs zuzuordnen",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Die Störungen können nicht direkt neurologischen Störungen oder Veränderungen des Sprachablaufs … zugeordnet werden."}]},
+            {"k": "Sinne", "t": "Nicht sensorischen Beeinträchtigungen zuzuordnen",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Die Störungen können nicht direkt … sensorischen Beeinträchtigungen … zugeordnet werden."}]},
+            {"k": "Intelligenz", "t": "Nicht einer Intelligenzminderung zuzuordnen",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Die Störungen können nicht direkt … Intelligenzminderung … zugeordnet werden."}]},
+            {"k": "Umwelt", "t": "Nicht Umweltfaktoren zuzuordnen",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Die Störungen können nicht direkt … Umweltfaktoren zugeordnet werden."}]}
+          ]
         },
         {
-          "id": "F84-regression", "w": "formen",
-          "q": "Bei welchen tiefgreifenden Entwicklungsstörungen gehen bereits erworbene Fähigkeiten verloren? Beschreibe Rett- und Heller-Syndrom.",
-          "mnemo": { "kind": "Kontrast", "text": "Beide verlieren, was schon da war. Rett: ein Mädchen, Beginn im 1.–2. Lebensjahr, die Hände machen ständig Waschbewegungen. Heller: erst mindestens 2 normale Jahre, dann geht in wenigen Monaten fast alles verloren." },
+          "id": "F80-sprache-folgen", "w": "extra",
+          "q": "Welche sekundären Folgen ziehen Sprachentwicklungsstörungen oft nach sich?",
+          "mnemo": {"kind": "Kernsatz", "text": "Sprache zieht Kreise: Oft folgen Probleme mit der Schrift, mit anderen Menschen und mit Gefühlen und Verhalten."},
+          "need": 2,
+          "points": [
+            {"k": "Schrift", "t": "Schwierigkeiten beim Lesen und Rechtschreiben", "d": "Einer Lese- und Rechtschreibstörung geht häufig eine Sprachentwicklungsstörung voraus.",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache ziehen oft sekundäre Folgen nach sich, wie Schwierigkeiten beim Lesen und Rechtschreiben"},
+                     {"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Eine umschriebene Entwicklungsstörung des Sprechens oder der Sprache geht der Lese- und Rechtschreibstörung häufig voraus", "wertung": "richtig"}]},
+            {"k": "Menschen", "t": "Störungen im Bereich der zwischenmenschlichen Beziehungen",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "Störungen im Bereich der zwischenmenschlichen Beziehungen"}]},
+            {"k": "Gefühle & Verhalten", "t": "Störungen im emotionalen und Verhaltensbereich",
+             "src": [{"ref": "ICD-10-GM F80", "zitat": "im emotionalen und Verhaltensbereich"}]}
+          ]
+        },
+        {
+          "id": "F80-sprache-formen", "w": "formen",
+          "q": "Welche Formen unterscheidet F80?",
+          "mnemo": {"kind": "Wortherkunft", "text": "Expressiv = ausdrücken, rezeptiv = aufnehmen: Aussprechen (F80.0), Ausdrücken (F80.1), Aufnehmen (F80.2) – dazu der erworbene Sonderfall mit Epilepsie (F80.3)."},
           "need": 4,
           "points": [
-            { "k": "Rett: Mädchen", "t": "Rett-Syndrom (F84.2): bisher fast nur bei Mädchen beschrieben", "d": "genetisch bedingt" },
-            { "k": "Rett: Verlust", "t": "Nach scheinbar normaler früher Entwicklung Verlust von Sprache und gezieltem Handgebrauch", "d": "Beginn meist zwischen dem 7. und 24. Lebensmonat; das Kopfwachstum verlangsamt sich" },
-            { "k": "Rett: Hände", "t": "Typische Handstereotypien", "d": "Händewaschen, -wringen, -kneten; dazu Atemstörungen, Gang- und Rumpfstörungen, schwere Intelligenzminderung" },
-            { "k": "Heller: 2 J", "t": "Heller-Syndrom (F84.3): normale Entwicklung bis mindestens 2 Jahre", "d": "„andere desintegrative Störung des Kindesalters“" },
-            { "k": "Heller: Verlust", "t": "Danach innerhalb weniger Monate Verlust erworbener Fähigkeiten in mehreren Bereichen", "d": "Sprache, Spiel, soziale Fähigkeiten, Blasen- oder Darmkontrolle, Motorik; danach autismusähnliches Bild" }
-          ]
-        },
-        {
-          "id": "F84-atypisch", "w": "formen",
-          "q": "Was ist ein atypischer Autismus (F84.1), und was ist F84.4?",
-          "mnemo": { "kind": "Kernsatz", "text": "Atypisch heißt: zu spät (nach dem 3. Lebensjahr) oder unvollständig (nicht alle drei Kernbereiche betroffen)." },
-          "points": [
-            { "k": "spät", "t": "Atypischer Autismus: Auffälligkeiten erst nach dem 3. Lebensjahr", "d": "atypisches Erkrankungsalter" },
-            { "k": "unvollständig", "t": "Oder: nicht in allen drei Kernbereichen auffällig", "d": "atypische Symptomatik; oft bei schwerer Intelligenzminderung oder schwerer rezeptiver Sprachstörung" },
-            { "k": "F84.4", "t": "F84.4 Überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien", "d": "starke Überaktivität und Stereotypien bei deutlicher Intelligenzminderung (IQ unter 50); Stimulanzien wirken meist nicht" }
-          ]
-        },
-        {
-          "id": "F84-wen", "w": "wen",
-          "q": "Wen trifft Autismus? Häufigkeit, Geschlecht, Ursachen, Begleiterkrankungen.",
-          "mnemo": { "kind": "Kernsatz", "text": "„Jungen, Gene, Gehirn – nicht die Erziehung.“ Betroffen ist etwa jede hundertste Person." },
-          "need": 3,
-          "points": [
-            { "k": "Jungen", "t": "Jungen deutlich häufiger", "d": "frühkindlicher Autismus Lehrbuchzahl ca. 3–4 : 1, Asperger laut ICD-10 ca. 8 : 1" },
-            { "k": "Gene", "t": "Stark genetisch mitbedingt", "d": "familiäre Häufung, hohe Übereinstimmung bei eineiigen Zwillingen" },
-            { "k": "Gehirn", "t": "Neurobiologische Entwicklungsstörung des Gehirns", "d": "häufig mit Intelligenzminderung und Epilepsie verbunden" },
-            { "k": "nicht Erziehung", "t": "Nicht durch Erziehung verursacht", "d": "die alte These der „Kühlschrankmutter“ ist widerlegt; auch Impfungen sind keine Ursache" },
-            { "k": "1 %", "t": "Autismus-Spektrum insgesamt ca. 1 %", "d": "Lehrbuchzahl" }
-          ]
-        },
-        {
-          "id": "F84-dd", "w": "dd",
-          "q": "Womit kann man Autismus verwechseln? Was klärst du ab?",
-          "mnemo": { "kind": "Checkliste", "text": "Bevor du „Autismus“ sagst: Hört es? – Versteht es? – Denkt es altersgemäß? – Wurde es gut versorgt? – Schweigt es nur woanders?" },
-          "need": 3,
-          "points": [
-            { "k": "Hört es?", "t": "Hörstörung", "d": "Kind reagiert nicht auf Ansprache – immer einen Hörtest veranlassen" },
-            { "k": "Versteht es?", "t": "Rezeptive Sprachstörung (F80.2)", "d": "aber Interesse an Kontakt, Gestik und Fantasiespiel sind erhalten" },
-            { "k": "Denkt es?", "t": "Intelligenzminderung (F7)", "d": "das Sozialverhalten passt zum Entwicklungsalter; beides kann zusammen vorkommen" },
-            { "k": "Versorgt?", "t": "Reaktive Bindungsstörung (F94.1) und Deprivation", "d": "Folge von Vernachlässigung oder Misshandlung; bessert sich deutlich in fürsorglicher Umgebung" },
-            { "k": "Woanders?", "t": "Elektiver Mutismus (F94.0)", "d": "spricht in vertrauter Umgebung normal" }
+            {"k": "F80.0", "t": "F80.0 Artikulationsstörung", "src": [{"ref": "ICD-10-GM F80.0", "zitat": "Artikulationsstörung"}]},
+            {"k": "F80.1", "t": "F80.1 Expressive Sprachstörung", "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Expressive Sprachstörung"}]},
+            {"k": "F80.2", "t": "F80.2 Rezeptive Sprachstörung", "d": "mit F80.20 Auditive Verarbeitungs- und Wahrnehmungsstörung (AVWS) und F80.28 Sonstige rezeptive Sprachstörung",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "Rezeptive Sprachstörung"},
+                     {"ref": "ICD-10-GM F80.20", "zitat": "Auditive Verarbeitungs- und Wahrnehmungsstörung [AVWS]"},
+                     {"ref": "ICD-10-GM F80.28", "zitat": "Sonstige rezeptive Sprachstörung"}]},
+            {"k": "F80.3", "t": "F80.3 Erworbene Aphasie mit Epilepsie (Landau-Kleffner-Syndrom)", "src": [{"ref": "ICD-10-GM F80.3", "zitat": "Erworbene Aphasie mit Epilepsie [Landau-Kleffner-Syndrom]"}]}
           ],
-          "more": "Weitere Abgrenzungen: Schizophrenie im Kindesalter (sehr selten, beginnt nach zunächst normaler Entwicklung), schizoide oder schizotype Störung, Zwangsstörung. ADHS kommt häufig zusätzlich vor."
+          "more": "Dazu F80.8 Sonstige Entwicklungsstörungen des Sprechens oder der Sprache (eingeschlossen: Lispeln) und F80.9 nicht näher bezeichnet (eingeschlossen: Sprachstörung o. n. A.).",
+          "more_src": [
+            {"ref": "ICD-10-GM F80.8", "zitat": "Sonstige Entwicklungsstörungen des Sprechens oder der Sprache … Lispeln"},
+            {"ref": "ICD-10-GM F80.9", "zitat": "Entwicklungsstörung des Sprechens oder der Sprache, nicht näher bezeichnet … Sprachstörung o.n.A."}
+          ]
         },
         {
-          "id": "F84-hilft", "w": "hilft",
-          "q": "Was hilft bei Autismus?",
-          "mnemo": { "kind": "Kernsatz", "text": "Nicht heilbar, aber förderbar: früh beginnen, den Alltag vorhersehbar machen, soziale Fähigkeiten gezielt üben, Eltern einbinden – Medikamente nur für Begleitsymptome." },
+          "id": "F80-sprache-artikulation", "w": "woran",
+          "q": "Was kennzeichnet die Artikulationsstörung (F80.0)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Nur die Aussprache hinkt dem Intelligenzalter hinterher – die sprachlichen Fähigkeiten selbst sind normal."},
+          "need": 2,
+          "points": [
+            {"k": "Aussprache", "t": "Die Artikulation liegt unterhalb des Niveaus, das dem Intelligenzalter des Kindes angemessen ist",
+             "src": [{"ref": "ICD-10-GM F80.0", "zitat": "bei der die Artikulation des Kindes unterhalb des seinem Intelligenzalter angemessenen Niveaus liegt"}]},
+            {"k": "Sprache normal", "t": "Die sprachlichen Fähigkeiten liegen im Normbereich", "d": "Es ist also nicht etwa das Sprachverständnis reduziert.",
+             "src": [{"ref": "ICD-10-GM F80.0", "zitat": "seine sprachlichen Fähigkeiten jedoch im Normbereich liegen"},
+                     {"ref": "Prüfung März 2021, Frage 12", "zitat": "Bei einer isolierten Artikulationsstörung ist nur das Sprachverständnis außerhalb der Norm reduziert", "wertung": "falsch"}]},
+            {"k": "Dyslalie", "t": "Eingeschlossen: Dyslalie, Lallen, phonologische Entwicklungsstörung",
+             "src": [{"ref": "ICD-10-GM F80.0", "zitat": "Dyslalie … Lallen … Phonologische Entwicklungsstörung"}]}
+          ],
+          "more": "Nicht hierher gehört eine Artikulationsschwäche bei Aphasie, Apraxie, Hörverlust, Intelligenzstörung oder zusammen mit einer expressiven oder rezeptiven Entwicklungsstörung der Sprache.",
+          "more_src": [{"ref": "ICD-10-GM F80.0", "zitat": "Artikulationsschwäche (bei): … Aphasie o.n.A. … Apraxie … mit einer Entwicklungsstörung der Sprache: expressiv … rezeptiv … Hörverlust … Intelligenzstörung"}]
+        },
+        {
+          "id": "F80-sprache-expressiv", "w": "woran",
+          "q": "Was kennzeichnet die expressive Sprachstörung (F80.1)?",
+          "mnemo": {"kind": "Wortherkunft", "text": "Expressiv = ausdrücken: Das Kind versteht, kann sich aber nicht so ausdrücken, wie es seinem Intelligenzalter entspräche – die Intelligenz ist meist normal, die Aussprache kann mitbetroffen sein."},
           "need": 3,
           "points": [
-            { "k": "früh", "t": "Möglichst frühe, intensive Förderung", "d": "verhaltenstherapeutisch orientierte Frühförderung" },
-            { "k": "Struktur", "t": "Strukturierung und Vorhersehbarkeit", "d": "feste Abläufe, visuelle Tagespläne (z. B. TEACCH-Ansatz)" },
-            { "k": "Training", "t": "Training sozialer und kommunikativer Fähigkeiten", "d": "Gefühle und Mimik erkennen, Gesprächsregeln; ggf. unterstützte Kommunikation mit Bildkarten" },
-            { "k": "Eltern", "t": "Elternberatung und Elterntraining" },
-            { "k": "Medis", "t": "Medikamente nur gegen Begleitsymptome (ärztlich)", "d": "z. B. bei schwerer Aggression, Selbstverletzung oder Schlafstörung" }
+            {"k": "Ausdruck", "t": "Die Fähigkeit, expressiv gesprochene Sprache zu gebrauchen, liegt deutlich unter dem Niveau des Intelligenzalters",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "die Fähigkeit des Kindes, die expressiv gesprochene Sprache zu gebrauchen, deutlich unterhalb des seinem Intelligenzalter angemessenen Niveaus liegt"}]},
+            {"k": "versteht", "t": "Das Sprachverständnis liegt im Normbereich",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "das Sprachverständnis liegt jedoch im Normbereich"}]},
+            {"k": "Intelligenz", "t": "Die Intelligenzentwicklung ist in der Regel nicht gestört",
+             "src": [{"ref": "Prüfung März 2021, Frage 12", "zitat": "Bei der expressiven Sprachstörung ist die Intelligenzentwicklung in der Regel nicht gestört", "wertung": "richtig"},
+                     {"ref": "Prüfung Oktober 2023, Frage 19", "zitat": "Bei der expressiven Sprachstörung ist die Intelligenzentwicklung in der Regel nicht gestört", "wertung": "richtig"}]},
+            {"k": "Aussprache", "t": "Störungen der Artikulation können vorkommen",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Störungen der Artikulation können vorkommen."}]}
+          ]
+        },
+        {
+          "id": "F80-sprache-rezeptiv", "w": "woran",
+          "q": "Was kennzeichnet die rezeptive Sprachstörung (F80.2)?",
+          "mnemo": {"kind": "Wortherkunft", "text": "Rezeptiv = aufnehmen: Hier hakt das Verstehen – und in praktisch allen Fällen ist auch das Sprechen deutlich beeinflusst."},
+          "need": 2,
+          "points": [
+            {"k": "Verstehen", "t": "Das Sprachverständnis liegt unterhalb des Niveaus, das dem Intelligenzalter angemessen ist", "d": "Das Sprachverständnis ist also gestört.",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "bei der das Sprachverständnis des Kindes unterhalb des seinem Intelligenzalter angemessenen Niveaus liegt"},
+                     {"ref": "Prüfung März 2021, Frage 12", "zitat": "Bei einer rezeptiven Sprachstörung ist das Sprachverständnis nicht gestört", "wertung": "falsch"}]},
+            {"k": "Sprechen auch", "t": "In praktisch allen Fällen ist auch die expressive Sprache deutlich beeinflusst",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "In praktisch allen Fällen ist auch die expressive Sprache deutlich beeinflusst"}]},
+            {"k": "Wort-Laut", "t": "Störungen in der Wort-Laut-Produktion sind häufig",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "Störungen in der Wort-Laut-Produktion sind häufig."}]},
+            {"k": "Worttaubheit", "t": "Eingeschlossen: angeborene fehlende akustische Wahrnehmung, entwicklungsbedingte Wernicke-Aphasie, Worttaubheit",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "Angeborene fehlende akustische Wahrnehmung … Wernicke-Aphasie … Worttaubheit"}]}
+          ]
+        },
+        {
+          "id": "F80-sprache-dd", "w": "dd",
+          "q": "Wovon grenzt die ICD-10-GM die expressive und die rezeptive Sprachstörung ab?",
+          "mnemo": {"kind": "Kernsatz", "text": "Fünf Fragen vor der Diagnose: Schweigt es (Mutismus)? Ist es autistisch? Ist die Intelligenz gemindert? Hört es schlecht? Ist die Aphasie erworben, mit Epilepsie?"},
+          "need": 3,
+          "points": [
+            {"k": "Mutismus", "t": "Elektiver Mutismus",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Elektiver Mutismus"}, {"ref": "ICD-10-GM F80.2", "zitat": "Elektiver Mutismus"}]},
+            {"k": "autistisch", "t": "Autismus bzw. tief greifende Entwicklungsstörungen",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Tiefgreifende Entwicklungsstörungen"}, {"ref": "ICD-10-GM F80.2", "zitat": "Autismus"}]},
+            {"k": "Intelligenz", "t": "Intelligenzstörung",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Intelligenzstörung"}, {"ref": "ICD-10-GM F80.2", "zitat": "Intelligenzstörung"}]},
+            {"k": "Hören", "t": "Sprachentwicklungsverzögerung infolge von Schwerhörigkeit oder Taubheit (bei F80.2)",
+             "src": [{"ref": "ICD-10-GM F80.2", "zitat": "Sprachentwicklungsverzögerung infolge von Schwerhörigkeit oder Taubheit"}]},
+            {"k": "erworben", "t": "Erworbene Aphasie mit Epilepsie (Landau-Kleffner-Syndrom)",
+             "src": [{"ref": "ICD-10-GM F80.1", "zitat": "Erworbene Aphasie mit Epilepsie [Landau-Kleffner-Syndrom]"}, {"ref": "ICD-10-GM F80.2", "zitat": "Erworbene Aphasie mit Epilepsie [Landau-Kleffner-Syndrom]"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F80-landau-kleffner", "block": "F8", "code": "F80.3", "codes": ["F80"],
+      "name": "Erworbene Aphasie mit Epilepsie (Landau-Kleffner-Syndrom)",
+      "ask": "Erzähl mir etwas zum Landau-Kleffner-Syndrom.",
+      "short": "Ein Kind, das sich sprachlich zunächst normal entwickelt hat, verliert rezeptive und expressive Sprachfertigkeiten, während die allgemeine Intelligenz erhalten bleibt; der Beginn wird von paroxysmalen EEG-Auffälligkeiten begleitet, meist auch von epileptischen Anfällen.",
+      "short_src": [{"ref": "ICD-10-GM F80.3", "zitat": "Eine Störung, bei der ein Kind, welches vorher normale Fortschritte in der Sprachentwicklung gemacht hatte, sowohl rezeptive als auch expressive Sprachfertigkeiten verliert, die allgemeine Intelligenz aber erhalten bleibt. Der Beginn der Störung wird von paroxysmalen Auffälligkeiten im EEG begleitet und in der Mehrzahl der Fälle auch von epileptischen Anfällen."}],
+      "cards": [
+        {
+          "id": "F80-landau-kleffner-woran", "w": "woran",
+          "q": "Woran erkennst du das Landau-Kleffner-Syndrom (F80.3)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Sprache weg, Verstand da, EEG auffällig: Das Kind verliert schon erworbene Sprachfertigkeiten, nicht aber die Intelligenz – meist mit Anfällen."},
+          "need": 3,
+          "points": [
+            {"k": "vorher normal", "t": "Vorher normale Fortschritte in der Sprachentwicklung",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "bei der ein Kind, welches vorher normale Fortschritte in der Sprachentwicklung gemacht hatte"}]},
+            {"k": "Sprache weg", "t": "Verlust rezeptiver und expressiver Sprachfertigkeiten",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "sowohl rezeptive als auch expressive Sprachfertigkeiten verliert"}]},
+            {"k": "Verstand da", "t": "Die allgemeine Intelligenz bleibt erhalten",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "die allgemeine Intelligenz aber erhalten bleibt"}]},
+            {"k": "EEG", "t": "Beginn begleitet von paroxysmalen EEG-Auffälligkeiten, in der Mehrzahl der Fälle auch von epileptischen Anfällen",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "Der Beginn der Störung wird von paroxysmalen Auffälligkeiten im EEG begleitet und in der Mehrzahl der Fälle auch von epileptischen Anfällen."}]}
           ],
-          "more": "Je nach Bedarf zusätzlich Logopädie und Ergotherapie. Autismus ist nicht heilbar, der Verlauf ist chronisch. Die Prognose hängt vor allem von Intelligenz und Sprachentwicklung ab."
+          "more": "Als möglicher Grund wird ein entzündlicher enzephalitischer Prozess vermutet.",
+          "more_src": [{"ref": "ICD-10-GM F80.3", "zitat": "Als möglicher Grund für diese Störung ist ein entzündlicher enzephalitischer Prozess zu vermuten."}]
+        },
+        {
+          "id": "F80-landau-kleffner-verlauf", "w": "dauer",
+          "q": "Wann beginnt das Landau-Kleffner-Syndrom, und wie verläuft es?",
+          "mnemo": {"kind": "Zahlenregel", "text": "Typisch 3 bis 7 Jahre alt, Sprachverlust in Tagen bis Wochen, bis zu 2 Jahre Versatz zwischen Anfällen und Sprachverlust, etwa 2 Drittel behalten einen Sprachdefekt."},
+          "need": 3,
+          "points": [
+            {"k": "3–7 Jahre", "t": "Beginn typischerweise im Alter von 3–7 Jahren",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "Typischerweise liegt der Beginn im Alter von 3-7 Jahren"}]},
+            {"k": "Tage bis Wochen", "t": "Die Sprachfertigkeiten gehen innerhalb von Tagen oder Wochen verloren",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "mit einem Verlust der Sprachfertigkeiten innerhalb von Tagen oder Wochen"}]},
+            {"k": "Versatz", "t": "Anfälle und Sprachverlust hängen zeitlich variabel zusammen – das eine kann dem anderen um ein paar Monate bis zu zwei Jahren vorausgehen",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "Der zeitliche Zusammenhang zwischen dem Beginn der Krampfanfälle und dem Verlust der Sprache ist variabel, wobei das eine oder das andere um ein paar Monate bis zu zwei Jahren vorausgehen kann."}]},
+            {"k": "zwei Drittel", "t": "Etwa zwei Drittel behalten einen mehr oder weniger rezeptiven Sprachdefekt",
+             "src": [{"ref": "ICD-10-GM F80.3", "zitat": "Etwa zwei Drittel der Patienten behalten einen mehr oder weniger rezeptiven Sprachdefekt."}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F81-schulisch", "block": "F8", "code": "F81", "codes": ["F81"],
+      "name": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten",
+      "ask": "Erzähl mir etwas zu den umschriebenen Entwicklungsstörungen schulischer Fertigkeiten.",
+      "short": "Die normalen Muster des Fertigkeitserwerbs sind von frühen Entwicklungsstadien an gestört – nicht einfach aus Mangel an Gelegenheit zu lernen und nicht allein als Folge einer Intelligenzminderung oder einer erworbenen Hirnschädigung oder -krankheit.",
+      "short_src": [{"ref": "ICD-10-GM F81", "zitat": "Es handelt sich um Störungen, bei denen die normalen Muster des Fertigkeitserwerbs von frühen Entwicklungsstadien an gestört sind. Dies ist nicht einfach Folge eines Mangels an Gelegenheit zu lernen; es ist auch nicht allein als Folge einer Intelligenzminderung oder irgendeiner erworbenen Hirnschädigung oder -krankheit aufzufassen."}],
+      "cards": [
+        {
+          "id": "F81-schulisch-woran", "w": "woran",
+          "q": "Wann spricht man von einer umschriebenen Entwicklungsstörung schulischer Fertigkeiten?",
+          "mnemo": {"kind": "Kernsatz", "text": "Von Anfang an – nicht einfach fehlende Gelegenheit zu lernen und nicht allein Folge einer Intelligenzminderung oder eines erworbenen Hirnschadens."},
+          "need": 3,
+          "points": [
+            {"k": "von Anfang an", "t": "Die normalen Muster des Fertigkeitserwerbs sind von frühen Entwicklungsstadien an gestört",
+             "src": [{"ref": "ICD-10-GM F81", "zitat": "bei denen die normalen Muster des Fertigkeitserwerbs von frühen Entwicklungsstadien an gestört sind"}]},
+            {"k": "Gelegenheit", "t": "Nicht einfach Folge eines Mangels an Gelegenheit zu lernen",
+             "src": [{"ref": "ICD-10-GM F81", "zitat": "Dies ist nicht einfach Folge eines Mangels an Gelegenheit zu lernen"}]},
+            {"k": "Intelligenz", "t": "Nicht allein Folge einer Intelligenzminderung",
+             "src": [{"ref": "ICD-10-GM F81", "zitat": "es ist auch nicht allein als Folge einer Intelligenzminderung … aufzufassen"}]},
+            {"k": "Hirnschaden", "t": "Nicht allein Folge einer erworbenen Hirnschädigung oder -krankheit",
+             "src": [{"ref": "ICD-10-GM F81", "zitat": "es ist auch nicht allein als Folge … irgendeiner erworbenen Hirnschädigung oder -krankheit aufzufassen"}]}
+          ]
+        },
+        {
+          "id": "F81-schulisch-formen", "w": "formen",
+          "q": "Welche Formen unterscheidet F81?",
+          "mnemo": {"kind": "Kernsatz", "text": "Lesen (samt Rechtschreibung), nur Rechtschreibung, Rechnen – und kombiniert."},
+          "need": 4,
+          "points": [
+            {"k": "F81.0", "t": "F81.0 Lese- und Rechtschreibstörung", "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Lese- und Rechtschreibstörung"}]},
+            {"k": "F81.1", "t": "F81.1 Isolierte Rechtschreibstörung", "src": [{"ref": "ICD-10-GM F81.1", "zitat": "Isolierte Rechtschreibstörung"}]},
+            {"k": "F81.2", "t": "F81.2 Rechenstörung", "src": [{"ref": "ICD-10-GM F81.2", "zitat": "Rechenstörung"}]},
+            {"k": "F81.3", "t": "F81.3 Kombinierte Störungen schulischer Fertigkeiten", "src": [{"ref": "ICD-10-GM F81.3", "zitat": "Kombinierte Störungen schulischer Fertigkeiten"}]}
+          ],
+          "more": "Dazu F81.8 Sonstige (eingeschlossen: entwicklungsbedingte expressive Schreibstörung) und F81.9 nicht näher bezeichnet (eingeschlossen: Lernbehinderung o. n. A., Lernstörung o. n. A., Störung des Wissenserwerbs o. n. A.).",
+          "more_src": [
+            {"ref": "ICD-10-GM F81.8", "zitat": "Sonstige Entwicklungsstörungen schulischer Fertigkeiten … Entwicklungsbedingte expressive Schreibstörung"},
+            {"ref": "ICD-10-GM F81.9", "zitat": "Lernbehinderung o.n.A. … Lernstörung o.n.A. … Störung des Wissenserwerbs o.n.A."}
+          ]
+        },
+        {
+          "id": "F81-schulisch-rechtschreibung", "w": "formen",
+          "q": "Was kennzeichnet die isolierte Rechtschreibstörung (F81.1)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Isoliert heißt: Die Rechtschreibung ist gestört, das Lesen war es nie – und zwar beim mündlichen Buchstabieren wie beim Schreiben."},
+          "need": 3,
+          "points": [
+            {"k": "Rechtschreibung", "t": "Umschriebene und bedeutsame Beeinträchtigung der Entwicklung von Rechtschreibfertigkeiten",
+             "src": [{"ref": "ICD-10-GM F81.1", "zitat": "deren Hauptmerkmal in einer umschriebenen und bedeutsamen Beeinträchtigung der Entwicklung von Rechtschreibfertigkeiten besteht"}]},
+            {"k": "Lesen nie", "t": "Ohne Vorgeschichte einer Lesestörung",
+             "src": [{"ref": "ICD-10-GM F81.1", "zitat": "ohne Vorgeschichte einer Lesestörung"}]},
+            {"k": "nicht erklärt", "t": "Nicht allein durch zu niedriges Intelligenzalter, Visusprobleme oder unangemessene Beschulung erklärbar",
+             "src": [{"ref": "ICD-10-GM F81.1", "zitat": "Sie ist nicht allein durch ein zu niedriges Intelligenzalter, durch Visusprobleme oder unangemessene Beschulung erklärbar."}]},
+            {"k": "Buchstabieren", "t": "Mündliches Buchstabieren und korrektes Schreiben von Wörtern sind beide betroffen",
+             "src": [{"ref": "ICD-10-GM F81.1", "zitat": "Die Fähigkeiten, mündlich zu buchstabieren und Wörter korrekt zu schreiben, sind beide betroffen."}]}
+          ]
+        },
+        {
+          "id": "F81-schulisch-rechnen", "w": "formen",
+          "q": "Was kennzeichnet die Rechenstörung (F81.2)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Die Grundrechenarten haken, weniger die höhere Mathematik: Plus, Minus, Mal, Geteilt."},
+          "need": 3,
+          "points": [
+            {"k": "umschrieben", "t": "Umschriebene Beeinträchtigung von Rechenfertigkeiten – nicht allein durch allgemeine Intelligenzminderung oder unangemessene Beschulung erklärbar",
+             "src": [{"ref": "ICD-10-GM F81.2", "zitat": "Diese Störung besteht in einer umschriebenen Beeinträchtigung von Rechenfertigkeiten, die nicht allein durch eine allgemeine Intelligenzminderung oder eine unangemessene Beschulung erklärbar ist."}]},
+            {"k": "Grundrechenarten", "t": "Betroffen ist vor allem die Beherrschung grundlegender Rechenfertigkeiten: Addition, Subtraktion, Multiplikation, Division",
+             "src": [{"ref": "ICD-10-GM F81.2", "zitat": "Das Defizit betrifft vor allem die Beherrschung grundlegender Rechenfertigkeiten, wie Addition, Subtraktion, Multiplikation und Division"}]},
+            {"k": "höhere Mathematik", "t": "Weniger betroffen: höhere mathematische Fertigkeiten wie Algebra, Trigonometrie, Geometrie, Differential- und Integralrechnung",
+             "src": [{"ref": "ICD-10-GM F81.2", "zitat": "weniger die höheren mathematischen Fertigkeiten, die für Algebra, Trigonometrie, Geometrie oder Differential- und Integralrechnung benötigt werden"}]},
+            {"k": "Akalkulie", "t": "Eingeschlossen: Entwicklungsstörung des Rechnens, Entwicklungs-Akalkulie, entwicklungsbedingtes Gerstmann-Syndrom",
+             "src": [{"ref": "ICD-10-GM F81.2", "zitat": "Entwicklungsbedingtes Gerstmann-Syndrom … Entwicklungsstörung des Rechnens … Entwicklungs-Akalkulie"}]}
+          ],
+          "more": "Eine Rechenstörung begründet keine Geschäftsunfähigkeit nach BGB.",
+          "more_src": [{"ref": "Prüfung März 2022, Frage 2", "zitat": "bei Rechenstörung", "wertung": "falsch"}]
+        },
+        {
+          "id": "F81-schulisch-kombiniert", "w": "formen",
+          "q": "Wann kodierst du F81.3 „Kombinierte Störungen schulischer Fertigkeiten“?",
+          "mnemo": {"kind": "Zahlenregel", "text": "Rechnen (F81.2) plus Lesen oder Rechtschreiben (F81.0 oder F81.1) = kombiniert (F81.3)."},
+          "need": 2,
+          "points": [
+            {"k": "Rest", "t": "Schlecht definierte Restkategorie",
+             "src": [{"ref": "ICD-10-GM F81.3", "zitat": "Dies ist eine schlecht definierte Restkategorie"}]},
+            {"k": "alle drei", "t": "Deutliche Beeinträchtigung der Rechen-, Lese- und Rechtschreibfähigkeiten",
+             "src": [{"ref": "ICD-10-GM F81.3", "zitat": "für Störungen mit deutlicher Beeinträchtigung der Rechen-, der Lese- und der Rechtschreibfähigkeiten"}]},
+            {"k": "Kriterien", "t": "Die Kriterien für F81.2 und für F81.0 oder F81.1 sind erfüllt",
+             "src": [{"ref": "ICD-10-GM F81.3", "zitat": "Sie soll für Störungen verwendet werden, die die Kriterien für F81.2 und F81.0 oder F81.1 erfüllen."}]},
+            {"k": "nicht erklärt", "t": "Nicht allein durch allgemeine Intelligenzminderung oder unangemessene Beschulung erklärbar",
+             "src": [{"ref": "ICD-10-GM F81.3", "zitat": "Die Störung ist jedoch nicht allein durch eine allgemeine Intelligenzminderung oder eine unangemessene Beschulung erklärbar."}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F81-lrs", "block": "F8", "code": "F81.0", "codes": ["F81"],
+      "name": "Lese- und Rechtschreibstörung",
+      "ask": "Erzähl mir etwas zur Lese- und Rechtschreibstörung.",
+      "short": "Hauptmerkmal ist eine umschriebene und bedeutsame Beeinträchtigung in der Entwicklung der Lesefertigkeiten, die nicht allein durch Entwicklungsalter, Visusprobleme oder unangemessene Beschulung erklärbar ist. Rechtschreibstörungen sind häufig.",
+      "short_src": [{"ref": "ICD-10-GM F81.0", "zitat": "Das Hauptmerkmal ist eine umschriebene und bedeutsame Beeinträchtigung in der Entwicklung der Lesefertigkeiten, die nicht allein durch das Entwicklungsalter, Visusprobleme oder unangemessene Beschulung erklärbar ist. … Bei umschriebenen Lesestörungen sind Rechtschreibstörungen häufig"}],
+      "cards": [
+        {
+          "id": "F81-lrs-woran", "w": "woran",
+          "q": "Woran erkennst du eine Lese- und Rechtschreibstörung (F81.0)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Das Lesen bleibt hinter dem zurück, was Alter, Intelligenz und Beschulung erwarten lassen – und kann bis ins Verstehen hinein betroffen sein."},
+          "need": 3,
+          "points": [
+            {"k": "Lesen", "t": "Hauptmerkmal: umschriebene und bedeutsame Beeinträchtigung in der Entwicklung der Lesefertigkeiten",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Das Hauptmerkmal ist eine umschriebene und bedeutsame Beeinträchtigung in der Entwicklung der Lesefertigkeiten"}]},
+            {"k": "Erwartung", "t": "Die Leseleistung liegt unter dem Niveau, das nach Alter, allgemeiner Intelligenz und Beschulung zu erwarten wäre",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Die Leseleistung muss unter dem Niveau liegen, das aufgrund des Alters, der allgemeinen Intelligenz und Beschulung zu erwarten wäre", "wertung": "richtig"}]},
+            {"k": "nicht erklärt", "t": "Nicht allein durch Entwicklungsalter, Visusprobleme oder unangemessene Beschulung erklärbar",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "die nicht allein durch das Entwicklungsalter, Visusprobleme oder unangemessene Beschulung erklärbar ist"}]},
+            {"k": "Verstehen", "t": "Leseverständnis, Wiedererkennen gelesener Wörter, Vorlesen und alle Leistungen, für die man lesen muss, können betroffen sein", "d": "Ein Defizit des Leseverständnisses kann also durchaus vorliegen.",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Das Leseverständnis, die Fähigkeit, gelesene Worte wieder zu erkennen, vorzulesen und Leistungen, für welche Lesefähigkeit nötig ist, können sämtlich betroffen sein."},
+                     {"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Ein Defizit des Leseverständnisses ist typischerweise nicht vorhanden", "wertung": "falsch"}]},
+            {"k": "nicht IM", "t": "Tritt nicht vor allem im Rahmen einer allgemeinen Intelligenzminderung auf",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Die Störung tritt vor allem im Rahmen einer allgemeinen Intelligenzminderung auf", "wertung": "falsch"}]}
+          ]
+        },
+        {
+          "id": "F81-lrs-begleitend", "w": "extra",
+          "q": "Was geht der Lese- und Rechtschreibstörung oft voraus, was begleitet sie, und was bleibt?",
+          "mnemo": {"kind": "Kernsatz", "text": "Vorher die Sprache, dabei die Seele, danach die Rechtschreibung: Eine Sprachstörung geht oft voraus, emotionale und Verhaltensprobleme begleiten häufig die Schulzeit, die Rechtschreibschwäche bleibt oft bis in die Adoleszenz."},
+          "need": 2,
+          "points": [
+            {"k": "vorher Sprache", "t": "Häufig gehen Entwicklungsstörungen des Sprechens oder der Sprache voraus",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Umschriebenen Entwicklungsstörungen des Lesens gehen Entwicklungsstörungen des Sprechens oder der Sprache voraus."},
+                     {"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Eine umschriebene Entwicklungsstörung des Sprechens oder der Sprache geht der Lese- und Rechtschreibstörung häufig voraus", "wertung": "richtig"}]},
+            {"k": "Seele", "t": "Während der Schulzeit sind begleitende Störungen im emotionalen und Verhaltensbereich häufig", "d": "Ein Zusammenhang mit sozialen und emotionalen Anpassungsproblemen besteht also.",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Während der Schulzeit sind begleitende Störungen im emotionalen und Verhaltensbereich häufig."},
+                     {"ref": "Prüfung Oktober 2022, Frage 13", "zitat": "Soziale und emotionale Anpassungsprobleme stehen mit einer Lese- und Rechtschreibstörung in keinem Zusammenhang", "wertung": "falsch"}]},
+            {"k": "Rechtschreibung bleibt", "t": "Rechtschreibstörungen sind häufig und persistieren oft bis in die Adoleszenz – auch wenn das Lesen Fortschritte macht",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Bei umschriebenen Lesestörungen sind Rechtschreibstörungen häufig und persistieren oft bis in die Adoleszenz, auch wenn einige Fortschritte im Lesen gemacht werden."}]}
+          ]
+        },
+        {
+          "id": "F81-lrs-dd", "w": "dd",
+          "q": "Welche Begriffe schließt F81.0 ein, und was gehört nicht dazu?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Aus der Entwicklung: ja (Entwicklungsdyslexie). Aus Gefühlen: nein (Leseverzögerung infolge emotionaler Störung). Ohne Lesestörung: F81.1."},
+          "need": 2,
+          "points": [
+            {"k": "Dyslexie", "t": "Eingeschlossen: Entwicklungsdyslexie, umschriebene Lesestörung, „Leserückstand“",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Entwicklungsdyslexie … Umschriebene Lesestörung … Leserückstand"}]},
+            {"k": "Gefühle", "t": "Nicht hierher: Leseverzögerung infolge emotionaler Störung",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Leseverzögerung infolge emotionaler Störung"}]},
+            {"k": "ohne Lesestörung", "t": "Eine Rechtschreibstörung ohne Lesestörung gehört zu F81.1 (isolierte Rechtschreibstörung)",
+             "src": [{"ref": "ICD-10-GM F81.1", "zitat": "Umschriebene Verzögerung der Rechtschreibfähigkeit (ohne Lesestörung)"}]},
+            {"k": "o. n. A.", "t": "Nicht hierher: Alexie o. n. A. und Dyslexie o. n. A.",
+             "src": [{"ref": "ICD-10-GM F81.0", "zitat": "Alexie o.n.A. … Dyslexie o.n.A."}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F82-motorik", "block": "F8", "code": "F82", "codes": ["F82"],
+      "name": "Umschriebene Entwicklungsstörung der motorischen Funktionen",
+      "ask": "Erzähl mir etwas zur umschriebenen Entwicklungsstörung der motorischen Funktionen.",
+      "short": "Hauptmerkmal ist eine schwerwiegende Entwicklungsbeeinträchtigung der motorischen Koordination, die nicht allein durch eine Intelligenzminderung oder eine spezifische angeborene oder erworbene neurologische Störung erklärbar ist.",
+      "short_src": [{"ref": "ICD-10-GM F82", "zitat": "Hauptmerkmal ist eine schwerwiegende Entwicklungsbeeinträchtigung der motorischen Koordination, die nicht allein durch eine Intelligenzminderung oder eine spezifische angeborene oder erworbene neurologische Störung erklärbar ist."}],
+      "cards": [
+        {
+          "id": "F82-motorik-woran", "w": "woran",
+          "q": "Woran erkennst du eine umschriebene Entwicklungsstörung der motorischen Funktionen (F82)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Das „ungeschickte Kind“: Die Koordination hinkt schwer hinterher, nicht allein durch Intelligenzminderung oder neurologische Störung erklärt – und genaues Untersuchen zeigt meist Unreifezeichen."},
+          "need": 3,
+          "points": [
+            {"k": "Koordination", "t": "Schwerwiegende Entwicklungsbeeinträchtigung der motorischen Koordination",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "Hauptmerkmal ist eine schwerwiegende Entwicklungsbeeinträchtigung der motorischen Koordination"}]},
+            {"k": "nicht erklärt", "t": "Nicht allein durch Intelligenzminderung oder eine spezifische angeborene oder erworbene neurologische Störung erklärbar",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "die nicht allein durch eine Intelligenzminderung oder eine spezifische angeborene oder erworbene neurologische Störung erklärbar ist"}]},
+            {"k": "Unreifezeichen", "t": "Meist deutliche entwicklungsneurologische Unreifezeichen, z. B. choreoforme Bewegungen freigehaltener Glieder oder Spiegelbewegungen",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "In den meisten Fällen zeigt eine sorgfältige klinische Untersuchung dennoch deutliche entwicklungsneurologische Unreifezeichen wie choreoforme Bewegungen freigehaltener Glieder oder Spiegelbewegungen"}]},
+            {"k": "fein & grob", "t": "Zeichen einer mangelhaften fein- oder grobmotorischen Koordination",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "ebenso wie Zeichen einer mangelhaften fein- oder grobmotorischen Koordination"}]},
+            {"k": "ungeschickt", "t": "Eingeschlossen: entwicklungsbedingte Koordinationsstörung, Entwicklungsdyspraxie, Syndrom des ungeschickten Kindes",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "Entwicklungsbedingte Koordinationsstörung … Entwicklungsdyspraxie … Syndrom des ungeschickten Kindes"}]}
+          ]
+        },
+        {
+          "id": "F82-motorik-formen", "w": "formen",
+          "q": "Welche Unterformen hat F82?",
+          "mnemo": {"kind": "Kernsatz", "text": "Von groß nach klein: Grobmotorik, Fein- und Graphomotorik, Mundmotorik."},
+          "need": 3,
+          "points": [
+            {"k": "grob", "t": "F82.0 Umschriebene Entwicklungsstörung der Grobmotorik", "src": [{"ref": "ICD-10-GM F82.0", "zitat": "Umschriebene Entwicklungsstörung der Grobmotorik"}]},
+            {"k": "fein", "t": "F82.1 Umschriebene Entwicklungsstörung der Fein- und Graphomotorik", "src": [{"ref": "ICD-10-GM F82.1", "zitat": "Umschriebene Entwicklungsstörung der Fein- und Graphomotorik"}]},
+            {"k": "Mund", "t": "F82.2 Umschriebene Entwicklungsstörung der Mundmotorik", "src": [{"ref": "ICD-10-GM F82.2", "zitat": "Umschriebene Entwicklungsstörung der Mundmotorik"}]}
+          ],
+          "more": "Dazu F82.9 Umschriebene Entwicklungsstörung der motorischen Funktionen, nicht näher bezeichnet.",
+          "more_src": [{"ref": "ICD-10-GM F82.9", "zitat": "Umschriebene Entwicklungsstörung der motorischen Funktionen, nicht näher bezeichnet"}]
+        },
+        {
+          "id": "F82-motorik-dd", "w": "dd",
+          "q": "Was schließt die ICD-10-GM bei F82 aus?",
+          "mnemo": {"kind": "Kernsatz", "text": "Nicht hierher gehört, was eine Intelligenzstörung erklärt, was als Koordinationsverlust auftritt, und Störungen von Gang und Mobilität."},
+          "need": 2,
+          "points": [
+            {"k": "Intelligenz", "t": "Koordinationsstörungen infolge einer Intelligenzstörung",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "Koordinationsstörungen infolge einer Intelligenzstörung"}]},
+            {"k": "Verlust", "t": "Koordinationsverlust",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "Koordinationsverlust"}]},
+            {"k": "Gang", "t": "Störungen des Ganges und der Mobilität",
+             "src": [{"ref": "ICD-10-GM F82", "zitat": "Störungen des Ganges und der Mobilität"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F83-kombiniert-rest", "block": "F8", "code": "F83, F88, F89", "codes": ["F83", "F88", "F89"],
+      "name": "Kombinierte, andere und nicht näher bezeichnete Entwicklungsstörungen",
+      "ask": "Wann kodierst du F83, F88 und F89?",
+      "short": "F83 ist eine Restkategorie für eine Mischung umschriebener Entwicklungsstörungen von Sprechen und Sprache, schulischen Fertigkeiten und Motorik, von denen keine so dominiert, dass sie eine Hauptdiagnose rechtfertigt. F88 umfasst andere Entwicklungsstörungen (z. B. entwicklungsbedingte Agnosie), F89 die nicht näher bezeichneten.",
+      "short_src": [
+        {"ref": "ICD-10-GM F83", "zitat": "Dies ist eine Restkategorie für Störungen, bei denen eine gewisse Mischung von umschriebenen Entwicklungsstörungen des Sprechens und der Sprache, schulischer Fertigkeiten und motorischer Funktionen vorliegt, von denen jedoch keine so dominiert, dass sie eine Hauptdiagnose rechtfertigt."},
+        {"ref": "ICD-10-GM F88", "zitat": "Andere Entwicklungsstörungen … Entwicklungsbedingte Agnosie"},
+        {"ref": "ICD-10-GM F89", "zitat": "Nicht näher bezeichnete Entwicklungsstörung"}
+      ],
+      "cards": [
+        {
+          "id": "F83-kombiniert-rest-f83", "w": "was",
+          "q": "Wann kodierst du F83 „Kombinierte umschriebene Entwicklungsstörungen“?",
+          "mnemo": {"kind": "Zahlenregel", "text": "Zwei oder mehr aus F80, F81, F82 – und keine sticht so heraus, dass sie Hauptdiagnose wäre: dann F83."},
+          "need": 3,
+          "points": [
+            {"k": "Mischung", "t": "Mischung umschriebener Entwicklungsstörungen des Sprechens und der Sprache, schulischer Fertigkeiten und motorischer Funktionen",
+             "src": [{"ref": "ICD-10-GM F83", "zitat": "bei denen eine gewisse Mischung von umschriebenen Entwicklungsstörungen des Sprechens und der Sprache, schulischer Fertigkeiten und motorischer Funktionen vorliegt"}]},
+            {"k": "keine dominiert", "t": "Keine dominiert so, dass sie eine Hauptdiagnose rechtfertigt",
+             "src": [{"ref": "ICD-10-GM F83", "zitat": "von denen jedoch keine so dominiert, dass sie eine Hauptdiagnose rechtfertigt"}]},
+            {"k": "zwei oder mehr", "t": "Die Kriterien von zwei oder mehr Kategorien aus F80.-, F81.- und F82 sind erfüllt",
+             "src": [{"ref": "ICD-10-GM F83", "zitat": "Sie ist also dann zu verwenden, wenn Funktionsstörungen vorliegen, welche die Kriterien von zwei oder mehr Kategorien von F80.-, F81.- und F82 erfüllen."}]},
+            {"k": "kognitiv", "t": "Meist mit einem gewissen Grad an allgemeiner Beeinträchtigung kognitiver Funktionen verbunden",
+             "src": [{"ref": "ICD-10-GM F83", "zitat": "Meist sind die Störungen mit einem gewissen Grad an allgemeiner Beeinträchtigung kognitiver Funktionen verbunden."}]}
+          ],
+          "more": "Eine Restkategorie, die nur verwendet werden soll, wenn weitgehende Überschneidungen mit allen diesen umschriebenen Entwicklungsstörungen vorliegen.",
+          "more_src": [{"ref": "ICD-10-GM F83", "zitat": "Dies ist eine Restkategorie … Diese Mischkategorie soll nur dann verwendet werden, wenn weitgehende Überschneidungen mit allen diesen umschriebenen Entwicklungsstörungen vorliegen."}]
+        },
+        {
+          "id": "F83-kombiniert-rest-f88f89", "w": "formen",
+          "q": "Was bedeuten F88 und F89?",
+          "mnemo": {"kind": "Kernsatz", "text": "F88 = andere (z. B. entwicklungsbedingte Agnosie), F89 = nicht näher bezeichnet."},
+          "points": [
+            {"k": "F88", "t": "F88 Andere Entwicklungsstörungen – eingeschlossen: entwicklungsbedingte Agnosie",
+             "src": [{"ref": "ICD-10-GM F88", "zitat": "Andere Entwicklungsstörungen … Entwicklungsbedingte Agnosie"}]},
+            {"k": "F89", "t": "F89 Nicht näher bezeichnete Entwicklungsstörung – eingeschlossen: Entwicklungsstörung o. n. A.",
+             "src": [{"ref": "ICD-10-GM F89", "zitat": "Nicht näher bezeichnete Entwicklungsstörung … Entwicklungsstörung o.n.A."}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F84-tiefgreifend", "block": "F8", "code": "F84", "codes": ["F84"],
+      "name": "Tief greifende Entwicklungsstörungen",
+      "ask": "Erzähl mir etwas zu den tief greifenden Entwicklungsstörungen.",
+      "short": "Gekennzeichnet durch qualitative Abweichungen in den wechselseitigen sozialen Interaktionen und Kommunikationsmustern und durch ein eingeschränktes, stereotypes, sich wiederholendes Repertoire von Interessen und Aktivitäten – in allen Situationen.",
+      "short_src": [{"ref": "ICD-10-GM F84", "zitat": "Diese Gruppe von Störungen ist gekennzeichnet durch qualitative Abweichungen in den wechselseitigen sozialen Interaktionen und Kommunikationsmustern und durch ein eingeschränktes, stereotypes, sich wiederholendes Repertoire von Interessen und Aktivitäten. Diese qualitativen Auffälligkeiten sind in allen Situationen ein grundlegendes Funktionsmerkmal des betroffenen Kindes."}],
+      "cards": [
+        {
+          "id": "F84-tiefgreifend-was", "w": "was",
+          "q": "Wodurch sind die tief greifenden Entwicklungsstörungen gekennzeichnet?",
+          "mnemo": {"kind": "Kernsatz", "text": "Tief greifend heißt überall: Miteinander, Mitteilen und ein enges, sich wiederholendes Repertoire sind qualitativ anders – in jeder Situation."},
+          "need": 3,
+          "points": [
+            {"k": "Miteinander", "t": "Qualitative Abweichungen in den wechselseitigen sozialen Interaktionen",
+             "src": [{"ref": "ICD-10-GM F84", "zitat": "qualitative Abweichungen in den wechselseitigen sozialen Interaktionen und Kommunikationsmustern"}]},
+            {"k": "Mitteilen", "t": "Qualitative Abweichungen in den Kommunikationsmustern",
+             "src": [{"ref": "ICD-10-GM F84", "zitat": "qualitative Abweichungen in den wechselseitigen sozialen Interaktionen und Kommunikationsmustern"}]},
+            {"k": "Repertoire", "t": "Eingeschränktes, stereotypes, sich wiederholendes Repertoire von Interessen und Aktivitäten",
+             "src": [{"ref": "ICD-10-GM F84", "zitat": "durch ein eingeschränktes, stereotypes, sich wiederholendes Repertoire von Interessen und Aktivitäten"}]},
+            {"k": "überall", "t": "Die Auffälligkeiten sind in allen Situationen ein grundlegendes Funktionsmerkmal des Kindes",
+             "src": [{"ref": "ICD-10-GM F84", "zitat": "Diese qualitativen Auffälligkeiten sind in allen Situationen ein grundlegendes Funktionsmerkmal des betroffenen Kindes."}]}
+          ],
+          "more": "Begleitende körperliche Zustandsbilder und eine Intelligenzminderung werden mit zusätzlichen Schlüsselnummern angegeben.",
+          "more_src": [{"ref": "ICD-10-GM F84", "zitat": "Sollen alle begleitenden somatischen Zustandsbilder und eine Intelligenzminderung angegeben werden, sind zusätzliche Schlüsselnummern zu benutzen."}]
+        },
+        {
+          "id": "F84-tiefgreifend-formen", "w": "formen",
+          "q": "Welche tief greifenden Entwicklungsstörungen unterscheidet F84?",
+          "mnemo": {"kind": "Kernsatz", "text": "Erst die zwei Autismen (frühkindlich, atypisch), dann Rett und die andere desintegrative Störung, dann die überaktive Störung mit Intelligenzminderung – Asperger kommt zum Schluss (F84.5)."},
+          "need": 4,
+          "points": [
+            {"k": "F84.0", "t": "F84.0 Frühkindlicher Autismus", "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Frühkindlicher Autismus"}]},
+            {"k": "F84.1", "t": "F84.1 Atypischer Autismus", "src": [{"ref": "ICD-10-GM F84.1", "zitat": "Atypischer Autismus"}]},
+            {"k": "F84.2", "t": "F84.2 Rett-Syndrom", "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Rett-Syndrom"}]},
+            {"k": "F84.3", "t": "F84.3 Andere desintegrative Störung des Kindesalters", "src": [{"ref": "ICD-10-GM F84.3", "zitat": "Andere desintegrative Störung des Kindesalters"}]},
+            {"k": "F84.4", "t": "F84.4 Überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien", "src": [{"ref": "ICD-10-GM F84.4", "zitat": "Überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien"}]},
+            {"k": "F84.5", "t": "F84.5 Asperger-Syndrom", "src": [{"ref": "ICD-10-GM F84.5", "zitat": "Asperger-Syndrom"}]}
+          ],
+          "more": "Dazu F84.8 Sonstige und F84.9 nicht näher bezeichnete tief greifende Entwicklungsstörung.",
+          "more_src": [
+            {"ref": "ICD-10-GM F84.8", "zitat": "Sonstige tief greifende Entwicklungsstörungen"},
+            {"ref": "ICD-10-GM F84.9", "zitat": "Tief greifende Entwicklungsstörung, nicht näher bezeichnet"}
+          ]
+        },
+        {
+          "id": "F84-tiefgreifend-atypisch", "w": "formen",
+          "q": "Was ist ein atypischer Autismus (F84.1)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Atypisch heißt: zu spät oder nicht vollständig – entweder erst nach dem 3. Lebensjahr manifest oder nicht in allen drei Bereichen auffällig."},
+          "need": 2,
+          "points": [
+            {"k": "zu spät", "t": "Unterscheidet sich vom frühkindlichen Autismus durch das Alter bei Beginn: manifest erst nach dem dritten Lebensjahr",
+             "src": [{"ref": "ICD-10-GM F84.1", "zitat": "unterscheidet sich vom frühkindlichen Autismus entweder durch das Alter bei Krankheitsbeginn"},
+                     {"ref": "ICD-10-GM F84.1", "zitat": "wenn die abnorme oder beeinträchtigte Entwicklung erst nach dem dritten Lebensjahr manifest wird"}]},
+            {"k": "unvollständig", "t": "… oder dadurch, dass nicht in allen Bereichen (wechselseitige soziale Interaktionen, Kommunikation, eingeschränktes stereotyp repetitives Verhalten) die Kriterien erfüllt sind",
+             "src": [{"ref": "ICD-10-GM F84.1", "zitat": "oder dadurch, dass die diagnostischen Kriterien nicht in allen genannten Bereichen erfüllt werden"},
+                     {"ref": "ICD-10-GM F84.1", "zitat": "(nämlich wechselseitige soziale Interaktionen, Kommunikation und eingeschränktes, stereotyp repetitives Verhalten)"}]},
+            {"k": "bei wem", "t": "Sehr häufig bei schwer retardierten Patienten bzw. bei schwerer rezeptiver Störung der Sprachentwicklung",
+             "src": [{"ref": "ICD-10-GM F84.1", "zitat": "Atypischer Autismus tritt sehr häufig bei schwer retardierten bzw. unter einer schweren rezeptiven Störung der Sprachentwicklung leidenden Patienten auf."}]},
+            {"k": "Inkl.", "t": "Eingeschlossen: atypische kindliche Psychose, Intelligenzminderung mit autistischen Zügen",
+             "src": [{"ref": "ICD-10-GM F84.1", "zitat": "Atypische kindliche Psychose … Intelligenzminderung mit autistischen Zügen"}]}
+          ]
+        },
+        {
+          "id": "F84-tiefgreifend-desintegrativ", "w": "formen",
+          "q": "Was ist die andere desintegrative Störung des Kindesalters (F84.3)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Erst sicher normal, dann binnen Monaten Abbau: Das Kind verliert, was es schon konnte, verliert typischerweise das Interesse an der Umwelt und wirkt autismusähnlich."},
+          "need": 3,
+          "points": [
+            {"k": "sicher normal", "t": "Zuerst eine Periode zweifellos normaler Entwicklung – anders als beim Rett-Syndrom",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "anders als das Rett-Syndrom - durch eine Periode einer zweifellos normalen Entwicklung vor dem Beginn der Krankheit definiert"}]},
+            {"k": "Abbau", "t": "Dann Verlust vorher erworbener Fertigkeiten verschiedener Entwicklungsbereiche innerhalb weniger Monate",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "Es folgt ein Verlust vorher erworbener Fertigkeiten verschiedener Entwicklungsbereiche innerhalb weniger Monate."}]},
+            {"k": "Begleitung", "t": "Typisch begleitet von allgemeinem Interessenverlust an der Umwelt, stereotypen motorischen Manierismen und autismusähnlicher Störung von sozialer Interaktion und Kommunikation",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "Typischerweise wird die Störung von einem allgemeinen Interessenverlust an der Umwelt, von stereotypen, sich wiederholenden motorischen Manierismen und einer autismusähnlichen Störung sozialer Interaktionen und der Kommunikation begleitet."}]},
+            {"k": "Heller", "t": "Eingeschlossen: Heller-Syndrom, Dementia infantilis, desintegrative Psychose, symbiotische Psychose",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "Dementia infantilis … Desintegrative Psychose … Heller-Syndrom … Symbiotische Psychose"}]}
+          ],
+          "more": "In einigen Fällen lässt sich die Störung einer begleitenden Enzephalopathie zuschreiben – die Diagnose wird aber anhand der Verhaltensmerkmale gestellt.",
+          "more_src": [{"ref": "ICD-10-GM F84.3", "zitat": "In einigen Fällen kann die Störung einer begleitenden Enzephalopathie zugeschrieben werden, die Diagnose ist jedoch anhand der Verhaltensmerkmale zu stellen."}]
+        },
+        {
+          "id": "F84-tiefgreifend-ueberaktiv", "w": "formen",
+          "q": "Was ist die überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien (F84.4)?",
+          "mnemo": {"kind": "Kernsatz", "text": "Überaktiv, unaufmerksam, stereotyp – bei schwerer Intelligenzminderung. Stimulanzien helfen meist nicht, und in der Adoleszenz kann die Überaktivität in verminderte Aktivität umschlagen."},
+          "need": 3,
+          "points": [
+            {"k": "unsicher", "t": "Schlecht definierte Störung von unsicherer nosologischer Validität",
+             "src": [{"ref": "ICD-10-GM F84.4", "zitat": "Dies ist eine schlecht definierte Störung von unsicherer nosologischer Validität."}]},
+            {"k": "IQ unter 35", "t": "Eingeführt für Kinder mit schwerer Intelligenzminderung (IQ unter 35)",
+             "src": [{"ref": "ICD-10-GM F84.4", "zitat": "Diese Kategorie wurde für eine Gruppe von Kindern mit schwerer Intelligenzminderung (IQ unter 35) eingeführt"}]},
+            {"k": "überaktiv", "t": "Erhebliche Hyperaktivität, Aufmerksamkeitsstörungen und stereotype Verhaltensweisen",
+             "src": [{"ref": "ICD-10-GM F84.4", "zitat": "mit erheblicher Hyperaktivität, Aufmerksamkeitsstörungen und stereotypen Verhaltensweisen"}]},
+            {"k": "Stimulanzien", "t": "Meist kein Nutzen von Stimulanzien; mitunter schwere dysphorische Reaktion darauf",
+             "src": [{"ref": "ICD-10-GM F84.4", "zitat": "Sie haben meist keinen Nutzen von Stimulanzien … und können auf eine Verabreichung von Stimulanzien eine schwere dysphorische Reaktion"}]},
+            {"k": "Adoleszenz", "t": "In der Adoleszenz kann sich die Hyperaktivität in eine verminderte Aktivität wandeln",
+             "src": [{"ref": "ICD-10-GM F84.4", "zitat": "In der Adoleszenz kann sich die Hyperaktivität in eine verminderte Aktivität wandeln"}]}
+          ]
+        },
+        {
+          "id": "F84-tiefgreifend-geschlecht", "w": "wen",
+          "q": "Welche tief greifende Entwicklungsstörung ist bisher nur bei Mädchen beschrieben – und gilt „vorwiegend Mädchen“ auch für Autismus und Asperger?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Das Rett-Syndrom ist das „Mädchen-Syndrom“ – beim frühkindlichen Autismus und beim Asperger-Syndrom ist „vorwiegend“ bzw. „häufiger Mädchen“ falsch."},
+          "need": 3,
+          "points": [
+            {"k": "Rett", "t": "Rett-Syndrom: bisher nur bei Mädchen beschrieben",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Dieses Zustandsbild wurde bisher nur bei Mädchen beschrieben"}]},
+            {"k": "Autismus", "t": "Frühkindlicher Autismus: tritt nicht vorwiegend bei Mädchen auf",
+             "src": [{"ref": "Prüfung März 2021, Frage 12", "zitat": "Der frühkindliche Autismus tritt vorwiegend bei Mädchen auf", "wertung": "falsch"},
+                     {"ref": "Prüfung Oktober 2023, Frage 19", "zitat": "Der frühkindliche Autismus tritt vorwiegend bei Mädchen auf", "wertung": "falsch"}]},
+            {"k": "Asperger", "t": "Asperger-Syndrom: Mädchen sind nicht häufiger betroffen als Jungen",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 11", "zitat": "Mädchen sind häufiger betroffen als Jungen", "wertung": "falsch"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F84-autismus", "block": "F8", "code": "F84.0", "codes": ["F84"],
+      "name": "Frühkindlicher Autismus",
+      "ask": "Erzähl mir etwas zum frühkindlichen Autismus.",
+      "short": "Eine abnorme oder beeinträchtigte Entwicklung, die sich vor dem dritten Lebensjahr manifestiert, mit einem charakteristischen Muster abnormer Funktionen in sozialer Interaktion, Kommunikation und eingeschränktem, stereotyp repetitivem Verhalten.",
+      "short_src": [{"ref": "ICD-10-GM F84.0", "zitat": "durch eine abnorme oder beeinträchtigte Entwicklung definiert, die sich vor dem dritten Lebensjahr manifestiert. Sie ist außerdem gekennzeichnet durch ein charakteristisches Muster abnormer Funktionen in den folgenden psychopathologischen Bereichen: in der sozialen Interaktion, der Kommunikation und im eingeschränkten stereotyp repetitiven Verhalten."}],
+      "cards": [
+        {
+          "id": "F84-autismus-woran", "w": "woran",
+          "q": "Woran erkennst du einen frühkindlichen Autismus? Nenne die drei Bereiche und das Zeitkriterium.",
+          "mnemo": {"kind": "Zahlenregel", "text": "Vor 3, in 3: vor dem dritten Lebensjahr, in drei Bereichen – soziale Interaktion, Kommunikation, stereotyp repetitives Verhalten."},
+          "need": 4,
+          "points": [
+            {"k": "Interaktion", "t": "Abnorme Funktionen in der sozialen Interaktion – auffälliges Sozialverhalten",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "charakteristisches Muster abnormer Funktionen in den folgenden psychopathologischen Bereichen: in der sozialen Interaktion"},
+                     {"ref": "Prüfung März 2024, Frage 9", "zitat": "Beim frühkindlichen Autismus weisen die betroffenen Kinder auf auffälliges Sozialverhalten auf", "wertung": "richtig"}]},
+            {"k": "Kommunikation", "t": "Abnorme Funktionen in der Kommunikation",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "charakteristisches Muster abnormer Funktionen … der Kommunikation"}]},
+            {"k": "stereotyp", "t": "Eingeschränktes, stereotyp repetitives Verhalten",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "im eingeschränkten stereotyp repetitiven Verhalten"}]},
+            {"k": "vor 3", "t": "Die abnorme oder beeinträchtigte Entwicklung manifestiert sich vor dem dritten Lebensjahr",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "durch eine abnorme oder beeinträchtigte Entwicklung definiert, die sich vor dem dritten Lebensjahr manifestiert"}]}
+          ]
+        },
+        {
+          "id": "F84-autismus-begleitend", "w": "extra",
+          "q": "Welche unspezifischen Probleme zeigen sich beim frühkindlichen Autismus häufig?",
+          "mnemo": {"kind": "Kernsatz", "text": "Neben den Kernmerkmalen oft Phobien, gestörter Schlaf und gestörtes Essen, Wutausbrüche und Aggression, auch gegen sich selbst."},
+          "need": 3,
+          "points": [
+            {"k": "Phobien", "t": "Phobien",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Neben diesen spezifischen diagnostischen Merkmalen zeigt sich häufig eine Vielzahl unspezifischer Probleme, wie Phobien"}]},
+            {"k": "Schlaf & Essen", "t": "Schlaf- und Essstörungen",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "zeigt sich häufig eine Vielzahl unspezifischer Probleme, wie Phobien, Schlaf- und Essstörungen"}]},
+            {"k": "Wut", "t": "Wutausbrüche",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "zeigt sich häufig eine Vielzahl unspezifischer Probleme … Wutausbrüche"}]},
+            {"k": "Aggression", "t": "(Autodestruktive) Aggression",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "zeigt sich häufig eine Vielzahl unspezifischer Probleme … (autodestruktive) Aggression"}]}
+          ]
+        },
+        {
+          "id": "F84-autismus-begriffe", "w": "extra",
+          "q": "Welche Bezeichnungen schließt F84.0 ein – und welche gehört zum Asperger-Syndrom?",
+          "mnemo": {"kind": "Kernsatz", "text": "Kanner-Syndrom, infantiler Autismus, frühkindliche Psychose, autistische Störung – alles F84.0. Nur die „autistische Psychopathie“ wandert zum Asperger-Syndrom (F84.5)."},
+          "need": 3,
+          "points": [
+            {"k": "Kanner", "t": "Kanner-Syndrom", "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Kanner-Syndrom"}]},
+            {"k": "infantil", "t": "Infantiler Autismus", "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Infantiler Autismus"}]},
+            {"k": "Psychose", "t": "Frühkindliche Psychose", "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Frühkindliche Psychose"}]},
+            {"k": "Störung", "t": "Autistische Störung", "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Autistische Störung"}]},
+            {"k": "Psychopathie", "t": "Ausgeschlossen: autistische Psychopathie – sie gehört zum Asperger-Syndrom (F84.5)",
+             "src": [{"ref": "ICD-10-GM F84.0", "zitat": "Autistische Psychopathie"}, {"ref": "ICD-10-GM F84.5", "zitat": "Autistische Psychopathie"}]}
+          ]
+        },
+        {
+          "id": "F84-autismus-dd", "w": "dd",
+          "q": "Was gilt für die reaktive Bindungsstörung – auch in Abgrenzung zu den tief greifenden Entwicklungsstörungen?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Bindungsstörung: meist Vernachlässigung oder Misshandlung im Hintergrund, Beginn vor 5, keine Stereotypien, keine autismusartigen kognitiven Defizite – und die Abgrenzung von tief greifenden Entwicklungsstörungen ist wichtig."},
+          "need": 3,
+          "points": [
+            {"k": "wichtig", "t": "Bei der reaktiven Bindungsstörung ist die Abgrenzung von tief greifenden Entwicklungsstörungen wichtig",
+             "src": [{"ref": "Prüfung Oktober 2020, Frage 1", "zitat": "Wichtig ist die diagnostische Abgrenzung von tiefgreifenden Entwicklungsstörungen (nach ICD-10)", "wertung": "richtig"}]},
+            {"k": "Hintergrund", "t": "Die reaktive Bindungsstörung tritt meist im Kontext von Vernachlässigung und Misshandlung auf",
+             "src": [{"ref": "Prüfung Oktober 2020, Frage 1", "zitat": "Die reaktive Bindungsstörung tritt meist im Kontext von Vernachlässigung und Misshandlung auf", "wertung": "richtig"}]},
+            {"k": "keine Stereotypien", "t": "Repetitive und stereotype Verhaltensmuster gehören nicht zur Symptomatik der reaktiven Bindungsstörung",
+             "src": [{"ref": "Prüfung Oktober 2020, Frage 1", "zitat": "Zur klinischen Symptomatik der reaktiven Bindungsstörung gehören repetitive und stereotype Verhaltensmuster", "wertung": "falsch"}]},
+            {"k": "keine Defizite", "t": "Die reaktive Bindungsstörung wird nicht von anhaltenden, ausgeprägten kognitiven Defiziten begleitet, die denen des Autismus vergleichbar wären",
+             "src": [{"ref": "Prüfung Oktober 2020, Frage 1", "zitat": "Die reaktive Bindungsstörung wird von anhaltenden und ausgeprägten kognitiven Defiziten, die denen des Autismus vergleichbar sind, begleitet", "wertung": "falsch"}]},
+            {"k": "vor 5", "t": "Die Bindungsstörung beginnt vor dem Alter von 5 Jahren",
+             "src": [{"ref": "Prüfung Oktober 2020, Frage 1", "zitat": "Beginn vor dem Alter von 5 Jahren", "wertung": "richtig"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F84-asperger", "block": "F8", "code": "F84.5", "codes": ["F84"],
+      "name": "Asperger-Syndrom",
+      "ask": "Erzähl mir etwas zum Asperger-Syndrom.",
+      "short": "Dieselbe Form qualitativer Abweichungen der wechselseitigen sozialen Interaktionen wie beim Autismus, zusammen mit einem eingeschränkten, stereotypen, sich wiederholenden Repertoire von Interessen und Aktivitäten – aber ohne allgemeine Entwicklungsverzögerung bzw. ohne Entwicklungsrückstand der Sprache und der kognitiven Entwicklung.",
+      "short_src": [{"ref": "ICD-10-GM F84.5", "zitat": "ist durch dieselbe Form qualitativer Abweichungen der wechselseitigen sozialen Interaktionen, wie für den Autismus typisch, charakterisiert, zusammen mit einem eingeschränkten, stereotypen, sich wiederholenden Repertoire von Interessen und Aktivitäten. Die Störung unterscheidet sich vom Autismus in erster Linie durch fehlende allgemeine Entwicklungsverzögerung bzw. den fehlenden Entwicklungsrückstand der Sprache und der kognitiven Entwicklung."}],
+      "cards": [
+        {
+          "id": "F84-asperger-woran", "w": "woran",
+          "q": "Welche Merkmale müssen für ein Asperger-Syndrom vorliegen?",
+          "mnemo": {"kind": "Kernsatz", "text": "Zwei Pflichtmerkmale: ein Miteinander, das so abweicht wie beim Autismus, und ein enges, sich wiederholendes Repertoire von Interessen und Aktivitäten."},
+          "points": [
+            {"k": "Miteinander", "t": "Störung der sozialen Interaktion – dieselbe Form qualitativer Abweichungen wie beim Autismus; vor allem Schwächen in sozialer Interaktion und Kommunikation",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "durch dieselbe Form qualitativer Abweichungen der wechselseitigen sozialen Interaktionen, wie für den Autismus typisch, charakterisiert"},
+                     {"ref": "Prüfung März 2025, Frage 10", "zitat": "Störung der sozialen Interaktion", "wertung": "richtig"},
+                     {"ref": "Prüfung Oktober 2022, Frage 11", "zitat": "Es ist vor allem durch Schwächen in den Bereichen der sozialen Interaktion und Kommunikation gekennzeichnet", "wertung": "richtig"}]},
+            {"k": "Repertoire", "t": "Eingeschränktes, stereotypes, sich wiederholendes Repertoire von Interessen und Aktivitäten",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "zusammen mit einem eingeschränkten, stereotypen, sich wiederholenden Repertoire von Interessen und Aktivitäten"},
+                     {"ref": "Prüfung März 2025, Frage 10", "zitat": "Stereotype, repetitive Verhaltensweisen oder Interessen", "wertung": "richtig"}]}
+          ]
+        },
+        {
+          "id": "F84-asperger-dd", "w": "dd",
+          "q": "Worin unterscheidet sich das Asperger-Syndrom vom frühkindlichen Autismus – und was muss für die Diagnose nicht vorliegen?",
+          "mnemo": {"kind": "Kernsatz", "text": "Asperger heißt: kein Rückstand – weder in der Sprache noch in der kognitiven Entwicklung, die Intelligenz ist meist normal, und ein Beginn vor dem 3. Lebensjahr wird nicht verlangt."},
+          "need": 3,
+          "points": [
+            {"k": "kein Rückstand", "t": "In erster Linie: keine allgemeine Entwicklungsverzögerung, kein Entwicklungsrückstand der Sprache und der kognitiven Entwicklung", "d": "Ein Sprachentwicklungsrückstand muss also nicht vorliegen; eine extreme Sprachentwicklungsstörung ist nicht typisch.",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "Die Störung unterscheidet sich vom Autismus in erster Linie durch fehlende allgemeine Entwicklungsverzögerung bzw. den fehlenden Entwicklungsrückstand der Sprache und der kognitiven Entwicklung."},
+                     {"ref": "Prüfung März 2025, Frage 10", "zitat": "Sprachentwicklungsrückstand", "wertung": "falsch"},
+                     {"ref": "Prüfung Oktober 2022, Frage 11", "zitat": "Die betroffenen Kinder fallen durch extreme Sprachentwicklungsstörung auf", "wertung": "falsch"}]},
+            {"k": "Intelligenz", "t": "Die Intelligenz ist in den meisten Fällen normal – eine geistige Behinderung muss nicht vorliegen",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 11", "zitat": "Die Intelligenz ist in den meisten Fällen normal ausgeprägt", "wertung": "richtig"},
+                     {"ref": "Prüfung März 2025, Frage 10", "zitat": "Geistige Behinderung", "wertung": "falsch"}]},
+            {"k": "nicht vor 3", "t": "Eine Manifestation vor Vollendung des dritten Lebensjahres wird nicht verlangt",
+             "src": [{"ref": "Prüfung März 2025, Frage 10", "zitat": "Manifestation vor Vollendung des dritten Lebensjahres", "wertung": "falsch"}]},
+            {"k": "nicht im Säuglingsalter", "t": "Die ersten Auffälligkeiten zeigen sich nicht schon in den ersten Lebensmonaten",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 11", "zitat": "Die ersten Auffälligkeiten treten bereits in den ersten Lebensmonaten zu Tage", "wertung": "falsch"}]},
+            {"k": "keine IM-Form", "t": "Das Asperger-Syndrom ist keine Sonderform der Intelligenzminderung",
+             "src": [{"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Zu den Sonderformen einer Intelligenzminderung zählen die Dyskalkulie oder das Asperger-Syndrom.", "wertung": "falsch"}]}
+          ]
+        },
+        {
+          "id": "F84-asperger-verlauf", "w": "extra",
+          "q": "Was begleitet das Asperger-Syndrom häufig, und wie verläuft es?",
+          "mnemo": {"kind": "Kernsatz", "text": "Häufig ungeschickt, mit starker Neigung, bis ins Erwachsenenalter fortzubestehen, gelegentlich psychotische Episoden, oft ADHS-Symptome."},
+          "need": 2,
+          "points": [
+            {"k": "ungeschickt", "t": "Häufig auffallende Ungeschicklichkeit",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "Die Störung geht häufig mit einer auffallenden Ungeschicklichkeit einher."}]},
+            {"k": "beständig", "t": "Die Abweichungen tendieren stark dazu, bis in die Adoleszenz und das Erwachsenenalter zu persistieren",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "Die Abweichungen tendieren stark dazu, bis in die Adoleszenz und das Erwachsenenalter zu persistieren."}]},
+            {"k": "psychotisch", "t": "Gelegentlich psychotische Episoden im frühen Erwachsenenleben",
+             "src": [{"ref": "ICD-10-GM F84.5", "zitat": "Gelegentlich treten psychotische Episoden im frühen Erwachsenenleben auf."}]},
+            {"k": "ADHS", "t": "Oft begleitende ADHS-Symptomatik",
+             "src": [{"ref": "Prüfung Oktober 2018, Frage 12", "zitat": "Erkrankungen wie das Tourette-Syndrom und der Asperger-Autismus treten oft mit einer begleitenden ADHS-Symptomatik auf", "wertung": "richtig"}]}
+          ],
+          "more": "Eine Störung von unsicherer nosologischer Validität; eingeschlossen sind autistische Psychopathie und schizoide Störung des Kindesalters.",
+          "more_src": [{"ref": "ICD-10-GM F84.5", "zitat": "Diese Störung von unsicherer nosologischer Validität … Autistische Psychopathie … Schizoide Störung des Kindesalters"}]
+        }
+      ]
+    },
+    {
+      "id": "F84-rett", "block": "F8", "code": "F84.2", "codes": ["F84"],
+      "name": "Rett-Syndrom",
+      "ask": "Erzähl mir etwas zum Rett-Syndrom.",
+      "short": "Bisher nur bei Mädchen beschrieben: Nach scheinbar normaler früher Entwicklung gehen Sprache, lokomotorische Fähigkeiten und der Gebrauch der Hände teilweise oder vollständig verloren, und das Kopfwachstum verlangsamt sich. Beginn zwischen dem 7. und 24. Lebensmonat.",
+      "short_src": [{"ref": "ICD-10-GM F84.2", "zitat": "Dieses Zustandsbild wurde bisher nur bei Mädchen beschrieben; nach einer scheinbar normalen frühen Entwicklung erfolgt ein teilweiser oder vollständiger Verlust der Sprache, der lokomotorischen Fähigkeiten und der Gebrauchsfähigkeiten der Hände gemeinsam mit einer Verlangsamung des Kopfwachstums. Der Beginn dieser Störung liegt zwischen dem 7. und 24. Lebensmonat."}],
+      "cards": [
+        {
+          "id": "F84-rett-woran", "w": "woran",
+          "q": "Woran erkennst du ein Rett-Syndrom?",
+          "mnemo": {"kind": "Kernsatz", "text": "Ein Mädchen, das scheinbar normal startet, verliert Sprache, Fortbewegung und den Gebrauch der Hände – die Hände drehen sich stereotyp, der Kopf wächst langsamer."},
+          "need": 4,
+          "points": [
+            {"k": "Mädchen", "t": "Bisher nur bei Mädchen beschrieben",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Dieses Zustandsbild wurde bisher nur bei Mädchen beschrieben"}]},
+            {"k": "scheinbar normal", "t": "Zunächst scheinbar normale frühe Entwicklung",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "nach einer scheinbar normalen frühen Entwicklung"}]},
+            {"k": "Verlust", "t": "Teilweiser oder vollständiger Verlust von Sprache, lokomotorischen Fähigkeiten und Gebrauchsfähigkeit der Hände",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "erfolgt ein teilweiser oder vollständiger Verlust der Sprache, der lokomotorischen Fähigkeiten und der Gebrauchsfähigkeiten der Hände"}]},
+            {"k": "Kopf", "t": "Verlangsamung des Kopfwachstums",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "gemeinsam mit einer Verlangsamung des Kopfwachstums"}]},
+            {"k": "Hände", "t": "Charakteristisch: Verlust zielgerichteter Handbewegungen, Stereotypien in Form von Drehbewegungen der Hände, Hyperventilation",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Der Verlust zielgerichteter Handbewegungen, Stereotypien in Form von Drehbewegungen der Hände und Hyperventilation sind charakteristisch."}]}
+          ]
+        },
+        {
+          "id": "F84-rett-verlauf", "w": "dauer",
+          "q": "Wie verläuft das Rett-Syndrom zeitlich?",
+          "mnemo": {"kind": "Zahlenregel", "text": "7. bis 24. Monat: Beginn. 4. Lebensjahr: Rumpfataxie und Apraxie, oft danach choreo-athetoide Bewegungen. Am Ende fast immer schwere Intelligenzminderung."},
+          "need": 3,
+          "points": [
+            {"k": "7.–24. Monat", "t": "Beginn zwischen dem 7. und 24. Lebensmonat",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Der Beginn dieser Störung liegt zwischen dem 7. und 24. Lebensmonat."}]},
+            {"k": "4. Jahr", "t": "Im 4. Lebensjahr beginnen sich Rumpfataxie und Apraxie zu entwickeln",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Im 4. Lebensjahr beginnt sich eine Rumpfataxie und Apraxie zu entwickeln"}]},
+            {"k": "choreo-athetoid", "t": "Häufig folgen choreo-athetoide Bewegungen",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "choreo-athetoide Bewegungen folgen häufig"}]},
+            {"k": "Ergebnis", "t": "Fast immer resultiert eine schwere Intelligenzminderung",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Es resultiert fast immer eine schwere Intelligenzminderung."}]}
+          ]
+        },
+        {
+          "id": "F84-rett-dd", "w": "dd",
+          "q": "Rett-Syndrom oder andere desintegrative Störung des Kindesalters (F84.3) – wie unterscheidest du sie?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Rett: scheinbar normal – das soziale Interesse bleibt. Desintegrativ: zweifellos normal – das Interesse an der Umwelt geht typischerweise verloren."},
+          "need": 3,
+          "points": [
+            {"k": "scheinbar", "t": "Rett: scheinbar normale frühe Entwicklung",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "nach einer scheinbar normalen frühen Entwicklung"}]},
+            {"k": "zweifellos", "t": "F84.3: ausdrücklich anders als beim Rett-Syndrom eine Periode zweifellos normaler Entwicklung",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "anders als das Rett-Syndrom - durch eine Periode einer zweifellos normalen Entwicklung vor dem Beginn der Krankheit definiert"}]},
+            {"k": "Interesse bleibt", "t": "Rett: Sozial- und Spielentwicklung sind gehemmt, das soziale Interesse bleibt aber erhalten",
+             "src": [{"ref": "ICD-10-GM F84.2", "zitat": "Sozial- und Spielentwicklung sind gehemmt, das soziale Interesse bleibt jedoch erhalten."}]},
+            {"k": "Interesse weg", "t": "F84.3: typischerweise allgemeiner Interessenverlust an der Umwelt",
+             "src": [{"ref": "ICD-10-GM F84.3", "zitat": "Typischerweise wird die Störung von einem allgemeinen Interessenverlust an der Umwelt"}]}
+          ]
         }
       ]
     }

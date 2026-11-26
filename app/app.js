@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = 'a911fa9ab7';
+const DATA_V = '057782510a';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -769,9 +769,14 @@ function renderTFSession(s, fresh = false) {
 
 // ---------- ICD-10 Kapitel F: Abfragen (Selbsttest + Prüfer) ----------
 const W_NAMES = { was: 'Was ist das?', woran: 'Woran erkenne ich es?', dauer: 'Wie lange?', formen: 'Welche Formen?', dd: 'Womit verwechseln?', wen: 'Wen trifft es?', hilft: 'Was hilft?', gliederung: 'Gliederung', extra: 'Gut zu wissen' };
-const I_CHAPTER = { id: 'F', range: 'F00–F99', title: 'Kapitel F im Überblick', short: 'Kapitel F', triad: '' };
-// shown while the cards are rebuilt from the official ICD-10-GM text and the original exams
-const I_DRAFT = `<div class="warnbox" style="margin:10px 0 0"><b>Ungeprüft:</b> Diese Karten und Erklärungen werden gerade Punkt für Punkt gegen die amtliche ICD-10-GM und die Originalprüfungen geprüft und neu aufgebaut. Bis dahin nicht als verlässliche Quelle lernen.</div>`;
+const I_CHAPTER = { id: 'F', range: 'F00–F99', title: 'Kapitel F im Überblick', short: 'Kapitel F' };
+// shown while the blocks are rebuilt one by one from the official ICD-10-GM text and the original exams
+function iDraft() {
+  const done = ICD.blocks.filter((b) => ICD.topics.some((t) => t.block === b.id && !t.overview)).map((b) => b.id);
+  const open = ICD.blocks.map((b) => b.id).filter((id) => !done.includes(id));
+  if (!open.length) return '';
+  return `<div class="warnbox" style="margin:10px 0 0"><b>Im Neuaufbau:</b> Jede Karte ist wörtlich mit der amtlichen ICD-10-GM 2026 oder einer Originalprüfung belegt (Knopf „§ Quellen“). Fertig: ${done.join(', ') || '–'}. Noch in Arbeit: ${open.join(', ')}.</div>`;
+}
 const I_MODE_INFO = {
   self: 'Frage lesen, laut antworten, bei Bedarf die Eselsbrücke holen. Dann aufdecken und antippen, was du wusstest.',
   pruefer: 'Für die Person, die abfragt: Einstiegsfrage, alle Stichpunkte und Eselsbrücken sind sofort offen. Antippen, was genannt wurde.',
@@ -830,14 +835,15 @@ const iSubsHTML = (subs, open) => (open
   ? `<div class="csubx">${subs.map(([k, n, d]) => `<div class="csubrow"><b>${k ? esc(k) : '·'}</b><span><span class="csn">${esc(n)}</span>${d ? `<small>${esc(d)}</small>` : ''}</span></div>`).join('')}</div>`
   : `<div class="csub">${subs.map(([k, n]) => `<span>${k ? `<b>${k}</b> ` : ''}${esc(n)}</span>`).join('')}</div>`);
 function iCodeRow(c) {
-  const tid = ICODE[c.c], subs = c.sub || [], hasX = !!c.d || subs.some((x) => x[2]), open = hasX && iOpenCodes.has(c.c);
-  const body = open ? `<div class="cbody">${c.d ? `<div class="cdesc">${esc(c.d)}</div>` : ''}${subs.length ? iSubsHTML(subs, true) : ''}<div class="cmore">weniger</div></div>` : '';
-  return `<div class="coderow${open ? ' open' : ''}" data-code="${c.c}"><span class="cc">${c.c}</span><div class="grow"><div class="cn">${esc(c.n)}</div>${!open && subs.length ? iSubsHTML(subs, false) : ''}${hasX && !open ? '<div class="cmore">Erklärung</div>' : ''}</div>${tid ? `<button class="pill gocards" data-tid="${tid}">Karten ${ICON.chevron}</button>` : ''}${body}</div>`;
+  const tid = ICODE[c.c], subs = c.sub || [], hasX = !!c.d || !!c.i || subs.some((x) => x[2]), open = hasX && iOpenCodes.has(c.c);
+  const body = open ? `<div class="cbody">${c.d ? `<div class="cdesc">${esc(c.d)}</div>` : ''}${c.i ? `<div class="cdesc muted small"><b>Inkl.:</b> ${esc(c.i)}</div>` : ''}${subs.length ? iSubsHTML(subs, true) : ''}<div class="cmore">weniger</div></div>` : '';
+  return `<div class="coderow${open ? ' open' : ''}" data-code="${c.c}"><span class="cc">${c.c}</span><div class="grow"><div class="cn">${esc(c.n)}</div>${!open && subs.length ? iSubsHTML(subs, false) : ''}${hasX && !open ? '<div class="cmore">ICD-Text</div>' : ''}</div>${tid ? `<button class="pill gocards" data-tid="${tid}">Karten ${ICON.chevron}</button>` : ''}${body}</div>`;
 }
 function iSchemeHTML(b) {
-  const hasX = b.scheme.some((x) => x[2]), open = hasX && iOpenCodes.has('F1x');
-  return `<div class="coderow scheme${open ? ' open' : ''}" data-code="F1x"><div class="grow"><div class="cn">4. Stelle bei F1x</div>${iSubsHTML(b.scheme, open)}${hasX ? `<div class="cmore">${open ? 'weniger' : 'Erklärung'}</div>` : ''}</div></div>`;
+  const key = 'scheme-' + b.id, hasX = b.scheme.some((x) => x[2]), open = hasX && iOpenCodes.has(key);
+  return `<div class="coderow scheme${open ? ' open' : ''}" data-code="${key}"><div class="grow"><div class="cn">${esc(b.schemeLabel || '4. Stelle')}</div>${iSubsHTML(b.scheme, open)}${hasX ? `<div class="cmore">${open ? 'weniger' : 'ICD-Text'}</div>` : ''}</div></div>`;
 }
+const iSrcLine = () => (ICD.source ? `<p class="muted small" style="margin:6px 2px 8px">Text: ${esc(ICD.source)}</p>` : '');
 function iCodesHTML(b, f) {
   const rows = b.codes.filter((c) => !f || f(c)).map(iCodeRow).join('');
   if (!rows) return '';
@@ -850,14 +856,14 @@ function bindCodes(el) {
     const g = e.target.closest('[data-tid]'); if (g) { iOpen(g.dataset.tid); return; }
     const r = e.target.closest('.coderow'); if (!r) return;
     const k = r.dataset.code; if (iOpenCodes.has(k)) iOpenCodes.delete(k); else iOpenCodes.add(k);
-    r.outerHTML = k === 'F1x' ? iSchemeHTML(ICD.blocks.find((b) => b.scheme)) : iCodeRow(ICOBJ[k]);
+    r.outerHTML = k.startsWith('scheme-') ? iSchemeHTML(ICD.blocks.find((b) => 'scheme-' + b.id === k)) : iCodeRow(ICOBJ[k]);
   });
 }
 function renderIcd() {
   const all = iCardsOf(ICD.topics), st = iStats(all), pr = S.settings.icdMode === 'pruefer';
   const nSteck = ICD.topics.filter((t) => !t.overview).length;
   app.innerHTML = `<div class="view">${topbar('ICD-10 · Kapitel F')}
-    ${I_DRAFT}
+    ${iDraft()}
     <div style="margin-top:12px">${iModeSeg()}</div>
     <p class="muted small" style="margin:8px 2px 12px">${I_MODE_INFO[pr ? 'pruefer' : 'self']}</p>
     ${pr ? `<button class="cta" id="igo"><span class="grow"><b class="display">Zufällig abfragen</b><small>${ICD.topics.length} Themen · ${nSteck} Steckbriefe · Schwächstes zuerst</small></span><span class="ring">${ICON.bolt}</span></button>`
@@ -876,26 +882,26 @@ function renderIcdBlock(id) {
   const ts = iTopicsOf(id), cs = iCardsOf(ts), s = iStats(cs), pr = S.settings.icdMode === 'pruefer';
   const steck = ts.filter((t) => !t.overview).length;
   app.innerHTML = `<div class="view">${topbar(b.id + ' · ' + b.short, '', '#/icd')}
-    ${I_DRAFT}<div style="margin-top:12px">${iModeSeg()}</div>
-    <div class="card" style="margin-top:12px"><div class="qmeta">${esc(b.range)}${b.triad ? ' · triadisch: ' + esc(b.triad) : ''}</div><div class="iblock-title">${esc(b.title)}</div></div>
+    ${iDraft()}<div style="margin-top:12px">${iModeSeg()}</div>
+    <div class="card" style="margin-top:12px"><div class="qmeta">${esc(b.range)}</div><div class="iblock-title">${esc(b.title)}</div></div>
     ${cs.length ? `<button class="btn primary big" id="bgo" style="margin-top:12px">${pr ? `Block der Reihe nach abfragen (${ts.length})` : `Block lernen · ${s.due} fällig · ${s.fresh} neu`}</button>` : ''}
     <h2>${id === 'F' ? 'Karten' : 'Themen'}</h2>
     <div class="list">${ts.map(iTopicRow).join('')}</div>
     ${id !== 'F' && !steck ? `<p class="muted small" style="margin:8px 2px">Die Steckbriefe zu den einzelnen Störungen in ${esc(b.id)} kommen noch. Die Gliederung kannst du schon üben.</p>` : ''}
-    ${b.codes ? `<h2>Alle Kategorien</h2><div id="bcodes">${iCodesHTML(b)}</div>` : ''}
+    ${b.codes ? `<h2>Alle Kategorien</h2>${iSrcLine()}<div id="bcodes">${iCodesHTML(b)}</div>` : ''}
   </div>`;
   bindModeSeg(() => renderIcdBlock(id)); bindCodes($('#bcodes'));
   if ($('#bgo')) $('#bgo').onclick = () => (pr ? startPruefer(ts.map((t) => t.id), 'Prüfer · ' + b.id) : startSelf(iPick(cs, S.settings.len), b.id + ' · ' + b.short));
 }
 function renderIcdMap() {
   app.innerHTML = `<div class="view">${topbar('Gesamtübersicht F00–F99', '', '#/icd')}
-    ${I_DRAFT}<div style="margin-top:12px"></div>
+    ${iDraft()}<div style="margin-top:12px"></div>
     <input type="search" id="mq" placeholder="Filtern, z. B. Pica, Tourette, F43" value="${esc(iMapFilter)}" autocomplete="off" autocapitalize="none">
-    <p class="muted small" style="margin:8px 2px 0">Eine Kategorie antippen klappt die Erklärungen zu allen Unterformen auf. „Karten“ startet die Abfrage (${S.settings.icdMode === 'pruefer' ? 'Prüfer' : 'Selbsttest'}).</p>
+    <p class="muted small" style="margin:8px 2px 0">Eine Kategorie antippen zeigt den amtlichen ICD-Text zu ihr und allen Unterformen. „Karten“ startet die Abfrage (${S.settings.icdMode === 'pruefer' ? 'Prüfer' : 'Selbsttest'}).</p>${iSrcLine()}
     <div id="mres"></div></div>`;
   const run = () => {
     iMapFilter = $('#mq').value; const w = normS(iMapFilter.trim());
-    const f = w ? (c) => normS([c.c, c.n, c.d || '', ...(c.sub || []).flat()].join(' ')).includes(w) : null;
+    const f = w ? (c) => normS([c.c, c.n, c.d || '', c.i || '', ...(c.sub || []).flat()].join(' ')).includes(w) : null;
     $('#mres').innerHTML = ICD.blocks.map((b) => { const body = iCodesHTML(b, f); if (!body) return ''; return `<div class="mapblock"><button class="maphead" onclick="location.hash='#/icdb/${b.id}'"><span class="codebadge">${b.id}</span><span class="grow"><b>${esc(b.title)}</b><small>${esc(b.range)}${b.triad ? ' · ' + esc(b.triad) : ''}</small></span>${ICON.chevron}</button>${body}</div>`; }).join('') || '<p class="muted">Nichts gefunden.</p>';
   };
   $('#mq').oninput = run; run(); bindCodes($('#mres'));
@@ -916,6 +922,16 @@ function iPointsHTML(c, ticks) {
   const last = new Set((iState(c.id) || {}).miss || []);
   return `<div class="ipts">${c.points.map((p, i) => `<button class="ipt${ticks.has(i) ? ' on' : ''}${last.has(i) ? ' lastmiss' : ''}" data-c="${c.id}" data-i="${i}"><span class="ik">${esc(p.k || i + 1)}</span><span class="grow"><b>${esc(p.t)}</b>${p.d ? `<small>${esc(p.d)}</small>` : ''}${last.has(i) ? '<em>zuletzt gefehlt</em>' : ''}</span><span class="itick">${ICON.check}</span></button>`).join('')}</div>`;
 }
+// Belege: each point cites the official ICD-10-GM text or an original exam question (checked word for word at build time)
+const iSrcOn = new Set();
+const iSrcItem = (x) => `<div class="isrc"><b>${esc(x.ref)}</b>${x.wertung ? ` <span class="muted">(laut Lösungsschlüssel ${esc(x.wertung)})</span>` : ''}<div>„${esc(x.zitat)}“</div></div>`;
+function iSrcHTML(c) {
+  if (!iSrcOn.has(c.id)) return '';
+  const pts = c.points.map((p, i) => `<div class="isrcpt"><span class="ik">${esc(p.k || i + 1)}</span><div class="grow">${(p.src || []).map(iSrcItem).join('') || '<span class="muted">ohne Beleg</span>'}</div></div>`).join('');
+  const more = c.more && c.more_src ? `<div class="isrcpt"><span class="ik">+</span><div class="grow">${c.more_src.map(iSrcItem).join('')}</div></div>` : '';
+  return `<div class="isrcs"><div class="imnemo-head">Belege</div>${pts}${more}</div>`;
+}
+const iSrcBtn = (id) => `<button class="chip${iSrcOn.has(id) ? ' on' : ''}" data-srcbtn="${id}">§ Quellen</button>`;
 const iFlagBtn = (id) => `<button class="chip flag${S.iflag[id] ? ' on' : ''}" data-flag="${id}">${S.iflag[id] ? ICON.starFill : ICON.star} ${S.iflag[id] ? 'Markiert' : 'Wiederholen'}</button>`;
 const iTopbar = (x, i, n, right = '<div style="width:44px"></div>') => `<div class="topbar compact"><button class="iconbtn" id="qclose" aria-label="Beenden">${ICON.x}</button><div class="progress"><i style="width:${(x / n) * 100}%"></i></div><div class="tb-right" style="min-width:56px;justify-content:flex-end"><span>${i + 1}<span class="muted">/${n}</span></span></div>${right}</div>`;
 
@@ -938,7 +954,7 @@ function renderISelf() {
       <div><span class="pill gray">${c.points.length} Punkte${need < c.points.length ? ` · ${need} reichen` : ''}</span></div>
       ${is.stage >= 1 ? iMnemoHTML(c) : ''}
     </div>
-    ${open ? `<p class="muted small" style="margin:0 4px">Antippen, was du gewusst hast:</p>${iPointsHTML(c, is.ticks)}${c.more ? `<div class="imore"><b>Gut zu wissen:</b> ${esc(c.more)}</div>` : ''}` : ''}
+    ${open ? `<p class="muted small" style="margin:0 4px">Antippen, was du gewusst hast:</p>${iPointsHTML(c, is.ticks)}${c.more ? `<div class="imore"><b>Gut zu wissen:</b> ${esc(c.more)}</div>` : ''}<div class="psec-foot">${iSrcBtn(c.id)}</div><div id="srcbox">${iSrcHTML(c)}</div>` : ''}
     <div class="bottombar">${open
       ? `<button class="btn" id="iall" style="flex:1;justify-content:center">Alle gewusst</button><button class="btn primary" id="inext" style="flex:1.4"><span id="icount">Weiter · ${is.ticks.size}/${c.points.length}</span></button>`
       : `${is.stage === 0 ? `<button class="btn" id="itip" style="flex:1;justify-content:center">${ICON.bulb} Eselsbrücke</button>` : ''}<button class="btn primary" id="iopen" style="flex:1.4">Aufdecken</button>`}</div>
@@ -956,6 +972,7 @@ function renderISelf() {
   app.querySelectorAll('.ipt').forEach((b) => b.onclick = () => { const i = +b.dataset.i; if (is.ticks.has(i)) is.ticks.delete(i); else is.ticks.add(i); b.classList.toggle('on', is.ticks.has(i)); $('#icount').textContent = `Weiter · ${is.ticks.size}/${c.points.length}`; });
   app.querySelectorAll('[data-own]').forEach((b) => b.onclick = () => iOwnEdit(b, renderISelf));
   app.querySelectorAll('[data-flag]').forEach((b) => b.onclick = () => { iToggleFlag(c.id, undefined, is); b.outerHTML = iFlagBtn(c.id); renderISelf(); });
+  app.querySelectorAll('[data-srcbtn]').forEach((b) => b.onclick = () => { if (iSrcOn.has(c.id)) iSrcOn.delete(c.id); else iSrcOn.add(c.id); b.outerHTML = iSrcBtn(c.id); $('#srcbox').innerHTML = iSrcHTML(c); app.querySelectorAll('[data-srcbtn]').forEach((x) => x.onclick = b.onclick); });
   $('#qclose').onclick = () => { if (!Object.keys(is.res).length) { is = null; go('#/icd'); } else if (confirm('Runde beenden und auswerten?')) finishIcd(is); };
 }
 
@@ -975,7 +992,8 @@ function iSecHTML(c) {
     ${iMnemoHTML(c)}
     ${iPointsHTML(c, m ? m.ticks : new Set())}
     ${c.more ? `<div class="imore"><b>Gut zu wissen:</b> ${esc(c.more)}</div>` : ''}
-    <div class="psec-foot"><button class="chip${m && m.tip ? ' on' : ''}" data-tip="${c.id}">${ICON.bulb} Tipp gegeben</button><button class="chip${m && m.none ? ' on bad' : ''}" data-none="${c.id}">Nicht gewusst</button>${iFlagBtn(c.id)}</div>
+    <div class="psec-foot"><button class="chip${m && m.tip ? ' on' : ''}" data-tip="${c.id}">${ICON.bulb} Tipp gegeben</button><button class="chip${m && m.none ? ' on bad' : ''}" data-none="${c.id}">Nicht gewusst</button>${iFlagBtn(c.id)}${iSrcBtn(c.id)}</div>
+    ${iSrcHTML(c)}
   </section>`;
 }
 function pCommit() {
@@ -999,7 +1017,6 @@ function renderIPruef() {
       <div class="pname">${esc(t.name)}</div>
       <div class="pask"><span class="plabel">Einstiegsfrage</span>„${esc(t.ask)}“</div>
       <div class="pshort">${esc(t.short)}</div>
-      <div class="missing" style="color:var(--warn)">Ungeprüfter Entwurf – wird gerade gegen die ICD-10-GM geprüft.</div>
     </div>
     ${t.cards.map(iSecHTML).join('')}
     <p class="muted small" style="text-align:center">Gewertet werden nur Abschnitte, in denen etwas angetippt ist.</p>
@@ -1013,7 +1030,8 @@ function renderIPruef() {
     const pt = e.target.closest('.ipt'); if (pt) { const m = pMark(pt.dataset.c), i = +pt.dataset.i; if (m.ticks.has(i)) m.ticks.delete(i); else m.ticks.add(i); m.none = false; refresh(pt.dataset.c); return; }
     const tip = e.target.closest('[data-tip]'); if (tip) { const m = pMark(tip.dataset.tip); m.tip = !m.tip; refresh(tip.dataset.tip); return; }
     const no = e.target.closest('[data-none]'); if (no) { const m = pMark(no.dataset.none); m.none = !m.none; if (m.none) { m.ticks.clear(); iToggleFlag(no.dataset.none, true, ip); } refresh(no.dataset.none); return; }
-    const fl = e.target.closest('[data-flag]'); if (fl) { iToggleFlag(fl.dataset.flag, undefined, ip); refresh(fl.dataset.flag); }
+    const fl = e.target.closest('[data-flag]'); if (fl) { iToggleFlag(fl.dataset.flag, undefined, ip); refresh(fl.dataset.flag); return; }
+    const sb = e.target.closest('[data-srcbtn]'); if (sb) { const id = sb.dataset.srcbtn; if (iSrcOn.has(id)) iSrcOn.delete(id); else iSrcOn.add(id); refresh(id); }
   };
   $('#qclose').onclick = () => {
     const pending = t.cards.some((c) => pAsked(ip.marks[c.id]));
@@ -1086,7 +1104,7 @@ function renderAbout() {
       <p><b>Fragen</b> sind wortgleich aus den PDFs der schriftlichen Heilpraktikerprüfungen (Psychotherapie) März 2018 bis März 2026 übernommen, dazu die Prüfungen des Gesundheitsamts Nordfriesland (Husum) 2018–2025 und kommentierte Übungsfragen der Heilpraktikerschule Likamundi.</p>
       <p><b>Lösungen</b> stammen nicht von den Behörden, sondern von Schulen (Institut Ehlert, heilpraktiker-akademie.de, ON, Margit Allmeroth, Likamundi) und sind „ohne Gewähr“. Wo sich die Schlüssel widersprechen, zeigt die App eine Warnung mit allen Lesarten.</p>
       <p><b>Erklärungen</b> zu den Prüfungsfragen gibt es nur, wo eine Quelle vorliegt (Likamundi-Kommentare). Dort wurde nichts frei formuliert.</p>
-      <p><b>ICD-10 abfragen</b>: Gliederung nach ICD-10-GM (Kapitel V, F00–F99). Die Stichpunkte sind selbst zusammengefasst aus den klinisch-diagnostischen Leitlinien der ICD-10 und gängigen Lehrbuchangaben (Häufigkeiten, Therapie). Die Eselsbrücken sind frei erfunden. Ohne Gewähr – im Zweifel gilt der ICD-10-Text. Gewertet wird pro Karte: „sicher“ = genug Punkte ohne Tipp, „teilweise“ = mit Tipp oder mindestens die Hälfte.</p>
+      <p><b>ICD-10 abfragen</b>: Die Gesamtübersicht zeigt den amtlichen Text der ICD-10-GM Version 2026 (BfArM, Kapitel V, F00–F99) unverändert. Jeder Stichpunkt der Karten ist mit einem wörtlichen Zitat belegt – aus der ICD-10-GM oder aus einer Originalprüfungsfrage (dann laut Lösungsschlüssel der Schulen). Die Zitate werden beim Datenaufbau Wort für Wort gegen die Quelle geprüft; antippen auf „§ Quellen“ zeigt sie. Die Eselsbrücken sind Merkhilfen und keine Quelle. Gewertet wird pro Karte: „sicher“ = genug Punkte ohne Tipp, „teilweise“ = mit Tipp oder mindestens die Hälfte.</p>
       <p><b>Begriffe</b>: Bei den Fachbegriffen stammen die falschen Antworten aus der Excel-Liste. Bei den anderen Stapeln sind die falschen Antworten echte Erklärungen anderer Begriffe derselben Liste, zufällig gewählt und gegen zu ähnliche Texte gefiltert.</p>
       <p><b>Richtig oder falsch</b>: Die Aussagen sind wörtlich die nummerierten Aussagen der Aussagenkombinationen; ob eine Aussage richtig ist, folgt exakt aus der Lösung der jeweiligen Prüfungsfrage. Fragen mit uneinheitlichen Schlüsseln oder verneinter Fragestellung sind ausgelassen.</p>
       <p><b>Themen</b> sind automatisch per Stichwort zugeordnet und können daneben liegen.</p>

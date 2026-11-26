@@ -1,111 +1,316 @@
 {
-  "_info": "F7 Intelligenzminderung – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien, ICD-10-GM) und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "_info": "F7 Intelligenzstörung (F70–F79). Neu aufgebaut nur aus belegten Quellen: amtlicher Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit dem Lösungsschlüssel einer Schule (Quellenpaket sources/packs/F7.md). Jeder Punkt trägt ein wörtliches Zitat; Aussagen aus laut Lösungsschlüssel falschen Prüfungsoptionen sind nur verneint übernommen. Eselsbrücken selbst formuliert, ohne zusätzliche Fakten.",
   "topics": [
     {
-      "id": "F70", "block": "F7", "code": "F70–F73", "codes": ["F70", "F71", "F72", "F73"], "name": "Intelligenzminderung",
-      "ask": "Erzähl mir etwas zur Intelligenzminderung.",
-      "short": "Angeborene oder früh erworbene, stehen gebliebene oder unvollständige Entwicklung der geistigen Fähigkeiten (IQ unter 70) mit eingeschränkter Anpassung an den Alltag. Schweregrade nach IQ: leicht, mittelgradig, schwer, schwerste.",
+      "id": "F7-ueberblick", "block": "F7", "code": "F70–F79", "codes": [], "overview": true,
+      "name": "Überblick F70–F79 Intelligenzstörung",
+      "ask": "Gib mir einen Überblick über den Block F70–F79.",
+      "short": "Der Block „Intelligenzstörung“ ordnet die Intelligenzminderung nach Schweregrad (leicht, mittelgradig, schwer, schwerst: F70–F73) und kennt dazu die dissoziierte Intelligenz (F74) sowie andere und nicht näher bezeichnete Intelligenzminderung (F78, F79). Die 4. Stelle beschreibt, ob und wie deutlich eine Verhaltensstörung besteht.",
+      "short_src": [
+        {"ref": "ICD-10-GM F70-F79", "zitat": "Intelligenzstörung"},
+        {"ref": "ICD-10-GM F70", "zitat": "Leichte Intelligenzminderung"},
+        {"ref": "ICD-10-GM F71", "zitat": "Mittelgradige Intelligenzminderung"},
+        {"ref": "ICD-10-GM F72", "zitat": "Schwere Intelligenzminderung"},
+        {"ref": "ICD-10-GM F73", "zitat": "Schwerste Intelligenzminderung"},
+        {"ref": "ICD-10-GM F74", "zitat": "Dissoziierte Intelligenz"},
+        {"ref": "ICD-10-GM F78", "zitat": "Andere Intelligenzminderung"},
+        {"ref": "ICD-10-GM F79", "zitat": "Nicht näher bezeichnete Intelligenzminderung"},
+        {"ref": "ICD-10-GM F7x.0", "zitat": "Keine oder geringfügige Verhaltensstörung"},
+        {"ref": "ICD-10-GM F7x.1", "zitat": "Deutliche Verhaltensstörung, die Beobachtung oder Behandlung erfordert"}
+      ],
       "cards": [
         {
-          "id": "F70-was", "w": "was",
-          "q": "Was versteht die ICD-10 unter einer Intelligenzminderung? Nenne die Kernmerkmale.",
-          "mnemo": { "kind": "Kontrast", "text": "„Intelligenzminderung: nie erreicht – Demenz: wieder verloren.“ Gemessen wird mit dem IQ, entscheidend ist aber, wie der Mensch im Alltag zurechtkommt." },
-          "need": 4,
+          "id": "F7-ueberblick-gliederung", "w": "gliederung",
+          "q": "Welche Kategorien gehören zum Block F70–F79?",
+          "mnemo": {"kind": "Kernsatz", "text": "Erst die Treppe nach unten – leicht, mittelgradig, schwer, schwerst (F70–F73) –, dann die dissoziierte Intelligenz (F74), zum Schluss „andere“ (F78) und „nicht näher bezeichnet“ (F79)."},
+          "need": 5,
           "points": [
-            { "k": "nie erreicht", "t": "Entwicklung der geistigen Fähigkeiten bleibt stehen oder unvollständig", "d": "angeboren oder in der frühen Entwicklung erworben – die Fähigkeiten werden nie erreicht (bei der Demenz gehen erworbene verloren)" },
-            { "k": "IQ < 70", "t": "IQ unter 70 im standardisierten Intelligenztest", "d": "Mittelwert 100, Standardabweichung 15; der Schweregrad richtet sich nach dem IQ" },
-            { "k": "ganzheitlich", "t": "Betrifft die gesamte Entwicklung", "d": "Kognition, Sprache, Motorik und soziale Fähigkeiten" },
-            { "k": "Alltag", "t": "Anpassungsfähigkeit an die Anforderungen des Alltags eingeschränkt", "d": "Selbstversorgung, Schule, Beruf, soziales Leben" },
-            { "k": "Komorbidität", "t": "Andere psychische Störungen deutlich häufiger", "d": "laut ICD-10 mindestens drei- bis viermal so häufig wie in der Allgemeinbevölkerung; oft auch Mehrfachbehinderung (Epilepsie, Seh-, Hör- oder Körperbehinderung)" }
-          ],
-          "more": "Veraltete Begriffe: Debilität (leicht), Imbezillität (mittelgradig), Idiotie (schwerste). Eine Intelligenzminderung schließt Psychotherapie oder Medikamente nicht aus – und Menschen mit Intelligenzminderung können zusätzlich eine Demenz entwickeln (beim Down-Syndrom oft früh)."
+            {"k": "F70", "t": "F70 Leichte Intelligenzminderung", "src": [{"ref": "ICD-10-GM F70", "zitat": "Leichte Intelligenzminderung"}]},
+            {"k": "F71", "t": "F71 Mittelgradige Intelligenzminderung", "src": [{"ref": "ICD-10-GM F71", "zitat": "Mittelgradige Intelligenzminderung"}]},
+            {"k": "F72", "t": "F72 Schwere Intelligenzminderung", "src": [{"ref": "ICD-10-GM F72", "zitat": "Schwere Intelligenzminderung"}]},
+            {"k": "F73", "t": "F73 Schwerste Intelligenzminderung", "src": [{"ref": "ICD-10-GM F73", "zitat": "Schwerste Intelligenzminderung"}]},
+            {"k": "F74", "t": "F74 Dissoziierte Intelligenz", "src": [{"ref": "ICD-10-GM F74", "zitat": "Dissoziierte Intelligenz"}]},
+            {"k": "F78", "t": "F78 Andere Intelligenzminderung", "src": [{"ref": "ICD-10-GM F78", "zitat": "Andere Intelligenzminderung"}]},
+            {"k": "F79", "t": "F79 Nicht näher bezeichnete Intelligenzminderung", "src": [{"ref": "ICD-10-GM F79", "zitat": "Nicht näher bezeichnete Intelligenzminderung"}]}
+          ]
         },
         {
-          "id": "F70-grade", "w": "formen",
-          "q": "Wie sieht der Alltag bei den vier Schweregraden aus? Beschreibe jeweils typische Fähigkeiten.",
-          "mnemo": { "kind": "Bild", "text": "Vier Orte: Schulbank (leicht) – Werkstatt (mittelgradig) – Wohngruppe mit ständiger Begleitung (schwer) – Pflegebett (schwerste)." },
-          "points": [
-            { "k": "Schulbank", "t": "Leicht (F70, IQ 50–69): Schwierigkeiten in der Schule, im Alltag weitgehend selbstständig", "d": "Alltagssprache meist gut, Selbstversorgung unabhängig, einfache praktische Arbeit oft möglich; eine organische Ursache findet sich nur bei einer Minderheit" },
-            { "k": "Werkstatt", "t": "Mittelgradig (F71, IQ 35–49): einfache Sprache, Selbstversorgung verzögert", "d": "einfache, gut strukturierte Tätigkeiten unter Anleitung; völlig unabhängiges Leben selten; meist organische Ursache erkennbar" },
-            { "k": "Wohngruppe", "t": "Schwer (F72, IQ 20–34): ausgeprägte Einschränkungen, ständige Unterstützung", "d": "häufig deutliche motorische Störungen und Zeichen einer Schädigung des Nervensystems" },
-            { "k": "Pflegebett", "t": "Schwerste (F73, IQ unter 20): kaum Selbstversorgung, Kommunikation rudimentär", "d": "meist nonverbal, oft inkontinent und stark in der Bewegung eingeschränkt; ständige Pflege" }
-          ],
-          "more": "Die leichte Intelligenzminderung macht den Großteil aus (Lehrbuchzahl: ca. 80 %). Bei Erwachsenen entspricht das einem Intelligenzalter von 9 bis unter 12 (leicht), 6 bis unter 9 (mittelgradig), 3 bis unter 6 (schwer) und unter 3 Jahren (schwerste)."
-        },
-        {
-          "id": "F70-ursachen", "w": "wen",
-          "q": "Wie häufig ist eine Intelligenzminderung, und welche Ursachen kennst du?",
-          "mnemo": { "kind": "Kernsatz", "text": "Ursachen nach dem Zeitpunkt ordnen: vor der Geburt (Gene, Gifte, Infekte), unter der Geburt (Sauerstoffmangel), nach der Geburt (Entzündung, Unfall, Vernachlässigung)." },
-          "need": 4,
-          "points": [
-            { "k": "Gene", "t": "Genetisch und chromosomal", "d": "Down-Syndrom (Trisomie 21, häufigste chromosomale Ursache), Fragiles-X-Syndrom, unbehandelte Stoffwechselstörungen wie Phenylketonurie" },
-            { "k": "Gifte", "t": "Schädigung in der Schwangerschaft durch Alkohol, Drogen oder Medikamente", "d": "fetale Alkoholspektrum-Störung (FASD) – eine der häufigsten angeborenen Ursachen und vermeidbar" },
-            { "k": "Infekte", "t": "Infektionen in der Schwangerschaft", "d": "Röteln, Toxoplasmose, Zytomegalie" },
-            { "k": "Geburt", "t": "Komplikationen rund um die Geburt", "d": "Sauerstoffmangel, extreme Frühgeburt, Hirnblutung" },
-            { "k": "danach", "t": "Erkrankungen und Verletzungen nach der Geburt", "d": "Hirnhaut- oder Gehirnentzündung, Schädelhirntrauma, unbehandelte Schilddrüsenunterfunktion" },
-            { "k": "Umwelt", "t": "Schwere Vernachlässigung und fehlende Anregung (Deprivation)", "d": "eher bei leichter Intelligenzminderung mitbeteiligt" }
-          ],
-          "more": "Lehrbuchzahl: ca. 1–2 % der Bevölkerung, etwa 80 % davon leicht. Gerade bei leichter Intelligenzminderung bleibt die Ursache oft unklar. Vorbeugung: Röteln-Impfung vor der Schwangerschaft, kein Alkohol in der Schwangerschaft, Neugeborenen-Screening (z. B. Phenylketonurie, Schilddrüse). Typische FASD-Zeichen: schmale Oberlippe, verstrichenes Philtrum, kleine Lidspalten, Minderwuchs, kleiner Kopf, Störungen der Exekutivfunktionen."
-        },
-        {
-          "id": "F70-dd", "w": "dd",
-          "q": "Wovon grenzt du eine Intelligenzminderung ab?",
-          "mnemo": { "kind": "Kernsatz", "text": "Drei Fragen: Nie erreicht oder verloren (Demenz)? Alles betroffen oder nur ein Bereich (F8)? Liegt es am Kind – oder an Ohren, Augen und Umgebung?" },
-          "need": 4,
-          "points": [
-            { "k": "verloren", "t": "Demenz (F00–F03)", "d": "Verlust bereits erworbener Fähigkeiten; bei Intelligenzminderung wurden sie nie erreicht" },
-            { "k": "ein Bereich", "t": "Umschriebene Entwicklungsstörungen (F80–F83)", "d": "nur ein Teilbereich betroffen (Sprache, Lesen, Rechnen, Motorik), Intelligenz sonst normal" },
-            { "k": "70–84", "t": "Unterdurchschnittliche Intelligenz (IQ 70–84)", "d": "Grenzbereich, im Lehrbuch oft „Lernbehinderung“ – nach ICD-10 keine Intelligenzminderung" },
-            { "k": "Sinne", "t": "Hör- und Sehstörungen", "d": "können eine Intelligenzminderung vortäuschen – immer zuerst prüfen" },
-            { "k": "Umgebung", "t": "Deprivation und Vernachlässigung", "d": "der Rückstand kann sich bei Förderung deutlich bessern" },
-            { "k": "Autismus", "t": "Tiefgreifende Entwicklungsstörung (F84)", "d": "kann zusätzlich bestehen – dann wird beides kodiert" }
-          ],
-          "more": "Prüfungsfalle: Eine leichte Intelligenzminderung beginnt erst unter IQ 70. IQ 85–115 ist der Durchschnittsbereich (etwa zwei Drittel der Bevölkerung)."
-        },
-        {
-          "id": "F70-hilft", "w": "hilft",
-          "q": "Was hilft Menschen mit Intelligenzminderung? Nenne Förderung und Behandlung.",
-          "mnemo": { "kind": "Kernsatz", "text": "Heilen geht nicht, fördern schon: früh, mit mehreren Fachrichtungen und der Familie – und Begleitstörungen werden genauso behandelt wie bei allen anderen." },
+          "id": "F7-ueberblick-4stelle", "w": "extra",
+          "q": "Was gibt die 4. Stelle bei F70–F79 an?",
+          "mnemo": {"kind": "Zahlenregel", "text": "Die Ziffer beschreibt die Verhaltensstörung: 0 = keine oder geringfügig, 1 = deutlich (braucht Beobachtung oder Behandlung), 8 = sonstige, 9 = ohne Angabe."},
           "need": 3,
           "points": [
-            { "k": "früh", "t": "Frühförderung und heilpädagogische Förderung", "d": "so früh wie möglich; Förderschule oder inklusive Beschulung" },
-            { "k": "Therapien", "t": "Logopädie, Ergotherapie, Physiotherapie", "d": "je nach Schwerpunkt der Einschränkung" },
-            { "k": "Familie", "t": "Beratung und Entlastung der Eltern", "d": "Psychoedukation, Selbsthilfe, Entlastungsangebote" },
-            { "k": "Begleitstörungen", "t": "Psychische Begleitstörungen behandeln", "d": "Verhaltenstherapie in einfacher, gut strukturierter Form; Medikamente ärztlich" },
-            { "k": "Teilhabe", "t": "Teilhabe und Schutz", "d": "Eingliederungshilfe, Werkstatt, betreutes Wohnen; ggf. rechtliche Betreuung" }
+            {"k": ".0", "t": "F7x.0 Keine oder geringfügige Verhaltensstörung", "src": [{"ref": "ICD-10-GM F7x.0", "zitat": "Keine oder geringfügige Verhaltensstörung"}]},
+            {"k": ".1", "t": "F7x.1 Deutliche Verhaltensstörung, die Beobachtung oder Behandlung erfordert", "src": [{"ref": "ICD-10-GM F7x.1", "zitat": "Deutliche Verhaltensstörung, die Beobachtung oder Behandlung erfordert"}]},
+            {"k": ".8", "t": "F7x.8 Sonstige Verhaltensstörung", "src": [{"ref": "ICD-10-GM F7x.8", "zitat": "Sonstige Verhaltensstörung"}]},
+            {"k": ".9", "t": "F7x.9 Ohne Angabe einer Verhaltensstörung", "src": [{"ref": "ICD-10-GM F7x.9", "zitat": "Ohne Angabe einer Verhaltensstörung"}]}
           ],
-          "more": "Die Intelligenzminderung selbst ist nicht heilbar, Fähigkeiten lassen sich aber fördern. Menschen mit Intelligenzminderung sind besonders gefährdet, ausgenutzt oder missbraucht zu werden."
-        },
-        {
-          "id": "F70-vierte", "w": "extra",
-          "q": "Was gibt die 4. Stelle bei F70–F79 an?",
-          "mnemo": { "kind": "Kernsatz", "text": "Die 4. Stelle sagt nur, ob zusätzlich das Verhalten auffällt: .0 kaum, .1 deutlich – .8 und .9 wie überall „sonstige“ und „ohne Angabe“." },
-          "need": 2,
-          "points": [
-            { "k": ".0", "t": "Keine oder geringfügige Verhaltensstörung" },
-            { "k": ".1", "t": "Deutliche Verhaltensstörung, die Beobachtung oder Behandlung erfordert" },
-            { "k": ".8", "t": "Sonstige Verhaltensstörung" },
-            { "k": ".9", "t": "Ohne Angabe einer Verhaltensstörung" }
-          ],
-          "more": "Beispiel: F71.1 = mittelgradige Intelligenzminderung mit deutlicher Verhaltensstörung. Begleitende Störungen wie Autismus oder Epilepsie werden zusätzlich kodiert."
+          "more": "Eine Intelligenzminderung geht nicht immer mit einer deutlichen Verhaltensstörung einher.",
+          "more_src": [{"ref": "Prüfung März 2026, Frage 25", "zitat": "Eine Intelligenzminderung geht immer mit einer deutlichen Verhaltensstörung einher.", "wertung": "falsch"}]
         }
       ]
     },
     {
-      "id": "F74", "block": "F7", "code": "F74/F78/F79", "codes": ["F74", "F78", "F79"], "name": "Dissoziierte, andere und nicht näher bezeichnete Intelligenzminderung",
-      "ask": "Was verbirgt sich hinter F74, F78 und F79?",
-      "short": "Sonder- und Restkategorien: auffällig ungleiches Intelligenzprofil (F74, nur ICD-10-GM), nicht sicher einstufbare (F78) und nicht näher bezeichnete Intelligenzminderung (F79).",
+      "id": "F7-intelligenzminderung", "block": "F7", "code": "F70–F73", "codes": ["F70", "F71", "F72", "F73"],
+      "name": "Intelligenzminderung (leicht bis schwerst)",
+      "ask": "Erzähl mir etwas zur Intelligenzminderung.",
+      "short": "Ein Zustand von verzögerter oder unvollständiger Entwicklung der geistigen Fähigkeiten. Den Schweregrad – leicht, mittelgradig, schwer, schwerst – stellt man anhand standardisierter Intelligenztests fest.",
+      "short_src": [
+        {"ref": "ICD-10-GM F70-F79", "zitat": "Ein Zustand von verzögerter oder unvollständiger Entwicklung der geistigen Fähigkeiten"},
+        {"ref": "ICD-10-GM F70-F79", "zitat": "Der Schweregrad einer Intelligenzstörung wird übereinstimmungsgemäß anhand standardisierter Intelligenztests festgestellt."},
+        {"ref": "ICD-10-GM F70", "zitat": "Leichte Intelligenzminderung"},
+        {"ref": "ICD-10-GM F71", "zitat": "Mittelgradige Intelligenzminderung"},
+        {"ref": "ICD-10-GM F72", "zitat": "Schwere Intelligenzminderung"},
+        {"ref": "ICD-10-GM F73", "zitat": "Schwerste Intelligenzminderung"}
+      ],
       "cards": [
         {
-          "id": "F74-was", "w": "formen",
-          "q": "Was bedeuten F74, F78 und F79?",
-          "mnemo": { "kind": "Kernsatz", "text": "Drei Sonderfälle beim IQ-Test: Das Profil ist schief (F74), der Test ist nicht durchführbar (F78), die Informationen fehlen (F79)." },
+          "id": "F7-intelligenzminderung-was", "w": "was",
+          "q": "Was ist eine Intelligenzstörung, und ab welchem IQ spricht man von Intelligenzminderung?",
+          "mnemo": {"kind": "Kernsatz", "text": "Verzögert oder unvollständig entwickelt – besonders beeinträchtigt sind Fertigkeiten aus der Entwicklungsperiode: Kognition, Sprache, Motorik, Soziales. Von Intelligenzminderung spricht man ab einem IQ unter 70."},
+          "need": 3,
           "points": [
-            { "k": "schief", "t": "F74 Dissoziierte Intelligenz", "d": "deutliche Diskrepanz (laut ICD-10-GM mindestens 15 IQ-Punkte), z. B. zwischen Sprach- und Handlungs-IQ" },
-            { "k": "geht nicht", "t": "F78 Andere Intelligenzminderung", "d": "Einstufung wegen Blindheit, Taubheit, schwerer Körperbehinderung oder schwerer Verhaltensstörung nicht sicher möglich" },
-            { "k": "fehlt", "t": "F79 Nicht näher bezeichnete Intelligenzminderung", "d": "Hinweise auf eine Intelligenzminderung, aber zu wenige Informationen für die Einstufung" }
+            {"k": "unvollständig", "t": "Verzögerte oder unvollständige Entwicklung der geistigen Fähigkeiten",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Ein Zustand von verzögerter oder unvollständiger Entwicklung der geistigen Fähigkeiten"}]},
+            {"k": "Entwicklungsperiode", "t": "Besonders beeinträchtigt sind Fertigkeiten, die sich in der Entwicklungsperiode manifestieren und zum Intelligenzniveau beitragen", "d": "z. B. Kognition, Sprache, motorische und soziale Fähigkeiten",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "besonders beeinträchtigt sind Fertigkeiten, die sich in der Entwicklungsperiode manifestieren und die zum Intelligenzniveau beitragen, wie Kognition, Sprache, motorische und soziale Fähigkeiten"}]},
+            {"k": "allein oder zusammen", "t": "Kann allein oder zusammen mit jeder anderen psychischen oder körperlichen Störung auftreten",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Eine Intelligenzstörung kann allein oder zusammen mit jeder anderen psychischen oder körperlichen Störung auftreten."}]},
+            {"k": "IQ unter 70", "t": "Ab einem IQ unter 70 spricht man von einer Intelligenzminderung – das entspricht einer geistigen Behinderung",
+             "src": [{"ref": "Prüfung März 2026, Frage 25", "zitat": "Ab einem IQ von unter 70 spricht man von einer Intelligenzminderung, was einer geistigen Behinderung entspricht.", "wertung": "richtig"}]}
           ],
-          "more": "F74 gibt es nur in der deutschen Fassung (ICD-10-GM), nicht in der WHO-Version."
+          "more": "Nicht schon jeder IQ unter 100 bedeutet eine Intelligenzminderung.",
+          "more_src": [{"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Von einer Intelligenzminderung spricht man, wenn der Intelligenzquotient IQ unterhalb der Norm liegt, das heißt ab einem IQ < 100.", "wertung": "falsch"}]
+        },
+        {
+          "id": "F7-intelligenzminderung-iq", "w": "formen",
+          "q": "Wie teilt die ICD-10-GM die Intelligenzminderung nach dem IQ ein?",
+          "mnemo": {"kind": "Zahlenregel", "text": "Von 70 abwärts in Stufen: 50–69 leicht, 35–49 mittelgradig, 20–34 schwer, unter 20 schwerst. Merk dir die Grenzen 50 – 35 – 20."},
+          "need": 4,
+          "points": [
+            {"k": "leicht", "t": "Leicht (F70): IQ 50–69",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "IQ-Bereich von 50-69"}]},
+            {"k": "mittelgradig", "t": "Mittelgradig (F71): IQ 35–49",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "IQ-Bereich von 35-49"}]},
+            {"k": "schwer", "t": "Schwer (F72): IQ 20–34",
+             "src": [{"ref": "ICD-10-GM F72", "zitat": "IQ-Bereich von 20-34"},
+                     {"ref": "Prüfung Oktober 2020, Frage 12", "zitat": "Der IQ liegt im Bereich zwischen 20 und 34", "wertung": "richtig"}]},
+            {"k": "schwerst", "t": "Schwerst (F73): IQ unter 20",
+             "src": [{"ref": "ICD-10-GM F73", "zitat": "IQ unter 20"},
+                     {"ref": "Prüfung März 2019, Frage 26", "zitat": "Ein IQ von weniger als 20 entspricht nach ICD-10 einer schwersten Intelligenzminderung", "wertung": "richtig"}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-alter", "w": "formen",
+          "q": "Welchem Intelligenzalter entsprechen die vier Schweregrade bei Erwachsenen?",
+          "mnemo": {"kind": "Zahlenregel", "text": "In Dreierschritten abwärts: unter 12, unter 9, unter 6, unter 3 Jahre – jede Stufe beginnt, wo die nächste aufhört."},
+          "need": 3,
+          "points": [
+            {"k": "9 bis unter 12", "t": "Leicht: Intelligenzalter 9 bis unter 12 Jahre",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "bei Erwachsenen Intelligenzalter von 9 bis unter 12 Jahren"}]},
+            {"k": "6 bis unter 9", "t": "Mittelgradig: Intelligenzalter 6 bis unter 9 Jahre",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "bei Erwachsenen Intelligenzalter von 6 bis unter 9 Jahren"},
+                     {"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Ein IQ-Bereich von 35-49 entspricht bei Erwachsenen einem normalen Intelligenzalter von 6 bis unter 9 Jahren.", "wertung": "richtig"}]},
+            {"k": "3 bis unter 6", "t": "Schwer: Intelligenzalter 3 bis unter 6 Jahre",
+             "src": [{"ref": "ICD-10-GM F72", "zitat": "bei Erwachsenen Intelligenzalter von 3 bis unter 6 Jahren"}]},
+            {"k": "unter 3", "t": "Schwerst: Intelligenzalter unter 3 Jahre",
+             "src": [{"ref": "ICD-10-GM F73", "zitat": "bei Erwachsenen Intelligenzalter unter 3 Jahren"}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-leicht", "w": "formen",
+          "q": "Was kennzeichnet die leichte Intelligenzminderung (F70) im Leben der Betroffenen?",
+          "mnemo": {"kind": "Kernsatz", "text": "Leicht heißt: Lernschwierigkeiten in der Schule – aber viele Erwachsene können arbeiten, gute soziale Beziehungen unterhalten und ihren Beitrag zur Gesellschaft leisten."},
+          "need": 3,
+          "points": [
+            {"k": "Schule", "t": "Lernschwierigkeiten in der Schule",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "Lernschwierigkeiten in der Schule."}]},
+            {"k": "Arbeit", "t": "Viele Erwachsene können arbeiten",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "Viele Erwachsene können arbeiten"}]},
+            {"k": "Beziehungen", "t": "… gute soziale Beziehungen unterhalten und ihren Beitrag zur Gesellschaft leisten",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "gute soziale Beziehungen unterhalten und ihren Beitrag zur Gesellschaft leisten"}]},
+            {"k": "Debilität", "t": "Eingeschlossen: Debilität, leichte geistige Behinderung",
+             "src": [{"ref": "ICD-10-GM F70", "zitat": "Debilität … Leichte geistige Behinderung"}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-mittel", "w": "formen",
+          "q": "Was kennzeichnet die mittelgradige Intelligenzminderung (F71) im Leben der Betroffenen?",
+          "mnemo": {"kind": "Kernsatz", "text": "Mittelgradig heißt: in der Kindheit deutlich verzögert, später bei den meisten ein gewisses Maß an Unabhängigkeit, Kommunikation und Ausbildung möglich – als Erwachsene aber mit unterschiedlich viel Unterstützung im Alltag und bei der Arbeit."},
+          "need": 3,
+          "points": [
+            {"k": "Kindheit", "t": "Deutliche Entwicklungsverzögerung in der Kindheit",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "Deutliche Entwicklungsverzögerung in der Kindheit."}]},
+            {"k": "Unabhängigkeit", "t": "Die meisten können ein gewisses Maß an Unabhängigkeit erreichen",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "Die meisten können aber ein gewisses Maß an Unabhängigkeit erreichen"}]},
+            {"k": "Kommunikation", "t": "… und eine ausreichende Kommunikationsfähigkeit und Ausbildung erwerben",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "eine ausreichende Kommunikationsfähigkeit und Ausbildung erwerben"}]},
+            {"k": "Unterstützung", "t": "Erwachsene brauchen in unterschiedlichem Ausmaß Unterstützung im täglichen Leben und bei der Arbeit",
+             "src": [{"ref": "ICD-10-GM F71", "zitat": "Erwachsene brauchen in unterschiedlichem Ausmaß Unterstützung im täglichen Leben und bei der Arbeit."}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-schwer", "w": "formen",
+          "q": "Was kennzeichnet die schwere (F72) und die schwerste Intelligenzminderung (F73) im Alltag?",
+          "mnemo": {"kind": "Kernsatz", "text": "Schwer: dauerhaft auf Hilfe angewiesen. Schwerst: selbst das Grundlegende – sich versorgen, Kontinenz, sich mitteilen, sich bewegen – ist hochgradig beeinträchtigt."},
+          "need": 3,
+          "points": [
+            {"k": "andauernd", "t": "Schwer: andauernde Unterstützung ist notwendig",
+             "src": [{"ref": "ICD-10-GM F72", "zitat": "Andauernde Unterstützung ist notwendig."}]},
+            {"k": "Versorgung", "t": "Schwerst: eigene Versorgung und Kontinenz hochgradig beeinträchtigt",
+             "src": [{"ref": "ICD-10-GM F73", "zitat": "Die eigene Versorgung, Kontinenz, Kommunikation und Beweglichkeit sind hochgradig beeinträchtigt."}]},
+            {"k": "Kommunikation", "t": "Schwerst: Kommunikation und Beweglichkeit hochgradig beeinträchtigt",
+             "src": [{"ref": "ICD-10-GM F73", "zitat": "Die eigene Versorgung, Kontinenz, Kommunikation und Beweglichkeit sind hochgradig beeinträchtigt."}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-diagnose", "w": "woran",
+          "q": "Wie stellt man eine Intelligenzminderung und ihren Schweregrad fest?",
+          "mnemo": {"kind": "Kernsatz", "text": "Test, Alltag, Erfahrung: Standardisierte Intelligenztests bestimmen den Schweregrad, Skalen zur sozialen Anpassung können sie erweitern, und ein erfahrener Diagnostiker urteilt mit."},
+          "need": 2,
+          "points": [
+            {"k": "Test", "t": "Schweregrad anhand standardisierter Intelligenztests – zugrunde gelegt werden IQ-Werte",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Der Schweregrad einer Intelligenzstörung wird übereinstimmungsgemäß anhand standardisierter Intelligenztests festgestellt."},
+                     {"ref": "Prüfung Oktober 2021, Frage 16", "zitat": "Für die Einteilung des Schweregrads (nach ICD-10) werden IQ-Werte zugrunde gelegt", "wertung": "richtig"}]},
+            {"k": "Alltag", "t": "Die Tests können durch Skalen zur Einschätzung der sozialen Anpassung in der jeweiligen Umgebung erweitert werden",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Diese können durch Skalen zur Einschätzung der sozialen Anpassung in der jeweiligen Umgebung erweitert werden."}]},
+            {"k": "Erfahrung", "t": "Die Diagnose hängt auch von der Beurteilung der allgemeinen intellektuellen Funktionsfähigkeit durch einen erfahrenen Diagnostiker ab",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Die Diagnose hängt aber auch von der Beurteilung der allgemeinen intellektuellen Funktionsfähigkeit durch einen erfahrenen Diagnostiker ab."}]}
+          ],
+          "more": "Das klinische Bild ist nicht gleichförmig-einheitlich, und die Intelligenzminderung besteht nicht nur in einem speziellen Kontext.",
+          "more_src": [
+            {"ref": "Prüfung Oktober 2021, Frage 16", "zitat": "Bei Personen mit Intelligenzminderungen zeigt sich klinisch eine gleichförmige einheitliche Symptomatik", "wertung": "falsch"},
+            {"ref": "Prüfung Oktober 2021, Frage 16", "zitat": "Sie besteht praktisch nur in einem speziellen Kontext", "wertung": "falsch"}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-verlauf", "w": "dauer",
+          "q": "Ist eine Intelligenzminderung im Verlauf unveränderlich?",
+          "mnemo": {"kind": "Kernsatz", "text": "Fähigkeiten und Anpassung können sich verändern; die Diagnose sollte sich immer auf das Jetzt beziehen. Ein Zurückbilden nach dem 50. Lebensjahr gibt es aber nicht."},
+          "need": 2,
+          "points": [
+            {"k": "veränderlich", "t": "Intellektuelle Fähigkeiten und soziale Anpassung können sich verändern",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Intellektuelle Fähigkeiten und soziale Anpassung können sich verändern."}]},
+            {"k": "Jetzt", "t": "Die Diagnose sollte sich immer auf das gegenwärtige Funktionsniveau beziehen",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Die Diagnose sollte sich immer auf das gegenwärtige Funktionsniveau beziehen."}]},
+            {"k": "nicht ab 50", "t": "Sie bildet sich nicht nach dem 50. Lebensjahr zurück",
+             "src": [{"ref": "Prüfung Oktober 2021, Frage 16", "zitat": "Sie kann sich nach dem 50. Lebensjahr zurückbilden", "wertung": "falsch"}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-begleitend", "w": "extra",
+          "q": "Womit ist eine Intelligenzminderung häufig verbunden, und wie gibst du begleitende Zustandsbilder an?",
+          "mnemo": {"kind": "Kernsatz", "text": "Oft nicht allein: psychische Störungen gehäuft, oft mehrere Behinderungen zugleich – Begleitendes gibt man mit zusätzlichen Schlüsselnummern an."},
+          "need": 2,
+          "points": [
+            {"k": "psychisch", "t": "Gehäuft mit psychischen Erkrankungen verbunden; Kinder haben ein erhöhtes Risiko für psychische Störungen", "d": "Das Risiko ist also nicht vermindert.",
+             "src": [{"ref": "Prüfung Oktober 2021, Frage 16", "zitat": "Sie ist gehäuft mit psychischen Erkrankungen verbunden", "wertung": "richtig"},
+                     {"ref": "Prüfung Oktober 2022, Frage 6", "zitat": "Bei Kindern mit geistiger Behinderung besteht ein erhöhtes Risiko an einer psychischen Störung zu erkranken", "wertung": "richtig"},
+                     {"ref": "Prüfung März 2026, Frage 25", "zitat": "Bei einer Intelligenzminderung ist das Risiko, an einer psychischen Störung zu erkranken, deutlich vermindert.", "wertung": "falsch"}]},
+            {"k": "mehrfach", "t": "Oft liegt eine Mehrfachbehinderung vor",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 6", "zitat": "Menschen mit geistiger Behinderung haben oft eine Mehrfachbehinderung", "wertung": "richtig"}]},
+            {"k": "Schlüsselnummer", "t": "Begleitende Zustandsbilder werden mit zusätzlichen Schlüsselnummern angegeben", "d": "z. B. Autismus, andere Entwicklungsstörungen, Epilepsie, Störungen des Sozialverhaltens, schwere körperliche Behinderung",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Sollen begleitende Zustandsbilder, wie Autismus, andere Entwicklungsstörungen, Epilepsie, Störungen des Sozialverhaltens oder schwere körperliche Behinderung angegeben werden, sind zusätzliche Schlüsselnummern zu benutzen."}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-dd", "w": "dd",
+          "q": "Wie grenzt du die Intelligenzminderung von der Demenz ab – und was zählt nicht zu ihren Sonderformen?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Intelligenzminderung: verzögert oder unvollständig entwickelt. Demenz: Bestehendes geht verloren. Beides kann denselben Menschen treffen. Dyskalkulie und Asperger sind keine Sonderformen davon."},
+          "need": 3,
+          "points": [
+            {"k": "unvollständig", "t": "Intelligenzminderung: Die geistigen Fähigkeiten entwickeln sich verzögert oder unvollständig",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Ein Zustand von verzögerter oder unvollständiger Entwicklung der geistigen Fähigkeiten"}]},
+            {"k": "verloren", "t": "Demenz: bestehende geistige Fähigkeiten gehen verloren",
+             "src": [{"ref": "Prüfung März 2024, Frage 9", "zitat": "Bei einer Demenz gehen bestehende geistige Fähigkeiten verloren.", "wertung": "richtig"}]},
+            {"k": "beides", "t": "Auch Menschen mit Intelligenzminderung können eine Demenz entwickeln",
+             "src": [{"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Da es sich um verschiedene Genesen handelt, können Menschen mit einer Intelligenzminderung keine Demenz entwickeln.", "wertung": "falsch"}]},
+            {"k": "anderes", "t": "Dyskalkulie und Asperger-Syndrom zählen nicht zu den Sonderformen der Intelligenzminderung",
+             "src": [{"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Zu den Sonderformen einer Intelligenzminderung zählen die Dyskalkulie oder das Asperger-Syndrom.", "wertung": "falsch"}]}
+          ]
+        },
+        {
+          "id": "F7-intelligenzminderung-hilft", "w": "hilft",
+          "q": "Was ist bei einer Intelligenzminderung an Behandlung und Förderung möglich – und was beugt bestimmten Formen vor?",
+          "mnemo": {"kind": "Kernsatz", "text": "Behandeln, üben, vorbeugen: Therapie ist nicht ausgeschlossen, Übung kann verbessern, wenn auch nur wenig – und Schutzimpfungen der Mutter vor der Schwangerschaft gehören zur Vorbeugung bestimmter angeborener Formen."},
+          "need": 2,
+          "points": [
+            {"k": "Therapie", "t": "Eine Intelligenzminderung ist kein Ausschlusskriterium für Verhaltenstherapie oder medikamentöse Behandlung",
+             "src": [{"ref": "Prüfung Oktober 2024, Frage 7", "zitat": "Eine Intelligenzminderung stellt kein Ausschlusskriterium für eine Verhaltenstherapie oder eine medikamentöse Behandlung dar.", "wertung": "richtig"}]},
+            {"k": "Übung", "t": "Intellektuelle Fähigkeiten und soziale Anpassung können sich durch Übung und Rehabilitation verbessern – wenn auch nur in geringem Maße",
+             "src": [{"ref": "ICD-10-GM F70-F79", "zitat": "Sie können sich, wenn auch nur in geringem Maße, durch Übung und Rehabilitation verbessern."}]},
+            {"k": "Impfschutz", "t": "Zu den Vorbeugemaßnahmen gegen bestimmte angeborene Intelligenzminderungen gehören Schutzimpfungen der Mutter vor Eintritt der Schwangerschaft",
+             "src": [{"ref": "Prüfung Oktober 2022, Frage 6", "zitat": "Zu den präventiven Maßnahmen gegen bestimmte angeborene Intelligenzminderungen gehören Schutzimpfungen der Mutter vor Eintritt der Schwangerschaft", "wertung": "richtig"}]}
+          ],
+          "more": "Die Ursache lässt sich bei Kindern mit geistiger Behinderung nicht in über 90 % der Fälle klären.",
+          "more_src": [{"ref": "Prüfung Oktober 2022, Frage 6", "zitat": "Bei Kindern mit geistiger Behinderung gelingt es heute in über 90% der Fälle die Ursache zu klären", "wertung": "falsch"}]
+        },
+        {
+          "id": "F7-intelligenzminderung-iqtest", "w": "extra",
+          "q": "Welche Aussagen zur Verteilung der IQ-Werte stimmen – und welche sind Prüfungsfallen?",
+          "mnemo": {"kind": "Kernsatz", "text": "Richtig ist: Bei IQ 100 haben 50 % der Referenzgruppe einen höheren Wert. Fallen sind: 50 als Durchschnitt, 115 als Prozentrang 99, 30 % oder ein Drittel zwischen 85 und 115, „hochbegabt“ schon über 115."},
+          "need": 3,
+          "points": [
+            {"k": "100 = Mitte", "t": "Bei einem IQ von 100 haben 50 % der Referenzgruppe einen höheren IQ",
+             "src": [{"ref": "Prüfung März 2019, Frage 26", "zitat": "Bei einem IQ (Intelligenzquotient) von 100 haben 50% der Referenzgruppe einen höheren Intelligenzquotienten", "wertung": "richtig"}]},
+            {"k": "50", "t": "Ein IQ von 50 ist nicht die durchschnittliche Intelligenz",
+             "src": [{"ref": "Prüfung März 2019, Frage 26", "zitat": "Ein IQ von 50 entspricht der durchschnittlichen Intelligenz", "wertung": "falsch"}]},
+            {"k": "115", "t": "Ein IQ von 115 entspricht nicht dem Prozentrang 99",
+             "src": [{"ref": "Prüfung März 2019, Frage 26", "zitat": "Ein IQ von 115 entspricht einem Prozentrang von 99", "wertung": "falsch"}]},
+            {"k": "85–115", "t": "Zwischen IQ 85 und 115 liegen weder 30 % noch etwa ein Drittel der Menschen",
+             "src": [{"ref": "Prüfung März 2019, Frage 26", "zitat": "30% der Menschen liegen zwischen einem IQ von 85 und 115", "wertung": "falsch"},
+                     {"ref": "Prüfung März 2026, Frage 25", "zitat": "Etwa ein Drittel der Bevölkerung hat einen IQ-Wert zwischen 85 und 115.", "wertung": "falsch"}]},
+            {"k": "hochbegabt", "t": "Nicht schon jeder IQ über 115 gilt als „intellektuell hochbegabt“",
+             "src": [{"ref": "Prüfung März 2026, Frage 25", "zitat": "Menschen mit einem IQ von > 115 werden auch als „intellektuell hochbegabt“ bezeichnet.", "wertung": "falsch"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F74-dissoziiert", "block": "F7", "code": "F74", "codes": ["F74"],
+      "name": "Dissoziierte Intelligenz",
+      "ask": "Was ist eine dissoziierte Intelligenz?",
+      "short": "Eine deutliche Diskrepanz von mindestens 15 IQ-Punkten, z. B. zwischen Sprach-IQ und Handlungs-IQ.",
+      "short_src": [{"ref": "ICD-10-GM F74", "zitat": "Es besteht eine deutliche Diskrepanz (mindestens 15 IQ-Punkte) z.B. zwischen Sprach-IQ und Handlungs-IQ."}],
+      "cards": [
+        {
+          "id": "F74-dissoziiert-woran", "w": "woran",
+          "q": "Woran erkennst du eine dissoziierte Intelligenz (F74)?",
+          "mnemo": {"kind": "Wortherkunft", "text": "Dissoziiert heißt getrennt: Teile der Intelligenz liegen mindestens 15 Punkte auseinander – etwa Sprach-IQ und Handlungs-IQ."},
+          "points": [
+            {"k": "15 Punkte", "t": "Deutliche Diskrepanz von mindestens 15 IQ-Punkten",
+             "src": [{"ref": "ICD-10-GM F74", "zitat": "Es besteht eine deutliche Diskrepanz (mindestens 15 IQ-Punkte)"}]},
+            {"k": "Sprache – Handlung", "t": "z. B. zwischen Sprach-IQ und Handlungs-IQ",
+             "src": [{"ref": "ICD-10-GM F74", "zitat": "z.B. zwischen Sprach-IQ und Handlungs-IQ"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F78-andere-nnb", "block": "F7", "code": "F78, F79", "codes": ["F78", "F79"],
+      "name": "Andere und nicht näher bezeichnete Intelligenzminderung",
+      "ask": "Wann kodierst du F78 und wann F79?",
+      "short": "F78, wenn sich die Intelligenzminderung wegen begleitender sensorischer oder körperlicher Beeinträchtigungen mit den üblichen Verfahren nur besonders schwer oder gar nicht beurteilen lässt; F79, wenn die Informationen für eine Einordnung nicht ausreichen.",
+      "short_src": [
+        {"ref": "ICD-10-GM F78", "zitat": "Diese Kategorie soll nur verwendet werden, wenn die Beurteilung der Intelligenzminderung mit Hilfe der üblichen Verfahren wegen begleitender sensorischer oder körperlicher Beeinträchtigungen besonders schwierig oder unmöglich ist"},
+        {"ref": "ICD-10-GM F79", "zitat": "Die Informationen sind nicht ausreichend, die Intelligenzminderung in eine der oben genannten Kategorien einzuordnen."}
+      ],
+      "cards": [
+        {
+          "id": "F78-andere-nnb-wann", "w": "formen",
+          "q": "Wann kodierst du F78 „Andere Intelligenzminderung“, wann F79 „Nicht näher bezeichnete Intelligenzminderung“?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "F78: Man kann nicht richtig messen – Sinne oder Körper erschweren oder verhindern den Test. F79: Man weiß zu wenig."},
+          "need": 3,
+          "points": [
+            {"k": "F78 nicht messbar", "t": "F78: Beurteilung mit den üblichen Verfahren besonders schwierig oder unmöglich – wegen begleitender sensorischer oder körperlicher Beeinträchtigungen",
+             "src": [{"ref": "ICD-10-GM F78", "zitat": "Diese Kategorie soll nur verwendet werden, wenn die Beurteilung der Intelligenzminderung mit Hilfe der üblichen Verfahren wegen begleitender sensorischer oder körperlicher Beeinträchtigungen besonders schwierig oder unmöglich ist"}]},
+            {"k": "F78 Beispiele", "t": "z. B. bei Blinden, Taubstummen, schwer verhaltensgestörten oder körperlich behinderten Personen",
+             "src": [{"ref": "ICD-10-GM F78", "zitat": "wie bei Blinden, Taubstummen, schwer verhaltensgestörten oder körperlich behinderten Personen"}]},
+            {"k": "F79 zu wenig", "t": "F79: Die Informationen reichen nicht aus, um die Intelligenzminderung einer der Kategorien zuzuordnen",
+             "src": [{"ref": "ICD-10-GM F79", "zitat": "Die Informationen sind nicht ausreichend, die Intelligenzminderung in eine der oben genannten Kategorien einzuordnen."}]},
+            {"k": "F79 o. n. A.", "t": "F79 schließt geistige Behinderung o. n. A. und geistige Defizite o. n. A. ein",
+             "src": [{"ref": "ICD-10-GM F79", "zitat": "Geistig: Behinderung o.n.A. … Geistig: Defizite o.n.A."}]}
+          ]
         }
       ]
     }

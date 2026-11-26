@@ -1,520 +1,3351 @@
 {
-  "_info": "F5 Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren – Steckbriefe nach den 7 W. Fakten nach ICD-10 (Kapitel V, klinisch-diagnostische Leitlinien und Forschungskriterien), S3-Leitlinie Essstörungen und gängigen Lehrbuchangaben; Eselsbrücken selbst erstellt.",
+  "_info": "F5 Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren – Steckbriefe ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen; die Wertung richtig/falsch folgt dem Lösungsschlüssel von Schulen (nicht amtlich). Jede Aussage mit wörtlichem Beleg; Eselsbrücken selbst formuliert, ohne zusätzliche Fakten.",
   "topics": [
     {
-      "id": "F50.0", "block": "F5", "code": "F50.0", "codes": ["F50"], "name": "Anorexia nervosa (Magersucht)",
-      "ask": "Erzähl mir etwas zur Anorexia nervosa.",
-      "short": "Selbst herbeigeführtes Untergewicht (BMI 17,5 oder weniger) mit Körperschemastörung und tiefer Angst vor dem Dickwerden, dazu hormonelle Störungen (Amenorrhö). Beginn meist in der Pubertät; höchste Sterblichkeit aller psychischen Störungen.",
+      "id": "F5-ueberblick",
+      "block": "F5",
+      "overview": true,
+      "code": "F50–F59",
+      "codes": [],
+      "name": "Block F5 im Überblick",
+      "ask": "Welche Störungen gehören zum Block F50–F59?",
+      "short": "Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F50-F59",
+          "zitat": "Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren"
+        }
+      ],
       "cards": [
         {
-          "id": "F50-an-woran", "w": "woran",
-          "q": "Woran erkennst du eine Anorexia nervosa? Nenne die fünf Kriterien der ICD-10.",
-          "mnemo": { "kind": "Kernsatz", "text": "Eine Kette aus fünf Gliedern: Sie ist zu dünn (BMI 17,5 oder weniger), weil sie es selbst herbeiführt, weil sie sich zu dick fühlt (Körperschema) – und der hungernde Körper schaltet die Fortpflanzung ab (Hormone) und bei Kindern die Entwicklung (Pubertät)." },
-          "need": 4,
-          "points": [
-            { "k": "17,5", "t": "Untergewicht: BMI 17,5 oder weniger", "d": "oder Gewicht mindestens 15 % unter dem erwarteten; bei Kindern bleibt die erwartete Gewichtszunahme aus" },
-            { "k": "selbst", "t": "Gewichtsverlust ist selbst herbeigeführt", "d": "Meiden hochkalorischer Speisen, dazu Erbrechen, Abführen, übertriebener Sport, Appetitzügler oder Diuretika" },
-            { "k": "Körperschema", "t": "Körperschemastörung", "d": "tief verwurzelte, überwertige Angst, zu dick zu werden; sehr niedrige selbst gesetzte Gewichtsgrenze" },
-            { "k": "Hormone", "t": "Endokrine Störung", "d": "Frauen: Amenorrhö (Ausbleiben der Regel) · Männer: Libido- und Potenzverlust" },
-            { "k": "Pubertät", "t": "Beginn vor der Pubertät: Entwicklung verzögert oder gehemmt", "d": "Wachstumsstopp, Brustentwicklung bleibt aus, primäre Amenorrhö" }
-          ],
-          "more": "Anorexie heißt wörtlich „ohne Appetit“ – irreführend: Der Hunger ist da, er wird bekämpft. Die Betroffenen fühlen sich zu dick, nicht zu dünn; die Krankheitseinsicht fehlt meist."
-        },
-        {
-          "id": "F50-an-typisch", "w": "woran",
-          "q": "Welche Verhaltensweisen sind typisch für Menschen mit Anorexie?",
-          "mnemo": { "kind": "Kernsatz", "text": "Alles dreht sich um Kontrolle: über das Essen (Rituale), den Körper (Sport), das Bild nach außen (Verstecken, Kochen für andere) und die eigene Leistung (Perfektionismus). Krankheit passt nicht in dieses Bild – deshalb fehlt die Einsicht." },
-          "need": 4,
-          "points": [
-            { "k": "Sport", "t": "Übertriebene körperliche Aktivität", "d": "Joggen, Schwimmen, ständige Bewegung – auch bei Erschöpfung" },
-            { "k": "Rituale", "t": "Essrituale und Kalorienzählen", "d": "winzige Portionen, Essen zerkleinern, Mahlzeiten auslassen, ständiges Wiegen" },
-            { "k": "Kochen", "t": "Die Gedanken kreisen ums Essen", "d": "kochen und backen für andere, sammeln Rezepte – essen selbst nicht" },
-            { "k": "Verstecken", "t": "Verheimlichen", "d": "weite Kleidung in Schichten, Essen verstecken oder wegwerfen, über Gegessenes lügen" },
-            { "k": "Perfektion", "t": "Leistungsorientierung und Perfektionismus", "d": "die Kontrolle über den Körper stützt den brüchigen Selbstwert" },
-            { "k": "Einsicht", "t": "Fehlende Krankheitseinsicht", "d": "fühlen sich zu dick und leistungsfähig, leugnen Hunger und Erschöpfung – das erschwert die Therapie" }
-          ]
-        },
-        {
-          "id": "F50-an-koerper", "w": "woran",
-          "q": "Welche körperlichen Folgen hat die Anorexie?",
-          "mnemo": { "kind": "Kernsatz", "text": "Der hungernde Körper schaltet in den Sparmodus: Puls und Blutdruck runter, Temperatur runter (dagegen wächst ein Wärmeflaum, Lanugo), Fortpflanzung aus (Amenorrhö), Knochen werden abgebaut. Lebensgefährlich wird es, wenn Kalium fehlt – dann stolpert das Herz." },
+          "id": "F5-gliederung",
+          "w": "gliederung",
+          "q": "Nenne die Kategorien des Blocks F5 (F50–F59) der Reihe nach.",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Erst die drei Grundfunktionen Essen, Schlafen, Sexualität (F50–F52), dann Wochenbett, körperliche Krankheit und Substanzen (F53–F55). Nach F55 springt die Zählung auf F59 – das nicht näher Bezeichnete."
+          },
           "need": 5,
           "points": [
-            { "k": "Puls", "t": "Langsamer Puls (Bradykardie) und niedriger Blutdruck", "d": "Schwindel, Kreislaufprobleme" },
-            { "k": "kalt", "t": "Untertemperatur, ständiges Frieren", "d": "kalte, bläuliche Hände und Füße" },
-            { "k": "Lanugo", "t": "Lanugobehaarung", "d": "feiner, flaumiger Wärmeflaum am Körper; dazu trockene Haut, brüchige Haare und Nägel" },
-            { "k": "Knochen", "t": "Osteoporose", "d": "durch Hormonmangel und Mangelernährung; Knochenbrüche" },
-            { "k": "Kalium", "t": "Elektrolytstörungen, v. a. Kaliummangel (Hypokaliämie)", "d": "besonders bei Erbrechen, Abführ- oder Entwässerungsmitteln; das Blut wird zu basisch (metabolische Alkalose)" },
-            { "k": "Herz", "t": "Herzrhythmusstörungen", "d": "mögliche Todesursache (plötzlicher Herztod)" },
-            { "k": "Hormone", "t": "Amenorrhö und Unfruchtbarkeit", "d": "bei Männern Libido- und Potenzverlust" }
-          ],
-          "more": "Außerdem: Blutbildveränderungen und Infektanfälligkeit, Hungerödeme, Verstopfung, verminderte Hirnmasse (weitgehend rückbildungsfähig). Laborkontrollen beim Arzt sind nötig – auch wenn die Patientin „nur“ in Psychotherapie ist."
-        },
-        {
-          "id": "F50-an-formen", "w": "formen",
-          "q": "Welche Formen der Anorexie unterscheidet man?",
-          "mnemo": { "kind": "Wortbedeutung", "text": "Restriktiv = einschränken: nur weniger essen. Aktiv = aktiv loswerden: Erbrechen, Abführen. Atypisch = nicht alle Kriterien erfüllt." },
-          "points": [
-            { "k": "F50.00", "t": "Restriktiver Typ: ohne aktive Maßnahmen", "d": "Gewichtsabnahme nur durch Hungern, Diät und Sport" },
-            { "k": "F50.01", "t": "Aktiver (bulimischer) Typ: mit aktiven Maßnahmen", "d": "Erbrechen, Abführmittel, Diuretika – teils mit Essattacken" },
-            { "k": "F50.1", "t": "Atypische Anorexia nervosa", "d": "ein oder mehrere Kernmerkmale fehlen (z. B. Amenorrhö oder deutliches Untergewicht), das übrige Bild ist typisch" }
-          ],
-          "more": "Der aktive Typ ist wegen der Elektrolytstörungen körperlich besonders gefährlich. Übergänge in eine Bulimie sind häufig."
-        },
-        {
-          "id": "F50-an-dd", "w": "dd",
-          "q": "Womit kannst du eine Anorexie verwechseln? Welche anderen Ursachen für Untergewicht schließt du aus?",
-          "mnemo": { "kind": "Akronym", "text": "Bevor du „Magersucht“ sagst, prüfe die DÜNNE-Liste: Drogen · Überfunktion der Schilddrüse · Neubildung (Krebs) · Nährstoffverlust im Darm · Erhöhter Blutzucker." },
-          "need": 3,
-          "points": [
-            { "k": "D", "t": "Drogen und Medikamente", "d": "Kokain, Amphetamine, Appetitzügler" },
-            { "k": "Ü", "t": "Überfunktion der Schilddrüse (Hyperthyreose)" },
-            { "k": "N", "t": "Neubildung: Tumor, Leukämie" },
-            { "k": "N", "t": "Nährstoffverlust im Darm", "d": "Morbus Crohn, Colitis ulcerosa, Zöliakie" },
-            { "k": "E", "t": "Erhöhter Blutzucker: Diabetes mellitus", "d": "Gewichtsverlust trotz Essen" }
-          ],
-          "more": "Psychische Differenzialdiagnosen: Depression (Appetitverlust, aber keine Angst vor dem Zunehmen), Zwangsstörung mit Essenszwängen, körperdysmorphe Störung, Schizophrenie (z. B. Vergiftungswahn), Bulimie. Typisch für die Anorexie: Das Untergewicht ist gewollt, dazu Körperschemastörung und Angst vor dem Dickwerden."
-        },
-        {
-          "id": "F50-an-wen", "w": "wen",
-          "q": "Wen trifft die Anorexie? Alter, Geschlecht, Häufigkeit, Ursachen, Prognose.",
-          "mnemo": { "kind": "Merksatz", "text": "„Jung, weiblich, perfekt – und in Lebensgefahr.“" },
-          "need": 4,
-          "points": [
-            { "k": "jung", "t": "Beginn meist in Pubertät und Jugend", "d": "meist zwischen 14 und 18 Jahren" },
-            { "k": "weiblich", "t": "Ca. 90 % Frauen", "d": "Lehrbuchzahl; bei Männern seltener und oft übersehen" },
-            { "k": "1 %", "t": "Ca. 1 % der jungen Frauen", "d": "Lehrbuchzahl" },
-            { "k": "Ursachen", "t": "Mehrere Ursachen wirken zusammen", "d": "Gene, Schlankheitsideal und Medien, Familie (Leistung, Konfliktvermeidung), Perfektionismus, Ablösung in der Pubertät; Risiko-Sport wie Ballett, Turnen, Skispringen" },
-            { "k": "Lebensgefahr", "t": "Höchste Sterblichkeit aller psychischen Störungen", "d": "durch Herzversagen, Infektionen und Suizid" }
-          ],
-          "more": "Grobe Faustregel zur Prognose mit Behandlung: etwa die Hälfte erholt sich weitgehend, ein Viertel bessert sich teilweise, ein Viertel verläuft chronisch. Je früher die Behandlung, desto besser – Jugendliche haben bessere Chancen als Erwachsene."
-        },
-        {
-          "id": "F50-an-hilft", "w": "hilft",
-          "q": "Wie wird die Anorexie behandelt, und wann muss sie in die Klinik?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst der Körper, dann die Seele: Ein ausgehungertes Gehirn kann Psychotherapie kaum nutzen. Darum zuerst Gewicht und ärztliche Sicherung (bei Gefahr Klinik), langsam auffüttern – dann Psychotherapie, bei Jugendlichen mit der Familie." },
-          "need": 4,
-          "points": [
-            { "k": "Gewicht", "t": "Gewichtszunahme hat Vorrang", "d": "vereinbartes Zielgewicht, feste Mahlzeiten, Ernährungstherapie" },
-            { "k": "Arzt", "t": "Immer ärztliche Mitbehandlung", "d": "Laborwerte, Elektrolyte, EKG – die Lebensgefahr wird oft unterschätzt" },
-            { "k": "Klinik", "t": "Stationär bei sehr niedrigem Gewicht oder Komplikationen", "d": "laut S3-Leitlinie u. a. bei BMI unter 15, raschem Gewichtsverlust, körperlicher Gefährdung, Suizidalität" },
-            { "k": "Refeeding", "t": "Langsam wieder auffüttern: Gefahr des Refeeding-Syndroms", "d": "zu schnelles Auffüttern verschiebt Elektrolyte (Phosphat, Kalium) – lebensgefährlich" },
-            { "k": "Therapie", "t": "Psychotherapie", "d": "KVT, psychodynamische Verfahren; bei Jugendlichen die Familie einbeziehen (Familientherapie)" }
-          ],
-          "more": "Ein Medikament gegen die Anorexie selbst gibt es nicht; Psychopharmaka (ärztlich) behandeln Begleiterkrankungen, Neuroleptika wie Olanzapin können im Einzelfall helfen. Bei akuter Lebensgefahr ohne Einsicht ist eine Behandlung gegen den Willen möglich (Unterbringung)."
-        }
-      ]
-    },
-    {
-      "id": "F50.2", "block": "F5", "code": "F50.2", "codes": ["F50"], "name": "Bulimia nervosa (Ess-Brech-Sucht)",
-      "ask": "Erzähl mir etwas zur Bulimia nervosa.",
-      "short": "Wiederholte Essattacken mit großen Mengen in kurzer Zeit, danach Gegensteuern durch Erbrechen, Abführmittel oder Hungern, dazu krankhafte Angst vor dem Dickwerden. Meist normalgewichtig, viel Scham und Heimlichkeit.",
-      "cards": [
-        {
-          "id": "F50-bn-woran", "w": "woran",
-          "q": "Woran erkennst du eine Bulimia nervosa? Nenne die Kriterien – und wie oft, wie lange?",
-          "mnemo": { "kind": "Wortbedeutung", "text": "Bulimie heißt „Stierhunger“. Der Ablauf: Stierhunger (Essattacke) → Gegensteuern → dahinter die Angst vor dem Zunehmen. Takt: 2× pro Woche über 3 Monate. Oft ging eine Magersucht voraus." },
-          "need": 4,
-          "points": [
-            { "k": "Stierhunger", "t": "Essattacken", "d": "andauernde Beschäftigung mit Essen, unwiderstehliche Gier; große Mengen in sehr kurzer Zeit" },
-            { "k": "Gegensteuern", "t": "Gegensteuern gegen das Zunehmen", "d": "Erbrechen, Abführmittel, Hungerphasen, Appetitzügler, Schilddrüsenpräparate, Diuretika; bei Diabetes: Insulin weglassen" },
-            { "k": "Angst", "t": "Krankhafte Angst, dick zu werden", "d": "selbst gesetzte Gewichtsgrenze deutlich unter dem gesunden Gewicht" },
-            { "k": "2×3", "t": "Mindestens 2 Essattacken pro Woche über 3 Monate", "d": "nach den Forschungskriterien" },
-            { "k": "vorher", "t": "Häufig Anorexie in der Vorgeschichte", "d": "Abstand von wenigen Monaten bis zu mehreren Jahren" }
-          ],
-          "more": "Essattacken dürfen auch geplant sein (gezieltes Einkaufen) – das spricht nicht gegen eine Bulimie. Das Gewicht ist meist normal; sind die Kriterien der Anorexie erfüllt, hat die Anorexie (aktiver Typ) Vorrang. Wiederholtes Hochwürgen und Wiederkäuen ist keine Bulimie."
-        },
-        {
-          "id": "F50-bn-koerper", "w": "woran",
-          "q": "Welche körperlichen Zeichen sprechen für eine Bulimie mit Erbrechen?",
-          "mnemo": { "kind": "Kernsatz", "text": "Alles, was das Erbrechen berührt, nimmt Schaden: die Hand im Mund (Russell-Zeichen), Zähne und Speiseröhre durch die Säure, die gereizten Speicheldrüsen. Was mit dem Erbrochenen verloren geht, fehlt im Blut – Kalium, und damit gerät das Herz aus dem Takt. Von außen wirkt sie normalgewichtig." },
-          "need": 4,
-          "points": [
-            { "k": "Speicheldrüsen", "t": "Geschwollene Speicheldrüsen", "d": "v. a. die Ohrspeicheldrüse – das Gesicht wirkt rundlich („Hamsterbacken“)" },
-            { "k": "Zähne", "t": "Zahnschäden", "d": "die Magensäure greift den Zahnschmelz an (Erosionen), Karies" },
-            { "k": "Hand", "t": "Russell-Zeichen", "d": "Schwielen oder Wunden an Fingerknöcheln und Handrücken – die Hand stößt beim Auslösen des Würgereflexes an die Zähne" },
-            { "k": "Kalium", "t": "Kaliummangel und Herzrhythmusstörungen", "d": "auch bei Jugendlichen; Nierenschäden möglich" },
-            { "k": "Speiseröhre", "t": "Entzündung oder Einrisse der Speiseröhre", "d": "Sodbrennen, Blut im Erbrochenen" },
-            { "k": "normal", "t": "Gewicht meist im Normalbereich", "d": "darum bleibt die Bulimie oft lange unentdeckt" }
-          ],
-          "more": "Außerdem: Zyklusstörungen, Gewichtsschwankungen, Verstopfung und träger Darm durch Abführmittel."
-        },
-        {
-          "id": "F50-bn-wen", "w": "wen",
-          "q": "Wen trifft die Bulimie, und was begleitet sie häufig?",
-          "mnemo": { "kind": "Merksatz", "text": "„Später, heimlicher, impulsiver als die Magersucht.“" },
-          "need": 3,
-          "points": [
-            { "k": "später", "t": "Beginn meist in später Jugend und frühem Erwachsenenalter", "d": "etwas später als die Anorexie" },
-            { "k": "Frauen", "t": "Ganz überwiegend Frauen (ca. 90 %)", "d": "Lehrbuchzahl; betroffen sind ca. 1–2 % der jungen Frauen" },
-            { "k": "heimlich", "t": "Starke Scham und Heimlichkeit", "d": "hoher Leidensdruck, aber oft jahrelang verborgen" },
-            { "k": "Stimmung", "t": "Häufig depressive Symptome", "d": "auch Angststörungen" },
-            { "k": "impulsiv", "t": "Impulsivität", "d": "Substanzmissbrauch, Selbstverletzung, Borderline-Persönlichkeitsstörung" }
+            {
+              "k": "F50",
+              "t": "Essstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50",
+                  "zitat": "Essstörungen"
+                }
+              ]
+            },
+            {
+              "k": "F51",
+              "t": "Nichtorganische Schlafstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "Nichtorganische Schlafstörungen"
+                }
+              ]
+            },
+            {
+              "k": "F52",
+              "t": "Sexuelle Funktionsstörungen, nicht verursacht durch eine organische Störung oder Krankheit",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52",
+                  "zitat": "Sexuelle Funktionsstörungen, nicht verursacht durch eine organische Störung oder Krankheit"
+                }
+              ]
+            },
+            {
+              "k": "F53",
+              "t": "Psychische oder Verhaltensstörungen im Wochenbett, anderenorts nicht klassifiziert",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "Psychische oder Verhaltensstörungen im Wochenbett, anderenorts nicht klassifiziert"
+                }
+              ]
+            },
+            {
+              "k": "F54",
+              "t": "Psychologische Faktoren oder Verhaltensfaktoren bei anderenorts klassifizierten Krankheiten",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Psychologische Faktoren oder Verhaltensfaktoren bei anderenorts klassifizierten Krankheiten"
+                }
+              ]
+            },
+            {
+              "k": "F55",
+              "t": "Schädlicher Gebrauch von nichtabhängigkeitserzeugenden Substanzen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Schädlicher Gebrauch von nichtabhängigkeitserzeugenden Substanzen"
+                }
+              ]
+            },
+            {
+              "k": "F59",
+              "t": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen und Faktoren",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F59",
+                  "zitat": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen und Faktoren"
+                }
+              ]
+            }
           ]
         },
         {
-          "id": "F50-bn-hilft", "w": "hilft",
-          "q": "Wie wird die Bulimie behandelt?",
-          "mnemo": { "kind": "Kernsatz", "text": "Den Teufelskreis aufbrechen: Diät → Heißhunger → Essattacke → Erbrechen → Scham → wieder Diät. Regelmäßige Mahlzeiten nehmen dem Heißhunger die Grundlage; die KVT setzt an jeder Station an." },
-          "need": 3,
-          "points": [
-            { "k": "KVT", "t": "Kognitive Verhaltenstherapie (Mittel der 1. Wahl)", "d": "Essprotokoll, Auslöser erkennen, Gegensteuern abbauen" },
-            { "k": "Mahlzeiten", "t": "Regelmäßige Mahlzeiten statt Diät", "d": "verhindert den Heißhunger, der die Attacke auslöst" },
-            { "k": "Gefühle", "t": "Umgang mit Gefühlen und Selbstwert", "d": "die Essattacke dämpft oft Anspannung, Leere oder Ärger" },
-            { "k": "Medis", "t": "Antidepressivum (ärztlich)", "d": "Fluoxetin ist zur Unterstützung der Psychotherapie zugelassen" },
-            { "k": "ambulant", "t": "Meist ambulant möglich", "d": "dazu Selbsthilfegruppen; stationär bei schweren Komplikationen oder Suizidalität" }
-          ],
-          "more": "Die Prognose ist besser als bei der Anorexie. Weitere Verfahren: interpersonelle Therapie, psychodynamische Therapie."
-        }
-      ]
-    },
-    {
-      "id": "F50", "block": "F5", "code": "F50", "codes": ["F50"], "name": "Essstörungen: Unterformen, Binge-Eating und Vergleich",
-      "ask": "Welche Essstörungen kennst du, und wie unterscheidest du sie?",
-      "short": "F50 umfasst Anorexie und Bulimie (jeweils typisch und atypisch), Essattacken und Erbrechen bei anderen psychischen Störungen sowie Restkategorien. Die Binge-Eating-Störung hat in der ICD-10 keinen eigenen Code.",
-      "cards": [
-        {
-          "id": "F50-formen", "w": "formen",
-          "q": "Wie ist F50 (Essstörungen) unterteilt?",
-          "mnemo": { "kind": "Zahlenregel", "text": "Immer im Paar: 0/1 Anorexie (typisch/atypisch) · 2/3 Bulimie (typisch/atypisch) · 4/5 Essen und Erbrechen bei anderen Störungen · 8/9 der Rest." },
-          "need": 4,
-          "points": [
-            { "k": ".0/.1", "t": "Anorexia nervosa, typisch und atypisch" },
-            { "k": ".2/.3", "t": "Bulimia nervosa, typisch und atypisch" },
-            { "k": ".4", "t": "Essattacken bei anderen psychischen Störungen", "d": "übermäßiges Essen als Reaktion auf Belastungen (Trauerfall, Unfall, Geburt), das zu Übergewicht führt" },
-            { "k": ".5", "t": "Erbrechen bei anderen psychischen Störungen", "d": "psychogenes Erbrechen, z. B. bei dissoziativen Störungen oder Hypochondrie" },
-            { "k": ".8/.9", "t": "Sonstige und nicht näher bezeichnete Essstörungen", "d": "u. a. Pica bei Erwachsenen (Essen von Nicht-Essbarem), psychogener Appetitverlust" }
-          ],
-          "more": "Übergewicht (Adipositas, ab BMI 30) ist für sich keine psychische Störung, sondern wird körperlich kodiert (E66). Pica bei Kindern steht unter F98.3."
-        },
-        {
-          "id": "F50-binge", "w": "woran",
-          "q": "Was ist die Binge-Eating-Störung, und woran erkennst du sie?",
-          "mnemo": { "kind": "Wortbedeutung", "text": "Binge (engl.) = Gelage. Wie eine Bulimie ohne Gegensteuern: Kontrollverlust beim Essen, aber kein Erbrechen – darum steigt das Gewicht, und danach kommt die Scham." },
-          "need": 4,
-          "points": [
-            { "k": "Attacke", "t": "Wiederkehrende Essattacken", "d": "große Mengen, schnell, ohne Hunger, bis zum unangenehmen Völlegefühl" },
-            { "k": "Kontrolle", "t": "Kontrollverlust während der Attacke" },
-            { "k": "kein Gegensteuern", "t": "Keine regelmäßigen gegensteuernden Maßnahmen", "d": "kein Erbrechen, keine Abführmittel – der Unterschied zur Bulimie" },
-            { "k": "Gewicht", "t": "Neigung zu Übergewicht und Adipositas" },
-            { "k": "Scham", "t": "Scham, Ekel und Schuldgefühle danach", "d": "isst oft allein und heimlich" }
-          ],
-          "more": "In der ICD-10 gibt es keinen eigenen Code; sie wird über die Restkategorien von F50 kodiert. Eigenständige Diagnose erst im DSM-5 und in der ICD-11 (DSM-5: mindestens 1× pro Woche über 3 Monate). Häufigste Essstörung; Männer sind öfter betroffen als bei Anorexie und Bulimie. Behandlung: KVT."
-        },
-        {
-          "id": "F50-vergleich", "w": "dd",
-          "q": "Anorexie, Bulimie, Binge-Eating – woran unterscheidest du sie?",
-          "mnemo": { "kind": "Kernsatz", "text": "Die Anorexie isst nicht. Die Bulimie isst und gibt es wieder her. Binge-Eating isst und behält es. Daraus folgt das Gewicht: zu niedrig – meist normal – oft zu hoch." },
-          "need": 3,
-          "points": [
-            { "k": "Gewicht", "t": "Gewicht: Anorexie untergewichtig · Bulimie meist normal · Binge-Eating oft übergewichtig" },
-            { "k": "Gegensteuern", "t": "Gegensteuern: Anorexie und Bulimie ja · Binge-Eating nein" },
-            { "k": "Kontrolle", "t": "Kontrolle: Anorexie hält sie eisern · Bulimie und Binge-Eating verlieren sie in der Attacke" },
-            { "k": "Einsicht", "t": "Einsicht: Anorexie kaum · Bulimie und Binge-Eating mit hohem Leidensdruck und Scham" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F51.0", "block": "F5", "code": "F51.0", "codes": ["F51"], "name": "Nichtorganische Insomnie",
-      "ask": "Erzähl mir etwas zur nichtorganischen Insomnie.",
-      "short": "Ein- oder Durchschlafstörungen oder schlechte Schlafqualität mindestens 3× pro Woche über mindestens 1 Monat, mit übertriebener Sorge um den Schlaf und Leidensdruck. Die häufigste Schlafstörung.",
-      "cards": [
-        {
-          "id": "F51-insomnie-woran", "w": "woran",
-          "q": "Woran erkennst du eine nichtorganische Insomnie? Nenne die Kriterien.",
-          "mnemo": { "kind": "Kernsatz", "text": "Nicht die Stunden entscheiden, sondern das Leiden: schlecht schlafen – 3× pro Woche über 1 Monat –, sich ständig darum sorgen und im Alltag darunter leiden, ohne körperliche Ursache." },
-          "need": 4,
-          "points": [
-            { "k": "wach", "t": "Ein- oder Durchschlafstörungen oder schlechte Schlafqualität" },
-            { "k": "3×1", "t": "Mindestens 3× pro Woche über mindestens 1 Monat" },
-            { "k": "Sorge", "t": "Ständiges Beschäftigtsein mit dem Schlaf", "d": "nachts und tagsüber übertriebene Sorge über die Folgen" },
-            { "k": "Leiden", "t": "Deutlicher Leidensdruck oder Beeinträchtigung im Alltag" },
-            { "k": "nicht organisch", "t": "Keine körperliche Ursache, keine Substanz als Erklärung" }
-          ],
-          "more": "Teufelskreis: Angst vor dem Nicht-Schlafen → Anspannung → noch schlechterer Schlaf. Ist die Schlaflosigkeit nur ein Symptom einer anderen Störung (z. B. Depression), wird sie nur zusätzlich kodiert, wenn sie das Bild beherrscht."
-        },
-        {
-          "id": "F51-insomnie-dd", "w": "dd",
-          "q": "Welche Ursachen für Schlaflosigkeit klärst du ab, bevor du von einer nichtorganischen Insomnie sprichst?",
-          "mnemo": { "kind": "Checkliste", "text": "Körper? – Atmung? – Beine? – Stoff? – Seele? – Takt?" },
-          "need": 4,
-          "points": [
-            { "k": "Körper?", "t": "Körperliche Krankheiten", "d": "Schmerzen, Schilddrüsenüberfunktion, Herz- und Lungenerkrankungen, häufiges nächtliches Wasserlassen" },
-            { "k": "Atmung?", "t": "Schlafapnoe", "d": "lautes Schnarchen mit Atemaussetzern, Tagesmüdigkeit" },
-            { "k": "Beine?", "t": "Restless-Legs-Syndrom", "d": "Kribbeln und Bewegungsdrang in den Beinen in Ruhe, abends" },
-            { "k": "Stoff?", "t": "Substanzen", "d": "Koffein, Alkohol, Nikotin, Drogen, Medikamente (z. B. Kortison, manche Antidepressiva); Entzug von Schlafmitteln" },
-            { "k": "Seele?", "t": "Andere psychische Störungen", "d": "Depression (Früherwachen), Manie, Angststörungen, PTBS (Albträume)" },
-            { "k": "Takt?", "t": "Gestörter Rhythmus", "d": "Schichtarbeit, Jetlag – dann eher Störung des Schlaf-Wach-Rhythmus (F51.2)" }
-          ]
-        },
-        {
-          "id": "F51-insomnie-hilft", "w": "hilft",
-          "q": "Was hilft bei Insomnie? Nenne Regeln der Schlafhygiene und Behandlungsverfahren.",
-          "mnemo": { "kind": "Kernsatz", "text": "Das Bett soll wieder Schlaf bedeuten statt Wachliegen: nur zum Schlafen hinein, bei Wachliegen raus, feste Weckzeit, kein Mittagsschlaf, weniger Zeit im Bett – so wächst der Schlafdruck. Schlafmittel nur kurz, weil sie abhängig machen." },
-          "need": 5,
-          "points": [
-            { "k": "Weckzeit", "t": "Immer zur gleichen Zeit aufstehen", "d": "auch nach einer schlechten Nacht" },
-            { "k": "Mittag", "t": "Kein Mittagsschlaf" },
-            { "k": "Uhr", "t": "Keine Uhr im Blick", "d": "Kontrolle der Uhrzeit steigert die Anspannung" },
-            { "k": "Bett", "t": "Stimuluskontrolle", "d": "Bett nur zum Schlafen (und für Sex); wer nicht einschlafen kann, steht auf und kommt erst müde zurück" },
-            { "k": "weniger", "t": "Schlafrestriktion", "d": "Bettzeit zunächst begrenzen, dann schrittweise verlängern" },
-            { "k": "Abend", "t": "Abends runterfahren", "d": "kein Koffein, wenig Alkohol, kein Sport und kein schweres Essen kurz vor dem Schlafen; Entspannung, festes Ritual" },
-            { "k": "Pillen", "t": "Schlafmittel nur kurzfristig (ärztlich)", "d": "Benzodiazepine und Z-Substanzen machen abhängig – höchstens wenige Wochen" }
-          ],
-          "more": "Mittel der 1. Wahl ist die kognitive Verhaltenstherapie für Insomnie (KVT-I): Aufklärung, Schlafhygiene, Stimuluskontrolle, Schlafrestriktion, Entspannungsverfahren, kognitive Techniken gegen das Grübeln und paradoxe Intention (bewusst versuchen, wach zu bleiben)."
-        }
-      ]
-    },
-    {
-      "id": "F51", "block": "F5", "code": "F51.1–F51.5", "codes": ["F51"], "name": "Hypersomnie, Schlaf-Wach-Rhythmus und Parasomnien",
-      "ask": "Welche nichtorganischen Schlafstörungen kennst du außer der Insomnie?",
-      "short": "Dyssomnien stören Menge, Qualität oder Zeitpunkt des Schlafs (Insomnie, Hypersomnie, Schlaf-Wach-Rhythmus). Parasomnien sind auffällige Episoden im Schlaf: Schlafwandeln und Pavor nocturnus aus dem Tiefschlaf, Albträume aus dem REM-Schlaf.",
-      "cards": [
-        {
-          "id": "F51-formen", "w": "formen",
-          "q": "Wie teilt die ICD-10 die nichtorganischen Schlafstörungen (F51) ein?",
-          "mnemo": { "kind": "Wortbedeutung", "text": "Dys-somnie = gestörter Schlaf: zu wenig, zu viel, zur falschen Zeit. Para-somnie = etwas neben dem Schlaf: Ereignisse im Schlaf – wandeln, schreien, träumen." },
+          "id": "F5-zeit",
+          "w": "dauer",
+          "q": "Welche Zeitangaben aus dem amtlichen Text des Blocks F5 solltest du kennen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Eine feste Zahl merken: sechs Wochen nach der Geburt. Die übrigen Zeitangaben beschreiben nur – beträchtlicher Zeitraum, erstes Drittel der Nacht, Monate bis Jahre."
+          },
           "need": 2,
           "points": [
-            { "k": "Dys", "t": "Dyssomnien: Menge, Qualität oder Zeitpunkt des Schlafs gestört", "d": "F51.0 Insomnie · F51.1 Hypersomnie · F51.2 Störung des Schlaf-Wach-Rhythmus" },
-            { "k": "Para", "t": "Parasomnien: abnorme Episoden während des Schlafs", "d": "F51.3 Schlafwandeln · F51.4 Pavor nocturnus · F51.5 Albträume" },
-            { "k": "nicht organisch", "t": "Nur nichtorganische Schlafstörungen gehören in F51", "d": "Narkolepsie, Schlafapnoe und Restless Legs sind organisch und stehen in Kapitel G" }
-          ],
-          "more": "Störung des Schlaf-Wach-Rhythmus (F51.2): Der eigene Schlaf-Wach-Rhythmus passt nicht zu dem, der in der Gesellschaft üblich ist – Schlaflosigkeit in der Schlafzeit, Müdigkeit in der Wachzeit, fast täglich über mindestens 1 Monat oder wiederkehrend."
-        },
-        {
-          "id": "F51-hypersomnie", "w": "woran",
-          "q": "Woran erkennst du eine nichtorganische Hypersomnie – und was musst du abgrenzen?",
-          "mnemo": { "kind": "Kernsatz", "text": "Hyper-somnie = zu viel Schlaf, obwohl die Nacht lang genug war – fast täglich, mindestens 1 Monat. Vorher die organischen Ursachen ausschließen: Narkolepsie und Schlafapnoe." },
-          "need": 3,
-          "points": [
-            { "k": "müde", "t": "Übermäßige Schlafneigung oder Schlafanfälle am Tag", "d": "oder verlängerter Übergang zum Wachsein (Schlaftrunkenheit)" },
-            { "k": "1 Monat", "t": "Fast täglich über mindestens 1 Monat", "d": "oder wiederkehrend in kürzeren Phasen; deutliche Beeinträchtigung im Alltag" },
-            { "k": "Nacht", "t": "Nicht durch zu wenig Nachtschlaf erklärbar" },
-            { "k": "Narkolepsie", "t": "Abgrenzung Narkolepsie (organisch)", "d": "Schlafattacken plus Kataplexie (plötzlicher Verlust der Muskelspannung, oft beim Lachen oder Erschrecken), Schlaflähmung, Halluzinationen beim Einschlafen" },
-            { "k": "Apnoe", "t": "Abgrenzung Schlafapnoe", "d": "Schnarchen, nächtliche Atemaussetzer, nicht erholsamer Schlaf" }
-          ],
-          "more": "Außerdem an Depression, Substanzen und körperliche Ursachen (z. B. Schilddrüsenunterfunktion) denken. Verdacht auf Narkolepsie oder Schlafapnoe gehört ärztlich abgeklärt (Schlaflabor)."
-        },
-        {
-          "id": "F51-parasomnien", "w": "dd",
-          "q": "Schlafwandeln, Pavor nocturnus, Albtraum – wie unterscheidest du sie?",
-          "mnemo": { "kind": "Merksatz", "text": "„Früh und tief – vergessen. Spät und REM – erinnert.“ Schlafwandeln und Nachtschreck kommen im ersten Drittel der Nacht aus dem Tiefschlaf und werden vergessen. Albträume kommen in der zweiten Nachthälfte aus dem REM-Schlaf und werden erinnert." },
-          "need": 4,
-          "points": [
-            { "k": "F51.3", "t": "Schlafwandeln: Aufstehen und Umhergehen im ersten Drittel der Nacht", "d": "starrer Blick, kaum ansprechbar, schwer zu wecken; danach keine Erinnerung; Verletzungsgefahr" },
-            { "k": "F51.4", "t": "Pavor nocturnus: Panikschrei mit heftiger Angst im ersten Drittel der Nacht", "d": "starke vegetative Erregung (Herzrasen, schnelle Atmung, Schwitzen, weite Pupillen), 1–10 Minuten, kaum zu beruhigen, keine Erinnerung" },
-            { "k": "F51.5", "t": "Albträume: lebhaft erinnerte Angstträume, meist in der zweiten Nachthälfte", "d": "nach dem Aufwachen rasch wach und orientiert" },
-            { "k": "tief", "t": "Schlafwandeln und Pavor: aus dem Tiefschlaf (Non-REM)", "d": "treten oft gemeinsam auf, v. a. bei Kindern; familiär gehäuft" },
-            { "k": "REM", "t": "Albträume: aus dem REM-Schlaf", "d": "bei Erwachsenen an PTBS denken" }
-          ],
-          "more": "Schlafwandeln und Pavor nocturnus verlieren sich bei Kindern meist von selbst. Wichtig: nicht wecken, Umgebung sichern (Treppen, Fenster), Eltern aufklären. Beruhigungsmittel gehören nicht zum Standard."
+            {
+              "k": "6 Wochen",
+              "t": "Wochenbett (F53): Beginn innerhalb von sechs Wochen nach der Geburt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "Beginn innerhalb von sechs Wochen nach der Geburt"
+                }
+              ]
+            },
+            {
+              "k": "beträchtlich",
+              "t": "Insomnie (F51.0): ungenügende Dauer und Qualität des Schlafes über einen beträchtlichen Zeitraum",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "ungenügenden Dauer und Qualität des Schlafes, das über einen beträchtlichen Zeitraum besteht"
+                }
+              ]
+            },
+            {
+              "k": "erstes Drittel",
+              "t": "Schlafwandeln (F51.3) häufig, Pavor nocturnus (F51.4) gewöhnlich während des ersten Drittels des Nachtschlafes",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "häufig während des ersten Drittels des Nachtschlafes"
+                },
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "gewöhnlich während des ersten Drittels des Nachtschlafes"
+                }
+              ]
+            },
+            {
+              "k": "Monate bis Jahre",
+              "t": "Bulimia nervosa (F50.2): häufig frühere Episode einer Anorexia nervosa, Intervall von einigen Monaten bis zu mehreren Jahren",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Häufig lässt sich in der Anamnese eine frühere Episode einer Anorexia nervosa mit einem Intervall von einigen Monaten bis zu mehreren Jahren nachweisen"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "id": "F52", "block": "F5", "code": "F52", "codes": ["F52"], "name": "Nichtorganische sexuelle Funktionsstörungen",
-      "ask": "Erzähl mir etwas zu den sexuellen Funktionsstörungen.",
-      "short": "Die Person kann eine gewünschte sexuelle Beziehung nicht so leben, wie sie möchte – ohne organische Ursache. Gestört sein können Lust, Erregung oder Orgasmus, oder es treten Schmerzen auf.",
-      "cards": [
+      "id": "F50-anorexie",
+      "block": "F5",
+      "code": "F50.0",
+      "codes": [
+        "F50"
+      ],
+      "name": "Anorexia nervosa",
+      "ask": "Erzähl mir etwas zur Anorexia nervosa.",
+      "short": "Absichtlich selbst herbeigeführter oder aufrechterhaltener Gewichtsverlust, verbunden mit der Angst vor einem dicken Körper als tiefverwurzelter überwertiger Idee.",
+      "short_src": [
         {
-          "id": "F52-woran", "w": "woran",
-          "q": "Wann spricht man von einer nichtorganischen sexuellen Funktionsstörung? Nenne die allgemeinen Kriterien.",
-          "mnemo": { "kind": "Merksatz", "text": "„Will, kann aber nicht – oft, seit einem halben Jahr, und der Körper ist gesund.“" },
-          "need": 3,
-          "points": [
-            { "k": "will", "t": "Eine gewünschte sexuelle Beziehung ist nicht so möglich, wie die Person es möchte" },
-            { "k": "oft", "t": "Die Störung tritt häufig auf", "d": "kann gelegentlich fehlen" },
-            { "k": "½ Jahr", "t": "Seit mindestens 6 Monaten", "d": "nach den Forschungskriterien" },
-            { "k": "gesund", "t": "Nicht durch eine körperliche Krankheit, Medikamente oder eine andere psychische Störung erklärt" }
-          ],
-          "more": "Häufig spielen Versagensangst, Beziehungskonflikte, Scham, Stress und belastende sexuelle Erfahrungen eine Rolle. Die Angst vor dem nächsten Versagen hält die Störung aufrecht (Teufelskreis)."
+          "ref": "ICD-10-GM F50.0",
+          "zitat": "durch einen absichtlich selbst herbeigeführten oder aufrechterhaltenen Gewichtsverlust charakterisiert"
         },
         {
-          "id": "F52-formen", "w": "formen",
-          "q": "Welche sexuellen Funktionsstörungen kennt die ICD-10? Ordne sie den Phasen der sexuellen Reaktion zu.",
-          "mnemo": { "kind": "Kernsatz", "text": "Die Störungen folgen dem Ablauf der sexuellen Reaktion: Lust → Erregung → Orgasmus. Dazu kommen die Schmerzstörungen." },
-          "need": 4,
-          "points": [
-            { "k": "Lust", "t": "Lust: Mangel oder Verlust des sexuellen Verlangens (F52.0), sexuelle Aversion (F52.1), gesteigertes Verlangen (F52.7)" },
-            { "k": "Erregung", "t": "Erregung: Versagen genitaler Reaktionen (F52.2)", "d": "Mann: Erektionsstörung · Frau: zu wenig Feuchtwerden (Lubrikation)" },
-            { "k": "Orgasmus", "t": "Orgasmus: Orgasmusstörung (F52.3), Ejaculatio praecox (F52.4)" },
-            { "k": "Schmerz", "t": "Schmerz: Vaginismus (F52.5), Dyspareunie (F52.6)", "d": "Vaginismus: Verkrampfung der Muskulatur um die Scheide, Eindringen unmöglich oder schmerzhaft · Dyspareunie: Schmerzen beim Geschlechtsverkehr" }
-          ],
-          "more": "F52.1 umfasst auch die mangelnde sexuelle Befriedigung: Die körperlichen Reaktionen laufen normal ab, der Orgasmus wird aber ohne Lust erlebt. Ejaculatio praecox: Samenerguss vor oder sehr bald nach Beginn des Verkehrs, sodass keine befriedigende Sexualität möglich ist."
-        },
-        {
-          "id": "F52-dd", "w": "dd",
-          "q": "Was klärst du ab, und was gehört nicht zu den sexuellen Funktionsstörungen?",
-          "mnemo": { "kind": "Checkliste", "text": "Körper? – Medikamente? – Seele? Und: Funktion ist nicht Vorliebe (F65) und nicht Identität (F64)." },
-          "need": 3,
-          "points": [
-            { "k": "Körper", "t": "Organische Ursachen", "d": "Diabetes, Gefäß- und Herzerkrankungen, Hormonstörungen, neurologische Erkrankungen, Operationen – immer ärztlich abklären" },
-            { "k": "Medikamente", "t": "Medikamente und Substanzen", "d": "Antidepressiva (v. a. SSRI), Neuroleptika, Blutdrucksenker, Alkohol, Drogen" },
-            { "k": "Seele", "t": "Andere psychische Störungen", "d": "Libidoverlust bei Depression, Angststörungen, Trauma" },
-            { "k": "F65", "t": "Abgrenzung F65: Störungen der Sexualpräferenz", "d": "z. B. Fetischismus, Exhibitionismus, Pädophilie – auffällig ist dort die Richtung des Begehrens, nicht die Funktion" },
-            { "k": "F64", "t": "Abgrenzung F64: Störungen der Geschlechtsidentität" }
-          ],
-          "more": "Prüfungsfalle: Anorgasmie ist eine Funktionsstörung (F52.3), keine Störung der Sexualpräferenz."
-        },
-        {
-          "id": "F52-hilft", "w": "hilft",
-          "q": "Wie werden sexuelle Funktionsstörungen behandelt?",
-          "mnemo": { "kind": "Kernsatz", "text": "Der eigentliche Gegner ist der Leistungsdruck: darum erst ärztlich abklären und aufklären, dann Geschlechtsverkehr vorübergehend verbieten und Zärtlichkeit ohne Ziel üben – danach gezielte Übungen für die jeweilige Störung." },
-          "need": 3,
-          "points": [
-            { "k": "Arzt", "t": "Körperliche Ursachen ärztlich ausschließen" },
-            { "k": "Info", "t": "Aufklärung und Psychoedukation", "d": "Mythen abbauen, Wissen über die sexuelle Reaktion" },
-            { "k": "Paar", "t": "Paar- und Sexualtherapie nach Masters und Johnson", "d": "anfangs Verbot von Geschlechtsverkehr, um den Leistungsdruck zu nehmen" },
-            { "k": "Sensate Focus", "t": "Sensate Focus (Sensualitätstraining)", "d": "Paar übt in Stufen Berühren und Berührtwerden ohne Leistungsziel" },
-            { "k": "Übung", "t": "Spezielle Übungen", "d": "Ejaculatio praecox: Stop-Start- und Squeeze-Technik · Vaginismus: schrittweise Gewöhnung (Dilatatoren)" }
-          ],
-          "more": "Bei Erektionsstörungen können Medikamente helfen (PDE-5-Hemmer, ärztlich). Konflikte in der Beziehung und Versagensängste gehören mit in die Therapie."
+          "ref": "ICD-10-GM F50.0",
+          "zitat": "die Angst vor einem dicken Körper und einer schlaffen Körperform als eine tiefverwurzelte überwertige Idee besteht"
         }
-      ]
-    },
-    {
-      "id": "F53", "block": "F5", "code": "F53", "codes": ["F53"], "name": "Psychische Störungen im Wochenbett",
-      "ask": "Erzähl mir etwas zu psychischen Störungen nach der Geburt.",
-      "short": "Nach einer Geburt treten psychische Störungen gehäuft auf: vom harmlosen Baby Blues über die behandlungsbedürftige postpartale Depression bis zur Wochenbettpsychose, einem psychiatrischen Notfall.",
+      ],
       "cards": [
         {
-          "id": "F53-formen", "w": "formen",
-          "q": "Welche drei psychischen Krisen nach der Geburt unterscheidest du – wie häufig sind sie, wann beginnen sie?",
-          "mnemo": { "kind": "Zahlenregel", "text": "Je seltener, desto gefährlicher: Blues bei mindestens jeder Zweiten – Depression bei etwa jeder Zehnten – Psychose bei 1–2 von 1000." },
+          "id": "F50-an-woran",
+          "w": "woran",
+          "q": "Wodurch ist die Anorexia nervosa laut ICD-10-GM gekennzeichnet?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Von innen nach außen: überwertige Idee (Angst vor dem dicken Körper) – selbst gesetzte, sehr niedrige Gewichtsschwelle – absichtlicher Gewichtsverlust – Unterernährung mit sekundären körperlichen Folgen. Dazu die Schlüsselsymptome, u. a. die Amenorrhoe."
+          },
+          "need": 3,
           "points": [
-            { "k": "Blues", "t": "Baby Blues („Heultage“): bei etwa 50–80 % der Mütter", "d": "Beginn ca. 3.–5. Tag, dauert Stunden bis wenige Tage; Weinerlichkeit, Stimmungsschwankungen; harmlos, keine Krankheit" },
-            { "k": "Depression", "t": "Postpartale Depression: ca. 10–15 %", "d": "Beginn meist in den ersten Wochen bis Monaten, oft schleichend; behandlungsbedürftig" },
-            { "k": "Psychose", "t": "Wochenbettpsychose: ca. 1–2 von 1000 Geburten", "d": "Beginn meist plötzlich in den ersten 2 Wochen; Notfall" }
-          ],
-          "more": "Alle Häufigkeiten sind Lehrbuchzahlen. Auch Väter können an einer postpartalen Depression erkranken."
-        },
-        {
-          "id": "F53-depression", "w": "woran",
-          "q": "Woran erkennst du eine postpartale Depression, und was ist typisch für sie?",
-          "mnemo": { "kind": "Kernsatz", "text": "Eine Depression, in deren Mitte das Kind steht: zu den üblichen Symptomen kommen Leere gegenüber dem Kind, Schuld als Mutter und quälende Gedanken, ihm zu schaden – die fast nie ausgeführt werden." },
-          "need": 4,
-          "points": [
-            { "k": "Depression", "t": "Symptome einer depressiven Episode", "d": "gedrückte Stimmung, Freudlosigkeit, Antriebsmangel, Schlafstörungen auch wenn das Baby schläft" },
-            { "k": "Leere", "t": "Gefühl, das Kind nicht lieben zu können", "d": "innere Leere, Distanz zum Kind" },
-            { "k": "Schuld", "t": "Schuldgefühle und Versagensängste als Mutter" },
-            { "k": "Gedanken", "t": "Zwangsgedanken, dem Kind etwas anzutun", "d": "werden als fremd und quälend erlebt und fast nie ausgeführt" },
-            { "k": "Suizid", "t": "Suizidgedanken immer abklären" },
-            { "k": "Beginn", "t": "Beginn in den ersten Wochen bis Monaten nach der Geburt", "d": "kann sich aber auch schon in den ersten Tagen, sogar Stunden entwickeln" }
-          ],
-          "more": "Risikofaktoren: frühere Depression, fehlende Unterstützung, belastende Geburt, Partnerschaftskonflikte, Schlafmangel – ein unerwünschtes Kind ist nicht die typische Ursache. Mit Behandlung ist die Prognose meist günstig. Mutter und Kind werden nicht getrennt; stationär möglichst in einer Mutter-Kind-Einheit."
-        },
-        {
-          "id": "F53-psychose", "w": "woran",
-          "q": "Woran erkennst du eine Wochenbettpsychose, und warum ist sie ein Notfall?",
-          "mnemo": { "kind": "Kernsatz", "text": "Plötzlich, psychotisch, gefährlich: in den ersten zwei Wochen Wahn und Verwirrtheit – Lebensgefahr für Mutter und Kind, darum sofort Klinik. Risiko vor allem bei bipolarer Vorgeschichte." },
-          "need": 4,
-          "points": [
-            { "k": "plötzlich", "t": "Akuter Beginn, meist in den ersten 2 Wochen nach der Geburt" },
-            { "k": "psychotisch", "t": "Wahn, Halluzinationen, Verwirrtheit", "d": "oft mit manischer, depressiver oder gemischter Stimmung; z. B. Wahn, das Kind sei vertauscht oder besessen" },
-            { "k": "gefährlich", "t": "Gefahr von Suizid und Kindstötung (Infantizid)" },
-            { "k": "Klinik", "t": "Psychiatrischer Notfall: sofort ärztlich und stationär", "d": "möglichst Mutter-Kind-Einheit; bei Gefahr Unterbringung" },
-            { "k": "bipolar", "t": "Hohes Risiko bei bipolarer Störung in der Vorgeschichte", "d": "ebenso nach einer früheren Wochenbettpsychose" }
+            {
+              "k": "Idee",
+              "t": "Angst vor einem dicken Körper und einer schlaffen Körperform als tiefverwurzelte überwertige Idee",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "die Angst vor einem dicken Körper und einer schlaffen Körperform als eine tiefverwurzelte überwertige Idee besteht"
+                }
+              ]
+            },
+            {
+              "k": "Schwelle",
+              "t": "Die Betroffenen legen für sich selbst eine sehr niedrige Gewichtsschwelle fest",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "die Betroffenen eine sehr niedrige Gewichtsschwelle für sich selbst festlegen"
+                }
+              ]
+            },
+            {
+              "k": "absichtlich",
+              "t": "Absichtlich selbst herbeigeführter oder aufrechterhaltener Gewichtsverlust",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "durch einen absichtlich selbst herbeigeführten oder aufrechterhaltenen Gewichtsverlust charakterisiert"
+                }
+              ]
+            },
+            {
+              "k": "Unterernährung",
+              "t": "Meist Unterernährung unterschiedlichen Schweregrades – sekundär endokrine und metabolische Veränderungen und körperliche Funktionsstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "Es liegt meist Unterernährung unterschiedlichen Schweregrades vor, die sekundär zu endokrinen und metabolischen Veränderungen und zu körperlichen Funktionsstörungen führt"
+                }
+              ]
+            },
+            {
+              "k": "Amenorrhoe",
+              "t": "Zu den Schlüsselsymptomen zählen deutliche Angst vor dem Zu-dick-Sein und die Amenorrhoe",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.1",
+                  "zitat": "die Schlüsselsymptome wie deutliche Angst vor dem zu Dicksein oder die Amenorrhoe"
+                }
+              ]
+            }
           ]
         },
         {
-          "id": "F53-kodierung", "w": "was",
-          "q": "Wann wird F53 kodiert – und darf ein*e Heilpraktiker*in eine postpartale Depression behandeln?",
-          "mnemo": { "kind": "Merksatz", "text": "„F53 ist der Notnagel.“ Erst die eigentliche Störung kodieren (z. B. F32), F53 nur, wenn nichts anderes passt – und nur bei Beginn in den ersten 6 Wochen." },
+          "id": "F50-an-symptome",
+          "w": "woran",
+          "q": "Welche Symptome und Verhaltensweisen gehören zur Anorexia nervosa?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Vier Richtungen: weniger hinein (Nahrungsauswahl), mehr verbrauchen (Aktivität, Sport), wieder heraus (Erbrechen, Abführen), mit Mitteln nachhelfen (Appetitzügler, Diuretika)."
+          },
           "need": 3,
           "points": [
-            { "k": "6 Wochen", "t": "Beginn innerhalb von 6 Wochen nach der Geburt" },
-            { "k": "Notnagel", "t": "Nur wenn die Kriterien keiner anderen Störung erfüllt sind", "d": "meist wird die eigentliche Störung kodiert, z. B. depressive Episode (F32) oder bipolare Störung (F31)" },
-            { "k": "F53.0", "t": "F53.0 leicht: z. B. postpartale Depression ohne nähere Angabe" },
-            { "k": "F53.1", "t": "F53.1 schwer: z. B. Wochenbettpsychose ohne nähere Angabe" },
-            { "k": "HP", "t": "Heilpraktiker*innen dürfen eine postpartale Depression psychotherapeutisch behandeln", "d": "ärztliche Abklärung empfohlen; bei schwerer Depression Antidepressivum (ärztlich); Wochenbettpsychose: sofort Klinik" }
+            {
+              "k": "hinein",
+              "t": "Eingeschränkte Nahrungsauswahl",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "eingeschränkte Nahrungsauswahl"
+                }
+              ]
+            },
+            {
+              "k": "verbrauchen",
+              "t": "Übertriebene körperliche Aktivitäten, z. B. häufiges Joggen und Schwimmen – Sport wird häufig intensiv betrieben",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "übertriebene körperliche Aktivitäten"
+                },
+                {
+                  "ref": "Prüfung Oktober 2020, Frage 7",
+                  "zitat": "Zu den Symptomen der Anorexia nervosa gehören übertriebene körperliche Aktivitäten, wie z.B. häufiges Joggen und Schwimmen",
+                  "wertung": "richtig"
+                },
+                {
+                  "ref": "Prüfung März 2024, Frage 4",
+                  "zitat": "Sport wird häufig intensiv betrieben",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "heraus",
+              "t": "Selbstinduziertes Erbrechen und Abführen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "selbstinduziertes Erbrechen und Abführen"
+                }
+              ]
+            },
+            {
+              "k": "Mittel",
+              "t": "Gebrauch von Appetitzüglern und Diuretika",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "der Gebrauch von Appetitzüglern und Diuretika"
+                }
+              ]
+            }
           ],
-          "more": "Der Baby Blues gilt nicht als psychische Störung und braucht nur Zuwendung, Entlastung und Aufklärung."
+          "more": "Dass Betroffene meist über Kraftlosigkeit und körperliche Erschöpfung klagen, trifft laut Lösungsschlüssel nicht zu.",
+          "more_src": [
+            {
+              "ref": "Prüfung Oktober 2020, Frage 7",
+              "zitat": "Patienten mit Anorexia nervosa klagen meist über Kraftlosigkeit und körperliche Erschöpfung",
+              "wertung": "falsch"
+            }
+          ]
+        },
+        {
+          "id": "F50-an-formen",
+          "w": "formen",
+          "q": "Welche Unterformen der Anorexia nervosa (F50.0-) unterscheidet die ICD-10-GM?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Restriktiv = ohne, aktiv = mit Maßnahmen zur Gewichtsreduktion. Der aktive Typ heißt auch bulimischer Typ."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "restriktiv",
+              "t": "F50.00 restriktiver Typ – ohne Maßnahmen zur Gewichtsreduktion",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.00",
+                  "zitat": "Anorexia nervosa, restriktiver Typ"
+                },
+                {
+                  "ref": "ICD-10-GM F50.00",
+                  "zitat": "Anorexia nervosa, ohne Maßnahmen zur Gewichtsreduktion"
+                }
+              ]
+            },
+            {
+              "k": "aktiv",
+              "t": "F50.01 aktiver Typ – mit Maßnahmen zur Gewichtsreduktion, auch bulimischer Typ",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.01",
+                  "zitat": "Anorexia nervosa, aktiver Typ"
+                },
+                {
+                  "ref": "ICD-10-GM F50.01",
+                  "zitat": "Anorexia nervosa, mit Maßnahmen zur Gewichtsreduktion"
+                },
+                {
+                  "ref": "ICD-10-GM F50.01",
+                  "zitat": "Anorexia nervosa, bulimischer Typ"
+                }
+              ]
+            },
+            {
+              "k": "sonstige",
+              "t": "F50.08 sonstige und nicht näher bezeichnete Anorexia nervosa (Anorexia nervosa o. n. A.)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.08",
+                  "zitat": "Sonstige und nicht näher bezeichnete Anorexia nervosa"
+                },
+                {
+                  "ref": "ICD-10-GM F50.08",
+                  "zitat": "Anorexia nervosa o.n.A."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-atypisch",
+          "w": "dd",
+          "q": "Wann sprichst du von einer atypischen Anorexia nervosa (F50.1)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Atypisch heißt: einige Kriterien ja, das ganze Bild nein – zum Beispiel geht Gewicht verloren, aber ein Schlüsselsymptom fehlt. Ist eine körperliche Krankheit mit Gewichtsverlust bekannt, wird F50.1 nicht vergeben."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "einige",
+              "t": "Einige Kriterien der Anorexia nervosa sind erfüllt, das gesamte klinische Bild rechtfertigt die Diagnose aber nicht",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.1",
+                  "zitat": "Es handelt sich um Störungen, die einige Kriterien der Anorexia nervosa erfüllen, das gesamte klinische Bild rechtfertigt die Diagnose jedoch nicht"
+                }
+              ]
+            },
+            {
+              "k": "fehlt",
+              "t": "Z. B. können Schlüsselsymptome wie deutliche Angst vor dem Zu-dick-Sein oder die Amenorrhoe fehlen – trotz erheblichem Gewichtsverlust und gewichtsreduzierendem Verhalten",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.1",
+                  "zitat": "Zum Beispiel können die Schlüsselsymptome wie deutliche Angst vor dem zu Dicksein oder die Amenorrhoe fehlen, trotz eines erheblichen Gewichtsverlustes und gewichtsreduzierendem Verhalten"
+                }
+              ]
+            },
+            {
+              "k": "körperlich",
+              "t": "Nicht zu stellen bei einer bekannten körperlichen Krankheit mit Gewichtsverlust",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.1",
+                  "zitat": "Die Diagnose ist bei einer bekannten körperlichen Krankheit mit Gewichtsverlust nicht zu stellen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-dd",
+          "w": "dd",
+          "q": "Welche anderen Ursachen des Untergewichts schließt du bei Verdacht auf Anorexia nervosa aus?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Richtungen abklopfen: körperliche Krankheit (Leukämie, Hyperthyreose, Diabetes mellitus), Substanz (Kokainmissbrauch), andere psychische Störung (Zwangserkrankung mit ernährungsbedingten Zwängen)."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Leukämie",
+              "t": "Leukämie",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 6",
+                  "zitat": "Leukämie",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Hyperthyreose",
+              "t": "Hyperthyreose",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 6",
+                  "zitat": "Hyperthyreose",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Diabetes",
+              "t": "Diabetes mellitus",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 6",
+                  "zitat": "Diabetes mellitus",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Kokain",
+              "t": "Kokainmissbrauch",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 6",
+                  "zitat": "Kokainmissbrauch",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Zwang",
+              "t": "Zwangserkrankung mit ernährungsbedingten Zwängen",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 6",
+                  "zitat": "Zwangserkrankung mit ernährungsbedingten Zwängen",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-wen",
+          "w": "wen",
+          "q": "Wen betrifft die Anorexia nervosa – und spielen soziokulturelle Faktoren eine Rolle?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Am häufigsten heranwachsende Mädchen und junge Frauen – aber nicht ausschließlich: Auch heranwachsende Jungen und junge Männer, Kinder vor der Pubertät und Frauen bis zur Menopause können betroffen sein. Gleich häufig sind die Geschlechter nicht."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Mädchen",
+              "t": "Am häufigsten heranwachsende Mädchen und junge Frauen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "Am häufigsten ist die Störung bei heranwachsenden Mädchen und jungen Frauen"
+                }
+              ]
+            },
+            {
+              "k": "auch",
+              "t": "Ebenfalls möglich: heranwachsende Jungen und junge Männer, Kinder vor der Pubertät, Frauen bis zur Menopause",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "heranwachsende Jungen und junge Männer, Kinder vor der Pubertät und Frauen bis zur Menopause können ebenfalls betroffen sein"
+                }
+              ]
+            },
+            {
+              "k": "nicht gleich",
+              "t": "Frauen und Männer sind nicht gleich häufig betroffen",
+              "src": [
+                {
+                  "ref": "Prüfung März 2021, Frage 10",
+                  "zitat": "Anorexia nervosa tritt bei Frauen und Männern gleich häufig auf",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Kultur",
+              "t": "Soziokulturelle Faktoren spielen in der Krankheitsentwicklung eine Rolle",
+              "src": [
+                {
+                  "ref": "Prüfung März 2024, Frage 4",
+                  "zitat": "Soziokulturelle Faktoren spielen keine Rolle in der Krankheitsentwicklung",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-gefahr",
+          "w": "extra",
+          "q": "Wie gefährlich ist die Anorexia nervosa?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Merke den Ernst: eine der psychischen Erkrankungen mit der höchsten Letalität. Der Körper entgleist (Alkalose mit Hypokaliämie, Herzrhythmusstörungen als mögliche Todesursache), dazu kommt das erhöhte Suizidrisiko."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Letalität",
+              "t": "Gehört zu den psychischen Erkrankungen mit der höchsten Letalität",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Die Anorexie gehört zu den psychischen Erkrankungen mit der höchsten Letalität",
+                  "wertung": "richtig"
+                },
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 14",
+                  "zitat": "Anorexia nervosa",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Herz",
+              "t": "Herzrhythmusstörungen sind eine mögliche Todesursache bei der typischen Anorexia nervosa",
+              "src": [
+                {
+                  "ref": "Prüfung März 2024, Frage 4",
+                  "zitat": "Eine mögliche Todesursache bei der typischen Anorexia nervosa sind Herzrhythmusstörungen",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Kalium",
+              "t": "Selbstinduziertes Erbrechen sowie Diuretika-Abusus können zu einer metabolischen Alkalose mit Hypokaliämie führen",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Selbstinduziertes Erbrechen sowie Diuretika-Abusus können zu einer metabolischen Alkalose mit Hypokaliämie führen",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Suizid",
+              "t": "Erhöhtes Suizidrisiko gegenüber der Normalbevölkerung",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2020, Frage 10",
+                  "zitat": "Anorexia nervosa",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-hilft",
+          "w": "hilft",
+          "q": "Worauf musst du bei der Behandlung der Anorexia nervosa achten?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Auch in der Psychotherapie den Körper im Blick: Labor ist notwendig, das Refeeding-Syndrom ist eine potenziell lebensbedrohliche Komplikation der Therapie. Erschwerend: oft wenig Krankheitseinsicht. Antipsychotika sind nicht wirkungslos."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Einsicht",
+              "t": "Oft wenig oder keine Krankheitseinsicht – das erschwert die Therapie",
+              "src": [
+                {
+                  "ref": "Prüfung März 2024, Frage 4",
+                  "zitat": "Die Therapie wird dadurch erschwert, dass oft wenig oder keine Krankheitseinsicht besteht",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Labor",
+              "t": "Labordiagnostik ist auch bei begleitender Psychotherapie notwendig",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Eine Labordiagnostik ist bei Patientinnen und Patienten, die an einer Anorexia nervosa leiden und sich in einer begleitenden Psychotherapie befinden, nicht notwendig",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Refeeding",
+              "t": "Das Refeeding-Syndrom ist eine potenziell lebensbedrohliche Komplikation in der Therapie",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Das Refeeding-Syndrom stellt eine potenziell lebensbedrohliche Komplikation im Rahmen der Therapie einer Anorexia nervosa dar",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Antipsychotika",
+              "t": "Dass Antipsychotika bei Anorexia nervosa keine Wirkung zeigen, trifft nicht zu",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Antipsychotika zeigen bei Patientinnen und Patienten mit Anorexia nervosa keine Wirkung",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "id": "F54", "block": "F5", "code": "F54", "codes": ["F54"], "name": "Psychische Faktoren bei körperlichen Krankheiten",
-      "ask": "Erzähl mir etwas zu F54 – psychischen Faktoren bei körperlichen Krankheiten.",
-      "short": "Eine körperliche Krankheit ist nachweisbar, aber psychische Faktoren wie Stress, Konflikte oder Sorgen beeinflussen deutlich ihren Beginn oder Verlauf (klassische Psychosomatik). Kodiert wird doppelt: F54 plus die körperliche Diagnose.",
+      "id": "F50-bulimie",
+      "block": "F5",
+      "code": "F50.2",
+      "codes": [
+        "F50"
+      ],
+      "name": "Bulimia nervosa",
+      "ask": "Erzähl mir etwas zur Bulimia nervosa.",
+      "short": "Wiederholte Anfälle von Heißhunger und übertriebene Beschäftigung mit der Kontrolle des Körpergewichts – daraus ein Verhaltensmuster von Essanfällen und Erbrechen oder Gebrauch von Abführmitteln.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F50.2",
+          "zitat": "Ein Syndrom, das durch wiederholte Anfälle von Heißhunger und eine übertriebene Beschäftigung mit der Kontrolle des Körpergewichts charakterisiert ist. Dies führt zu einem Verhaltensmuster von Essanfällen und Erbrechen oder Gebrauch von Abführmitteln"
+        }
+      ],
       "cards": [
         {
-          "id": "F54-was", "w": "was",
-          "q": "Was bedeutet F54, und wie wird kodiert?",
-          "mnemo": { "kind": "Kernsatz", "text": "Der körperliche Befund ist echt, die Psyche beeinflusst ihn – darum zwei Codes: F54 plus die körperliche Diagnose." },
+          "id": "F50-bn-woran",
+          "w": "woran",
+          "q": "Wodurch ist die Bulimia nervosa laut ICD-10-GM gekennzeichnet?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zwei Kräfte gegeneinander: Heißhunger auf der einen, Kontrolle des Gewichts auf der anderen Seite – daraus das Muster aus Essanfall und Erbrechen oder Abführmitteln. Die Sorge um Körperform und Gewicht teilt sie mit der Anorexie."
+          },
           "need": 3,
           "points": [
-            { "k": "Befund", "t": "Eine körperliche Krankheit liegt tatsächlich vor", "d": "z. B. Asthma, Neurodermitis, Magengeschwür, Colitis ulcerosa" },
-            { "k": "Psyche", "t": "Psychische Faktoren spielen bei Entstehung oder Verlauf eine wichtige Rolle", "d": "z. B. Stress, emotionale Konflikte, Ängste" },
-            { "k": "leicht", "t": "Die psychischen Beschwerden selbst sind meist leicht und lang anhaltend", "d": "sie rechtfertigen keine andere F-Diagnose" },
-            { "k": "doppelt", "t": "Doppelkodierung", "d": "F54 plus Code der körperlichen Krankheit, z. B. F54 und J45 (Asthma)" }
+            {
+              "k": "Heißhunger",
+              "t": "Wiederholte Anfälle von Heißhunger",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "wiederholte Anfälle von Heißhunger"
+                }
+              ]
+            },
+            {
+              "k": "Kontrolle",
+              "t": "Übertriebene Beschäftigung mit der Kontrolle des Körpergewichts",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "eine übertriebene Beschäftigung mit der Kontrolle des Körpergewichts"
+                }
+              ]
+            },
+            {
+              "k": "Muster",
+              "t": "Daraus ein Verhaltensmuster von Essanfällen und Erbrechen oder Gebrauch von Abführmitteln",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Dies führt zu einem Verhaltensmuster von Essanfällen und Erbrechen oder Gebrauch von Abführmitteln"
+                }
+              ]
+            },
+            {
+              "k": "Sorge",
+              "t": "Viele psychische Merkmale ähneln der Anorexia nervosa, so die übertriebene Sorge um Körperform und Gewicht",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Viele psychische Merkmale dieser Störung ähneln denen der Anorexia nervosa, so die übertriebene Sorge um Körperform und Gewicht"
+                }
+              ]
+            }
           ],
-          "more": "Beispiel Neurodermitis: Kratzen lindert kurz den Juckreiz – das Kratzen wird dadurch negativ verstärkt und nimmt zu (Juckreiz-Kratz-Kreislauf). Spannungskopfschmerz wird nicht hier, sondern neurologisch kodiert."
+          "more": "Unter F50.2 fallen auch Bulimie o. n. A. und Hyperorexia nervosa.",
+          "more_src": [
+            {
+              "ref": "ICD-10-GM F50.2",
+              "zitat": "Bulimie o.n.A."
+            },
+            {
+              "ref": "ICD-10-GM F50.2",
+              "zitat": "Hyperorexia nervosa"
+            }
+          ]
         },
         {
-          "id": "F54-holy", "w": "formen",
-          "q": "Welche Krankheiten zählen zu den klassischen psychosomatischen Erkrankungen („Holy Seven“ nach Alexander)?",
-          "mnemo": { "kind": "Bild", "text": "Einmal von oben nach unten durch den Körper: Schilddrüse – Lunge – Gefäße – Magen – Darm – Gelenke. Und die Haut umhüllt alles." },
+          "id": "F50-bn-vereinbar",
+          "w": "dd",
+          "q": "Was ist mit der Diagnose Bulimia nervosa vereinbar, und was ist nicht charakteristisch?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Normalgewicht spricht nicht dagegen, ein BMI unter 17,5 ist nicht typisch. Der Essanfall darf geplant sein. Hochwürgen mit erneutem Kauen und Schlucken ist nicht charakteristisch."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Normalgewicht",
+              "t": "Ein normales Körpergewicht spricht nicht gegen eine Bulimia nervosa",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 23",
+                  "zitat": "Gegen die bulimische Störung spricht ein normales Körpergewicht",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "BMI",
+              "t": "Der BMI liegt nicht typischerweise unter 17,5 kg/m²",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 24",
+                  "zitat": "Der Body-Mass-Index liegt typischerweise unter 17,5 kg/m2",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "geplant",
+              "t": "Vereinbar ist, wenn jemand den Essanfall nicht überraschend bekommt, sondern plant und gezielt Nahrungsmittel dafür einkauft",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 23",
+                  "zitat": "Es ist mit der Diagnose Bulimia nervosa vereinbar, wenn jemand seinen Essanfall nicht überraschend bekommt, sondern plant und gezielt Nahrungsmittel für den Essanfall einkauft",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Hochwürgen",
+              "t": "Nicht charakteristisch: wiederholtes Hochwürgen der Nahrung mit nochmaligem Kauen und Schlucken",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 23",
+                  "zitat": "Charakteristisch ist das wiederholte Hochwürgen der Nahrung mit nochmaligem Kauen und Schlucken",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Mittel",
+              "t": "Teilweise Missbrauch von Abführmitteln, Schilddrüsenpräparaten oder Diuretika",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 24",
+                  "zitat": "Die Betroffenen betreiben teilweise einen Missbrauch von Abführmitteln, Schilddrüsenpräparaten oder Diuretika",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-bn-koerper",
+          "w": "woran",
+          "q": "Welche Befunde stützen den Verdacht auf Bulimia nervosa mit Erbrechen, und welche körperlichen Folgen kann sie haben?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zwei Orte prüfen: Mund (Speicheldrüsenschwellung, Zahnschäden) und Blut (Elektrolytstörungen, Alkalose mit Hypokaliämie) – auch bei Jugendlichen."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Speicheldrüsen",
+              "t": "Speicheldrüsenschwellung stützt den Verdacht auf Bulimie mit selbstinduziertem Erbrechen",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 6",
+                  "zitat": "Speicheldrüsenschwellung",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Zähne",
+              "t": "Zahnschäden stützen den Verdacht",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 6",
+                  "zitat": "Zahnschäden",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Elektrolyte",
+              "t": "Wiederholtes Erbrechen kann zu Elektrolytstörungen und körperlichen Komplikationen führen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Wiederholtes Erbrechen kann zu Elektrolytstörungen und körperlichen Komplikationen führen"
+                }
+              ]
+            },
+            {
+              "k": "Kalium",
+              "t": "Selbstinduziertes Erbrechen sowie Diuretika-Abusus können zu einer metabolischen Alkalose mit Hypokaliämie führen",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2025, Frage 9",
+                  "zitat": "Selbstinduziertes Erbrechen sowie Diuretika-Abusus können zu einer metabolischen Alkalose mit Hypokaliämie führen",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Jugendliche",
+              "t": "Auch bei Jugendlichen mit Bulimia nervosa können Elektrolytstörungen auftreten",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 23",
+                  "zitat": "Bei Jugendlichen mit Bulimia nervosa treten keine Elektrolytstörungen auf",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-bn-wen",
+          "w": "wen",
+          "q": "Was findet sich bei der Bulimia nervosa häufig in der Vorgeschichte und als Begleitsymptom – und sind beide Geschlechter gleich häufig betroffen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Blick zurück und zur Seite: davor oft eine Anorexie (Monate bis Jahre), daneben oft depressive Symptome. Gleich verteilt auf die Geschlechter ist sie nicht."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Anorexie davor",
+              "t": "Häufig frühere Episode einer Anorexia nervosa, Intervall von einigen Monaten bis zu mehreren Jahren",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Häufig lässt sich in der Anamnese eine frühere Episode einer Anorexia nervosa mit einem Intervall von einigen Monaten bis zu mehreren Jahren nachweisen"
+                },
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 24",
+                  "zitat": "In der Vorgeschichte lässt sich häufig eine Episode einer Anorexia nervosa nachweisen",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "depressiv",
+              "t": "Häufig depressive Symptome",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 24",
+                  "zitat": "Die Betroffenen zeigen häufig depressive Symptome",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "nicht gleich",
+              "t": "Frauen und Männer sind nicht etwa gleich häufig betroffen",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2021, Frage 24",
+                  "zitat": "Frauen und Männer sind etwa gleich häufig betroffen",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-bn-hilft",
+          "w": "hilft",
+          "q": "Welche Psychotherapie ist bei Bulimia nervosa die Therapie der ersten Wahl?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Bei Bulimie zuerst an KVT denken – als wirksam erwiesen und Therapie der ersten Wahl."
+          },
+          "need": 1,
+          "points": [
+            {
+              "k": "KVT",
+              "t": "Kognitive Verhaltenstherapie (KVT) ist die Therapie der ersten Wahl",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2022, Frage 23",
+                  "zitat": "Kognitive Verhaltenstherapie (KVT) ist die Therapie der ersten Wahl",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "wirksam",
+              "t": "Die KVT hat sich bei der Bulimia nervosa als wirksam erwiesen",
+              "src": [
+                {
+                  "ref": "Prüfung März 2021, Frage 10",
+                  "zitat": "Bei der Bulimia nervosa hat sich die kognitive Verhaltenstherapie (KVT) als wirksam erwiesen",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-bn-atypisch",
+          "w": "dd",
+          "q": "Wann sprichst du von einer atypischen Bulimia nervosa (F50.3)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Einige Kriterien ja, das ganze Bild nein – zum Beispiel ohne signifikante Gewichtsveränderung oder ohne die typische Sorge um Körperform und Gewicht."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "einige",
+              "t": "Einige Kriterien der Bulimia nervosa sind erfüllt, das gesamte klinische Bild rechtfertigt die Diagnose aber nicht",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.3",
+                  "zitat": "Es handelt sich um Störungen, die einige Kriterien der Bulimia nervosa erfüllen, das gesamte klinische Bild rechtfertigt die Diagnose jedoch nicht"
+                }
+              ]
+            },
+            {
+              "k": "Gewicht",
+              "t": "Z. B. wiederholte Essanfälle und übermäßiger Gebrauch von Abführmitteln ohne signifikante Gewichtsveränderungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.3",
+                  "zitat": "Zum Beispiel können wiederholte Essanfälle und übermäßiger Gebrauch von Abführmitteln auftreten ohne signifikante Gewichtsveränderungen"
+                }
+              ]
+            },
+            {
+              "k": "Sorge",
+              "t": "Oder es fehlt die typische übertriebene Sorge um Körperform und Gewicht",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.3",
+                  "zitat": "oder es fehlt die typische übertriebene Sorge um Körperform und Gewicht"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F50-binge",
+      "block": "F5",
+      "code": "F50",
+      "codes": [
+        "F50"
+      ],
+      "name": "Binge-Eating-Störung",
+      "ask": "Was weißt du über die Binge-Eating-Störung?",
+      "short": "Kontrollverlust über die Nahrungsmenge während eines Essanfalls, Schuldgefühle danach und Neigung zu Übergewicht; gewichtsregulierende Maßnahmen wie Erbrechen sind nicht charakteristisch.",
+      "short_src": [
+        {
+          "ref": "Prüfung März 2025, Frage 9",
+          "zitat": "Kontrollverlust über die Nahrungsmenge während eines Essanfalls",
+          "wertung": "richtig"
+        },
+        {
+          "ref": "Prüfung März 2025, Frage 9",
+          "zitat": "Schuldgefühle nach dem übermäßigen Essen",
+          "wertung": "richtig"
+        },
+        {
+          "ref": "Prüfung März 2025, Frage 9",
+          "zitat": "Neigung zu Übergewicht",
+          "wertung": "richtig"
+        },
+        {
+          "ref": "Prüfung Oktober 2020, Frage 7",
+          "zitat": "Charakteristisch für die Binge-Eating-Störung (BES) sind gewichtsregulierende Maßnahmen wie z.B. Erbrechen",
+          "wertung": "falsch"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F50-bes-woran",
+          "w": "woran",
+          "q": "Welche Kriterien sprechen für eine Binge-Eating-Störung?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Ablauf eines Essanfalls: währenddessen Kontrollverlust über die Menge, danach Schuldgefühle – dazu eine Neigung zu Übergewicht."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Kontrollverlust",
+              "t": "Kontrollverlust über die Nahrungsmenge während eines Essanfalls",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 9",
+                  "zitat": "Kontrollverlust über die Nahrungsmenge während eines Essanfalls",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Schuld",
+              "t": "Schuldgefühle nach dem übermäßigen Essen",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 9",
+                  "zitat": "Schuldgefühle nach dem übermäßigen Essen",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Übergewicht",
+              "t": "Neigung zu Übergewicht",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 9",
+                  "zitat": "Neigung zu Übergewicht",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-bes-nicht",
+          "w": "dd",
+          "q": "Was ist für die Binge-Eating-Störung nicht typisch?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Dreimal kein Kriterium: Gegensteuern (etwa Erbrechen), Essen mit Genuss, häufige sehr kleine Mahlzeiten."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Gegensteuern",
+              "t": "Gewichtsregulierende Maßnahmen wie Erbrechen sind nicht charakteristisch bzw. nicht typisch",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2020, Frage 7",
+                  "zitat": "Charakteristisch für die Binge-Eating-Störung (BES) sind gewichtsregulierende Maßnahmen wie z.B. Erbrechen",
+                  "wertung": "falsch"
+                },
+                {
+                  "ref": "Prüfung März 2025, Frage 9",
+                  "zitat": "Typischerweise Einsatz von gewichtsregulierenden Maßnahmen",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Genuss",
+              "t": "Essen mit Genuss spricht nicht für eine Binge-Eating-Störung",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 9",
+                  "zitat": "Essen mit Genuss",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "kleine Mahlzeiten",
+              "t": "Der häufige Verzehr sehr kleiner Mahlzeiten ist nicht typisch",
+              "src": [
+                {
+                  "ref": "Prüfung März 2021, Frage 10",
+                  "zitat": "Für die Binge-Eating Störung (BSE) ist der häufige Verzehr sehr kleiner Mahlzeiten typisch",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F50-essstoerungen",
+      "block": "F5",
+      "code": "F50",
+      "codes": [
+        "F50"
+      ],
+      "name": "Essstörungen: Gliederung und Abgrenzung",
+      "ask": "Wie ist F50 gegliedert, und was gehört nicht dazu?",
+      "short": "Zu F50 gehören Anorexia nervosa, Bulimia nervosa, Essattacken und Erbrechen bei anderen psychischen Störungen sowie sonstige Essstörungen.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F50.0",
+          "zitat": "Anorexia nervosa"
+        },
+        {
+          "ref": "ICD-10-GM F50.2",
+          "zitat": "Bulimia nervosa"
+        },
+        {
+          "ref": "ICD-10-GM F50.4",
+          "zitat": "Essattacken bei anderen psychischen Störungen"
+        },
+        {
+          "ref": "ICD-10-GM F50.5",
+          "zitat": "Erbrechen bei anderen psychischen Störungen"
+        },
+        {
+          "ref": "ICD-10-GM F50.8",
+          "zitat": "Sonstige Essstörungen"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F50-gliederung",
+          "w": "gliederung",
+          "q": "Wie ist F50 (Essstörungen) gegliedert?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zuerst paarweise: das typische Bild, dann die atypische Form (Anorexie .0/.1, Bulimie .2/.3). Dann zwei Symptome bei anderen psychischen Störungen (Essattacken .4, Erbrechen .5), zuletzt Sonstige und nicht näher bezeichnet (.8/.9)."
+          },
+          "need": 4,
+          "points": [
+            {
+              "k": ".0/.1",
+              "t": "Anorexia nervosa / atypische Anorexia nervosa",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "Anorexia nervosa"
+                },
+                {
+                  "ref": "ICD-10-GM F50.1",
+                  "zitat": "Atypische Anorexia nervosa"
+                }
+              ]
+            },
+            {
+              "k": ".2/.3",
+              "t": "Bulimia nervosa / atypische Bulimia nervosa",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.2",
+                  "zitat": "Bulimia nervosa"
+                },
+                {
+                  "ref": "ICD-10-GM F50.3",
+                  "zitat": "Atypische Bulimia nervosa"
+                }
+              ]
+            },
+            {
+              "k": ".4",
+              "t": "Essattacken bei anderen psychischen Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.4",
+                  "zitat": "Essattacken bei anderen psychischen Störungen"
+                }
+              ]
+            },
+            {
+              "k": ".5",
+              "t": "Erbrechen bei anderen psychischen Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "Erbrechen bei anderen psychischen Störungen"
+                }
+              ]
+            },
+            {
+              "k": ".8/.9",
+              "t": "Sonstige Essstörungen / Essstörung, nicht näher bezeichnet",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.8",
+                  "zitat": "Sonstige Essstörungen"
+                },
+                {
+                  "ref": "ICD-10-GM F50.9",
+                  "zitat": "Essstörung, nicht näher bezeichnet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-4",
+          "w": "was",
+          "q": "Was kodierst du unter F50.4 (Essattacken bei anderen psychischen Störungen)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Erst die Belastung (Trauerfall, Unfall, Geburt), dann das übermäßige Essen. Übergewicht allein ist kein F50.4."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Reaktion",
+              "t": "Übermäßiges Essen als Reaktion auf belastende Ereignisse",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.4",
+                  "zitat": "Übermäßiges Essen als Reaktion auf belastende Ereignisse"
+                }
+              ]
+            },
+            {
+              "k": "Beispiele",
+              "t": "Etwa Trauerfälle, Unfälle und Geburt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.4",
+                  "zitat": "wie etwa Trauerfälle, Unfälle und Geburt"
+                }
+              ]
+            },
+            {
+              "k": "psychogen",
+              "t": "Eingeschlossen: psychogene Essattacken",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.4",
+                  "zitat": "Psychogene Essattacken"
+                }
+              ]
+            },
+            {
+              "k": "Übergewicht",
+              "t": "Ausgeschlossen: Übergewicht (E66.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.4",
+                  "zitat": "ÜbergewichtE66.-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-5",
+          "w": "was",
+          "q": "Was kodierst du unter F50.5 (Erbrechen bei anderen psychischen Störungen)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Erbrechen mit seelischem Hintergrund – bei dissoziativen Störungen, bei Hypochondrie und in der Schwangerschaft, wenn hauptsächlich emotionale Faktoren es verursachen. Erbrechen o. n. A. und Übelkeit sind R11."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "F44/F45.2",
+              "t": "Wiederholtes Erbrechen bei dissoziativen Störungen (F44.-) und Hypochondrie (F45.2)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "Wiederholtes Erbrechen bei dissoziativen Störungen F44.- und Hypochondrie F45.2"
+                }
+              ]
+            },
+            {
+              "k": "Schwangerschaft",
+              "t": "Zusätzlich zu O21.- (übermäßiges Erbrechen in der Schwangerschaft) verwendbar, wenn hauptsächlich emotionale Faktoren wiederholte Übelkeit und Erbrechen verursachen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "Diese Subkategorie kann zusätzlich zu O21.- (übermäßiges Erbrechen in der Schwangerschaft) verwendet werden, wenn hauptsächlich emotionale Faktoren wiederholte Übelkeit und Erbrechen verursachen"
+                }
+              ]
+            },
+            {
+              "k": "psychogen",
+              "t": "Eingeschlossen: psychogenes Erbrechen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "Psychogenes Erbrechen"
+                }
+              ]
+            },
+            {
+              "k": "R11",
+              "t": "Ausgeschlossen: Erbrechen o. n. A. und Übelkeit (R11)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "Erbrechen o.n.A.R11"
+                },
+                {
+                  "ref": "ICD-10-GM F50.5",
+                  "zitat": "ÜbelkeitR11"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-8",
+          "w": "was",
+          "q": "Was gehört zu den sonstigen Essstörungen (F50.8)?",
+          "mnemo": {
+            "kind": "Wortherkunft",
+            "text": "Pica = Elster (lateinisch): Verzehrt wird Ungenießbares oder nicht Essbares. Erwachsene F50.8, Kinder F98.3. Dazu der psychogene Appetitverlust."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Pica",
+              "t": "Pica bei Erwachsenen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.8",
+                  "zitat": "Pica bei Erwachsenen"
+                }
+              ]
+            },
+            {
+              "k": "Elster",
+              "t": "Bei Pica (lateinisch pica = Elster) werden ungenießbare oder nicht essbare Substanzen verzehrt",
+              "src": [
+                {
+                  "ref": "Prüfung März 2021, Frage 10",
+                  "zitat": "Bei Pica-Syndrom (nach lateinisch pica = Elster) werden ungenießbare oder nicht essbare Substanzen verzehrt",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Kinder",
+              "t": "Pica im Kindesalter gehört nicht hierher, sondern zu F98.3",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.8",
+                  "zitat": "Pica im KindesalterF98.3"
+                }
+              ]
+            },
+            {
+              "k": "Appetit",
+              "t": "Psychogener Appetitverlust",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.8",
+                  "zitat": "Psychogener Appetitverlust"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-dd",
+          "w": "dd",
+          "q": "Was ist aus F50 ausgeschlossen bzw. zählt nicht zu den Essstörungen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Viermal draußen: die R63-Codes (Anorexia o. n. A., Polyphagie, Fütterschwierigkeiten), die Fütterstörung im Kindesalter (F98.2), der bloße Appetitverlust – und die körperdysmorphe Störung, die nicht zu den Essstörungen zählt."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "R63",
+              "t": "Anorexia o. n. A. (R63.0), Polyphagie (R63.2), Fütterschwierigkeiten und Betreuungsfehler (R63.3)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50",
+                  "zitat": "Anorexia o.n.A.R63.0"
+                },
+                {
+                  "ref": "ICD-10-GM F50",
+                  "zitat": "PolyphagieR63.2"
+                },
+                {
+                  "ref": "ICD-10-GM F50",
+                  "zitat": "Fütterschwierigkeiten und BetreuungsfehlerR63.3"
+                }
+              ]
+            },
+            {
+              "k": "F98.2",
+              "t": "Fütterstörung im Kleinkind- und Kindesalter (F98.2)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50",
+                  "zitat": "Fütterstörung im Kleinkind- und KindesalterF98.2"
+                }
+              ]
+            },
+            {
+              "k": "Appetit",
+              "t": "Appetitverlust (R63.0) ist aus der Anorexia nervosa ausgeschlossen; psychogener Appetitverlust gehört zu F50.8",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "AppetitverlustR63.0"
+                },
+                {
+                  "ref": "ICD-10-GM F50.0",
+                  "zitat": "Psychogener AppetitverlustF50.8"
+                }
+              ]
+            },
+            {
+              "k": "Dysmorphophobie",
+              "t": "Die körperdysmorphe (dysmorphophobische) Störung wird nicht zu den Essstörungen gezählt",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 23",
+                  "zitat": "Die dysmorphophobische Störung, auch körperdysmorphe Störung wird zu den Essstörungen gezählt",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F51-schlaf",
+      "block": "F5",
+      "code": "F51",
+      "codes": [
+        "F51"
+      ],
+      "name": "Nichtorganische Schlafstörungen: Grundsätze und Gliederung",
+      "ask": "Was umfasst F51, und wie ist es gegliedert?",
+      "short": "F51 umfasst nur Schlafstörungen, bei denen emotionale Ursachen als primärer Faktor aufgefasst werden und die nicht durch anderenorts klassifizierte körperliche Störungen verursacht werden.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F51",
+          "zitat": "Diese Kategorie umfasst nur Schlafstörungen, bei denen emotionale Ursachen als primärer Faktor aufgefasst werden, und die nicht durch anderenorts klassifizierte körperliche Störungen verursacht werden"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F51-was",
+          "w": "was",
+          "q": "Welche Schlafstörungen gehören unter F51, und wann kodierst du sie als eigenständiges Zustandsbild?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Erst fragen: Ist die Schlafstörung nur Symptom? F51 gilt nur, wenn emotionale Ursachen der primäre Faktor sind und keine anderenorts klassifizierte körperliche Störung sie verursacht. Ist sie eine der Hauptbeschwerden und eigenständig, kodierst du sie zusammen mit den dazugehörenden Diagnosen."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "emotional",
+              "t": "Nur Schlafstörungen mit emotionalen Ursachen als primärem Faktor",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "nur Schlafstörungen, bei denen emotionale Ursachen als primärer Faktor aufgefasst werden"
+                }
+              ]
+            },
+            {
+              "k": "nicht körperlich",
+              "t": "Nicht durch anderenorts klassifizierte körperliche Störungen verursacht – organische Schlafstörungen gehören zu G47.-",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "die nicht durch anderenorts klassifizierte körperliche Störungen verursacht werden"
+                },
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "Schlafstörungen (organisch)G47.-"
+                }
+              ]
+            },
+            {
+              "k": "Symptom",
+              "t": "In vielen Fällen ist eine Schlafstörung Symptom einer anderen psychischen oder körperlichen Krankheit",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "In vielen Fällen ist eine Schlafstörung Symptom einer anderen psychischen oder körperlichen Krankheit"
+                }
+              ]
+            },
+            {
+              "k": "entscheiden",
+              "t": "Ob eigenständig oder Merkmal einer anderen Krankheit, entscheiden klinisches Erscheinungsbild, Verlauf sowie therapeutische Erwägungen und Prioritäten zum Zeitpunkt der Konsultation",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "sollte auf der Basis des klinischen Erscheinungsbildes, des Verlaufs sowie aufgrund therapeutischer Erwägungen und Prioritäten zum Zeitpunkt der Konsultation entschieden werden"
+                }
+              ]
+            },
+            {
+              "k": "zusammen",
+              "t": "Ist sie eine der Hauptbeschwerden und eigenständig, wird F51 gemeinsam mit den dazugehörenden Diagnosen kodiert",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51",
+                  "zitat": "Wenn die Schlafstörung eine der Hauptbeschwerden darstellt und als eigenständiges Zustandsbild aufgefasst wird, dann soll diese Kodierung gemeinsam mit dazugehörenden Diagnosen verwendet werden"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-gliederung",
+          "w": "gliederung",
+          "q": "Welche nichtorganischen Schlafstörungen unterscheidet F51?",
+          "mnemo": {
+            "kind": "Wortherkunft",
+            "text": "In-somnie = zu wenig Schlaf (.0), Hyper-somnie = zu viel (.1), Rhythmus verschoben (.2); dann Ereignisse in der Nacht: Schlafwandeln (.3), Pavor nocturnus = nächtlicher Schrecken (.4), Albträume (.5)."
+          },
           "need": 5,
           "points": [
-            { "k": "Schilddrüse", "t": "Schilddrüsenüberfunktion (Hyperthyreose)" },
-            { "k": "Lunge", "t": "Asthma bronchiale" },
-            { "k": "Gefäße", "t": "Essenzielle Hypertonie", "d": "Bluthochdruck ohne erkennbare körperliche Ursache" },
-            { "k": "Magen", "t": "Zwölffingerdarmgeschwür (Ulcus duodeni)", "d": "bzw. Magengeschwür" },
-            { "k": "Darm", "t": "Colitis ulcerosa" },
-            { "k": "Gelenke", "t": "Rheumatoide Arthritis" },
-            { "k": "Haut", "t": "Neurodermitis" }
-          ],
-          "more": "Franz Alexander beschrieb diese sieben Krankheiten Mitte des 20. Jahrhunderts als „psychosomatisch“. Heute gilt: Psychische Faktoren beeinflussen Verlauf und Schübe, sind aber nicht die alleinige Ursache."
-        },
-        {
-          "id": "F54-dd", "w": "dd",
-          "q": "Wie grenzt du F54 von somatoformen, dissoziativen und artifiziellen Störungen ab?",
-          "mnemo": { "kind": "Merksatz", "text": "„F54: Befund da, die Seele gießt nach. F45: Beschwerden da, Befund fehlt. F44: Funktion fällt aus, Befund fehlt. F68.1: Befund selbst gemacht.“" },
-          "need": 3,
-          "points": [
-            { "k": "F54", "t": "F54: Körperliche Krankheit nachweisbar, psychische Faktoren beeinflussen sie" },
-            { "k": "F45", "t": "Somatoforme Störung (F45): Beschwerden ohne ausreichenden organischen Befund", "d": "wiederholte Forderung nach Untersuchungen trotz unauffälliger Befunde" },
-            { "k": "F44", "t": "Dissoziative (Konversions-)Störung (F44): Körperfunktion fällt ohne organische Ursache aus", "d": "z. B. Lähmung, Krampfanfall, Gefühlsstörung" },
-            { "k": "F68.1", "t": "Artifizielle Störung (F68.1): Symptome werden absichtlich erzeugt oder vorgetäuscht", "d": "z. B. Münchhausen-Syndrom" }
+            {
+              "k": ".0",
+              "t": "Nichtorganische Insomnie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Nichtorganische Insomnie"
+                }
+              ]
+            },
+            {
+              "k": ".1",
+              "t": "Nichtorganische Hypersomnie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "Nichtorganische Hypersomnie"
+                }
+              ]
+            },
+            {
+              "k": ".2",
+              "t": "Nichtorganische Störung des Schlaf-Wach-Rhythmus",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Nichtorganische Störung des Schlaf-Wach-Rhythmus"
+                }
+              ]
+            },
+            {
+              "k": ".3",
+              "t": "Schlafwandeln [Somnambulismus]",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "Schlafwandeln [Somnambulismus]"
+                }
+              ]
+            },
+            {
+              "k": ".4",
+              "t": "Pavor nocturnus",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Pavor nocturnus"
+                }
+              ]
+            },
+            {
+              "k": ".5",
+              "t": "Albträume [Angstträume]",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Albträume [Angstträume]"
+                }
+              ]
+            },
+            {
+              "k": ".8/.9",
+              "t": "Sonstige / nicht näher bezeichnete nichtorganische Schlafstörung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.8",
+                  "zitat": "Sonstige nichtorganische Schlafstörungen"
+                },
+                {
+                  "ref": "ICD-10-GM F51.9",
+                  "zitat": "Nichtorganische Schlafstörung, nicht näher bezeichnet"
+                },
+                {
+                  "ref": "ICD-10-GM F51.9",
+                  "zitat": "Emotional bedingte Schlafstörung o.n.A."
+                }
+              ],
+              "d": "F51.9 schließt die emotional bedingte Schlafstörung o. n. A. ein"
+            }
           ]
         }
       ]
     },
     {
-      "id": "F55", "block": "F5", "code": "F55/F59", "codes": ["F55", "F59"], "name": "Schädlicher Gebrauch nicht abhängig machender Substanzen",
-      "ask": "Erzähl mir etwas zu F55 – Missbrauch von Mitteln, die nicht abhängig machen.",
-      "short": "Wiederholter, schädlicher Gebrauch von Mitteln ohne Abhängigkeitspotenzial wie Abführmittel, Schmerzmittel, Vitamine oder Hormone – oft mit starkem Drang, aber ohne Abhängigkeits- oder Entzugssyndrom. F59 ist die Restkategorie des Blocks.",
+      "id": "F51-insomnie",
+      "block": "F5",
+      "code": "F51.0",
+      "codes": [
+        "F51"
+      ],
+      "name": "Nichtorganische Insomnie",
+      "ask": "Erzähl mir etwas zur nichtorganischen Insomnie.",
+      "short": "Ungenügende Dauer und Qualität des Schlafes über einen beträchtlichen Zeitraum, mit Einschlafstörungen, Durchschlafstörungen und frühmorgendlichem Erwachen.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F51.0",
+          "zitat": "Insomnie ist ein Zustandsbild mit einer ungenügenden Dauer und Qualität des Schlafes, das über einen beträchtlichen Zeitraum besteht und Einschlafstörungen, Durchschlafstörungen und frühmorgendliches Erwachen einschließt"
+        }
+      ],
       "cards": [
         {
-          "id": "F55-was", "w": "was",
-          "q": "Was kennzeichnet F55 – und wie unterscheidet es sich von einer Sucht (F1)?",
-          "mnemo": { "kind": "Merksatz", "text": "„Kein Rausch, keine Sucht – aber Drang und Schaden.“" },
-          "need": 3,
-          "points": [
-            { "k": "kein Rausch", "t": "Substanzen ohne Abhängigkeitspotenzial", "d": "keine psychotrope Rauschwirkung wie bei F1" },
-            { "k": "Drang", "t": "Oft starker Drang zur Einnahme, aber kein Abhängigkeits- oder Entzugssyndrom", "d": "Versuche, die Einnahme zu stoppen, stoßen oft auf Widerstand" },
-            { "k": "Schaden", "t": "Körperliche Schäden durch übermäßige Einnahme", "d": "z. B. Kaliummangel durch Abführmittel, Nierenschäden und Dauerkopfschmerz durch Schmerzmittel" },
-            { "k": "Arzt", "t": "Häufig unnötige Arztkontakte", "d": "die Mittel wurden oft zunächst ärztlich verordnet oder empfohlen" }
-          ],
-          "more": "F59 ist die Restkategorie für nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen (z. B. psychogene körperliche Funktionsstörung ohne nähere Angabe)."
-        },
-        {
-          "id": "F55-formen", "w": "formen",
-          "q": "Welche Mittel fallen unter F55?",
-          "mnemo": { "kind": "Kernsatz", "text": "Alles aus der Apotheke, was nicht berauscht – nach Zweck sortiert: Stimmung (Antidepressiva), Verdauung (Abführmittel, Magenmittel), Schmerz, Aufbau (Vitamine, Hormone) und Natur (Pflanzen)." },
+          "id": "F51-in-woran",
+          "w": "woran",
+          "q": "Wie definiert die ICD-10-GM die nichtorganische Insomnie?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Stellen, an denen die Nacht kippt – am Anfang (Einschlafen), in der Mitte (Durchschlafen), am Ende (frühmorgendliches Erwachen). Zu kurz und zu schlecht, über einen beträchtlichen Zeitraum."
+          },
           "need": 4,
           "points": [
-            { "k": "AD", "t": "Antidepressiva", "d": "machen nicht abhängig – übermäßiger Gebrauch ist trotzdem möglich" },
-            { "k": "Abführ", "t": "Abführmittel (Laxanzien)", "d": "häufig bei Essstörungen; Folgen: Kaliummangel, träger Darm" },
-            { "k": "Schmerz", "t": "Schmerzmittel ohne Rauschwirkung", "d": "z. B. Acetylsalicylsäure, Paracetamol; Folgen: Nieren- und Leberschäden, Kopfschmerz durch Schmerzmittel" },
-            { "k": "Magen", "t": "Magensäurebinder (Antazida)" },
-            { "k": "Vitamine", "t": "Vitamine" },
-            { "k": "Hormone", "t": "Steroide und Hormone", "d": "z. B. Anabolika zum Muskelaufbau, Kortison" },
-            { "k": "Kräuter", "t": "Pflanzen und Naturheilmittel" }
+            {
+              "k": "Einschlafen",
+              "t": "Einschlafstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Einschlafstörungen, Durchschlafstörungen und frühmorgendliches Erwachen einschließt"
+                }
+              ]
+            },
+            {
+              "k": "Durchschlafen",
+              "t": "Durchschlafstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Einschlafstörungen, Durchschlafstörungen und frühmorgendliches Erwachen einschließt"
+                }
+              ]
+            },
+            {
+              "k": "früh wach",
+              "t": "Frühmorgendliches Erwachen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Einschlafstörungen, Durchschlafstörungen und frühmorgendliches Erwachen einschließt"
+                }
+              ]
+            },
+            {
+              "k": "kurz + schlecht",
+              "t": "Ungenügende Dauer und Qualität des Schlafes",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "ungenügenden Dauer und Qualität des Schlafes"
+                }
+              ]
+            },
+            {
+              "k": "Zeitraum",
+              "t": "Über einen beträchtlichen Zeitraum",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "das über einen beträchtlichen Zeitraum besteht"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-in-dd",
+          "w": "dd",
+          "q": "Wann kodierst du die nichtorganische Insomnie zusätzlich – und was ist ausgeschlossen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Schlaflosigkeit begleitet viele Störungen – zusätzlich kodiert wird sie nur, wenn sie das klinische Bild beherrscht; organisch bedingt ist sie G47.0."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "beherrscht",
+              "t": "Insomnie ist ein häufiges Symptom vieler psychischer und somatischer Störungen – nur zusätzlich klassifizieren, wenn sie das klinische Bild beherrscht",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Insomnie ist ein häufiges Symptom vieler psychischer und somatischer Störungen und soll daher nur zusätzlich klassifiziert werden, wenn sie das klinische Bild beherrscht"
+                }
+              ]
+            },
+            {
+              "k": "organisch",
+              "t": "Ausgeschlossen: organische Insomnie (G47.0)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.0",
+                  "zitat": "Insomnie (organisch)G47.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-in-hilft",
+          "w": "hilft",
+          "q": "Was empfiehlst du zur Schlafhygiene bei Einschlafstörungen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Der Tag setzt den Takt: morgens immer zur gleichen Zeit aufstehen, egal wie kurz die Nacht war – und mittags nicht schlafen."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Weckzeit",
+              "t": "Immer zur gleichen Zeit morgens aufstehen, unabhängig von der Dauer des Nachtschlafes",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 28",
+                  "zitat": "Immer zur gleichen Zeit morgens aufstehen, unabhängig von der Dauer des Nachtschlafes",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Mittag",
+              "t": "Keinen Mittagsschlaf halten",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 28",
+                  "zitat": "Keinen Mittagsschlaf halten",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-in-nicht",
+          "w": "hilft",
+          "q": "Was empfiehlst du zur Schlafhygiene bei Einschlafstörungen nicht?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei gut gemeinte Fehler: sich vor dem Schlafen müde trainieren, die Uhr im Blick behalten, im Schlafzimmer ausharren, obwohl man nicht müde ist."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Sport",
+              "t": "Nicht empfohlen: eine Stunde vor dem Schlafengehen mindestens 20 Minuten Sport mit einer Pulsfrequenz von mindestens 130 pro Minute",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 28",
+                  "zitat": "Eine Stunde vor dem Schlafengehen mindestens 20 Minuten lang Sport treiben mit einer Pulsfrequenz von mindestens 130 Schlägen pro Minute",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Uhr",
+              "t": "Nicht empfohlen: eine Uhr im Schlafzimmer, um zu kontrollieren, wann man einschläft",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 28",
+                  "zitat": "Eine Uhr im Schlafzimmer aufstellen, damit sie kontrollieren kann, wann sie einschläft",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "ausharren",
+              "t": "Nicht empfohlen: nachts im Schlafzimmer bleiben, auch wenn man nicht müde ist",
+              "src": [
+                {
+                  "ref": "Prüfung März 2025, Frage 28",
+                  "zitat": "Die Person sollte nachts im Schlafzimmer bleiben, auch wenn sie nicht müde ist",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F51-hypersomnie",
+      "block": "F5",
+      "code": "F51.1–F51.2",
+      "codes": [
+        "F51"
+      ],
+      "name": "Hypersomnie und Störung des Schlaf-Wach-Rhythmus",
+      "ask": "Was weißt du über die nichtorganische Hypersomnie und die Störung des Schlaf-Wach-Rhythmus?",
+      "short": "Hypersomnie: exzessive Schläfrigkeit am Tag mit Schlafattacken oder verlängerte Übergangszeit bis zum Wachzustand; Störung des Schlaf-Wach-Rhythmus: eigener Rhythmus und erwünschter Rhythmus der Umgebung sind nicht synchron.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F51.1",
+          "zitat": "Zustand exzessiver Schläfrigkeit während des Tages und Schlafattacken"
+        },
+        {
+          "ref": "ICD-10-GM F51.1",
+          "zitat": "verlängerte Übergangszeiten bis zum Wachzustand nach dem Aufwachen"
+        },
+        {
+          "ref": "ICD-10-GM F51.2",
+          "zitat": "Mangel an Synchronizität zwischen dem individuellen Schlaf-Wach-Rhythmus und dem erwünschten Schlaf-Wach-Rhythmus der Umgebung"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F51-hyper",
+          "w": "woran",
+          "q": "Wie ist die nichtorganische Hypersomnie (F51.1) definiert?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Entweder am Tag zu schläfrig – oder nach dem Aufwachen zu langsam wach. Narkolepsie gehört nicht hierher."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Tag",
+              "t": "Exzessive Schläfrigkeit während des Tages und Schlafattacken – nicht durch eine inadäquate Schlafdauer erklärbar",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "entweder als Zustand exzessiver Schläfrigkeit während des Tages und Schlafattacken (die nicht durch eine inadäquate Schlafdauer erklärbar sind)"
+                }
+              ]
+            },
+            {
+              "k": "Aufwachen",
+              "t": "Oder verlängerte Übergangszeiten bis zum Wachzustand nach dem Aufwachen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "oder durch verlängerte Übergangszeiten bis zum Wachzustand nach dem Aufwachen"
+                }
+              ]
+            },
+            {
+              "k": "psychisch",
+              "t": "Ohne organische Ursache gewöhnlich mit anderen psychischen Störungen verbunden",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "Bei Fehlen einer organischen Ursache für die Hypersomnie ist dieses Zustandsbild gewöhnlich mit anderen psychischen Störungen verbunden"
+                }
+              ]
+            },
+            {
+              "k": "Narkolepsie",
+              "t": "Ausgeschlossen: Narkolepsie (G47.4) und organische Hypersomnie (G47.1)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "NarkolepsieG47.4"
+                },
+                {
+                  "ref": "ICD-10-GM F51.1",
+                  "zitat": "Hypersomnie (organisch)G47.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-rhythmus",
+          "w": "woran",
+          "q": "Was ist eine nichtorganische Störung des Schlaf-Wach-Rhythmus (F51.2)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zwei Uhren, die nicht übereinstimmen: die eigene und die der Umgebung – daraus die Klagen über Schlaflosigkeit und Hypersomnie."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "asynchron",
+              "t": "Mangel an Synchronizität zwischen dem individuellen und dem erwünschten Schlaf-Wach-Rhythmus der Umgebung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Mangel an Synchronizität zwischen dem individuellen Schlaf-Wach-Rhythmus und dem erwünschten Schlaf-Wach-Rhythmus der Umgebung"
+                }
+              ]
+            },
+            {
+              "k": "Klagen",
+              "t": "Führt zu Klagen über Schlaflosigkeit und Hypersomnie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Dies führt zu Klagen über Schlaflosigkeit und Hypersomnie"
+                }
+              ]
+            },
+            {
+              "k": "Umkehr",
+              "t": "Eingeschlossen: psychogene Umkehr von Schlafrhythmus, Tag-Nacht-Rhythmus oder 24-Stunden-Rhythmus",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Psychogene Umkehr: Schlafrhythmus"
+                },
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Psychogene Umkehr: Tag-Nacht-Rhythmus"
+                },
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Psychogene Umkehr: 24-Stunden-Rhythmus"
+                }
+              ]
+            },
+            {
+              "k": "organisch",
+              "t": "Ausgeschlossen: organische Störungen des Schlaf-Wach-Rhythmus (G47.2)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.2",
+                  "zitat": "Störungen des Schlaf-Wach-Rhythmus (organisch)G47.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F51-parasomnien",
+      "block": "F5",
+      "code": "F51.3–F51.5",
+      "codes": [
+        "F51"
+      ],
+      "name": "Schlafwandeln, Pavor nocturnus und Albträume",
+      "ask": "Wie unterscheidest du Schlafwandeln, Pavor nocturnus und Albträume?",
+      "short": "Schlafwandeln und Pavor nocturnus treten häufig bzw. gewöhnlich im ersten Drittel des Nachtschlafes auf, danach fehlt die Erinnerung meist bzw. ist bruchstückhaft; beim Albtraum besteht eine sehr detaillierte Erinnerung an den Trauminhalt.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F51.3",
+          "zitat": "häufig während des ersten Drittels des Nachtschlafes"
+        },
+        {
+          "ref": "ICD-10-GM F51.3",
+          "zitat": "Nach dem Erwachen besteht meist keine Erinnerung an das Schlafwandeln mehr"
+        },
+        {
+          "ref": "ICD-10-GM F51.4",
+          "zitat": "gewöhnlich während des ersten Drittels des Nachtschlafes"
+        },
+        {
+          "ref": "ICD-10-GM F51.4",
+          "zitat": "Nach dem Erwachen fehlt die Erinnerung an das Geschehen oder ist auf ein oder zwei bruchstückhafte bildhafte Vorstellungen begrenzt"
+        },
+        {
+          "ref": "ICD-10-GM F51.5",
+          "zitat": "mit sehr detaillierter Erinnerung an den Trauminhalt"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F51-3",
+          "w": "woran",
+          "q": "Wodurch ist das Schlafwandeln (F51.3) gekennzeichnet?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Halb Schlaf, halb wach: Die Person geht umher, Bewusstsein, Reaktion und Geschick sind gedämpft – und nach dem Erwachen ist meist alles vergessen."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "halb wach",
+              "t": "Veränderte Bewusstseinslage, in der Phänomene von Schlaf und Wachsein kombiniert sind",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "Zustand veränderter Bewusstseinslage, in dem Phänomene von Schlaf und Wachsein kombiniert sind"
+                }
+              ]
+            },
+            {
+              "k": "umher",
+              "t": "Verlässt das Bett, häufig im ersten Drittel des Nachtschlafes, und geht umher",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "verlässt die betreffende Person das Bett, häufig während des ersten Drittels des Nachtschlafes, geht umher"
+                }
+              ]
+            },
+            {
+              "k": "gedämpft",
+              "t": "Herabgesetztes Bewusstsein, verminderte Reaktivität und Geschicklichkeit",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "zeigt ein herabgesetztes Bewusstsein, verminderte Reaktivität und Geschicklichkeit"
+                }
+              ]
+            },
+            {
+              "k": "vergessen",
+              "t": "Nach dem Erwachen meist keine Erinnerung an das Schlafwandeln",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.3",
+                  "zitat": "Nach dem Erwachen besteht meist keine Erinnerung an das Schlafwandeln mehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-4",
+          "w": "woran",
+          "q": "Wodurch ist der Pavor nocturnus (F51.4) gekennzeichnet?",
+          "mnemo": {
+            "kind": "Wortherkunft",
+            "text": "Pavor = Schrecken, nocturnus = nächtlich: mit einem Panikschrei hoch, zur Tür – und danach kaum Erinnerung."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Panik",
+              "t": "Nächtliche Episoden äußerster Furcht und Panik mit heftigem Schreien, Bewegungen und starker autonomer Erregung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Nächtliche Episoden äußerster Furcht und Panik mit heftigem Schreien, Bewegungen und starker autonomer Erregung"
+                }
+              ]
+            },
+            {
+              "k": "Schrei",
+              "t": "Beginnt mit einem Panikschrei (Aufsetzen oder Aufstehen), oft mit vegetativen Symptomen – gewöhnlich im ersten Drittel des Nachtschlafes",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Die betroffene Person setzt sich oder steht mit einem Panikschrei auf, gewöhnlich während des ersten Drittels des Nachtschlafes"
+                },
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 5",
+                  "zitat": "Die Ereignisse beginnen mit einem Panikschrei und werden oft von vegetativen Symptomen begleitet",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Tür",
+              "t": "Stürzt häufig zur Tür wie um zu entfliehen, meist ohne den Raum zu verlassen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Häufig stürzt sie zur Tür wie um zu entfliehen, meist aber ohne den Raum zu verlassen"
+                }
+              ]
+            },
+            {
+              "k": "Erinnerung",
+              "t": "Danach fehlt die Erinnerung oder ist auf ein oder zwei bruchstückhafte bildhafte Vorstellungen begrenzt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Nach dem Erwachen fehlt die Erinnerung an das Geschehen oder ist auf ein oder zwei bruchstückhafte bildhafte Vorstellungen begrenzt"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-4-nicht",
+          "w": "dd",
+          "q": "Welche Aussagen zum Pavor nocturnus treffen nicht zu?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Viermal Nein: nicht spät in der Nacht, kein lebhaft erinnerter Traum, keine Dyssomnie, keine Beruhigungsmittel als Standard."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "nicht spät",
+              "t": "Die Episoden treten nicht meistens im letzten Drittel des Nachtschlafs auf, sondern gewöhnlich im ersten",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 5",
+                  "zitat": "Die Episoden treten meistens im letzten Drittel des Nachtschlafs auf, kurz bevor der Wecker klingelt",
+                  "wertung": "falsch"
+                },
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "gewöhnlich während des ersten Drittels des Nachtschlafes"
+                }
+              ]
+            },
+            {
+              "k": "kein Traum",
+              "t": "Keine lebhafte Erinnerung an einen Traum – die Erinnerung fehlt oder ist bruchstückhaft",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 5",
+                  "zitat": "Das Kind erinnert sich lebhaft an den Traum und hat demzufolge Angst wieder einzuschlafen",
+                  "wertung": "falsch"
+                },
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Nach dem Erwachen fehlt die Erinnerung an das Geschehen oder ist auf ein oder zwei bruchstückhafte bildhafte Vorstellungen begrenzt"
+                }
+              ]
+            },
+            {
+              "k": "keine Dyssomnie",
+              "t": "Der Pavor nocturnus gehört nicht zu den Dyssomnien",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 5",
+                  "zitat": "Die Störung gehört zu den Dyssomnien",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "keine Beruhigungsmittel",
+              "t": "Eine medikamentöse Behandlung mit Beruhigungsmitteln gehört nicht zum therapeutischen Standard",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2024, Frage 5",
+                  "zitat": "Eine medikamentöse Behandlung mit Beruhigungsmitteln gehört zum therapeutischen Standard",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-5",
+          "w": "woran",
+          "q": "Wodurch sind Albträume (F51.5) gekennzeichnet?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Der Albtraum spielt sich innen ab: lebhafter Traum mit bedrohlichen, oft wiederkehrenden Themen, außen still – und nach dem Aufwachen ist alles da: Erinnerung und Orientierung."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "erinnert",
+              "t": "Traumerleben voller Angst oder Furcht mit sehr detaillierter Erinnerung an den Trauminhalt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Traumerleben voller Angst oder Furcht, mit sehr detaillierter Erinnerung an den Trauminhalt"
+                }
+              ]
+            },
+            {
+              "k": "Themen",
+              "t": "Sehr lebhaft; Themen sind die Bedrohung des Lebens, der Sicherheit oder der Selbstachtung, oft wiederkehrend",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Dieses Traumerleben ist sehr lebhaft, Themen sind die Bedrohung des Lebens, der Sicherheit oder der Selbstachtung"
+                },
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Oft besteht eine Wiederholung gleicher oder ähnlicher erschreckender Albtraumthemen"
+                }
+              ]
+            },
+            {
+              "k": "still",
+              "t": "Autonome Stimulation, aber kein wahrnehmbares Schreien oder Körperbewegungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Während einer typischen Episode besteht eine autonome Stimulation, aber kein wahrnehmbares Schreien oder Körperbewegungen"
+                }
+              ]
+            },
+            {
+              "k": "orientiert",
+              "t": "Nach dem Aufwachen rasch lebhaft und orientiert",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "Nach dem Aufwachen wird der Patient rasch lebhaft und orientiert"
+                }
+              ]
+            }
           ],
-          "more": "Opioide, Benzodiazepine oder Koffein gehören nicht hierher – sie können abhängig machen und stehen in F1."
+          "more": "F51.5 schließt die Angsttraumstörung ein.",
+          "more_src": [
+            {
+              "ref": "ICD-10-GM F51.5",
+              "zitat": "Angsttraumstörung"
+            }
+          ]
+        },
+        {
+          "id": "F51-vergleich",
+          "w": "dd",
+          "q": "Wie unterscheidest du Pavor nocturnus und Albtraum?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Pavor: laut, aber leer – Schreien und Bewegung, danach kaum Erinnerung. Albtraum: still, aber voll – kein Schreien, dafür detaillierte Erinnerung. Vegetativ beteiligt sind beide."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Erinnerung",
+              "t": "Pavor: Erinnerung fehlt oder ist bruchstückhaft – Albtraum: sehr detaillierte Erinnerung an den Trauminhalt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "Nach dem Erwachen fehlt die Erinnerung an das Geschehen oder ist auf ein oder zwei bruchstückhafte bildhafte Vorstellungen begrenzt"
+                },
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "mit sehr detaillierter Erinnerung an den Trauminhalt"
+                }
+              ]
+            },
+            {
+              "k": "laut/still",
+              "t": "Pavor: heftiges Schreien und Bewegungen – Albtraum: kein wahrnehmbares Schreien oder Körperbewegungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "mit heftigem Schreien, Bewegungen"
+                },
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "kein wahrnehmbares Schreien oder Körperbewegungen"
+                }
+              ]
+            },
+            {
+              "k": "vegetativ",
+              "t": "Beide vegetativ: Pavor mit starker autonomer Erregung, Albtraum mit autonomer Stimulation",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F51.4",
+                  "zitat": "starker autonomer Erregung"
+                },
+                {
+                  "ref": "ICD-10-GM F51.5",
+                  "zitat": "besteht eine autonome Stimulation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F52-sexuell",
+      "block": "F5",
+      "code": "F52",
+      "codes": [
+        "F52"
+      ],
+      "name": "Sexuelle Funktionsstörungen (nichtorganisch)",
+      "ask": "Erzähl mir etwas zu den nichtorganischen sexuellen Funktionsstörungen.",
+      "short": "Sexuelle Funktionsstörungen verhindern die von der betroffenen Person gewünschte sexuelle Beziehung; an ihrer Entstehung sind gewöhnlich psychologische und somatische Prozesse beteiligt.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F52",
+          "zitat": "Sexuelle Funktionsstörungen verhindern die von der betroffenen Person gewünschte sexuelle Beziehung"
+        },
+        {
+          "ref": "ICD-10-GM F52",
+          "zitat": "bei der Entstehung von sexuellen Funktionsstörungen sind gewöhnlich sowohl psychologische als auch somatische Prozesse beteiligt"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F52-was",
+          "w": "was",
+          "q": "Was sind sexuelle Funktionsstörungen laut ICD-10-GM, und woran musst du dabei denken?",
+          "mnemo": {
+            "kind": "Wortherkunft",
+            "text": "Psycho-somatisch = Seele und Körper: An der Entstehung sind gewöhnlich beide beteiligt – und an eine mögliche organische Ursache musst du denken."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "gewünscht",
+              "t": "Sie verhindern die von der betroffenen Person gewünschte sexuelle Beziehung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52",
+                  "zitat": "Sexuelle Funktionsstörungen verhindern die von der betroffenen Person gewünschte sexuelle Beziehung"
+                }
+              ]
+            },
+            {
+              "k": "psychosomatisch",
+              "t": "Sexuelle Reaktionen sind psychosomatische Prozesse – an der Entstehung sind gewöhnlich psychologische und somatische Prozesse beteiligt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52",
+                  "zitat": "Die sexuellen Reaktionen sind psychosomatische Prozesse, d.h. bei der Entstehung von sexuellen Funktionsstörungen sind gewöhnlich sowohl psychologische als auch somatische Prozesse beteiligt"
+                }
+              ]
+            },
+            {
+              "k": "organisch",
+              "t": "An eine mögliche organische Ursache denken",
+              "src": [
+                {
+                  "ref": "Prüfung März 2018, Frage 23",
+                  "zitat": "Bei sexuellen Funktionsstörungen muss an eine mögliche organische Ursache gedacht werden",
+                  "wertung": "richtig"
+                },
+                {
+                  "ref": "Prüfung Oktober 2020, Frage 27",
+                  "zitat": "Bei sexuellen Funktionsstörungen muss an eine mögliche organische Ursache gedacht werden",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F52-gliederung",
+          "w": "gliederung",
+          "q": "Welche sexuellen Funktionsstörungen unterscheidet F52?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Entlang des Geschehens: erst Verlangen und Erleben (.0 Mangel an Verlangen, .1 Aversion oder mangelnde Befriedigung), dann die genitale Reaktion (.2), Orgasmus und Ejakulation (.3, .4), dann Vaginismus und Dyspareunie (.5, .6) – zuletzt das gesteigerte Verlangen (.7)."
+          },
+          "need": 6,
+          "points": [
+            {
+              "k": ".0",
+              "t": "Mangel oder Verlust von sexuellem Verlangen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.0",
+                  "zitat": "Mangel oder Verlust von sexuellem Verlangen"
+                }
+              ]
+            },
+            {
+              "k": ".1",
+              "t": "Sexuelle Aversion und mangelnde sexuelle Befriedigung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.1",
+                  "zitat": "Sexuelle Aversion und mangelnde sexuelle Befriedigung"
+                }
+              ]
+            },
+            {
+              "k": ".2",
+              "t": "Versagen genitaler Reaktionen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.2",
+                  "zitat": "Versagen genitaler Reaktionen"
+                }
+              ]
+            },
+            {
+              "k": ".3",
+              "t": "Orgasmusstörung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.3",
+                  "zitat": "Orgasmusstörung"
+                }
+              ]
+            },
+            {
+              "k": ".4",
+              "t": "Ejaculatio praecox",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.4",
+                  "zitat": "Ejaculatio praecox"
+                }
+              ]
+            },
+            {
+              "k": ".5",
+              "t": "Nichtorganischer Vaginismus",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.5",
+                  "zitat": "Nichtorganischer Vaginismus"
+                }
+              ]
+            },
+            {
+              "k": ".6",
+              "t": "Nichtorganische Dyspareunie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Nichtorganische Dyspareunie"
+                }
+              ]
+            },
+            {
+              "k": ".7",
+              "t": "Gesteigertes sexuelles Verlangen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.7",
+                  "zitat": "Gesteigertes sexuelles Verlangen"
+                },
+                {
+                  "ref": "ICD-10-GM F52.7",
+                  "zitat": "Nymphomanie"
+                },
+                {
+                  "ref": "ICD-10-GM F52.7",
+                  "zitat": "Satyriasis"
+                }
+              ],
+              "d": "eingeschlossen: Nymphomanie, Satyriasis"
+            }
+          ]
+        },
+        {
+          "id": "F52-0-1",
+          "w": "dd",
+          "q": "Wie unterscheidest du den Mangel an sexuellem Verlangen (F52.0) von sexueller Aversion und mangelnder Befriedigung (F52.1)?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Kein Wollen (F52.0) – Angst und Vermeiden (Aversion) – Orgasmus ohne Lust (mangelnde Befriedigung, Anhedonie)."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "kein Wollen",
+              "t": "F52.0: Der Verlust des sexuellen Verlangens ist das Grundproblem und beruht nicht auf anderen sexuellen Störungen wie Erektionsstörungen oder Dyspareunie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.0",
+                  "zitat": "Der Verlust des sexuellen Verlangens ist das Grundproblem und beruht nicht auf anderen sexuellen Störungen wie Erektionsstörungen oder Dyspareunie"
+                }
+              ]
+            },
+            {
+              "k": "Frigidität",
+              "t": "F52.0 schließt Frigidität und sexuelle Hypoaktivität ein",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.0",
+                  "zitat": "Frigidität"
+                },
+                {
+                  "ref": "ICD-10-GM F52.0",
+                  "zitat": "Sexuelle Hypoaktivität"
+                }
+              ]
+            },
+            {
+              "k": "Aversion",
+              "t": "F52.1 Aversion: Partnerbeziehungen sind mit so großer Furcht oder Angst verbunden, dass sexuelle Aktivitäten vermieden werden",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.1",
+                  "zitat": "der Bereich sexueller Partnerbeziehungen mit so großer Furcht oder Angst verbunden, dass sexuelle Aktivitäten vermieden werden (sexuelle Aversion)"
+                }
+              ]
+            },
+            {
+              "k": "ohne Lust",
+              "t": "F52.1 mangelnde Befriedigung: Reaktionen normal, Orgasmus wird erlebt, aber ohne die entsprechende Lust; eingeschlossen: sexuelle Anhedonie",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.1",
+                  "zitat": "sexuelle Reaktionen verlaufen normal und ein Orgasmus wird erlebt, aber ohne die entsprechende Lust daran (Mangel an sexueller Befriedigung)"
+                },
+                {
+                  "ref": "ICD-10-GM F52.1",
+                  "zitat": "Sexuelle Anhedonie"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F52-2-4",
+          "w": "was",
+          "q": "Was kennzeichnet Versagen genitaler Reaktionen (F52.2), Orgasmusstörung (F52.3) und Ejaculatio praecox (F52.4)?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Stellen im Ablauf: Die genitale Reaktion versagt (Erektion, Lubrikation), der Orgasmus bleibt aus oder kommt stark verzögert – oder die Ejakulation lässt sich nicht ausreichend kontrollieren."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Erektion",
+              "t": "F52.2 beim Mann: Erektionsstörung – Schwierigkeit, eine für befriedigenden Geschlechtsverkehr notwendige Erektion zu erlangen oder aufrechtzuerhalten",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.2",
+                  "zitat": "Das Hauptproblem ist bei Männern die Erektionsstörung (Schwierigkeit, eine für einen befriedigenden Geschlechtsverkehr notwendige Erektion zu erlangen oder aufrecht zu erhalten)"
+                }
+              ]
+            },
+            {
+              "k": "Lubrikation",
+              "t": "F52.2 bei der Frau: mangelnde oder fehlende vaginale Lubrikation",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.2",
+                  "zitat": "Bei Frauen ist das Hauptproblem mangelnde oder fehlende vaginale Lubrikation"
+                }
+              ]
+            },
+            {
+              "k": "Orgasmus",
+              "t": "F52.3: Der Orgasmus tritt nicht oder nur stark verzögert ein (eingeschlossen: psychogene Anorgasmie)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.3",
+                  "zitat": "Der Orgasmus tritt nicht oder nur stark verzögert ein"
+                },
+                {
+                  "ref": "ICD-10-GM F52.3",
+                  "zitat": "Psychogene Anorgasmie"
+                }
+              ]
+            },
+            {
+              "k": "Kontrolle",
+              "t": "F52.4: Unfähigkeit, die Ejakulation ausreichend zu kontrollieren, damit der Geschlechtsverkehr für beide Partner befriedigend ist",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.4",
+                  "zitat": "Unfähigkeit, die Ejakulation ausreichend zu kontrollieren, damit der Geschlechtsverkehr für beide Partner befriedigend ist"
+                }
+              ]
+            }
+          ],
+          "more": "F52.2 schließt die Erektionsstörung beim Mann, die psychogene Impotenz und die Störung der sexuellen Erregung bei der Frau ein.",
+          "more_src": [
+            {
+              "ref": "ICD-10-GM F52.2",
+              "zitat": "Erektionsstörung (beim Mann)"
+            },
+            {
+              "ref": "ICD-10-GM F52.2",
+              "zitat": "Psychogene Impotenz"
+            },
+            {
+              "ref": "ICD-10-GM F52.2",
+              "zitat": "Störung der sexuellen Erregung bei der Frau"
+            }
+          ]
+        },
+        {
+          "id": "F52-5-6",
+          "w": "dd",
+          "q": "Was kennzeichnet Vaginismus (F52.5) und Dyspareunie (F52.6), und wann kodierst du F52.6 nicht?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Vaginismus verschließt, Dyspareunie schmerzt. Dyspareunie kommt zuletzt: erst lokales krankhaftes Geschehen, Vaginismus und Lubrikationsmangel ausschließen."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "verschließt",
+              "t": "F52.5: Spasmus der Beckenbodenmuskulatur um die Vagina, der Introitus wird verschlossen; die Immission ist unmöglich oder schmerzhaft",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.5",
+                  "zitat": "Spasmus der die Vagina umgebenden Beckenbodenmuskulatur, wodurch der Introitus vaginae verschlossen wird. Die Immission des Penis ist unmöglich oder schmerzhaft"
+                }
+              ]
+            },
+            {
+              "k": "schmerzt",
+              "t": "F52.6: Schmerzen während des Sexualverkehrs – bei Frauen und Männern",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Eine Dyspareunie (Schmerzen während des Sexualverkehrs) tritt sowohl bei Frauen als auch bei Männern auf"
+                }
+              ]
+            },
+            {
+              "k": "lokal",
+              "t": "Dyspareunie lässt sich häufig einem lokalen krankhaften Geschehen zuordnen – dann dort klassifizieren",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Sie kann häufig einem lokalen krankhaften Geschehen zugeordnet werden und sollte dann unter der entsprechenden Störung klassifiziert werden"
+                }
+              ]
+            },
+            {
+              "k": "nur wenn",
+              "t": "F52.6 nur, wenn keine andere primäre nichtorganische Sexualstörung vorliegt, z. B. Vaginismus oder mangelnde/fehlende vaginale Lubrikation",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Diese Kategorie sollte nur dann verwendet werden, wenn keine andere primäre nichtorganische Sexualstörung vorliegt (z.B. Vaginismus oder mangelnde/fehlende vaginale Lubrikation)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F52-dd",
+          "w": "dd",
+          "q": "Was gehört nicht zu den sexuellen Funktionsstörungen, und welche Begriffe werden verwechselt?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Verwechslungen: Anhedonie ist kein Schmerz (Schmerz = Dyspareunie), Exhibitionismus ist keine Funktionsstörung, organisch Bedingtes und das Dhat-Syndrom werden anderswo kodiert."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "Anhedonie",
+              "t": "Anhedonie bezeichnet nicht psychogen bedingte Schmerzen beim Geschlechtsverkehr – die sexuelle Anhedonie ist unter F52.1 eingeschlossen, Schmerzen beim Sexualverkehr heißen Dyspareunie (F52.6)",
+              "src": [
+                {
+                  "ref": "Prüfung März 2018, Frage 23",
+                  "zitat": "Anhedonie bezeichnet psychogen bedingte Schmerzen während des Geschlechtsverkehrs",
+                  "wertung": "falsch"
+                },
+                {
+                  "ref": "ICD-10-GM F52.1",
+                  "zitat": "Sexuelle Anhedonie"
+                },
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Eine Dyspareunie (Schmerzen während des Sexualverkehrs)"
+                }
+              ]
+            },
+            {
+              "k": "Exhibitionismus",
+              "t": "Exhibitionismus wird nicht zu den sexuellen Funktionsstörungen gerechnet",
+              "src": [
+                {
+                  "ref": "Prüfung März 2018, Frage 23",
+                  "zitat": "Exhibitionismus wird zu den sexuellen Funktionsstörungen gerechnet",
+                  "wertung": "falsch"
+                },
+                {
+                  "ref": "Prüfung Oktober 2020, Frage 27",
+                  "zitat": "Exhibitionismus wird zu den sexuellen Funktionsstörungen gerechnet",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "organisch",
+              "t": "Organisch bedingte Formen sind ausgeschlossen: Impotenz organischen Ursprungs (N48.4), Vaginismus (organisch, N94.2), Dyspareunie (organisch, N94.1)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52.2",
+                  "zitat": "Impotenz organischen UrsprungsN48.4"
+                },
+                {
+                  "ref": "ICD-10-GM F52.5",
+                  "zitat": "Vaginismus (organisch)N94.2"
+                },
+                {
+                  "ref": "ICD-10-GM F52.6",
+                  "zitat": "Dyspareunie (organisch)N94.1"
+                }
+              ]
+            },
+            {
+              "k": "Dhat",
+              "t": "Das Dhat-Syndrom ist ausgeschlossen (F48.8)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F52",
+                  "zitat": "Dhat-SyndromF48.8"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F53-wochenbett",
+      "block": "F5",
+      "code": "F53",
+      "codes": [
+        "F53"
+      ],
+      "name": "Psychische Störungen im Wochenbett",
+      "ask": "Erzähl mir etwas zu psychischen Störungen im Wochenbett.",
+      "short": "F53 nimmt psychische Störungen im Zusammenhang mit dem Wochenbett auf (Beginn innerhalb von sechs Wochen nach der Geburt), die nicht die Kriterien anderenorts in Kapitel V klassifizierter Störungen erfüllen.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F53",
+          "zitat": "Hier sind nur psychische Störungen im Zusammenhang mit dem Wochenbett zu klassifizieren (Beginn innerhalb von sechs Wochen nach der Geburt), die nicht die Kriterien für anderenorts im Kapitel V (F) klassifizierte Störungen erfüllen"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F53-was",
+          "w": "was",
+          "q": "Wann kodierst du eine psychische Störung unter F53?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "F53 ist ein Auffangplatz mit Frist: nur Wochenbett (Beginn innerhalb von sechs Wochen nach der Geburt) und nur, wenn nichts anderes in Kapitel V passt – aus Informationsmangel oder wegen besonderer klinischer Aspekte."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "6 Wochen",
+              "t": "Psychische Störung im Zusammenhang mit dem Wochenbett, Beginn innerhalb von sechs Wochen nach der Geburt",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "Hier sind nur psychische Störungen im Zusammenhang mit dem Wochenbett zu klassifizieren (Beginn innerhalb von sechs Wochen nach der Geburt)"
+                }
+              ]
+            },
+            {
+              "k": "nichts anderes",
+              "t": "Erfüllt nicht die Kriterien einer anderenorts in Kapitel V klassifizierten Störung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "die nicht die Kriterien für anderenorts im Kapitel V (F) klassifizierte Störungen erfüllen"
+                }
+              ]
+            },
+            {
+              "k": "Informationsmangel",
+              "t": "Entweder weil nur ungenügende Informationen verfügbar sind",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "entweder weil nur ungenügende Informationen verfügbar sind"
+                }
+              ]
+            },
+            {
+              "k": "Besonderheit",
+              "t": "Oder weil spezielle zusätzliche klinische Aspekte eine Klassifikation an anderer Stelle unangemessen erscheinen lassen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53",
+                  "zitat": "oder weil man annimmt, dass spezielle zusätzliche klinische Aspekte vorliegen, die ihre Klassifikation an anderer Stelle unangemessen erscheinen lassen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F53-formen",
+          "w": "formen",
+          "q": "Welche Unterformen hat F53, und was ist jeweils eingeschlossen?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Leicht (F53.0) schließt die postnatale bzw. postpartale Depression o. n. A. ein, schwer (F53.1) die Puerperalpsychose o. n. A."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "leicht",
+              "t": "F53.0 leichte psychische und Verhaltensstörungen im Wochenbett – eingeschlossen: postnatale bzw. postpartale Depression o. n. A.",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53.0",
+                  "zitat": "Leichte psychische und Verhaltensstörungen im Wochenbett"
+                },
+                {
+                  "ref": "ICD-10-GM F53.0",
+                  "zitat": "Depression: postnatal o.n.A."
+                },
+                {
+                  "ref": "ICD-10-GM F53.0",
+                  "zitat": "Depression: postpartal o.n.A."
+                }
+              ]
+            },
+            {
+              "k": "schwer",
+              "t": "F53.1 schwere psychische und Verhaltensstörungen im Wochenbett – eingeschlossen: Puerperalpsychose o. n. A.",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53.1",
+                  "zitat": "Schwere psychische und Verhaltensstörungen im Wochenbett"
+                },
+                {
+                  "ref": "ICD-10-GM F53.1",
+                  "zitat": "Puerperalpsychose o.n.A."
+                }
+              ]
+            },
+            {
+              "k": ".8/.9",
+              "t": "F53.8 sonstige, F53.9 nicht näher bezeichnete psychische Störung im Wochenbett",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F53.8",
+                  "zitat": "Sonstige psychische und Verhaltensstörungen im Wochenbett"
+                },
+                {
+                  "ref": "ICD-10-GM F53.9",
+                  "zitat": "Psychische Störung im Wochenbett, nicht näher bezeichnet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F53-pp",
+          "w": "extra",
+          "q": "Wie häufig sind psychische Erkrankungen im Wochenbett, und was weißt du über Beginn und Prognose der postpartalen Depression?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Im Wochenbett gehäuft psychische Erkrankungen; die postpartale Depression kann sich schon innerhalb von Stunden entwickeln, die Prognose ist meist günstig. Und: „in der Regel bei unerwünschtem Kind“ stimmt nicht."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "häufig",
+              "t": "Im Wochenbett treten psychische Erkrankungen gehäuft auf",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 20",
+                  "zitat": "Im Wochenbett treten psychische Erkrankungen gehäuft auf",
+                  "wertung": "richtig"
+                },
+                {
+                  "ref": "Prüfung März 2023, Frage 2",
+                  "zitat": "Im Wochenbett treten psychische Erkrankungen gehäuft auf",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Stunden",
+              "t": "Eine postpartale Depression kann sich innerhalb von Stunden nach der Entbindung entwickeln",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 20",
+                  "zitat": "Eine postpartale Depression kann sich innerhalb von Stunden nach der Entbindung entwickeln",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "Prognose",
+              "t": "Meist günstige Prognose",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 20",
+                  "zitat": "Die postpartale Depression hat meist eine günstige Prognose",
+                  "wertung": "richtig"
+                }
+              ]
+            },
+            {
+              "k": "unerwünscht",
+              "t": "Dass sie in der Regel auftritt, wenn das Kind unerwünscht ist, trifft nicht zu",
+              "src": [
+                {
+                  "ref": "Prüfung März 2023, Frage 2",
+                  "zitat": "Eine postpartale Depression trifft in der Regel auf, wenn das Kind unerwünscht ist",
+                  "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F53-hilft",
+          "w": "hilft",
+          "q": "Was gilt für die Behandlung der postpartalen Depression?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Nicht vorschnell trennen, sondern behandeln: Auch Heilpraktiker dürfen; bei schwerer Form empfiehlt sich ein Antidepressivum."
+          },
+          "need": 2,
+          "points": [
+            {
+              "k": "nicht trennen",
+              "t": "Dass die Mutter bei ersten Anzeichen vom Kind getrennt werden sollte, trifft nicht zu",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 20",
+                  "zitat": "Bei ersten Anzeichen für eine postpartale Depression sollte die Mutter vom Kind getrennt werden",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Heilpraktiker",
+              "t": "Die sog. Wochenbett-Depression ist für Heilpraktiker nicht von der Behandlung ausgeschlossen",
+              "src": [
+                {
+                  "ref": "Prüfung März 2018, Frage 16",
+                  "zitat": "Die sog. Wochenbett-Depression darf von einem Heilpraktiker nicht behandelt werden",
+                  "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "Antidepressivum",
+              "t": "Bei einer schweren postpartalen Depression empfiehlt sich eine Behandlung mit einem Antidepressivum",
+              "src": [
+                {
+                  "ref": "Prüfung Oktober 2019, Frage 20",
+                  "zitat": "Bei einer schweren postpartalen Depression empfiehlt sich eine Behandlung mit einem Antidepressivum",
+                  "wertung": "richtig"
+                },
+                {
+                  "ref": "Prüfung März 2023, Frage 2",
+                  "zitat": "Bei einer schweren postpartalen Depression empfiehlt sich eine Behandlung mit einem Antidepressivum",
+                  "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F54-faktoren",
+      "block": "F5",
+      "code": "F54",
+      "codes": [
+        "F54"
+      ],
+      "name": "Psychische Faktoren bei körperlichen Krankheiten",
+      "ask": "Wofür steht F54, und wie kodierst du es?",
+      "short": "Psychische Faktoren und Verhaltenseinflüsse, die eine wesentliche Rolle in der Ätiologie körperlicher Krankheiten spielen, die in anderen Kapiteln der ICD-10 klassifiziert werden.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F54",
+          "zitat": "um psychische Faktoren und Verhaltenseinflüsse zu erfassen, die eine wesentliche Rolle in der Ätiologie körperlicher Krankheiten spielen, die in anderen Kapiteln der ICD-10 klassifiziert werden"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F54-was",
+          "w": "was",
+          "q": "Wofür verwendest du F54, und wie wird kodiert?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zwei Codes, eine Geschichte: Die körperliche Krankheit steht in ihrem Kapitel, F54 sagt, dass die Psyche wesentlich mitwirkt – meist leicht, aber oft lang anhaltend."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Ätiologie",
+              "t": "Psychische Faktoren und Verhaltenseinflüsse mit wesentlicher Rolle in der Ätiologie körperlicher Krankheiten aus anderen Kapiteln",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "um psychische Faktoren und Verhaltenseinflüsse zu erfassen, die eine wesentliche Rolle in der Ätiologie körperlicher Krankheiten spielen, die in anderen Kapiteln der ICD-10 klassifiziert werden"
+                }
+              ]
+            },
+            {
+              "k": "leicht, lang",
+              "t": "Die psychischen Störungen sind meist leicht und oft lang anhaltend (wie Sorgen, emotionale Konflikte, ängstliche Erwartung)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Die sich hierbei ergebenden psychischen Störungen sind meist leicht, oft lang anhaltend (wie Sorgen, emotionale Konflikte, ängstliche Erwartung)"
+                }
+              ]
+            },
+            {
+              "k": "keine andere F",
+              "t": "Sie rechtfertigen nicht die Zuordnung zu einer anderen Kategorie des Kapitels V",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "rechtfertigen nicht die Zuordnung zu einer der anderen Kategorien des Kapitels V"
+                }
+              ]
+            },
+            {
+              "k": "zwei Codes",
+              "t": "Soll die assoziierte körperliche Krankheit angegeben werden, eine zusätzliche Schlüsselnummer benutzen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Soll eine assoziierte körperliche Krankheit angegeben werden, ist eine zusätzliche Schlüsselnummer zu benutzen"
+                }
+              ]
+            },
+            {
+              "k": "Kopfschmerz",
+              "t": "Ausgeschlossen: Spannungskopfschmerz (G44.2)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "SpannungskopfschmerzG44.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F54-beispiele",
+          "w": "formen",
+          "q": "Welche Beispiele nennt die ICD-10-GM für den Gebrauch von F54?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Regionen: Atemwege (Asthma), Verdauung (Colitis ulcerosa, Magenulkus, Reizdarmsyndrom), Haut (Dermatitis, Urtikaria) – jeweils F54 plus der Code der körperlichen Krankheit."
+          },
+          "need": 4,
+          "points": [
+            {
+              "k": "Asthma",
+              "t": "Asthma (F54 und J45.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Asthma F54 und J45.-"
+                }
+              ]
+            },
+            {
+              "k": "Colitis",
+              "t": "Colitis ulcerosa (F54 und K51.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Colitis ulcerosa F54 und K51.-"
+                }
+              ]
+            },
+            {
+              "k": "Magenulkus",
+              "t": "Magenulkus (F54 und K25.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Magenulkus F54 und K25.-"
+                }
+              ]
+            },
+            {
+              "k": "Reizdarm",
+              "t": "Reizdarmsyndrom (F54 und K58.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Reizdarmsyndrom F54 und K58.-"
+                }
+              ]
+            },
+            {
+              "k": "Dermatitis",
+              "t": "Dermatitis (F54 und L23–L25)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Dermatitis F54 und L23-L25"
+                }
+              ]
+            },
+            {
+              "k": "Urtikaria",
+              "t": "Urtikaria (F54 und L50.-)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F54",
+                  "zitat": "Urtikaria F54 und L50.-"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F55-substanzen",
+      "block": "F5",
+      "code": "F55",
+      "codes": [
+        "F55"
+      ],
+      "name": "Schädlicher Gebrauch nichtabhängigkeitserzeugender Substanzen",
+      "ask": "Erzähl mir etwas zu F55.",
+      "short": "Missbrauch von Arzneimitteln und Naturheilmitteln, die keine Abhängigkeit erzeugen: Trotz starkem Verlangen entwickeln sich keine Abhängigkeit bzw. Entzugssymptome wie bei F10–F19.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F55",
+          "zitat": "Eine große Zahl von Arzneimitteln und Naturheilmitteln können missbraucht werden"
+        },
+        {
+          "ref": "ICD-10-GM F55",
+          "zitat": "Obwohl die betreffende Person ein starkes Verlangen nach der Substanz hat, entwickeln sich keine Abhängigkeit bzw. Entzugssymptome wie bei den unter F10-F19 klassifizierten psychotropen Substanzen"
+        }
+      ],
+      "cards": [
+        {
+          "id": "F55-was",
+          "w": "was",
+          "q": "Was kennzeichnet den schädlichen Gebrauch nichtabhängigkeitserzeugender Substanzen (F55)?",
+          "mnemo": {
+            "kind": "Gegensatzpaar",
+            "text": "Wie Sucht, aber ohne Sucht: starkes Verlangen und Widerstand gegen Verbote – ja; Abhängigkeit und Entzug – nein. Abhängig machende Substanzen gehören nach F10–F19."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "Verlangen",
+              "t": "Starkes Verlangen nach der Substanz, aber keine Abhängigkeit bzw. Entzugssymptome wie bei F10–F19",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Obwohl die betreffende Person ein starkes Verlangen nach der Substanz hat, entwickeln sich keine Abhängigkeit bzw. Entzugssymptome wie bei den unter F10-F19 klassifizierten psychotropen Substanzen"
+                }
+              ]
+            },
+            {
+              "k": "Widerstand",
+              "t": "Versuche, dem Gebrauch entgegenzusteuern oder ihn zu verbieten, stoßen oft auf Widerstand",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Der Versuch, dem Gebrauch der Substanz entgegenzusteuern oder ihn zu verbieten, stößt oft auf Widerstand"
+                }
+              ]
+            },
+            {
+              "k": "Kontakte",
+              "t": "Oft unnötige Kontakte mit medizinischen und anderen Hilfseinrichtungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Der anhaltende Gebrauch dieser Substanzen ist oft mit unnötigen Kontakten mit medizinischen und anderen Hilfseinrichtungen verbunden"
+                }
+              ]
+            },
+            {
+              "k": "Schäden",
+              "t": "Manchmal schädliche körperliche Auswirkungen; bei Laxanzien und Analgetika trotz Warnungen körperliche Schäden wie Nierenfunktions- oder Elektrolytstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "manchmal von schädlichen körperlichen Auswirkungen der Substanzen begleitet"
+                },
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Bei Laxanzien und Analgetika führt der Missbrauch trotz Warnungen vor (oder sogar trotz der Entwicklung derselben) zu körperlichen Schäden, wie Nierenfunktions- oder Elektrolytstörungen"
+                }
+              ]
+            },
+            {
+              "k": "F1",
+              "t": "Ausgeschlossen: Missbrauch abhängigkeitserzeugender psychotroper Substanzen (F10–F19)",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Missbrauch abhängigkeitserzeugender psychotroper SubstanzenF10-F19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F55-formen",
+          "w": "formen",
+          "q": "Welche Substanzgruppen unterscheidet F55, und welche drei nennt die ICD-10-GM als die wichtigsten?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Die drei wichtigsten zuerst (.0 Antidepressiva, .1 Laxanzien, .2 Analgetika), danach die übrigen: .3 Antazida, .4 Vitamine, .5 Steroide und Hormone, .6 Pflanzen oder Naturheilmittel."
+          },
+          "need": 5,
+          "points": [
+            {
+              "k": ".0",
+              "t": "Antidepressiva",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.0",
+                  "zitat": "Antidepressiva"
+                },
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "1. Psychotrope Substanzen, die keine Abhängigkeit hervorrufen, z.B. Antidepressiva"
+                }
+              ],
+              "d": "wichtigste Gruppe 1: psychotrope Substanzen, die keine Abhängigkeit hervorrufen, z. B. Antidepressiva"
+            },
+            {
+              "k": ".1",
+              "t": "Laxanzien",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.1",
+                  "zitat": "Laxanzien"
+                },
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "2. Laxanzien"
+                },
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "Laxanziengewöhnung"
+                }
+              ],
+              "d": "wichtigste Gruppe 2; F55 schließt die Laxanziengewöhnung ein"
+            },
+            {
+              "k": ".2",
+              "t": "Analgetika",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.2",
+                  "zitat": "Analgetika"
+                },
+                {
+                  "ref": "ICD-10-GM F55",
+                  "zitat": "3. Analgetika, die ohne ärztliche Verordnung erworben werden können, z.B. Aspirin und Paracetamol"
+                }
+              ],
+              "d": "wichtigste Gruppe 3: ohne ärztliche Verordnung erwerbbar, z. B. Aspirin und Paracetamol"
+            },
+            {
+              "k": ".3",
+              "t": "Antazida",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.3",
+                  "zitat": "Antazida"
+                }
+              ]
+            },
+            {
+              "k": ".4",
+              "t": "Vitamine",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.4",
+                  "zitat": "Vitamine"
+                }
+              ]
+            },
+            {
+              "k": ".5",
+              "t": "Steroide und Hormone",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.5",
+                  "zitat": "Steroide und Hormone"
+                }
+              ]
+            },
+            {
+              "k": ".6",
+              "t": "Pflanzen oder Naturheilmittel",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F55.6",
+                  "zitat": "Pflanzen oder Naturheilmittel"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F59-nnb",
+      "block": "F5",
+      "code": "F59",
+      "codes": [
+        "F59"
+      ],
+      "name": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen",
+      "ask": "Was kodierst du unter F59?",
+      "short": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen und Faktoren; eingeschlossen ist die psychogene körperliche Funktionsstörung o. n. A.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM F59",
+          "zitat": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen und Faktoren"
+        },
+        {
+          "ref": "ICD-10-GM F59",
+          "zitat": "Psychogene körperliche Funktionsstörung o.n.A."
+        }
+      ],
+      "cards": [
+        {
+          "id": "F59-was",
+          "w": "was",
+          "q": "Was ist unter F59 eingeschlossen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "F59 schließt den Block ab: nicht näher Bezeichnetes, etwa die psychogene körperliche Funktionsstörung ohne nähere Angabe."
+          },
+          "need": 1,
+          "points": [
+            {
+              "k": "psychogen",
+              "t": "Psychogene körperliche Funktionsstörung o. n. A.",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F59",
+                  "zitat": "Psychogene körperliche Funktionsstörung o.n.A."
+                }
+              ]
+            }
+          ]
         }
       ]
     }

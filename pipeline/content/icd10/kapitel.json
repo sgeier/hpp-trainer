@@ -1,553 +1,190 @@
 {
-  "_info": "ICD-10 Kapitel V (F00–F99): Gliederung nach ICD-10-GM (BfArM) und Überblickskarten je Block. Inhalte zusammengefasst, Eselsbrücken selbst erstellt. Kartenfelder: w = was|woran|dauer|formen|dd|wen|hilft|gliederung|extra; points: k (Kürzel), t (Stichpunkt), d (Erläuterung); need = wie viele Punkte für 'sicher' (Standard: alle).",
+  "_info": "ICD-10 Kapitel V (F00–F99). Die Kategorien, Unterformen und Definitionen der Übersicht kommen beim Datenaufbau unverändert aus der amtlichen ICD-10-GM 2026 (BfArM, sources/icd10gm2026). Hier stehen nur die Blockkürzel und die kapitelweiten Karten. Kartenfelder: w = was|woran|dauer|formen|dd|wen|hilft|gliederung|extra; points: k, t, d, src [{ref, zitat, wertung}] – jede Aussage braucht ein wörtliches Zitat aus der ICD-10-GM oder einer Originalprüfung.",
   "blocks": [
     {
-      "id": "F0", "range": "F00–F09", "short": "Organisch", "triad": "exogen",
-      "title": "Organische, einschließlich symptomatischer psychischer Störungen",
-      "codes": [
-        { "c": "F00", "n": "Demenz bei Alzheimer-Krankheit", "sub": [["F00.0", "mit frühem Beginn (vor dem 65. Lj.)"], ["F00.1", "mit spätem Beginn (ab dem 65. Lj.)"], ["F00.2", "atypische oder gemischte Form"]] },
-        { "c": "F01", "n": "Vaskuläre Demenz", "sub": [["F01.0", "mit akutem Beginn"], ["F01.1", "Multiinfarkt-Demenz"], ["F01.2", "subkortikale vaskuläre Demenz (Binswanger)"], ["F01.3", "gemischte kortikale und subkortikale"]] },
-        { "c": "F02", "n": "Demenz bei anderenorts klassifizierten Krankheiten", "sub": [["F02.0", "Pick-Krankheit (frontotemporal)"], ["F02.1", "Creutzfeldt-Jakob-Krankheit"], ["F02.2", "Chorea Huntington"], ["F02.3", "Parkinson-Krankheit"], ["F02.4", "HIV-Krankheit"]] },
-        { "c": "F03", "n": "Nicht näher bezeichnete Demenz" },
-        { "c": "F04", "n": "Organisches amnestisches Syndrom, nicht durch Alkohol oder andere psychotrope Substanzen bedingt", "sub": [["", "Korsakow-Syndrom (nicht alkoholbedingt)"]] },
-        { "c": "F05", "n": "Delir, nicht durch Alkohol oder andere psychotrope Substanzen bedingt", "sub": [["F05.0", "ohne Demenz"], ["F05.1", "bei Demenz"], ["F05.8", "sonstige (z. B. postoperativ)"]] },
-        { "c": "F06", "n": "Andere psychische Störungen aufgrund einer Schädigung oder Funktionsstörung des Gehirns oder einer körperlichen Krankheit", "sub": [["F06.0", "organische Halluzinose"], ["F06.1", "organische katatone Störung"], ["F06.2", "organische wahnhafte (schizophreniforme) Störung"], ["F06.3", "organische affektive Störungen"], ["F06.4", "organische Angststörung"], ["F06.5", "organische dissoziative Störung"], ["F06.6", "organische emotional labile (asthenische) Störung"], ["F06.7", "leichte kognitive Störung"]] },
-        { "c": "F07", "n": "Persönlichkeits- und Verhaltensstörung aufgrund einer Krankheit, Schädigung oder Funktionsstörung des Gehirns", "sub": [["F07.0", "organische Persönlichkeitsstörung (z. B. Frontalhirnsyndrom)"], ["F07.1", "postenzephalitisches Syndrom"], ["F07.2", "organisches Psychosyndrom nach Schädelhirntrauma"]] },
-        { "c": "F09", "n": "Nicht näher bezeichnete organische oder symptomatische psychische Störung" }
-      ]
+      "id": "F0",
+      "range": "F00–F09",
+      "short": "Organisch"
     },
     {
-      "id": "F1", "range": "F10–F19", "short": "Sucht", "triad": "exogen",
-      "title": "Psychische und Verhaltensstörungen durch psychotrope Substanzen",
-      "scheme": [[".0", "Akute Intoxikation (akuter Rausch)"], [".1", "Schädlicher Gebrauch"], [".2", "Abhängigkeitssyndrom"], [".3", "Entzugssyndrom"], [".4", "Entzugssyndrom mit Delir"], [".5", "Psychotische Störung"], [".6", "Amnestisches Syndrom"], [".7", "Restzustand und verzögert auftretende psychotische Störung"], [".8", "Sonstige"], [".9", "Nicht näher bezeichnet"]],
-      "codes": [
-        { "c": "F10", "n": "Störungen durch Alkohol", "sub": [["F10.4", "Entzugssyndrom mit Delir (Delirium tremens)"], ["F10.6", "amnestisches Syndrom (Korsakow-Syndrom)"]] },
-        { "c": "F11", "n": "Störungen durch Opioide" },
-        { "c": "F12", "n": "Störungen durch Cannabinoide" },
-        { "c": "F13", "n": "Störungen durch Sedativa oder Hypnotika" },
-        { "c": "F14", "n": "Störungen durch Kokain" },
-        { "c": "F15", "n": "Störungen durch andere Stimulanzien einschließlich Koffein" },
-        { "c": "F16", "n": "Störungen durch Halluzinogene" },
-        { "c": "F17", "n": "Störungen durch Tabak" },
-        { "c": "F18", "n": "Störungen durch flüchtige Lösungsmittel" },
-        { "c": "F19", "n": "Störungen durch multiplen Substanzgebrauch und Konsum anderer psychotroper Substanzen" }
-      ]
+      "id": "F1",
+      "range": "F10–F19",
+      "short": "Sucht"
     },
     {
-      "id": "F2", "range": "F20–F29", "short": "Schizophrenie & Wahn", "triad": "endogen",
-      "title": "Schizophrenie, schizotype und wahnhafte Störungen",
-      "codes": [
-        { "c": "F20", "n": "Schizophrenie", "sub": [["F20.0", "paranoide Schizophrenie"], ["F20.1", "hebephrene Schizophrenie"], ["F20.2", "katatone Schizophrenie"], ["F20.3", "undifferenzierte Schizophrenie"], ["F20.4", "postschizophrene Depression"], ["F20.5", "schizophrenes Residuum"], ["F20.6", "Schizophrenia simplex"]] },
-        { "c": "F21", "n": "Schizotype Störung" },
-        { "c": "F22", "n": "Anhaltende wahnhafte Störungen", "sub": [["F22.0", "wahnhafte Störung (z. B. Paranoia, sensitiver Beziehungswahn)"]] },
-        { "c": "F23", "n": "Akute vorübergehende psychotische Störungen", "sub": [["F23.0", "akute polymorphe psychotische Störung ohne Symptome einer Schizophrenie"], ["F23.1", "akute polymorphe psychotische Störung mit Symptomen einer Schizophrenie"], ["F23.2", "akute schizophreniforme psychotische Störung"], ["F23.3", "sonstige akute vorwiegend wahnhafte psychotische Störungen"]] },
-        { "c": "F24", "n": "Induzierte wahnhafte Störung", "sub": [["", "Folie à deux"]] },
-        { "c": "F25", "n": "Schizoaffektive Störungen", "sub": [["F25.0", "gegenwärtig manisch"], ["F25.1", "gegenwärtig depressiv"], ["F25.2", "gemischt"]] },
-        { "c": "F28", "n": "Sonstige nichtorganische psychotische Störungen" },
-        { "c": "F29", "n": "Nicht näher bezeichnete nichtorganische Psychose" }
-      ]
+      "id": "F2",
+      "range": "F20–F29",
+      "short": "Schizophrenie & Wahn"
     },
     {
-      "id": "F3", "range": "F30–F39", "short": "Affektiv", "triad": "endogen",
-      "title": "Affektive Störungen",
-      "codes": [
-        { "c": "F30", "n": "Manische Episode", "sub": [["F30.0", "Hypomanie"], ["F30.1", "Manie ohne psychotische Symptome"], ["F30.2", "Manie mit psychotischen Symptomen"]] },
-        { "c": "F31", "n": "Bipolare affektive Störung", "sub": [["F31.0", "gegenwärtig hypomanische Episode"], ["F31.1", "gegenwärtig manische Episode ohne psychotische Symptome"], ["F31.2", "gegenwärtig manische Episode mit psychotischen Symptomen"], ["F31.3", "gegenwärtig leichte oder mittelgradige depressive Episode"], ["F31.4", "gegenwärtig schwere depressive Episode ohne psychotische Symptome"], ["F31.5", "gegenwärtig schwere depressive Episode mit psychotischen Symptomen"], ["F31.6", "gegenwärtig gemischte Episode"], ["F31.7", "gegenwärtig remittiert"], ["F31.8", "sonstige (u. a. Bipolar-II-Störung)"]] },
-        { "c": "F32", "n": "Depressive Episode", "sub": [["F32.0", "leichte depressive Episode"], ["F32.1", "mittelgradige depressive Episode"], ["F32.2", "schwere depressive Episode ohne psychotische Symptome"], ["F32.3", "schwere depressive Episode mit psychotischen Symptomen"]] },
-        { "c": "F33", "n": "Rezidivierende depressive Störung", "sub": [["F33.0", "gegenwärtig leichte Episode"], ["F33.1", "gegenwärtig mittelgradige Episode"], ["F33.2", "gegenwärtig schwere Episode ohne psychotische Symptome"], ["F33.3", "gegenwärtig schwere Episode mit psychotischen Symptomen"], ["F33.4", "gegenwärtig remittiert"]] },
-        { "c": "F34", "n": "Anhaltende affektive Störungen", "sub": [["F34.0", "Zyklothymia"], ["F34.1", "Dysthymia"]] },
-        { "c": "F38", "n": "Andere affektive Störungen", "sub": [["F38.0", "andere einzelne affektive Störungen (u. a. gemischte affektive Episode)"], ["F38.1", "andere rezidivierende affektive Störungen (u. a. rezidivierende kurze depressive Störung)"]] },
-        { "c": "F39", "n": "Nicht näher bezeichnete affektive Störung" }
-      ]
+      "id": "F3",
+      "range": "F30–F39",
+      "short": "Affektiv"
     },
     {
-      "id": "F4", "range": "F40–F48", "short": "Angst, Zwang, Belastung", "triad": "psychogen",
-      "title": "Neurotische, Belastungs- und somatoforme Störungen",
-      "codes": [
-        { "c": "F40", "n": "Phobische Störungen", "sub": [["F40.0", "Agoraphobie (F40.00 ohne, F40.01 mit Panikstörung)"], ["F40.1", "soziale Phobien"], ["F40.2", "spezifische (isolierte) Phobien"]] },
-        { "c": "F41", "n": "Andere Angststörungen", "sub": [["F41.0", "Panikstörung (episodisch paroxysmale Angst)"], ["F41.1", "generalisierte Angststörung"], ["F41.2", "Angst und depressive Störung, gemischt"], ["F41.3", "andere gemischte Angststörungen"]] },
-        { "c": "F42", "n": "Zwangsstörung", "sub": [["F42.0", "vorwiegend Zwangsgedanken oder Grübelzwang"], ["F42.1", "vorwiegend Zwangshandlungen (Zwangsrituale)"], ["F42.2", "Zwangsgedanken und -handlungen, gemischt"]] },
-        { "c": "F43", "n": "Reaktionen auf schwere Belastungen und Anpassungsstörungen", "sub": [["F43.0", "akute Belastungsreaktion"], ["F43.1", "posttraumatische Belastungsstörung (PTBS)"], ["F43.2", "Anpassungsstörungen"]] },
-        { "c": "F44", "n": "Dissoziative Störungen [Konversionsstörungen]", "sub": [["F44.0", "dissoziative Amnesie"], ["F44.1", "dissoziative Fugue"], ["F44.2", "dissoziativer Stupor"], ["F44.3", "Trance- und Besessenheitszustände"], ["F44.4", "dissoziative Bewegungsstörungen"], ["F44.5", "dissoziative Krampfanfälle"], ["F44.6", "dissoziative Sensibilitäts- und Empfindungsstörungen"], ["F44.8", "sonstige (u. a. Ganser-Syndrom, multiple Persönlichkeit)"]] },
-        { "c": "F45", "n": "Somatoforme Störungen", "sub": [["F45.0", "Somatisierungsstörung"], ["F45.1", "undifferenzierte Somatisierungsstörung"], ["F45.2", "hypochondrische Störung (inkl. körperdysmorphe Störung)"], ["F45.3", "somatoforme autonome Funktionsstörung"], ["F45.4", "anhaltende Schmerzstörung"]] },
-        { "c": "F48", "n": "Andere neurotische Störungen", "sub": [["F48.0", "Neurasthenie"], ["F48.1", "Depersonalisations- und Derealisationssyndrom"]] }
-      ]
+      "id": "F4",
+      "range": "F40–F48",
+      "short": "Angst, Zwang, Belastung"
     },
     {
-      "id": "F5", "range": "F50–F59", "short": "Essen, Schlaf, Sexualität", "triad": "psychogen",
-      "title": "Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren",
-      "codes": [
-        { "c": "F50", "n": "Essstörungen", "sub": [["F50.0", "Anorexia nervosa"], ["F50.1", "atypische Anorexia nervosa"], ["F50.2", "Bulimia nervosa"], ["F50.3", "atypische Bulimia nervosa"], ["F50.4", "Essattacken bei anderen psychischen Störungen"], ["F50.5", "Erbrechen bei anderen psychischen Störungen"]] },
-        { "c": "F51", "n": "Nichtorganische Schlafstörungen", "sub": [["F51.0", "nichtorganische Insomnie"], ["F51.1", "nichtorganische Hypersomnie"], ["F51.2", "Störung des Schlaf-Wach-Rhythmus"], ["F51.3", "Schlafwandeln (Somnambulismus)"], ["F51.4", "Pavor nocturnus"], ["F51.5", "Albträume (Angstträume)"]] },
-        { "c": "F52", "n": "Sexuelle Funktionsstörungen, nicht verursacht durch eine organische Störung oder Krankheit", "sub": [["F52.0", "Mangel oder Verlust von sexuellem Verlangen"], ["F52.1", "sexuelle Aversion und mangelnde sexuelle Befriedigung"], ["F52.2", "Versagen genitaler Reaktionen"], ["F52.3", "Orgasmusstörung"], ["F52.4", "Ejaculatio praecox"], ["F52.5", "nichtorganischer Vaginismus"], ["F52.6", "nichtorganische Dyspareunie"], ["F52.7", "gesteigertes sexuelles Verlangen"]] },
-        { "c": "F53", "n": "Psychische oder Verhaltensstörungen im Wochenbett, anderenorts nicht klassifiziert", "sub": [["F53.0", "leichte (z. B. postpartale Depression)"], ["F53.1", "schwere (z. B. Wochenbettpsychose)"]] },
-        { "c": "F54", "n": "Psychologische Faktoren oder Verhaltensfaktoren bei anderenorts klassifizierten Krankheiten", "sub": [["", "z. B. Asthma, Neurodermitis, Colitis ulcerosa (klassische Psychosomatik)"]] },
-        { "c": "F55", "n": "Schädlicher Gebrauch von nichtabhängigkeitserzeugenden Substanzen", "sub": [["", "z. B. Abführmittel, Schmerzmittel, Vitamine, Steroide, Naturheilmittel"]] },
-        { "c": "F59", "n": "Nicht näher bezeichnete Verhaltensauffälligkeiten bei körperlichen Störungen und Faktoren" }
-      ]
+      "id": "F5",
+      "range": "F50–F59",
+      "short": "Essen, Schlaf, Sexualität"
     },
     {
-      "id": "F6", "range": "F60–F69", "short": "Persönlichkeit", "triad": "psychogen",
-      "title": "Persönlichkeits- und Verhaltensstörungen",
-      "codes": [
-        { "c": "F60", "n": "Spezifische Persönlichkeitsstörungen", "sub": [["F60.0", "paranoide"], ["F60.1", "schizoide"], ["F60.2", "dissoziale"], ["F60.3", "emotional instabile (F60.30 impulsiver Typ, F60.31 Borderline-Typ)"], ["F60.4", "histrionische"], ["F60.5", "anankastische (zwanghafte)"], ["F60.6", "ängstliche (vermeidende)"], ["F60.7", "abhängige (asthenische)"], ["F60.8", "sonstige (u. a. narzisstische)"]] },
-        { "c": "F61", "n": "Kombinierte und andere Persönlichkeitsstörungen" },
-        { "c": "F62", "n": "Andauernde Persönlichkeitsänderungen, nicht Folge einer Schädigung oder Krankheit des Gehirns", "sub": [["F62.0", "nach Extrembelastung"], ["F62.1", "nach psychischer Krankheit"]] },
-        { "c": "F63", "n": "Abnorme Gewohnheiten und Störungen der Impulskontrolle", "sub": [["F63.0", "pathologisches Spielen"], ["F63.1", "pathologische Brandstiftung (Pyromanie)"], ["F63.2", "pathologisches Stehlen (Kleptomanie)"], ["F63.3", "Trichotillomanie"]] },
-        { "c": "F64", "n": "Störungen der Geschlechtsidentität", "sub": [["F64.0", "Transsexualismus"], ["F64.1", "Transvestitismus unter Beibehaltung beider Geschlechtsrollen"], ["F64.2", "Störung der Geschlechtsidentität des Kindesalters"]] },
-        { "c": "F65", "n": "Störungen der Sexualpräferenz", "sub": [["F65.0", "Fetischismus"], ["F65.1", "fetischistischer Transvestitismus"], ["F65.2", "Exhibitionismus"], ["F65.3", "Voyeurismus"], ["F65.4", "Pädophilie"], ["F65.5", "Sadomasochismus"]] },
-        { "c": "F66", "n": "Psychische und Verhaltensstörungen in Verbindung mit der sexuellen Entwicklung und Orientierung" },
-        { "c": "F68", "n": "Andere Persönlichkeits- und Verhaltensstörungen", "sub": [["F68.0", "Entwicklung körperlicher Symptome aus psychischen Gründen"], ["F68.1", "artifizielle Störung (u. a. Münchhausen-Syndrom)"]] },
-        { "c": "F69", "n": "Nicht näher bezeichnete Persönlichkeits- und Verhaltensstörung" }
-      ]
+      "id": "F6",
+      "range": "F60–F69",
+      "short": "Persönlichkeit"
     },
     {
-      "id": "F7", "range": "F70–F79", "short": "Intelligenzminderung", "triad": "",
-      "title": "Intelligenzminderung",
-      "codes": [
-        { "c": "F70", "n": "Leichte Intelligenzminderung", "sub": [["", "IQ 50–69"]] },
-        { "c": "F71", "n": "Mittelgradige Intelligenzminderung", "sub": [["", "IQ 35–49"]] },
-        { "c": "F72", "n": "Schwere Intelligenzminderung", "sub": [["", "IQ 20–34"]] },
-        { "c": "F73", "n": "Schwerste Intelligenzminderung", "sub": [["", "IQ unter 20"]] },
-        { "c": "F74", "n": "Dissoziierte Intelligenz" },
-        { "c": "F78", "n": "Andere Intelligenzminderung" },
-        { "c": "F79", "n": "Nicht näher bezeichnete Intelligenzminderung" }
-      ]
+      "id": "F7",
+      "range": "F70–F79",
+      "short": "Intelligenzminderung"
     },
     {
-      "id": "F8", "range": "F80–F89", "short": "Entwicklung", "triad": "",
-      "title": "Entwicklungsstörungen",
-      "codes": [
-        { "c": "F80", "n": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache", "sub": [["F80.0", "Artikulationsstörung"], ["F80.1", "expressive Sprachstörung"], ["F80.2", "rezeptive Sprachstörung"], ["F80.3", "erworbene Aphasie mit Epilepsie (Landau-Kleffner)"]] },
-        { "c": "F81", "n": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten", "sub": [["F81.0", "Lese- und Rechtschreibstörung"], ["F81.1", "isolierte Rechtschreibstörung"], ["F81.2", "Rechenstörung"], ["F81.3", "kombinierte Störung schulischer Fertigkeiten"]] },
-        { "c": "F82", "n": "Umschriebene Entwicklungsstörung der motorischen Funktionen" },
-        { "c": "F83", "n": "Kombinierte umschriebene Entwicklungsstörungen" },
-        { "c": "F84", "n": "Tiefgreifende Entwicklungsstörungen", "sub": [["F84.0", "frühkindlicher Autismus (Kanner)"], ["F84.1", "atypischer Autismus"], ["F84.2", "Rett-Syndrom"], ["F84.3", "andere desintegrative Störung des Kindesalters (Heller-Syndrom)"], ["F84.4", "überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien"], ["F84.5", "Asperger-Syndrom"]] },
-        { "c": "F88", "n": "Andere Entwicklungsstörungen" },
-        { "c": "F89", "n": "Nicht näher bezeichnete Entwicklungsstörung" }
-      ]
+      "id": "F8",
+      "range": "F80–F89",
+      "short": "Entwicklung"
     },
     {
-      "id": "F9", "range": "F90–F99", "short": "Kindheit & Jugend", "triad": "",
-      "title": "Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend",
-      "codes": [
-        { "c": "F90", "n": "Hyperkinetische Störungen", "sub": [["F90.0", "einfache Aktivitäts- und Aufmerksamkeitsstörung (ADHS)"], ["F90.1", "hyperkinetische Störung des Sozialverhaltens"]] },
-        { "c": "F91", "n": "Störungen des Sozialverhaltens", "sub": [["F91.0", "auf den familiären Rahmen beschränkt"], ["F91.1", "bei fehlenden sozialen Bindungen"], ["F91.2", "bei vorhandenen sozialen Bindungen"], ["F91.3", "mit oppositionellem, aufsässigem Verhalten"]] },
-        { "c": "F92", "n": "Kombinierte Störung des Sozialverhaltens und der Emotionen", "sub": [["F92.0", "Störung des Sozialverhaltens mit depressiver Störung"]] },
-        { "c": "F93", "n": "Emotionale Störungen des Kindesalters", "sub": [["F93.0", "emotionale Störung mit Trennungsangst"], ["F93.1", "phobische Störung des Kindesalters"], ["F93.2", "Störung mit sozialer Ängstlichkeit"], ["F93.3", "emotionale Störung mit Geschwisterrivalität"]] },
-        { "c": "F94", "n": "Störungen sozialer Funktionen mit Beginn in der Kindheit und Jugend", "sub": [["F94.0", "elektiver Mutismus"], ["F94.1", "reaktive Bindungsstörung des Kindesalters"], ["F94.2", "Bindungsstörung des Kindesalters mit Enthemmung"]] },
-        { "c": "F95", "n": "Ticstörungen", "sub": [["F95.0", "vorübergehende Ticstörung"], ["F95.1", "chronische motorische oder vokale Ticstörung"], ["F95.2", "kombinierte vokale und multiple motorische Tics (Tourette-Syndrom)"]] },
-        { "c": "F98", "n": "Andere Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend", "sub": [["F98.0", "nichtorganische Enuresis"], ["F98.1", "nichtorganische Enkopresis"], ["F98.2", "Fütterstörung im frühen Kindesalter"], ["F98.3", "Pica im Kindesalter"], ["F98.4", "stereotype Bewegungsstörungen"], ["F98.5", "Stottern"], ["F98.6", "Poltern"], ["F98.80", "Aufmerksamkeitsstörung ohne Hyperaktivität (ADS)"]] },
-        { "c": "F99", "n": "Psychische Störung ohne nähere Angabe" }
-      ]
+      "id": "F9",
+      "range": "F90–F99",
+      "short": "Kindheit & Jugend"
     }
   ],
   "topics": [
     {
-      "id": "F", "block": "F", "overview": true, "code": "F00–F99", "name": "Kapitel F im Überblick",
-      "ask": "Wie ist Kapitel F der ICD-10 aufgebaut?",
-      "short": "Kapitel V der ICD-10, „Psychische und Verhaltensstörungen“, hat zehn Blöcke von F0 bis F9.",
+      "id": "F",
+      "block": "F",
+      "overview": true,
+      "code": "F00–F99",
+      "codes": [],
+      "name": "Kapitel V im Überblick",
+      "ask": "Wie ist Kapitel V der ICD-10 gegliedert?",
+      "short": "Psychische und Verhaltensstörungen.",
+      "short_src": [
+        {
+          "ref": "ICD-10-GM V",
+          "zitat": "Psychische und Verhaltensstörungen"
+        }
+      ],
       "cards": [
         {
-          "id": "F-bloecke", "w": "gliederung",
-          "q": "Kapitel F hat zehn Blöcke. Nenne sie der Reihe nach von F0 bis F9.",
-          "mnemo": { "kind": "Kernsatz", "text": "Von außen nach innen, vom Erwachsenen zum Kind: erst was das Gehirn trifft (0 Organ, 1 Stoff), dann die großen Psychosen (2 Denken, 3 Stimmung), dann Angst und Körper (4, 5), dann der Charakter (6) – zum Schluss die Kinder (7 Intelligenz, 8 Entwicklung, 9 Verhalten)." },
+          "id": "F-bloecke",
+          "w": "gliederung",
+          "q": "Nenne die Blöcke von Kapitel V (F00–F99) der Reihe nach.",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Die erste Ziffer nach dem F ist der Block: F32 gehört zu F3, F43 zu F4."
+          },
           "need": 8,
           "points": [
-            { "k": "F0", "t": "Organische Störungen", "d": "z. B. Demenz, Delir" },
-            { "k": "F1", "t": "Störungen durch psychotrope Substanzen (Sucht)", "d": "Alkohol, Drogen, Medikamente" },
-            { "k": "F2", "t": "Schizophrenie, schizotype und wahnhafte Störungen" },
-            { "k": "F3", "t": "Affektive Störungen", "d": "Depression, Manie, bipolar" },
-            { "k": "F4", "t": "Neurotische, Belastungs- und somatoforme Störungen", "d": "Angst, Zwang, PTBS" },
-            { "k": "F5", "t": "Verhaltensauffälligkeiten mit körperlichen Störungen (Körper)", "d": "Essen, Schlaf, Sexualität" },
-            { "k": "F6", "t": "Persönlichkeits- und Verhaltensstörungen" },
-            { "k": "F7", "t": "Intelligenzminderung" },
-            { "k": "F8", "t": "Entwicklungsstörungen", "d": "Sprache, Schule, Autismus" },
-            { "k": "F9", "t": "Verhaltens- und emotionale Störungen mit Beginn in Kindheit und Jugend (Kinder)", "d": "ADHS, Tics, Einnässen" }
-          ],
-          "more": "Die Reihenfolge geht von „hart“ nach „weich“: zuerst das Gehirn selbst (F0), dann Stoffe von außen (F1), dann die Psychosen (F2, F3), dann Erlebnis- und Persönlichkeitsstörungen (F4–F6), zum Schluss die Kinder (F7–F9)."
-        },
-        {
-          "id": "F-triade", "w": "gliederung",
-          "q": "Ordne die Blöcke dem triadischen System zu: Was ist exogen, was endogen, was psychogen?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„Bis 1 von außen, bis 3 von innen, bis 6 aus der Seele.“" },
-          "points": [
-            { "k": "exo", "t": "Exogen (körperlich begründbar): F0 und F1", "d": "Ursache von außen oder im Körper: Hirnschädigung, Substanzen" },
-            { "k": "endo", "t": "Endogen: F2 und F3", "d": "keine fassbare körperliche Ursache, Anlage/Hirnstoffwechsel – die „klassischen Psychosen“" },
-            { "k": "psycho", "t": "Psychogen: F4, F5 und F6", "d": "aus Erleben, Konflikten, Belastung, Persönlichkeitsentwicklung – früher „Neurosen“" }
-          ],
-          "more": "Das triadische System ist ein älteres Modell der deutschen Psychiatrie. Die ICD-10 ordnet beschreibend nach Symptomen und vermeidet Ursachenbegriffe wie „endogen“ oder „Neurose“ weitgehend – in Prüfungsfragen tauchen sie trotzdem auf."
-        }
-      ]
-    },
-    {
-      "id": "F0-ueberblick", "block": "F0", "overview": true, "code": "F00–F09", "name": "Überblick F0 – Organisch",
-      "ask": "Welche Störungen gehören zu F0?",
-      "short": "Psychische Störungen mit nachweisbarer Ursache im Gehirn oder Körper: Demenzen, amnestisches Syndrom, Delir und andere organische Störungen.",
-      "cards": [
-        {
-          "id": "F0-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F0 (F00–F09)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Vom Gedächtnis bis zur Persönlichkeit: erst die Demenzen (00 Alzheimer, 01 vaskulär, 02 bei anderen Krankheiten, 03 ohne nähere Angabe), dann nur das Gedächtnis (04 amnestisch), dann das Bewusstsein (05 Delir), dann einzelne Symptome (06: Halluzinose, Wahn, Stimmung, Angst …) – zuletzt die Persönlichkeit (07)." },
-          "need": 6,
-          "points": [
-            { "k": "F00", "t": "Demenz bei Alzheimer-Krankheit" },
-            { "k": "F01", "t": "Vaskuläre Demenz" },
-            { "k": "F02", "t": "Demenz bei anderen Krankheiten", "d": "Pick, Creutzfeldt-Jakob, Huntington, Parkinson, HIV" },
-            { "k": "F03", "t": "Nicht näher bezeichnete Demenz" },
-            { "k": "F04", "t": "Organisches amnestisches Syndrom", "d": "z. B. Korsakow-Syndrom, nicht durch Alkohol" },
-            { "k": "F05", "t": "Delir (nicht durch Alkohol/Substanzen)" },
-            { "k": "F06", "t": "Andere organische psychische Störungen", "d": "Halluzinose, katatone, wahnhafte, affektive, Angst-, dissoziative, emotional labile Störung, leichte kognitive Störung" },
-            { "k": "F07", "t": "Organische Persönlichkeits- und Verhaltensstörung", "d": "z. B. Frontalhirnsyndrom, nach Enzephalitis, nach Schädelhirntrauma" }
-          ],
-          "more": "Alkoholbedingtes Delir und Korsakow gehören nicht hierher, sondern zu F1 (F10.4 und F10.6)."
-        },
-        {
-          "id": "F0-zeit", "w": "dauer",
-          "q": "Zeitkriterien in F0: Wie lange muss eine Demenz bestehen, und wie verläuft ein Delir zeitlich?",
-          "mnemo": { "kind": "Bild", "text": "Demenz ist ein Marathon (mind. 6 Monate), Delir ein Sprint (plötzlich, schwankend, meist nach Tagen bis Wochen vorbei)." },
-          "points": [
-            { "k": "6 M", "t": "Demenz: Symptome mindestens 6 Monate", "d": "für eine sichere Diagnose" },
-            { "k": "akut", "t": "Delir: akuter Beginn, Schwankungen im Tagesverlauf", "d": "oft nachts schlimmer" },
-            { "k": "4 W", "t": "Delir: meist Erholung innerhalb von ca. 4 Wochen", "d": "kann bis zu 6 Monate dauern" }
+            {
+              "k": "F0",
+              "t": "Organische, einschließlich symptomatischer psychischer Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F00-F09",
+                  "zitat": "Organische, einschließlich symptomatischer psychischer Störungen"
+                }
+              ]
+            },
+            {
+              "k": "F1",
+              "t": "Psychische und Verhaltensstörungen durch psychotrope Substanzen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F10-F19",
+                  "zitat": "Psychische und Verhaltensstörungen durch psychotrope Substanzen"
+                }
+              ]
+            },
+            {
+              "k": "F2",
+              "t": "Schizophrenie, schizotype und wahnhafte Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F20-F29",
+                  "zitat": "Schizophrenie, schizotype und wahnhafte Störungen"
+                }
+              ]
+            },
+            {
+              "k": "F3",
+              "t": "Affektive Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F30-F39",
+                  "zitat": "Affektive Störungen"
+                }
+              ]
+            },
+            {
+              "k": "F4",
+              "t": "Neurotische, Belastungs- und somatoforme Störungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F40-F48",
+                  "zitat": "Neurotische, Belastungs- und somatoforme Störungen"
+                }
+              ]
+            },
+            {
+              "k": "F5",
+              "t": "Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F50-F59",
+                  "zitat": "Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren"
+                }
+              ]
+            },
+            {
+              "k": "F6",
+              "t": "Persönlichkeits- und Verhaltensstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F60-F69",
+                  "zitat": "Persönlichkeits- und Verhaltensstörungen"
+                }
+              ]
+            },
+            {
+              "k": "F7",
+              "t": "Intelligenzstörung",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F70-F79",
+                  "zitat": "Intelligenzstörung"
+                }
+              ]
+            },
+            {
+              "k": "F8",
+              "t": "Entwicklungsstörungen",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F80-F89",
+                  "zitat": "Entwicklungsstörungen"
+                }
+              ]
+            },
+            {
+              "k": "F9",
+              "t": "Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend",
+              "src": [
+                {
+                  "ref": "ICD-10-GM F90-F98",
+                  "zitat": "Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend"
+                },
+                {
+                  "ref": "ICD-10-GM F99-F99",
+                  "zitat": "Nicht näher bezeichnete psychische Störungen"
+                }
+              ],
+              "d": "dazu F99: Nicht näher bezeichnete psychische Störungen"
+            }
           ]
-        }
-      ]
-    },
-    {
-      "id": "F1-ueberblick", "block": "F1", "overview": true, "code": "F10–F19", "name": "Überblick F1 – Sucht",
-      "ask": "Wie ist F1 aufgebaut, und wann spricht man von Abhängigkeit?",
-      "short": "Die 2. Stelle nennt die Substanz (F10 Alkohol … F19 multipel), die 4. Stelle das klinische Bild (.0 Rausch … .7 Restzustand).",
-      "cards": [
-        {
-          "id": "F1-gliederung", "w": "gliederung",
-          "q": "Welche Substanzgruppen unterscheidet F1 (F10–F19)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst die eher dämpfenden Stoffe (10 Alkohol, 11 Opioide, 12 Cannabis, 13 Beruhigungs- und Schlafmittel), dann die Aufputscher (14 Kokain, 15 Stimulanzien), dann der Trip (16 Halluzinogene) – zum Schluss Zigarette, Schnüffeln und alles durcheinander (17, 18, 19)." },
-          "need": 8,
-          "points": [
-            { "k": "F10", "t": "Alkohol" },
-            { "k": "F11", "t": "Opioide", "d": "Heroin, Morphin, Methadon" },
-            { "k": "F12", "t": "Cannabinoide" },
-            { "k": "F13", "t": "Sedativa oder Hypnotika", "d": "z. B. Benzodiazepine" },
-            { "k": "F14", "t": "Kokain" },
-            { "k": "F15", "t": "Andere Stimulanzien einschließlich Koffein", "d": "Amphetamine, Ecstasy" },
-            { "k": "F16", "t": "Halluzinogene", "d": "LSD, Psilocybin" },
-            { "k": "F17", "t": "Tabak" },
-            { "k": "F18", "t": "Flüchtige Lösungsmittel", "d": "Schnüffelstoffe" },
-            { "k": "F19", "t": "Multipler Substanzgebrauch und andere Substanzen" }
-          ]
-        },
-        {
-          "id": "F1-vierte", "w": "formen",
-          "q": "Was bedeutet die 4. Stelle bei F1x.? Nenne die klinischen Bilder .0 bis .7.",
-          "mnemo": { "kind": "Geschichte", "text": "Lebenslauf eines Trinkers: Er ist betrunken (.0), es schadet schon (.1), er hängt dran (.2), ohne Stoff zittert er (.3), dann kommt der Entzug mit Delir (.4), er hört Stimmen (.5), das Gedächtnis geht (.6) – und etwas bleibt für immer (.7)." },
-          "need": 6,
-          "points": [
-            { "k": ".0", "t": "Akute Intoxikation (Rausch)" },
-            { "k": ".1", "t": "Schädlicher Gebrauch", "d": "nachweisbarer körperlicher oder psychischer Schaden, aber keine Abhängigkeit" },
-            { "k": ".2", "t": "Abhängigkeitssyndrom" },
-            { "k": ".3", "t": "Entzugssyndrom" },
-            { "k": ".4", "t": "Entzugssyndrom mit Delir", "d": "bei Alkohol: Delirium tremens" },
-            { "k": ".5", "t": "Psychotische Störung", "d": "z. B. Alkoholhalluzinose, Eifersuchtswahn" },
-            { "k": ".6", "t": "Amnestisches Syndrom", "d": "bei Alkohol: Korsakow-Syndrom" },
-            { "k": ".7", "t": "Restzustand und verzögert auftretende psychotische Störung", "d": "z. B. Flashbacks, alkoholbedingte Demenz" }
-          ],
-          "more": "Beispiel: F10.2 = Alkoholabhängigkeit, F12.0 = Cannabisrausch, F10.4 = Delirium tremens."
-        },
-        {
-          "id": "F1-abhaengigkeit", "w": "woran",
-          "q": "Woran erkennst du ein Abhängigkeitssyndrom? Nenne die 6 Kriterien – und wie viele müssen erfüllt sein?",
-          "mnemo": { "kind": "Kernsatz", "text": "Zwei im Kopf, zwei im Körper, zwei im Leben: Verlangen und Kontrollverlust – Entzug und Toleranz – Vernachlässigung und Weitermachen trotz Schaden. Drei davon gleichzeitig im letzten Jahr reichen." },
-          "points": [
-            { "k": "Kopf", "t": "Wunsch, starker Drang zu konsumieren (Craving)" },
-            { "k": "Kopf", "t": "Kontrollverlust", "d": "über Beginn, Ende und Menge des Konsums" },
-            { "k": "Körper", "t": "Entzugssyndrom", "d": "oder Konsum, um Entzug zu mildern" },
-            { "k": "Körper", "t": "Toleranz", "d": "Dosis muss gesteigert werden" },
-            { "k": "Leben", "t": "Vernachlässigung anderer Interessen", "d": "viel Zeit für Beschaffung, Konsum und Erholung" },
-            { "k": "Leben", "t": "Konsum trotz schädlicher Folgen", "d": "obwohl die Folgen bewusst sind" },
-            { "k": "3/6", "t": "Mindestens 3 Kriterien gleichzeitig irgendwann in den letzten 12 Monaten" }
-          ],
-          "need": 6
-        },
-        {
-          "id": "F1-zeit", "w": "dauer",
-          "q": "Zeitkriterien in F1: Was gilt für schädlichen Gebrauch, was für Abhängigkeit?",
-          "mnemo": { "kind": "Zahlenregel", "text": "Schaden: 1 Monat oder öfter im Jahr · Abhängigkeit: 3 von 6 im Jahr" },
-          "points": [
-            { "k": "1 M", "t": "Schädlicher Gebrauch: Konsummuster mindestens 1 Monat oder wiederholt in 12 Monaten", "d": "mit nachweisbarem Schaden (körperlich oder psychisch)" },
-            { "k": "12 M", "t": "Abhängigkeit: mindestens 3 von 6 Kriterien gleichzeitig innerhalb der letzten 12 Monate" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F2-ueberblick", "block": "F2", "overview": true, "code": "F20–F29", "name": "Überblick F2 – Schizophrenie & Wahn",
-      "ask": "Welche Störungen gehören zu F2?",
-      "short": "Psychotische Störungen ohne organische Ursache: Schizophrenie, schizotype, wahnhafte, akute vorübergehende, induzierte und schizoaffektive Störungen.",
-      "cards": [
-        {
-          "id": "F2-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F2 (F20–F29)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Vom Vollbild zu den Varianten: 20 das Vollbild, 21 abgeschwächt und dauerhaft (schizotyp), 22 nur Wahn, 23 kurz und akut, 24 übertragen (induziert), 25 mit Stimmung gemischt (schizoaffektiv)." },
-          "need": 5,
-          "points": [
-            { "k": "F20", "t": "Schizophrenie" },
-            { "k": "F21", "t": "Schizotype Störung", "d": "exzentrisch, kaltes Auftreten, magisches Denken – aber nie eindeutig schizophren" },
-            { "k": "F22", "t": "Anhaltende wahnhafte Störung", "d": "Wahn als einziges oder auffälligstes Symptom" },
-            { "k": "F23", "t": "Akute vorübergehende psychotische Störung", "d": "akuter Beginn, rasche Besserung" },
-            { "k": "F24", "t": "Induzierte wahnhafte Störung", "d": "Folie à deux" },
-            { "k": "F25", "t": "Schizoaffektive Störung", "d": "schizophrene und affektive Symptome gleichzeitig" }
-          ]
-        },
-        {
-          "id": "F2-f20", "w": "formen",
-          "q": "Welche Unterformen der Schizophrenie (F20.0–F20.6) unterscheidet die ICD-10?",
-          "mnemo": { "kind": "Kernsatz", "text": "Drei Leitformen nach dem Hauptschauplatz: Wahn (paranoid), Gefühl und Verhalten wie in der Pubertät (hebephren, von Hebe, der Göttin der Jugend), Bewegung (kataton, von tonos = Spannung). Dazu unklar (undifferenziert) und drei Formen rund um die Psychose: danach depressiv, Rest bleibt (Residuum), schleichend ganz ohne Plussymptome (Simplex)." },
-          "need": 6,
-          "points": [
-            { "k": "Wahn", "t": "F20.0 paranoide Schizophrenie", "d": "häufigste Form: Wahn und Halluzinationen im Vordergrund" },
-            { "k": "Jugend", "t": "F20.1 hebephrene Schizophrenie", "d": "Beginn im Jugendalter (meist 15–25), läppischer Affekt: albern-kindisch, unpassend heiter, oberflächlich; zerfahrenes Denken, Manierismen; eher ungünstige Prognose" },
-            { "k": "Bewegung", "t": "F20.2 katatone Schizophrenie", "d": "Psychomotorik: Stupor, Erregung, Haltungsstereotypien" },
-            { "k": "unklar", "t": "F20.3 undifferenzierte Schizophrenie" },
-            { "k": "danach", "t": "F20.4 postschizophrene Depression" },
-            { "k": "Rest", "t": "F20.5 schizophrenes Residuum", "d": "Negativsymptome bleiben" },
-            { "k": "schleichend", "t": "F20.6 Schizophrenia simplex", "d": "schleichende Negativsymptomatik ohne vorherige Positivsymptome" }
-          ]
-        },
-        {
-          "id": "F2-zeit", "w": "dauer",
-          "q": "Zeitkriterien in F2: Wie lange für Schizophrenie, katatone Symptome, wahnhafte Störung, schizotype Störung – und wann beginnt eine akute vorübergehende Psychose?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„1 – 3 – 24“: 1 Monat Schizophrenie, 3 Monate Wahn, 24 Monate schizotyp. Dazu: akute Psychose beginnt innerhalb von 2 Wochen." },
-          "need": 4,
-          "points": [
-            { "k": "1 M", "t": "Schizophrenie: Symptome mindestens 1 Monat" },
-            { "k": "2 W", "t": "Katatone Schizophrenie: katatone Symptome mindestens 2 Wochen" },
-            { "k": "3 M", "t": "Anhaltende wahnhafte Störung: mindestens 3 Monate" },
-            { "k": "2 J", "t": "Schizotype Störung: mindestens 2 Jahre" },
-            { "k": "2 W", "t": "Akute vorübergehende psychotische Störung: Beginn innerhalb von 2 Wochen" },
-            { "k": "12 M", "t": "Postschizophrene Depression: Schizophrenie in den letzten 12 Monaten · Residuum: mindestens 1 Jahr kaum noch Plussymptome" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F3-ueberblick", "block": "F3", "overview": true, "code": "F30–F39", "name": "Überblick F3 – Affektiv",
-      "ask": "Welche Störungen gehören zu F3?",
-      "short": "Störungen der Stimmung (gedrückt oder gehoben) mit gleichzeitiger Veränderung des Aktivitätsniveaus, meist in Episoden und mit Neigung zur Wiederkehr.",
-      "cards": [
-        {
-          "id": "F3-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F3 (F30–F39)?",
-          "mnemo": { "kind": "Bild", "text": "Fahrstuhl der Stimmung: 30 rauf – 31 rauf und runter – 32 runter – 33 immer wieder runter – 34 Dauerwelle." },
-          "need": 5,
-          "points": [
-            { "k": "F30", "t": "Manische Episode", "d": "Hypomanie, Manie ohne und mit psychotischen Symptomen" },
-            { "k": "F31", "t": "Bipolare affektive Störung" },
-            { "k": "F32", "t": "Depressive Episode" },
-            { "k": "F33", "t": "Rezidivierende depressive Störung" },
-            { "k": "F34", "t": "Anhaltende affektive Störungen", "d": "Zyklothymia, Dysthymia" },
-            { "k": "F38", "t": "Andere affektive Störungen", "d": "z. B. gemischte Episode, rezidivierende kurze depressive Störung" }
-          ]
-        },
-        {
-          "id": "F3-zeit", "w": "dauer",
-          "q": "Zeitkriterien in F3: Wie lange müssen Depression, Manie, Hypomanie, Dysthymia und Zyklothymia mindestens bestehen?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„Runter dauert länger als rauf“: Tief 2 Wochen – Hoch 1 Woche – halbes Hoch 4 Tage – Dauerwelle 2 Jahre." },
-          "need": 5,
-          "points": [
-            { "k": "2 W", "t": "Depressive Episode: mindestens 2 Wochen" },
-            { "k": "1 W", "t": "Manie: mindestens 1 Woche", "d": "kürzer, wenn eine Klinikeinweisung nötig wird" },
-            { "k": "4 T", "t": "Hypomanie: mindestens 4 Tage (einige Tage hintereinander)" },
-            { "k": "2 J", "t": "Dysthymia: mindestens 2 Jahre" },
-            { "k": "2 J", "t": "Zyklothymia: mindestens 2 Jahre" },
-            { "k": "2 W", "t": "Gemischte Episode: mindestens 2 Wochen" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F4-ueberblick", "block": "F4", "overview": true, "code": "F40–F48", "name": "Überblick F4 – Angst, Zwang, Belastung",
-      "ask": "Welche Störungen gehören zu F4?",
-      "short": "Früher „Neurosen“: Phobien und andere Angststörungen, Zwang, Belastungs- und Anpassungsstörungen, dissoziative und somatoforme Störungen.",
-      "cards": [
-        {
-          "id": "F4-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F4 (F40–F48)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst die Angst – mit Auslöser (40), ohne Auslöser (41), mit Ritual (42) –, dann die Belastung (43). Dann geht die Not in den Körper: als Ausfall (44 dissoziativ) oder als Beschwerde (45 somatoform). 48 ist der Rest." },
-          "need": 6,
-          "points": [
-            { "k": "F40", "t": "Phobische Störungen", "d": "Agoraphobie, soziale Phobie, spezifische Phobien – Angst VOR etwas" },
-            { "k": "F41", "t": "Andere Angststörungen", "d": "Panikstörung, generalisierte Angststörung, Angst und Depression gemischt – Angst ohne festen Auslöser" },
-            { "k": "F42", "t": "Zwangsstörung" },
-            { "k": "F43", "t": "Reaktionen auf schwere Belastungen und Anpassungsstörungen", "d": "akute Belastungsreaktion, PTBS, Anpassungsstörung" },
-            { "k": "F44", "t": "Dissoziative Störungen (Konversionsstörungen)" },
-            { "k": "F45", "t": "Somatoforme Störungen", "d": "körperliche Beschwerden ohne ausreichenden organischen Befund" },
-            { "k": "F48", "t": "Andere neurotische Störungen", "d": "Neurasthenie, Depersonalisation/Derealisation" }
-          ]
-        },
-        {
-          "id": "F4-zeit", "w": "dauer",
-          "q": "Zeitkriterien in F4: Nenne die Fristen für akute Belastungsreaktion, PTBS, Anpassungsstörung, Zwang, GAS und die somatoformen Störungen.",
-          "mnemo": { "kind": "Bild", "text": "Die Stress-Uhr: Minuten (akute Belastungsreaktion) – 2 Wochen (Zwang) – 1 Monat (Anpassung beginnt) – 3 Monate (Neurasthenie) – 6 Monate (PTBS-Beginn, GAS, Hypochondrie, Schmerz) – 2 Jahre (Somatisierung)." },
-          "need": 6,
-          "points": [
-            { "k": "min", "t": "Akute Belastungsreaktion: Beginn innerhalb von Minuten, Abklingen nach Stunden bis max. 2–3 Tagen" },
-            { "k": "6 M", "t": "PTBS: Beginn innerhalb von 6 Monaten nach dem Trauma" },
-            { "k": "1 M", "t": "Anpassungsstörung: Beginn innerhalb 1 Monats, Dauer meist bis 6 Monate", "d": "Ausnahme: längere depressive Reaktion bis 2 Jahre" },
-            { "k": "2 W", "t": "Zwangsstörung: mindestens 2 Wochen an den meisten Tagen" },
-            { "k": "6 M", "t": "Generalisierte Angststörung: mindestens 6 Monate", "d": "laut Forschungskriterien" },
-            { "k": "2 J", "t": "Somatisierungsstörung: mindestens 2 Jahre" },
-            { "k": "6 M", "t": "Hypochondrische Störung und anhaltende Schmerzstörung: mindestens 6 Monate" },
-            { "k": "3 M", "t": "Neurasthenie: mindestens 3 Monate" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F5-ueberblick", "block": "F5", "overview": true, "code": "F50–F59", "name": "Überblick F5 – Essen, Schlaf, Sexualität",
-      "ask": "Welche Störungen gehören zu F5?",
-      "short": "Psychische Störungen, die sich an Körperfunktionen zeigen: Essen, Schlafen, Sexualität, Wochenbett, psychische Faktoren bei körperlichen Krankheiten.",
-      "cards": [
-        {
-          "id": "F5-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F5 (F50–F59)?",
-          "mnemo": { "kind": "Reihe", "text": "„Essen, Schlafen, Sex – Baby, Körper, Pillen.“ (50 bis 55 der Reihe nach)" },
-          "need": 5,
-          "points": [
-            { "k": "F50", "t": "Essstörungen", "d": "Anorexie, Bulimie" },
-            { "k": "F51", "t": "Nichtorganische Schlafstörungen", "d": "Insomnie, Hypersomnie, Schlafwandeln, Pavor nocturnus, Albträume" },
-            { "k": "F52", "t": "Nichtorganische sexuelle Funktionsstörungen" },
-            { "k": "F53", "t": "Psychische Störungen im Wochenbett", "d": "z. B. postpartale Depression, Wochenbettpsychose" },
-            { "k": "F54", "t": "Psychische Faktoren bei körperlichen Krankheiten", "d": "klassische Psychosomatik, z. B. Asthma, Neurodermitis" },
-            { "k": "F55", "t": "Schädlicher Gebrauch nicht abhängig machender Substanzen", "d": "Abführmittel, Schmerzmittel, Vitamine …" }
-          ]
-        },
-        {
-          "id": "F5-zahlen", "w": "dauer",
-          "q": "Die wichtigsten Zahlen in F5: Ab welchem BMI Anorexie, wie oft und wie lange Essattacken bei Bulimie, wie oft und wie lange Schlafstörung bei Insomnie?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„17,5 – 2×3 – 3×1“: Anorexie BMI 17,5 · Bulimie 2× pro Woche über 3 Monate · Insomnie 3× pro Woche über 1 Monat." },
-          "points": [
-            { "k": "17,5", "t": "Anorexia nervosa: BMI 17,5 oder weniger", "d": "bzw. Gewicht mindestens 15 % unter dem erwarteten" },
-            { "k": "2×3", "t": "Bulimia nervosa: Essattacken mindestens 2× pro Woche über 3 Monate" },
-            { "k": "3×1", "t": "Nichtorganische Insomnie: mindestens 3× pro Woche über mindestens 1 Monat" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F6-ueberblick", "block": "F6", "overview": true, "code": "F60–F69", "name": "Überblick F6 – Persönlichkeit",
-      "ask": "Welche Störungen gehören zu F6?",
-      "short": "Tief verwurzelte, anhaltende Verhaltensmuster (Persönlichkeitsstörungen), dazu Impulskontrolle, Geschlechtsidentität und Sexualpräferenz.",
-      "cards": [
-        {
-          "id": "F6-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F6 (F60–F69)?",
-          "mnemo": { "kind": "Zahlenregel", "text": "„3 – 1 – 3 – 1“: dreimal Persönlichkeit (60 typisch, 61 gemischt, 62 verändert), einmal Impulse (63), dreimal Sexualität (64 Identität, 65 Vorlieben, 66 Entwicklung), zum Schluss vorgetäuschte oder selbst erzeugte Symptome (68)." },
-          "need": 6,
-          "points": [
-            { "k": "F60", "t": "Spezifische Persönlichkeitsstörungen" },
-            { "k": "F61", "t": "Kombinierte und andere Persönlichkeitsstörungen" },
-            { "k": "F62", "t": "Andauernde Persönlichkeitsänderung", "d": "nach Extrembelastung oder psychischer Krankheit" },
-            { "k": "F63", "t": "Abnorme Gewohnheiten und Störungen der Impulskontrolle", "d": "pathologisches Spielen, Pyromanie, Kleptomanie, Trichotillomanie" },
-            { "k": "F64", "t": "Störungen der Geschlechtsidentität" },
-            { "k": "F65", "t": "Störungen der Sexualpräferenz", "d": "Paraphilien, z. B. Fetischismus, Exhibitionismus, Pädophilie" },
-            { "k": "F66", "t": "Störungen in Verbindung mit sexueller Entwicklung und Orientierung" },
-            { "k": "F68", "t": "Andere Persönlichkeits- und Verhaltensstörungen", "d": "u. a. artifizielle Störung (Münchhausen)" }
-          ]
-        },
-        {
-          "id": "F6-f60", "w": "formen",
-          "q": "Welche spezifischen Persönlichkeitsstörungen (F60.0–F60.7) unterscheidet die ICD-10?",
-          "mnemo": { "kind": "Kernsatz", "text": "Die Reihenfolge folgt den drei Clustern: erst die Sonderbaren (A: 0 misstrauisch, 1 distanziert), dann die Dramatischen (B: 2 rücksichtslos, 3 instabil, 4 theatralisch), dann die Ängstlichen (C: 5 pedantisch, 6 vermeidend, 7 anklammernd)." },
-          "need": 7,
-          "points": [
-            { "k": "A", "t": "F60.0 paranoid", "d": "misstrauisch, kränkbar, streitsüchtig" },
-            { "k": "A", "t": "F60.1 schizoid", "d": "distanziert, kühl, Einzelgänger" },
-            { "k": "B", "t": "F60.2 dissozial", "d": "missachtet Regeln, kein Schuldgefühl, geringe Frustrationstoleranz" },
-            { "k": "B", "t": "F60.3 emotional instabil", "d": "impulsiver Typ (F60.30) und Borderline-Typ (F60.31)" },
-            { "k": "B", "t": "F60.4 histrionisch", "d": "theatralisch, sucht Aufmerksamkeit" },
-            { "k": "C", "t": "F60.5 anankastisch (zwanghaft)", "d": "perfektionistisch, rigide" },
-            { "k": "C", "t": "F60.6 ängstlich (vermeidend)", "d": "Angst vor Ablehnung" },
-            { "k": "C", "t": "F60.7 abhängig (asthenisch)", "d": "überlässt anderen die Entscheidungen" }
-          ],
-          "more": "Die narzisstische Persönlichkeitsstörung hat in der ICD-10 keine eigene Nummer, sie steht unter F60.8 (sonstige)."
-        }
-      ]
-    },
-    {
-      "id": "F7-ueberblick", "block": "F7", "overview": true, "code": "F70–F79", "name": "Überblick F7 – Intelligenzminderung",
-      "ask": "Welche Grade der Intelligenzminderung gibt es, und welche IQ-Bereiche gehören dazu?",
-      "short": "Verzögerte oder unvollständige Entwicklung der geistigen Fähigkeiten, eingeteilt nach IQ.",
-      "cards": [
-        {
-          "id": "F7-gliederung", "w": "gliederung",
-          "q": "Nenne die Schweregrade der Intelligenzminderung mit ihren IQ-Bereichen.",
-          "mnemo": { "kind": "Zahlenregel", "text": "Unter 70 beginnt die Intelligenzminderung. Die Stufengrenzen liegen bei 50 – 35 – 20: ab 50 jeweils 15 Punkte tiefer." },
-          "need": 4,
-          "points": [
-            { "k": "F70", "t": "Leicht: IQ 50–69", "d": "Intelligenzalter 9 bis unter 12 Jahre, ca. 80 % aller Betroffenen" },
-            { "k": "F71", "t": "Mittelgradig: IQ 35–49", "d": "Intelligenzalter 6 bis unter 9 Jahre" },
-            { "k": "F72", "t": "Schwer: IQ 20–34", "d": "Intelligenzalter 3 bis unter 6 Jahre" },
-            { "k": "F73", "t": "Schwerste: IQ unter 20", "d": "Intelligenzalter unter 3 Jahre" },
-            { "k": "F74", "t": "Dissoziierte Intelligenz", "d": "große Unterschiede zwischen Teilbereichen (z. B. Sprache und Handeln)" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F8-ueberblick", "block": "F8", "overview": true, "code": "F80–F89", "name": "Überblick F8 – Entwicklung",
-      "ask": "Welche Entwicklungsstörungen unterscheidet F8?",
-      "short": "Störungen, die in der Kindheit beginnen und Funktionen betreffen, die eng mit der Reifung des Gehirns verbunden sind; stetiger Verlauf ohne Rückfälle.",
-      "cards": [
-        {
-          "id": "F8-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F8 (F80–F89)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst einzelne Fähigkeiten, dann alles: Sprache (80), Schule (81), Motorik (82), mehrere davon (83) – und tiefgreifend die ganze soziale Entwicklung (84 Autismus)." },
-          "need": 4,
-          "points": [
-            { "k": "F80", "t": "Umschriebene Entwicklungsstörungen des Sprechens und der Sprache" },
-            { "k": "F81", "t": "Umschriebene Entwicklungsstörungen schulischer Fertigkeiten", "d": "Lese-Rechtschreib-Störung, Rechenstörung" },
-            { "k": "F82", "t": "Umschriebene Entwicklungsstörung der Motorik" },
-            { "k": "F83", "t": "Kombinierte umschriebene Entwicklungsstörungen" },
-            { "k": "F84", "t": "Tiefgreifende Entwicklungsstörungen", "d": "Autismus, Asperger, Rett" }
-          ]
-        },
-        {
-          "id": "F8-f84", "w": "formen",
-          "q": "Welche tiefgreifenden Entwicklungsstörungen (F84) gibt es?",
-          "mnemo": { "kind": "Kernsatz", "text": "Vom Kern zu den Rändern: Kanner ist das Vollbild (vor dem 3. Lebensjahr), atypisch erfüllt nicht alles, Rett und Heller verlieren Gelerntes wieder, die überaktive Form hat zusätzlich eine Intelligenzminderung – und Asperger spricht früh und ist klug, aber sozial ungeschickt." },
-          "need": 4,
-          "points": [
-            { "k": "Kanner", "t": "F84.0 frühkindlicher Autismus (Kanner)", "d": "Beginn vor dem 3. Lebensjahr" },
-            { "k": "atypisch", "t": "F84.1 atypischer Autismus" },
-            { "k": "Rett", "t": "F84.2 Rett-Syndrom", "d": "fast nur Mädchen, Verlust erworbener Fähigkeiten, Handwasch-Stereotypien" },
-            { "k": "Heller", "t": "F84.3 andere desintegrative Störung (Heller-Syndrom)" },
-            { "k": "überaktiv", "t": "F84.4 überaktive Störung mit Intelligenzminderung und Bewegungsstereotypien" },
-            { "k": "Asperger", "t": "F84.5 Asperger-Syndrom", "d": "keine Sprach- und Intelligenzverzögerung" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "F9-ueberblick", "block": "F9", "overview": true, "code": "F90–F98", "name": "Überblick F9 – Kindheit & Jugend",
-      "ask": "Welche Störungen mit Beginn in Kindheit und Jugend gehören zu F9?",
-      "short": "Verhaltens- und emotionale Störungen, die typischerweise in Kindheit oder Jugend beginnen: ADHS, Sozialverhalten, Ängste, Mutismus, Tics, Einnässen u. a.",
-      "cards": [
-        {
-          "id": "F9-gliederung", "w": "gliederung",
-          "q": "Welche Kategorien gehören zu F9 (F90–F98)?",
-          "mnemo": { "kind": "Kernsatz", "text": "Erst nach außen (90 zappelig, 91 regelbrechend), dann beides zusammen (92), dann nach innen (93 ängstlich, 94 stumm oder bindungsgestört), dann der Körper (95 Tics) – und der Rest (98: Einnässen, Einkoten, Stottern, Pica)." },
-          "need": 6,
-          "points": [
-            { "k": "F90", "t": "Hyperkinetische Störungen (ADHS)" },
-            { "k": "F91", "t": "Störungen des Sozialverhaltens", "d": "aggressiv, dissozial, aufsässig" },
-            { "k": "F92", "t": "Kombinierte Störung des Sozialverhaltens und der Emotionen", "d": "z. B. mit Depression" },
-            { "k": "F93", "t": "Emotionale Störungen des Kindesalters", "d": "Trennungsangst, Phobien, soziale Ängstlichkeit, Geschwisterrivalität" },
-            { "k": "F94", "t": "Störungen sozialer Funktionen", "d": "elektiver Mutismus, Bindungsstörungen" },
-            { "k": "F95", "t": "Ticstörungen", "d": "bis Tourette-Syndrom" },
-            { "k": "F98", "t": "Andere Störungen mit Beginn in Kindheit und Jugend", "d": "Enuresis, Enkopresis, Fütterstörung, Pica, Stottern, Poltern" }
-          ],
-          "more": "F99 „Psychische Störung ohne nähere Angabe“ ist die Restkategorie des ganzen Kapitels."
         }
       ]
     }
