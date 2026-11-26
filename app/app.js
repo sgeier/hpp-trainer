@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = '41f633b661';
+const DATA_V = 'a911fa9ab7';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -770,6 +770,8 @@ function renderTFSession(s, fresh = false) {
 // ---------- ICD-10 Kapitel F: Abfragen (Selbsttest + Prüfer) ----------
 const W_NAMES = { was: 'Was ist das?', woran: 'Woran erkenne ich es?', dauer: 'Wie lange?', formen: 'Welche Formen?', dd: 'Womit verwechseln?', wen: 'Wen trifft es?', hilft: 'Was hilft?', gliederung: 'Gliederung', extra: 'Gut zu wissen' };
 const I_CHAPTER = { id: 'F', range: 'F00–F99', title: 'Kapitel F im Überblick', short: 'Kapitel F', triad: '' };
+// shown while the cards are rebuilt from the official ICD-10-GM text and the original exams
+const I_DRAFT = `<div class="warnbox" style="margin:10px 0 0"><b>Ungeprüft:</b> Diese Karten und Erklärungen werden gerade Punkt für Punkt gegen die amtliche ICD-10-GM und die Originalprüfungen geprüft und neu aufgebaut. Bis dahin nicht als verlässliche Quelle lernen.</div>`;
 const I_MODE_INFO = {
   self: 'Frage lesen, laut antworten, bei Bedarf die Eselsbrücke holen. Dann aufdecken und antippen, was du wusstest.',
   pruefer: 'Für die Person, die abfragt: Einstiegsfrage, alle Stichpunkte und Eselsbrücken sind sofort offen. Antippen, was genannt wurde.',
@@ -855,7 +857,8 @@ function renderIcd() {
   const all = iCardsOf(ICD.topics), st = iStats(all), pr = S.settings.icdMode === 'pruefer';
   const nSteck = ICD.topics.filter((t) => !t.overview).length;
   app.innerHTML = `<div class="view">${topbar('ICD-10 · Kapitel F')}
-    ${iModeSeg()}
+    ${I_DRAFT}
+    <div style="margin-top:12px">${iModeSeg()}</div>
     <p class="muted small" style="margin:8px 2px 12px">${I_MODE_INFO[pr ? 'pruefer' : 'self']}</p>
     ${pr ? `<button class="cta" id="igo"><span class="grow"><b class="display">Zufällig abfragen</b><small>${ICD.topics.length} Themen · ${nSteck} Steckbriefe · Schwächstes zuerst</small></span><span class="ring">${ICON.bolt}</span></button>`
       : `<button class="cta" id="igo"><span class="grow"><b class="display">Fällige Karten</b><small>${st.due} fällig · ${st.fresh} neu · ${st.sure} sicher · ${S.settings.len} pro Runde</small></span><span class="ring">${ICON.bolt}</span></button>`}
@@ -873,7 +876,7 @@ function renderIcdBlock(id) {
   const ts = iTopicsOf(id), cs = iCardsOf(ts), s = iStats(cs), pr = S.settings.icdMode === 'pruefer';
   const steck = ts.filter((t) => !t.overview).length;
   app.innerHTML = `<div class="view">${topbar(b.id + ' · ' + b.short, '', '#/icd')}
-    ${iModeSeg()}
+    ${I_DRAFT}<div style="margin-top:12px">${iModeSeg()}</div>
     <div class="card" style="margin-top:12px"><div class="qmeta">${esc(b.range)}${b.triad ? ' · triadisch: ' + esc(b.triad) : ''}</div><div class="iblock-title">${esc(b.title)}</div></div>
     ${cs.length ? `<button class="btn primary big" id="bgo" style="margin-top:12px">${pr ? `Block der Reihe nach abfragen (${ts.length})` : `Block lernen · ${s.due} fällig · ${s.fresh} neu`}</button>` : ''}
     <h2>${id === 'F' ? 'Karten' : 'Themen'}</h2>
@@ -886,6 +889,7 @@ function renderIcdBlock(id) {
 }
 function renderIcdMap() {
   app.innerHTML = `<div class="view">${topbar('Gesamtübersicht F00–F99', '', '#/icd')}
+    ${I_DRAFT}<div style="margin-top:12px"></div>
     <input type="search" id="mq" placeholder="Filtern, z. B. Pica, Tourette, F43" value="${esc(iMapFilter)}" autocomplete="off" autocapitalize="none">
     <p class="muted small" style="margin:8px 2px 0">Eine Kategorie antippen klappt die Erklärungen zu allen Unterformen auf. „Karten“ startet die Abfrage (${S.settings.icdMode === 'pruefer' ? 'Prüfer' : 'Selbsttest'}).</p>
     <div id="mres"></div></div>`;
@@ -995,6 +999,7 @@ function renderIPruef() {
       <div class="pname">${esc(t.name)}</div>
       <div class="pask"><span class="plabel">Einstiegsfrage</span>„${esc(t.ask)}“</div>
       <div class="pshort">${esc(t.short)}</div>
+      <div class="missing" style="color:var(--warn)">Ungeprüfter Entwurf – wird gerade gegen die ICD-10-GM geprüft.</div>
     </div>
     ${t.cards.map(iSecHTML).join('')}
     <p class="muted small" style="text-align:center">Gewertet werden nur Abschnitte, in denen etwas angetippt ist.</p>

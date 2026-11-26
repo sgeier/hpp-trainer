@@ -5,3 +5,4 @@ pipeline/out/
 .DS_Store
 node_modules/
 .venv/
+pipeline/sources/
