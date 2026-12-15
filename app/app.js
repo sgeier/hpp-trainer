@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = '56fa41a3dc';
+const DATA_V = '3a30eb91fb';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -196,8 +196,9 @@ function renderHome() {
   app.innerHTML = `<div class="view home">
     <div class="home-head"><div><div class="muted strong">Hallo Phine</div><h1>Heute dran.</h1></div><div style="display:flex;gap:8px"><button class="iconbtn card-btn" onclick="location.hash='#/search'" aria-label="Suche">${ICON.search}</button><button class="iconbtn card-btn" onclick="location.hash='#/settings'" aria-label="Einstellungen">${ICON.settings}</button></div></div>
     <div class="statcard"><div><b class="num accent">${streak}</b><span>Tage in Folge</span></div><div><b class="num">${todayOk}<small>/${todayAns.length}</small></b><span>heute richtig</span></div><div><b class="num">${mastered}</b><span>sicher</span></div></div>
-    <button class="cta" data-go="learn"><span class="grow"><b class="display">Lernen</b><small>${due} fällig · ${fresh} neu · ${S.settings.len} pro Runde</small></span><span class="ring">${ICON.bolt}</span></button>
-    ${ICD.topics.length ? `<button class="cta2" onclick="location.hash='#/icd'"><span class="ico-box">${ICON.chat}</span><span class="grow"><b>ICD-10 abfragen</b><small>Kapitel F · ${ist.n} Karten · ${ist.due} fällig · ${ist.fresh} neu</small></span>${ICON.chevron}</button>` : ''}
+    ${ICD.topics.length ? `<button class="cta" onclick="location.hash='#/icd'"><span class="grow"><b class="display">ICD-10 abfragen</b><small>Kapitel F · ${ist.n} Karten · ${ist.due} fällig · ${ist.fresh} neu</small></span><span class="ring">${ICON.chat}</span></button>
+    <button class="cta2" data-go="learn"><span class="ico-box">${ICON.bolt}</span><span class="grow"><b>Fragen lernen</b><small>${due} fällig · ${fresh} neu · ${S.settings.len} pro Runde</small></span>${ICON.chevron}</button>`
+    : `<button class="cta" data-go="learn"><span class="grow"><b class="display">Lernen</b><small>${due} fällig · ${fresh} neu · ${S.settings.len} pro Runde</small></span><span class="ring">${ICON.bolt}</span></button>`}
     <button class="cta2" data-go="exam"><span class="ico-box">${ICON.cap}</span><span class="grow"><b>Prüfung simulieren</b><small>28 Originalfragen · 21 zum Bestehen</small></span>${ICON.chevron}</button>
     <button class="cta2" data-go="tf"><span class="ico-box">${ICON.swipe}</span><span class="grow"><b>Richtig oder falsch?</b><small>${(DATA.statements || []).length} Aussagen aus Originalfragen · wischen</small></span>${ICON.chevron}</button>
     <div class="tiles four">${tile('#/topics', ICON.layers, 'Themen')}${tile('#/vocab', ICON.book, 'Begriffe')}${tile('husum', ICON.wave, 'Husum')}${tile('lika', ICON.bookOpen, 'Likamundi')}${tile('#/history', ICON.clock, 'Verlauf')}${tile('#/stats', ICON.chart, 'Statistik')}${tile('#/trends', ICON.trend, 'Trends')}${tile('#/search', ICON.search, 'Suche')}</div>
