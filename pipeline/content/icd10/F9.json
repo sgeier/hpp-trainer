@@ -111,13 +111,12 @@
         },
         {
           "id": "F90-adhs-diagnose", "w": "dauer",
-          "q": "Was gilt für Zeit und Lebensbereiche bei der ADHS-Diagnose?",
-          "mnemo": {"kind": "Gegensatzpaar", "text": "Nicht kurz, nicht nur an einem Ort, nicht spät: Erst ein halbes Jahr zählt – vier Wochen reichen nicht –, ein einzelner Lebensbereich reicht nicht, und der Beginn liegt früh, nicht erst nach der Pubertät."},
+          "q": "Was gilt laut Prüfungsfragen für Zeit und Lebensbereiche bei der ADHS-Diagnose?",
+          "mnemo": {"kind": "Gegensatzpaar", "text": "Nicht kurz, nicht nur an einem Ort, nicht spät: Vier Wochen reichen nicht, ein einzelner Lebensbereich reicht nicht, und ein Beginn nach der Pubertät ist nicht typisch – der Beginn liegt früh."},
           "points": [
             {"k": "nicht 4 Wochen", "t": "Eine Symptomdauer von 4 Wochen reicht für die Diagnose nicht aus", "src": [{"ref": "Prüfung März 2022, Frage 22", "zitat": "Für die Diagnosestellung ist eine Dauer der Symptome von 4 Wochen ausreichend", "wertung": "falsch"}]},
             {"k": "mehrere Bereiche", "t": "Die Symptomatik muss in verschiedenen Lebensbereichen auftreten (z. B. Familie, Schule und Freizeit) und dort beeinträchtigen – auf einzelne Lebensbereiche begrenzt lässt sich die Diagnose nicht stellen", "src": [{"ref": "Prüfung März 2025, Frage 12", "zitat": "Um die Diagnose stellen zu können, muss die Symptomatik in verschiedenen Lebensbereichen des Kindes (z.B. Familie, Schule und Freizeit) auftreten und dies beeinträchtigen", "wertung": "richtig"}, {"ref": "Prüfung März 2022, Frage 22", "zitat": "Die Diagnose lässt sich begrenzt auf bestimmte Lebensbereiche stellen (z.B. Schule)", "wertung": "falsch"}]},
-            {"k": "früh", "t": "Früher Beginn, meist in den ersten fünf Lebensjahren; ein Symptombeginn nach der Pubertät ist für die ADHS des Erwachsenenalters nicht charakteristisch", "src": [{"ref": "ICD-10-GM F90", "zitat": "charakterisiert durch einen frühen Beginn, meist in den ersten fünf Lebensjahren"}, {"ref": "Prüfung März 2022, Frage 22", "zitat": "Für das ADHS des Erwachsenenalters ist ein Symptombeginn nach der Pubertät charakteristisch", "wertung": "falsch"}]},
-            {"k": "6 Monate", "t": "Die Diagnose wird nur empfohlen, wenn das Verhalten seit mindestens 6 Monaten besteht", "src": [{"ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 280", "zitat": "This diagnosis is not recommended unless the duration of the behaviour described above has been 6 months or longer."}]}
+            {"k": "früh", "t": "Früher Beginn, meist in den ersten fünf Lebensjahren; ein Symptombeginn nach der Pubertät ist für die ADHS des Erwachsenenalters nicht charakteristisch", "src": [{"ref": "ICD-10-GM F90", "zitat": "charakterisiert durch einen frühen Beginn, meist in den ersten fünf Lebensjahren"}, {"ref": "Prüfung März 2022, Frage 22", "zitat": "Für das ADHS des Erwachsenenalters ist ein Symptombeginn nach der Pubertät charakteristisch", "wertung": "falsch"}]}
           ]
         },
         {

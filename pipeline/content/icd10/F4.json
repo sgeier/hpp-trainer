@@ -2097,7 +2097,7 @@
           "q": "Wie lange müssen die Angstsymptome bei der generalisierten Angststörung bestehen?",
           "mnemo": {
             "kind": "Kernsatz",
-            "text": "Die Angst ist Dauergast: fast jeden Tag, wochenlang am Stück, meist monatelang."
+            "text": "Die Angst ist Dauergast: an den meisten Tagen, wochenlang am Stück, meist monatelang."
           },
           "need": 1,
           "points": [
@@ -3261,7 +3261,7 @@
           "q": "Wie lange müssen Zwangsgedanken oder Zwangshandlungen für die Diagnose bestehen?",
           "mnemo": {
             "kind": "Kernsatz",
-            "text": "Zwei Wochen Zwang: fast jeden Tag, zwei Wochen am Stück, und so, dass er quält oder den Alltag stört."
+            "text": "Zwei Wochen Zwang: an den meisten Tagen, zwei Wochen am Stück, und so, dass er quält oder den Alltag stört."
           },
           "need": 1,
           "points": [

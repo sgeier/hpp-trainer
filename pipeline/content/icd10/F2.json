@@ -1380,7 +1380,7 @@
       },
       {
        "k": "(b) Kontrolle",
-       "t": "Kontroll-, Beeinflussungs- oder Passivitätswahn, deutlich bezogen auf Körper, Bewegungen, Gedanken, Handlungen oder Empfindungen; Wahnwahrnehmung",
+       "t": "Kontroll-, Beeinflussungs- oder Passivitätswahn, deutlich bezogen auf Körper- oder Gliederbewegungen oder bestimmte Gedanken, Handlungen oder Empfindungen; Wahnwahrnehmung",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
@@ -1399,7 +1399,7 @@
        ]
       },
       {
-       "k": "(d) bizarrer Wahn",
+       "k": "(d) unmöglicher Wahn",
        "t": "Anhaltender, kulturell unangemessener und völlig unmöglicher Wahn, z. B. religiöse oder politische Identität, übermenschliche Kräfte",
        "src": [
         {
@@ -1422,15 +1422,11 @@
      "points": [
       {
        "k": "(e) Halluzinationen",
-       "t": "Anhaltende Halluzinationen jeder Sinnesmodalität – mit flüchtigem Wahn, mit überwertigen Ideen oder täglich über Wochen bis Monate",
+       "t": "Anhaltende Halluzinationen jeder Sinnesmodalität, wenn sie von flüchtigen oder halb ausgeformten Wahngedanken ohne deutlichen affektiven Inhalt oder von anhaltenden überwertigen Ideen begleitet sind oder wenn sie über Wochen oder Monate täglich auftreten",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
-         "zitat": "(e) persistent hallucinations in any modality"
-        },
-        {
-         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
-         "zitat": "or when occurring every day for weeks or months on end"
+         "zitat": "(e) persistent hallucinations in any modality, when accompanied either by fleeting or half-formed delusions without clear affective content, or by persistent over-valued ideas, or when occurring every day for weeks or months on end"
         }
        ]
       },
@@ -1456,7 +1452,7 @@
       },
       {
        "k": "(h) negativ",
-       "t": "Negative Symptome wie Apathie, Sprachverarmung, verflachte oder inadäquate Affekte – sie dürfen nicht durch Depression oder Neuroleptika bedingt sein",
+       "t": "Negative Symptome wie deutliche Apathie, Sprachverarmung, verflachte oder inadäquate Affekte – es muss klar sein, dass sie nicht durch Depression oder Neuroleptika bedingt sind",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 101",
@@ -4888,7 +4884,7 @@
     {
      "id": "F23-akut-umkodieren",
      "w": "dauer",
-     "q": "Wann muss die Diagnose einer akuten vorübergehenden psychotischen Störung geändert werden?",
+     "q": "Wann sollte die Diagnose einer akuten vorübergehenden psychotischen Störung geändert werden?",
      "mnemo": {
       "kind": "Kernsatz",
       "text": "Einen Monat für die Schizophrenie, drei Monate für alles andere: Bleiben schizophrene Symptome länger als einen Monat, wird F20 daraus; bleiben die Symptome oder der Wahn länger als drei Monate, wird umkodiert."
@@ -4897,7 +4893,7 @@
      "points": [
       {
        "k": "F23.0: 3 Monate",
-       "t": "Akute polymorphe Störung ohne Symptome einer Schizophrenie (F23.0): Halten die Symptome länger als 3 Monate an, muss die Diagnose geändert werden",
+       "t": "Akute polymorphe psychotische Störung ohne Symptome einer Schizophrenie (F23.0): Halten die Symptome länger als 3 Monate an, sollte die Diagnose geändert werden",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 115",
@@ -4907,7 +4903,7 @@
       },
       {
        "k": "F23.1/.2: 1 Monat",
-       "t": "Mit Symptomen einer Schizophrenie (F23.1) und schizophreniform (F23.2): Halten die schizophrenen Symptome länger als einen Monat an, wird die Diagnose in Schizophrenie geändert",
+       "t": "Mit Symptomen einer Schizophrenie (F23.1) und schizophreniform (F23.2): Halten die schizophrenen Symptome länger als einen Monat an, sollte die Diagnose in Schizophrenie geändert werden",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 115",
@@ -4921,7 +4917,7 @@
       },
       {
        "k": "F23.3: 3 Monate",
-       "t": "Vorwiegend wahnhaft (F23.3): Hält der Wahn länger als 3 Monate an, wird die Diagnose in anhaltende wahnhafte Störung (F22) geändert",
+       "t": "Vorwiegend wahnhaft (F23.3): Hält der Wahn länger als 3 Monate an, sollte die Diagnose in anhaltende wahnhafte Störung (F22) geändert werden",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 117",

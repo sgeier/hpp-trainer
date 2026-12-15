@@ -894,7 +894,7 @@
       },
       {
        "k": "Hypomanie",
-       "t": "Hypomanie: mindestens mehrere Tage hintereinander (Leitlinie: mindestens 4 Tage)",
+       "t": "Hypomanie: mindestens mehrere Tage hintereinander (NVL Depression: mindestens 4 Tage)",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 126",
@@ -1433,17 +1433,17 @@
      "q": "Welche Episoden- und Zeitkriterien gelten bei der bipolaren affektiven Störung?",
      "mnemo": {
       "kind": "Kernsatz",
-      "text": "Zwei Episoden machen bipolar, zwei Wochen machen gemischt."
+      "text": "Zwei Episoden machen bipolar – mal hoch, mal tief, oder auch nur wiederholt hoch; zwei Wochen machen gemischt."
      },
      "need": 2,
      "points": [
       {
        "k": "2 Episoden",
-       "t": "Wiederholte, also mindestens zwei Episoden mit deutlich gestörter Stimmung und Aktivität",
+       "t": "Wiederholte, also mindestens zwei Episoden mit deutlich gestörter Stimmung und Aktivität: mal gehoben mit vermehrtem Antrieb und vermehrter Aktivität (Manie oder Hypomanie), mal gedrückt mit vermindertem Antrieb und verminderter Aktivität (Depression)",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 129",
-         "zitat": "This disorder is characterized by repeated (i.e. at least two) episodes in which the"
+         "zitat": "This disorder is characterized by repeated (i.e. at least two) episodes in which the … mood and activity levels are significantly disturbed, this disturbance consisting on some occasions of an elevation of mood and increased energy and activity (mania or hypomania), and on others of a lowering of mood and decreased energy and activity (depression)."
         }
        ]
       },
@@ -1458,6 +1458,16 @@
         {
          "ref": "NVL Unipolare Depression 3.1, PDF-S. 35",
          "zitat": "≥ 2 Wochen (gemischte Episode)"
+        }
+       ]
+      },
+      {
+       "k": "nur Manien",
+       "t": "Auch Betroffene mit nur wiederholten manischen Episoden werden als bipolar klassifiziert",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 129",
+         "zitat": "As patients who suffer only from repeated episodes of mania are comparatively rare … such patients are classified as bipolar."
         }
        ]
       }
@@ -3004,17 +3014,17 @@
      "q": "Wie lange muss eine depressive Episode für die Diagnose dauern?",
      "mnemo": {
       "kind": "Kernsatz",
-      "text": "Zwei Wochen Tief machen eine Episode – nur ein besonders schwerer, plötzlicher Absturz darf früher diagnostiziert werden."
+      "text": "Zwei Wochen Tief machen eine Episode – nur bei ungewöhnlich schweren, rasch einsetzenden Symptomen kann auch weniger vertretbar sein."
      },
      "need": 1,
      "points": [
       {
        "k": "2 Wochen",
-       "t": "Die depressive Episode sollte in der Regel mindestens 2 Wochen dauern",
+       "t": "Für alle drei Schweregrade wird in der Regel eine Dauer von mindestens 2 Wochen verlangt",
        "src": [
         {
-         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 136",
-         "zitat": "The depressive episode should usually last at least 2 weeks"
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 133",
+         "zitat": "For depressive episodes of all three grades of severity, a duration of at least 2 weeks is usually required for diagnosis"
         },
         {
          "ref": "NVL Unipolare Depression 3.1, PDF-S. 32",
@@ -3024,11 +3034,11 @@
       },
       {
        "k": "Ausnahme",
-       "t": "Kürzer nur, wenn die Symptome besonders schwer sind und sehr rasch beginnen",
+       "t": "Ausnahme: Sind die Symptome ungewöhnlich schwer und beginnen sie rasch, können auch kürzere Zeiträume vertretbar sein",
        "src": [
         {
-         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 136",
-         "zitat": "but if the symptoms are particularly severe and of very rapid onset, it may be justified to make this diagnosis after less than 2 weeks"
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 133",
+         "zitat": "but shorter periods may be reasonable if symptoms are unusually severe and of rapid onset"
         }
        ]
       }
@@ -4143,10 +4153,22 @@
      "points": [
       {
        "k": "2 × 2 Wochen",
-       "t": "Mindestens zwei Episoden von mindestens 2 Wochen Dauer, getrennt durch mehrere Monate ohne deutliche Stimmungsstörung",
+       "t": "Bei allen Unterformen (F33.0–F33.4): mindestens zwei Episoden von mindestens 2 Wochen Dauer, getrennt durch mehrere Monate ohne deutliche Stimmungsstörung",
        "src": [
         {
          "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 138",
+         "zitat": "at least two episodes should have lasted a minimum of 2 weeks and should have been separated by several months without significant mood disturbance"
+        },
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 139",
+         "zitat": "at least two episodes should have lasted a minimum of 2 weeks and should have been separated by several months without significant mood disturbance"
+        },
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 140",
+         "zitat": "at least two episodes should have lasted a minimum of 2 weeks and should have been separated by several months without significant mood disturbance"
+        },
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 141",
          "zitat": "at least two episodes should have lasted a minimum of 2 weeks and should have been separated by several months without significant mood disturbance"
         }
        ]
