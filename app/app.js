@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = 'cc2382cf07';
+const DATA_V = 'ff91b587e9';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -460,6 +460,8 @@ function renderFlagged() {
 const DECKS = ['Fachbegriffe', 'Abwehrmechanismen', 'Abkürzungen', 'Wortbausteine', 'Allgemein', 'Medizinisch', 'Fremdwörter'];
 const DECK_INFO = { Fachbegriffe: 'aus der Fachbegriffe-Liste, mit Quiz', Abwehrmechanismen: 'Freud & Co.', Abkürzungen: 'ICD, DSM, AMDP …', Wortbausteine: 'Vor- und Nachsilben aus dem Latein', Allgemein: 'allgemeine Vokabeln', Medizinisch: 'medizinische Vokabeln', Fremdwörter: 'Liste von Donatella' };
 let VC = [], VCBY = {};
+// The vocabulary comes from Excel lists in the course folder and has no checked source; every place that shows an entry says so.
+const NO_SRC = '<span class="pill warn nosrc">ohne Quelle</span>';
 function buildVocab() {
   VC = VOCAB.map((v) => ({ deck: 'Fachbegriffe', term: v.term, text: v.explanation, note: v.mnemonic, category: v.category, quiz: v }))
     .concat((DATA.cards || []).map((c) => ({ deck: c.deck, term: c.term, text: c.text, note: c.note || '', category: c.category || '' })));
@@ -500,6 +502,7 @@ function renderVocab() {
   const q = deckStats('Fachbegriffe');
   app.innerHTML = `<div class="view">${topbar('Begriffe')}
     <button class="cta" id="vquiz"><span class="grow"><b class="display">Begriffe-Quiz</b><small>${q.n} Fachbegriffe · 4 Antworten · ${q.due} fällig · ${q.n - q.seen} neu</small></span><span class="ring">${ICON.bolt}</span></button>
+    <div class="warnbox" style="margin-top:12px"><b>Ohne Quelle:</b> Diese ${VC.length} Begriffe stammen aus den Excel-Listen im Kursordner. Sie sind nicht gegen Fachbuch, ICD-10 oder Prüfungen geprüft. Im Zweifel nachschlagen.</div>
     <div class="seg" id="vmode" style="margin-top:12px"><button class="${S.settings.vocabMode !== 'cards' ? 'on' : ''}" data-m="quiz">Auswahl (4 Antworten)</button><button class="${S.settings.vocabMode === 'cards' ? 'on' : ''}" data-m="cards">Karteikarten</button></div>
     <p class="muted small" style="margin:8px 2px 2px">${S.settings.vocabMode === 'cards' ? 'Begriff sehen, antippen zum Aufdecken, dann „Wusste ich“ oder „Nochmal“.' : 'Begriff oben, vier Antworten zur Auswahl. Die falschen sind echte Erklärungen anderer Begriffe aus derselben Liste.'} Falsche kommen sofort wieder, richtige nach 1, 3, 7, 14 und 30 Tagen.</p>
     <div class="list">${DECKS.map((d) => { const s = deckStats(d); if (!s.n) return ''; return `<div class="row" data-deck="${d}"><div class="grow"><div class="t">${d}</div><div class="s">${s.n} Karten · ${s.due} fällig · ${s.mastered} sicher · ${esc(DECK_INFO[d] || '')}</div><div class="bar" style="margin-top:6px"><i style="width:${(s.mastered / s.n) * 100}%"></i></div></div>${ICON.chevron}</div>`; }).join('')}</div>
@@ -525,7 +528,7 @@ function renderVSession() {
     const v = c.quiz;
     const opts = vs.opts || (vs.opts = shuffle(v ? [{ t: v.correct, ok: true }, { t: v.distractor, ok: false }, ...pickDistractors(c, 2, [v.distractor]).map((t) => ({ t, ok: false }))] : [{ t: c.text, ok: true }, ...pickDistractors(c, 3).map((t) => ({ t, ok: false }))]));
     app.innerHTML = `<div class="view quiz">${head}
-      <div class="vocab-card"><div class="cat">${esc(c.category || 'Begriff')}</div><div class="term">${esc(c.term)}</div>${c.note ? `<div class="mnemo">${ICON.bulb}<span>${esc(c.note)}</span></div>` : ''}</div>
+      <div class="vocab-card"><div class="cat">${esc(c.category || 'Begriff')}</div><div class="term">${esc(c.term)}</div>${NO_SRC}${c.note ? `<div class="mnemo">${ICON.bulb}<span>${esc(c.note)}</span></div>` : ''}</div>
       <div class="options">${opts.map((o, i) => `<button class="opt tall" data-ok="${o.ok}"><span class="letter">${'ABCD'[i]}</span><span>${esc(o.t)}</span></button>`).join('')}</div>
       <div id="fb"></div>
       <p class="hint">Antippen – geht automatisch weiter</p>
@@ -545,6 +548,7 @@ function renderVSession() {
     app.innerHTML = `<div class="view quiz">${head}
       <button class="flash${vs.revealed ? ' open' : ''}" id="flash">
         <span class="cat">${esc(c.deck)}${c.category ? ' · ' + esc(c.category) : ''}</span>
+        ${NO_SRC}
         <span class="${flipped ? 'text' : 'term'}">${esc(front)}</span>
         ${vs.revealed ? `<span class="divider"></span><span class="${flipped ? 'term' : 'text'}">${esc(back)}</span>${c.note ? `<span class="mnemo">${ICON.bulb}<span>${esc(c.note)}</span></span>` : ''}` : `<span class="muted small">Antippen zum Aufdecken</span>`}
       </button>
@@ -577,7 +581,7 @@ function renderVocabSession(s, fresh = false) {
       ${wrong.length ? `<button class="btn primary big" id="redo">Nochmal üben (${wrong.length})</button>` : ''}
       <button class="btn" onclick="location.hash='#/vocab'"><span class="grow" style="text-align:center">Zurück zu den Begriffen</span></button>
     </div>
-    <h2>Karten</h2>
+    <h2>Karten ${NO_SRC}</h2>
     <div class="list">${s.items.map((it) => { const c = VCBY[it.k]; if (!c) return ''; return `<div class="row"><span class="badge ${it.ok ? 'ok' : 'bad'}">${it.ok ? ICON.check : ICON.xs}</span><div class="grow"><div class="t">${esc(c.term)}</div><div class="s" style="white-space:normal">${esc(c.text)}</div></div></div>`; }).join('')}</div>
   </div>`;
   if ($('#redo')) $('#redo').onclick = () => startVocab(s.kind, s.deck, shuffle(wrong.map((i) => i.k)));
@@ -643,7 +647,7 @@ function renderSearch() {
       ${qs.length ? `<button class="btn primary" id="sgo" style="margin-bottom:10px">Diese Fragen üben (${Math.min(qs.length, 60)})</button>` : ''}
       <div class="list">${qs.slice(0, 120).map((q) => `<div class="row" onclick="sOpen('${q.id}')"><div class="grow"><div class="t" style="white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">${esc(q.stem)}</div><div class="s">${esc(pool(q))} · ${esc(q.topic)}${S.srs[q.id] ? (S.srs[q.id].box > 0 ? ' · zuletzt richtig' : ' · zuletzt falsch') : ''}</div></div>${ICON.chevron}</div>`).join('')}
       ${qs.length > 120 ? `<p class="muted small">… und ${qs.length - 120} weitere. Suche verfeinern.</p>` : ''}</div>
-      ${cs.length ? `<h2>Begriffe</h2><div class="list">${cs.slice(0, 60).map((c) => `<div class="row" style="cursor:default"><div class="grow"><div class="t">${esc(c.term)} <span class="pill gray">${esc(c.deck)}</span></div><div class="s" style="white-space:normal">${esc(c.text)}${c.note ? ' · ' + esc(c.note) : ''}</div></div></div>`).join('')}</div>` : ''}`;
+      ${cs.length ? `<h2>Begriffe ${NO_SRC}</h2><div class="list">${cs.slice(0, 60).map((c) => `<div class="row" style="cursor:default"><div class="grow"><div class="t">${esc(c.term)} <span class="pill gray">${esc(c.deck)}</span></div><div class="s" style="white-space:normal">${esc(c.text)}${c.note ? ' · ' + esc(c.note) : ''}</div></div></div>`).join('')}</div>` : ''}`;
     const g = $('#sgo'); if (g) g.onclick = () => { addRecent(searchTerm); startSession({ mode: 'lernen', ids: shuffle(qs.map((q) => q.id)).slice(0, 60), feedback: true, label: 'Suche: ' + searchTerm.trim() }); };
   };
   inp.oninput = () => { clearTimeout(timer); timer = setTimeout(run, 120); };
@@ -1105,7 +1109,7 @@ function renderAbout() {
       <p><b>Lösungen</b> stammen nicht von den Behörden, sondern von Schulen (Institut Ehlert, heilpraktiker-akademie.de, ON, Margit Allmeroth, Likamundi) und sind „ohne Gewähr“. Wo sich die Schlüssel widersprechen, zeigt die App eine Warnung mit allen Lesarten.</p>
       <p><b>Erklärungen</b> zu den Prüfungsfragen gibt es nur, wo eine Quelle vorliegt (Likamundi-Kommentare). Dort wurde nichts frei formuliert.</p>
       <p><b>ICD-10 abfragen</b>: Die Gesamtübersicht zeigt den amtlichen Text der ICD-10-GM Version 2026 (BfArM, Kapitel V, F00–F99) unverändert. Jeder Stichpunkt der Karten ist mit einem wörtlichen Zitat belegt – aus der ICD-10-GM oder aus einer Originalprüfungsfrage (dann laut Lösungsschlüssel der Schulen). Die Zitate werden beim Datenaufbau Wort für Wort gegen die Quelle geprüft; antippen auf „§ Quellen“ zeigt sie. Die Eselsbrücken sind Merkhilfen und keine Quelle. Gewertet wird pro Karte: „sicher“ = genug Punkte ohne Tipp, „teilweise“ = mit Tipp oder mindestens die Hälfte.</p>
-      <p><b>Begriffe</b>: Bei den Fachbegriffen stammen die falschen Antworten aus der Excel-Liste. Bei den anderen Stapeln sind die falschen Antworten echte Erklärungen anderer Begriffe derselben Liste, zufällig gewählt und gegen zu ähnliche Texte gefiltert.</p>
+      <p><b>Begriffe</b>: Alle Begriffe und Erklärungen stammen aus den Excel-Listen im Kursordner. Eine Fachquelle ist dort nicht angegeben, und sie sind noch nicht geprüft. Deshalb steht in der App überall „ohne Quelle“ dabei. Bei den Fachbegriffen stammen die falschen Antworten aus der Excel-Liste. Bei den anderen Stapeln sind die falschen Antworten echte Erklärungen anderer Begriffe derselben Liste, zufällig gewählt und gegen zu ähnliche Texte gefiltert.</p>
       <p><b>Richtig oder falsch</b>: Die Aussagen sind wörtlich die nummerierten Aussagen der Aussagenkombinationen; ob eine Aussage richtig ist, folgt exakt aus der Lösung der jeweiligen Prüfungsfrage. Fragen mit uneinheitlichen Schlüsseln oder verneinter Fragestellung sind ausgelassen.</p>
       <p><b>Themen</b> sind automatisch per Stichwort zugeordnet und können daneben liegen.</p>
       <p><b>Wertung</b>: 1 Punkt pro vollständig richtig beantworteter Frage, 21 von 28 zum Bestehen.</p>
