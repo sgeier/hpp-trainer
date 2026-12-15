@@ -1,5 +1,5 @@
 {
- "_info": "F3 Affektive Störungen – Abfragekarten ausschließlich aus belegten Quellen: amtlicher Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit Lösungsschlüssel (Schlüssel von Schulen, nicht amtlich). Jeder Punkt trägt ein wörtliches Zitat; Eselsbrücken sind Merkhilfen, keine Quelle.",
+ "_info": "F3 Affektive Störungen – Abfragekarten ausschließlich aus belegten Quellen: amtlicher Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit Lösungsschlüssel (Schlüssel von Schulen, nicht amtlich). Jeder Punkt trägt ein wörtliches Zitat; Eselsbrücken sind Merkhilfen, keine Quelle. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
  "topics": [
   {
    "id": "F3-ueberblick",
@@ -857,6 +857,56 @@
        ]
       }
      ]
+    },
+    {
+     "id": "F30-dauer",
+     "w": "dauer",
+     "q": "Wie lange müssen Manie und Hypomanie für die Diagnose bestehen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Eine Woche Manie, ein paar Tage Hypomanie: Die volle Manie hält länger an und wirft Arbeit und Alltag ganz aus der Bahn."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "Manie 1 Woche",
+       "t": "Manie: Die Episode sollte mindestens 1 Woche dauern",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 127",
+         "zitat": "The episode should last for at least 1 week"
+        },
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 35",
+         "zitat": "Dauer ≥ 1 Woche (Manie)"
+        }
+       ]
+      },
+      {
+       "k": "Alltag",
+       "t": "Manie: so schwer, dass gewöhnliche Arbeit und soziale Aktivitäten mehr oder weniger vollständig unterbrochen werden",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 127",
+         "zitat": "should be severe enough to disrupt ordinary work and social activities more or less completely"
+        }
+       ]
+      },
+      {
+       "k": "Hypomanie",
+       "t": "Hypomanie: mindestens mehrere Tage hintereinander (Leitlinie: mindestens 4 Tage)",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 126",
+         "zitat": "should be present for at least several days on end"
+        },
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 35",
+         "zitat": "≥ 4 Tage (Hypomanie)"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1372,6 +1422,42 @@
          "ref": "Prüfung Oktober 2024, Frage 19",
          "zitat": "Unter Lithium kann es zu einer Gewichtszunahme kommen",
          "wertung": "richtig"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F31-zeit",
+     "w": "dauer",
+     "q": "Welche Episoden- und Zeitkriterien gelten bei der bipolaren affektiven Störung?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zwei Episoden machen bipolar, zwei Wochen machen gemischt."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "2 Episoden",
+       "t": "Wiederholte, also mindestens zwei Episoden mit deutlich gestörter Stimmung und Aktivität",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 129",
+         "zitat": "This disorder is characterized by repeated (i.e. at least two) episodes in which the"
+        }
+       ]
+      },
+      {
+       "k": "gemischt 2 Wochen",
+       "t": "Gemischte Episode: manische und depressive Symptome prägen beide den größeren Teil der Episode, und die Episode dauert mindestens 2 Wochen",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 132",
+         "zitat": "should be made only if the two sets of symptoms are both prominent for the greater part of the current episode of illness, and if that episode has lasted for at least 2 weeks"
+        },
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 35",
+         "zitat": "≥ 2 Wochen (gemischte Episode)"
         }
        ]
       }
@@ -2911,6 +2997,126 @@
        ]
       }
      ]
+    },
+    {
+     "id": "F32-dauer",
+     "w": "dauer",
+     "q": "Wie lange muss eine depressive Episode für die Diagnose dauern?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zwei Wochen Tief machen eine Episode – nur ein besonders schwerer, plötzlicher Absturz darf früher diagnostiziert werden."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "2 Wochen",
+       "t": "Die depressive Episode sollte in der Regel mindestens 2 Wochen dauern",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 136",
+         "zitat": "The depressive episode should usually last at least 2 weeks"
+        },
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 32",
+         "zitat": "Dauer der Symptome ≥ 2 Wochen"
+        }
+       ]
+      },
+      {
+       "k": "Ausnahme",
+       "t": "Kürzer nur, wenn die Symptome besonders schwer sind und sehr rasch beginnen",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 136",
+         "zitat": "but if the symptoms are particularly severe and of very rapid onset, it may be justified to make this diagnosis after less than 2 weeks"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F32-symptomzahl",
+     "w": "woran",
+     "q": "Wie viele Haupt- und weitere Symptome verlangen die Leitlinien für eine leichte, mittelgradige und schwere depressive Episode?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zwei plus zwei, zwei plus drei, drei plus vier: Leicht und mittel brauchen zwei Hauptsymptome, schwer alle drei – die weiteren Symptome steigen von zwei über drei auf vier."
+     },
+     "need": 4,
+     "points": [
+      {
+       "k": "3 Haupt",
+       "t": "Hauptsymptome: gedrückte Stimmung, Interessen- und Freudverlust, erhöhte Ermüdbarkeit",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 134",
+         "zitat": "Depressed mood, loss of interest and enjoyment, and increased fatiguability are usually regarded as the most typical symptoms of depression"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Interessenverlust oder Freudlosigkeit gehören zu den Hauptsymptomen der Depression.",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "leicht 2 + 2",
+       "t": "Leicht (F32.0): mindestens 2 Hauptsymptome plus mindestens 2 weitere Symptome",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 134",
+         "zitat": "at least two of these, plus at least two of the other"
+        },
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Zur Diagnose einer depressiven Störung gemäß ICD-10 müssen mindestens zwei Hauptsymptome vorliegen.",
+         "wertung": "richtig"
+        }
+       ]
+      },
+      {
+       "k": "mittel 2 + 3",
+       "t": "Mittelgradig (F32.1): mindestens 2 Hauptsymptome plus mindestens 3 (besser 4) weitere Symptome",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 135",
+         "zitat": "At least two of the three most typical symptoms noted for mild depressive episode (F32.0) should be present, plus at least three (and preferably four) of the other symptoms."
+        }
+       ]
+      },
+      {
+       "k": "schwer 3 + 4",
+       "t": "Schwer (F32.2): alle 3 Hauptsymptome plus mindestens 4 weitere Symptome, einige davon besonders ausgeprägt",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 136",
+         "zitat": "All three of the typical symptoms noted for mild and moderate depressive episodes (F32.0, F32.1) should be present, plus at least four other symptoms, some of which should be of severe intensity."
+        }
+       ]
+      },
+      {
+       "k": "nicht Suizid",
+       "t": "Suizidgedanken oder -handlungen gehören nicht zu den Hauptsymptomen",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Suizidgedanken oder -handlungen gehören zu den Hauptsymptomen der Depression.",
+         "wertung": "falsch"
+        }
+       ]
+      },
+      {
+       "k": "Anzahl",
+       "t": "Der Schweregrad wird anhand der Anzahl der Haupt- und Zusatzsymptome bestimmt",
+       "src": [
+        {
+         "ref": "Prüfung März 2026, Frage 16",
+         "zitat": "Der Schweregrad einer Depression wird anhand der Anzahl der Haupt- und Zusatzsymptome bestimmt.",
+         "wertung": "richtig"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3924,6 +4130,28 @@
        ]
       }
      ]
+    },
+    {
+     "id": "F33-zeit",
+     "w": "dauer",
+     "q": "Wie viele Episoden welcher Dauer verlangen die Leitlinien für eine rezidivierende depressive Störung?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zweimal zwei Wochen, dazwischen Monate Ruhe: So wird aus einer depressiven Episode eine rezidivierende Störung."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "2 × 2 Wochen",
+       "t": "Mindestens zwei Episoden von mindestens 2 Wochen Dauer, getrennt durch mehrere Monate ohne deutliche Stimmungsstörung",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 138",
+         "zitat": "at least two episodes should have lasted a minimum of 2 weeks and should have been separated by several months without significant mood disturbance"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4322,6 +4550,32 @@
         {
          "ref": "ICD-10-GM F34.0",
          "zitat": "Affektive Persönlichkeit(sstörung) … Zykloide Persönlichkeit … Zyklothyme Persönlichkeit"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F34-dysthymia-dauer",
+     "w": "dauer",
+     "q": "Seit wann muss die depressive Verstimmung bei einer Dysthymia bestehen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zwei Jahre grau: Erst eine depressive Verstimmung, die seit mindestens zwei Jahren anhält, ist eine Dysthymia."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "2 Jahre",
+       "t": "Dysthymia: depressive Verstimmung, die seit mindestens zwei Jahren besteht (chronifiziert)",
+       "src": [
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 34",
+         "zitat": "Bei einer Dysthymie handelt es sich um eine mindestens seit zwei Jahren bestehende (chronifizierte) depressive Verstimmung."
+        },
+        {
+         "ref": "NVL Unipolare Depression 3.1, PDF-S. 22",
+         "zitat": "Eine Dysthymie ist durch eine mindestens seit zwei Jahren bestehende subsyndromale depressive Symptomatik gekennzeichnet"
         }
        ]
       }

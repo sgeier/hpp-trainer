@@ -1,5 +1,5 @@
 {
- "_info": "F1 Psychische und Verhaltensstörungen durch psychotrope Substanzen – neu aufgebaut ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und den Originalprüfungsfragen mit Lösungsschlüssel einer Heilpraktikerschule (Quellenpaket sources/packs/F1.md). Jede Aussage ist mit einem wörtlichen Zitat belegt; Aussagen aus laut Lösungsschlüssel falschen Antwortoptionen sind nur logisch verneint; Fragen mit fachlich zweifelhaftem Schlüssel sind nicht verwendet. Eselsbrücken sind Merkhilfen, keine Quelle.",
+ "_info": "F1 Psychische und Verhaltensstörungen durch psychotrope Substanzen – neu aufgebaut ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und den Originalprüfungsfragen mit Lösungsschlüssel einer Heilpraktikerschule (Quellenpaket sources/packs/F1.md). Jede Aussage ist mit einem wörtlichen Zitat belegt; Aussagen aus laut Lösungsschlüssel falschen Antwortoptionen sind nur logisch verneint; Fragen mit fachlich zweifelhaftem Schlüssel sind nicht verwendet. Eselsbrücken sind Merkhilfen, keine Quelle. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
  "topics": [
   {
    "id": "F1-ueberblick",
@@ -1781,6 +1781,38 @@
          "ref": "Prüfung März 2019, Frage 17",
          "zitat": "Entspannungsmethoden sind bei Abhängigkeitserkrankungen kontraindiziert",
          "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F1x2-abhaengigkeit-zeit",
+     "w": "dauer",
+     "q": "Wie viele Kriterien müssen in welchem Zeitraum erfüllt sein, damit eine Abhängigkeit diagnostiziert wird?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Drei im selben Jahr: Erst wenn mindestens drei Abhängigkeitszeichen irgendwann im letzten Jahr gleichzeitig da waren, ist es eine Abhängigkeit."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "≥ 3",
+       "t": "Drei oder mehr der Abhängigkeitskriterien müssen gleichzeitig vorgelegen haben",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 88",
+         "zitat": "A definite diagnosis of dependence should usually be made only if three or more of the following have been present together"
+        }
+       ]
+      },
+      {
+       "k": "letztes Jahr",
+       "t": "Zeitraum: irgendwann während des letzten Jahres",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 88",
+         "zitat": "at some time during the previous year"
         }
        ]
       }

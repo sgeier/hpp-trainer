@@ -1,5 +1,5 @@
 {
- "_info": "F0 Organische, einschließlich symptomatischer psychischer Störungen – Steckbriefe neu aufgebaut ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit Lösungsschlüssel (Quellenpaket sources/packs/F0.md); jede Aussage mit wörtlichem Zitat belegt. Eselsbrücken selbst erstellt, ohne zusätzliche Fakten.",
+ "_info": "F0 Organische, einschließlich symptomatischer psychischer Störungen – Steckbriefe neu aufgebaut ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen mit Lösungsschlüssel (Quellenpaket sources/packs/F0.md); jede Aussage mit wörtlichem Zitat belegt. Eselsbrücken selbst erstellt, ohne zusätzliche Fakten. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
  "topics": [
   {
    "id": "F0-ueberblick",
@@ -1244,6 +1244,39 @@
         {
          "ref": "ICD-10-GM F00-F09",
          "zitat": "Das Bewusstsein ist nicht getrübt."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F0-demenz-dauer",
+     "w": "dauer",
+     "q": "Wie lange müssen die Symptome bestehen, damit eine Demenz sicher diagnostiziert werden kann?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Ein halbes Jahr macht die Demenz sicher: Erst wenn die Beeinträchtigungen seit mindestens 6 Monaten bestehen, ist die Diagnose sicher – 3 Monate reichen nicht."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "6 Monate",
+       "t": "Die Symptome und Beeinträchtigungen sollten seit mindestens 6 Monaten deutlich sein, damit die Demenz sicher diagnostiziert werden kann",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 59",
+         "zitat": "The above symptoms and impairments should have been evident for at least 6 months for a confident clinical diagnosis of dementia to be made."
+        }
+       ]
+      },
+      {
+       "k": "nicht 3 Monate",
+       "t": "Nicht richtig: Für die Diagnose reichen Symptome über mindestens 3 Monate",
+       "src": [
+        {
+         "ref": "Prüfung Oktober 2024, Frage 26",
+         "zitat": "Zur Diagnosestellung müssen die Symptome mindestens über 3 Monate vorliegen.",
+         "wertung": "falsch"
         }
        ]
       }

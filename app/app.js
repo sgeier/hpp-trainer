@@ -1,6 +1,6 @@
 /* HPP Trainer – vanilla JS, no build step. All question content comes from data.enc (built by pipeline/build_data.py). */
 'use strict';
-const DATA_V = 'ff91b587e9';
+const DATA_V = '70a1ae9e25';
 const LS_STATE = 'hpp.state.v1', LS_KEY = 'hpp.key.v1';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
@@ -926,7 +926,7 @@ function iPointsHTML(c, ticks) {
   const last = new Set((iState(c.id) || {}).miss || []);
   return `<div class="ipts">${c.points.map((p, i) => `<button class="ipt${ticks.has(i) ? ' on' : ''}${last.has(i) ? ' lastmiss' : ''}" data-c="${c.id}" data-i="${i}"><span class="ik">${esc(p.k || i + 1)}</span><span class="grow"><b>${esc(p.t)}</b>${p.d ? `<small>${esc(p.d)}</small>` : ''}${last.has(i) ? '<em>zuletzt gefehlt</em>' : ''}</span><span class="itick">${ICON.check}</span></button>`).join('')}</div>`;
 }
-// Belege: each point cites the official ICD-10-GM text or an original exam question (checked word for word at build time)
+// Belege: each point cites the official ICD-10-GM text, the WHO or German guidelines (page of the PDF) or an original exam question (checked word for word at build time)
 const iSrcOn = new Set();
 const iSrcItem = (x) => `<div class="isrc"><b>${esc(x.ref)}</b>${x.wertung ? ` <span class="muted">(laut Lösungsschlüssel ${esc(x.wertung)})</span>` : ''}<div>„${esc(x.zitat)}“</div></div>`;
 function iSrcHTML(c) {
@@ -1108,7 +1108,7 @@ function renderAbout() {
       <p><b>Fragen</b> sind wortgleich aus den PDFs der schriftlichen Heilpraktikerprüfungen (Psychotherapie) März 2018 bis März 2026 übernommen, dazu die Prüfungen des Gesundheitsamts Nordfriesland (Husum) 2018–2025 und kommentierte Übungsfragen der Heilpraktikerschule Likamundi.</p>
       <p><b>Lösungen</b> stammen nicht von den Behörden, sondern von Schulen (Institut Ehlert, heilpraktiker-akademie.de, ON, Margit Allmeroth, Likamundi) und sind „ohne Gewähr“. Wo sich die Schlüssel widersprechen, zeigt die App eine Warnung mit allen Lesarten.</p>
       <p><b>Erklärungen</b> zu den Prüfungsfragen gibt es nur, wo eine Quelle vorliegt (Likamundi-Kommentare). Dort wurde nichts frei formuliert.</p>
-      <p><b>ICD-10 abfragen</b>: Die Gesamtübersicht zeigt den amtlichen Text der ICD-10-GM Version 2026 (BfArM, Kapitel V, F00–F99) unverändert. Jeder Stichpunkt der Karten ist mit einem wörtlichen Zitat belegt – aus der ICD-10-GM oder aus einer Originalprüfungsfrage (dann laut Lösungsschlüssel der Schulen). Die Zitate werden beim Datenaufbau Wort für Wort gegen die Quelle geprüft; antippen auf „§ Quellen“ zeigt sie. Die Eselsbrücken sind Merkhilfen und keine Quelle. Gewertet wird pro Karte: „sicher“ = genug Punkte ohne Tipp, „teilweise“ = mit Tipp oder mindestens die Hälfte.</p>
+      <p><b>ICD-10 abfragen</b>: Die Gesamtübersicht zeigt den amtlichen Text der ICD-10-GM Version 2026 (BfArM, Kapitel V, F00–F99) unverändert. Jeder Stichpunkt der Karten ist mit einem wörtlichen Zitat belegt – aus der ICD-10-GM, aus den Diagnose-Leitlinien der WHO zur ICD-10 (1992), aus deutschen Leitlinien (Nationale VersorgungsLeitlinie Depression, S3-Leitlinie Schizophrenie) oder aus einer Originalprüfungsfrage (dann laut Lösungsschlüssel der Schulen). Die Zeitkriterien (z. B. „mindestens 2 Wochen“) stehen nicht in der ICD-10-GM, sondern nur in den Leitlinien. Die WHO-Leitlinien gibt es nur auf Englisch frei, deshalb sind diese Zitate englisch; die deutsche Ausgabe (Dilling) ist nur gedruckt erhältlich. Die Zitate werden beim Datenaufbau Wort für Wort gegen die Quelle geprüft; antippen auf „§ Quellen“ zeigt sie. Die Eselsbrücken sind Merkhilfen und keine Quelle. Gewertet wird pro Karte: „sicher“ = genug Punkte ohne Tipp, „teilweise“ = mit Tipp oder mindestens die Hälfte.</p>
       <p><b>Begriffe</b>: Alle Begriffe und Erklärungen stammen aus den Excel-Listen im Kursordner. Eine Fachquelle ist dort nicht angegeben, und sie sind noch nicht geprüft. Deshalb steht in der App überall „ohne Quelle“ dabei. Bei den Fachbegriffen stammen die falschen Antworten aus der Excel-Liste. Bei den anderen Stapeln sind die falschen Antworten echte Erklärungen anderer Begriffe derselben Liste, zufällig gewählt und gegen zu ähnliche Texte gefiltert.</p>
       <p><b>Richtig oder falsch</b>: Die Aussagen sind wörtlich die nummerierten Aussagen der Aussagenkombinationen; ob eine Aussage richtig ist, folgt exakt aus der Lösung der jeweiligen Prüfungsfrage. Fragen mit uneinheitlichen Schlüsseln oder verneinter Fragestellung sind ausgelassen.</p>
       <p><b>Themen</b> sind automatisch per Stichwort zugeordnet und können daneben liegen.</p>

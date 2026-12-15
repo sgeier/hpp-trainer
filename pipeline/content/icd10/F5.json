@@ -1,5 +1,5 @@
 {
-  "_info": "F5 Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren – Steckbriefe ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen; die Wertung richtig/falsch folgt dem Lösungsschlüssel von Schulen (nicht amtlich). Jede Aussage mit wörtlichem Beleg; Eselsbrücken selbst formuliert, ohne zusätzliche Fakten.",
+  "_info": "F5 Verhaltensauffälligkeiten mit körperlichen Störungen und Faktoren – Steckbriefe ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und Originalprüfungsfragen; die Wertung richtig/falsch folgt dem Lösungsschlüssel von Schulen (nicht amtlich). Jede Aussage mit wörtlichem Beleg; Eselsbrücken selbst formuliert, ohne zusätzliche Fakten. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
   "topics": [
     {
       "id": "F5-ueberblick",
@@ -643,6 +643,58 @@
                   "ref": "Prüfung Oktober 2025, Frage 9",
                   "zitat": "Antipsychotika zeigen bei Patientinnen und Patienten mit Anorexia nervosa keine Wirkung",
                   "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F50-an-leitlinie",
+          "w": "woran",
+          "q": "Welche Kriterien nennen die Leitlinien für eine sichere Diagnose der Anorexia nervosa?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "15 Prozent drunter oder BMI höchstens 17,5, selbst herbeigeführt, aus Angst vor dem Dicksein – und der Körper antwortet hormonell."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "15 % / 17,5",
+              "t": "Körpergewicht mindestens 15 % unter dem erwarteten Gewicht oder Body-Mass-Index von 17,5 oder weniger",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 190",
+                  "zitat": "Body weight is maintained at least 15% below that expected (either lost or never achieved), or … body-mass index … is 17.5 or less"
+                }
+              ]
+            },
+            {
+              "k": "selbst",
+              "t": "Der Gewichtsverlust ist selbst herbeigeführt, durch Meiden „dick machender“ Speisen",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 190",
+                  "zitat": "The weight loss is self-induced by avoidance of"
+                }
+              ]
+            },
+            {
+              "k": "Körperbild",
+              "t": "Körperschemastörung: Angst, zu dick zu werden, als sich aufdrängende überwertige Idee; die Betroffenen legen für sich eine niedrige Gewichtsschwelle fest",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 190",
+                  "zitat": "There is body-image distortion in the form of a specific psychopathology whereby a dread of fatness persists as an intrusive, overvalued idea and the patient imposes a low weight threshold on himself or herself."
+                }
+              ]
+            },
+            {
+              "k": "endokrin",
+              "t": "Endokrine Störung: bei Frauen Amenorrhö, bei Männern Verlust von sexuellem Interesse und Potenz",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 190",
+                  "zitat": "manifest in women as amenorrhoea and in men as a loss of sexual interest and potency"
                 }
               ]
             }
@@ -1816,6 +1868,38 @@
                   "ref": "Prüfung März 2025, Frage 28",
                   "zitat": "Die Person sollte nachts im Schlafzimmer bleiben, auch wenn sie nicht müde ist",
                   "wertung": "falsch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F51-in-dauer",
+          "w": "dauer",
+          "q": "Wie oft und wie lange muss die Schlafstörung bei einer nichtorganischen Insomnie auftreten?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Drei Nächte pro Woche, einen Monat lang – und die Gedanken kreisen Tag und Nacht um den Schlaf."
+          },
+          "need": 1,
+          "points": [
+            {
+              "k": "3×/Woche, 1 Monat",
+              "t": "Die Schlafstörung tritt mindestens dreimal pro Woche über mindestens einen Monat auf",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 196",
+                  "zitat": "the sleep disturbance has occurred at least three times per week for at least 1 month"
+                }
+              ]
+            },
+            {
+              "k": "Sorge",
+              "t": "Die Betroffenen beschäftigen sich ständig mit der Schlaflosigkeit und sorgen sich übermäßig um ihre Folgen, nachts und tagsüber",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 196",
+                  "zitat": "there is preoccupation with the sleeplessness and excessive concern over its consequences at night and during the day"
                 }
               ]
             }

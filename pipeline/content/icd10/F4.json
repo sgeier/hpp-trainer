@@ -1,5 +1,5 @@
 {
-  "_info": "F4 Neurotische, Belastungs- und somatoforme Störungen – Steckbriefe ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und den Originalprüfungsfragen mit Lösungsschlüssel einer Schule (meist Institut Ehlert; Quellenpaket F4). Jede Aussage ist mit einem wörtlichen Zitat belegt; Aussagen aus laut Lösungsschlüssel falschen Prüfungsantworten sind nur verneint übernommen; Fragen mit fachlich zweifelhaftem Schlüssel sind nicht verwendet. Eselsbrücken selbst erstellt.",
+  "_info": "F4 Neurotische, Belastungs- und somatoforme Störungen – Steckbriefe ausschließlich aus dem amtlichen Text der ICD-10-GM 2026 (BfArM) und den Originalprüfungsfragen mit Lösungsschlüssel einer Schule (meist Institut Ehlert; Quellenpaket F4). Jede Aussage ist mit einem wörtlichen Zitat belegt; Aussagen aus laut Lösungsschlüssel falschen Prüfungsantworten sind nur verneint übernommen; Fragen mit fachlich zweifelhaftem Schlüssel sind nicht verwendet. Eselsbrücken selbst erstellt. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
   "topics": [
     {
       "id": "F4-ueberblick",
@@ -1790,6 +1790,58 @@
               ]
             }
           ]
+        },
+        {
+          "id": "F41-panik-leitlinie",
+          "w": "dauer",
+          "q": "Was verlangen die Leitlinien für eine sichere Diagnose der Panikstörung?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Mehrere Anfälle in einem Monat, aus heiterem Himmel und ohne echte Gefahr – dazwischen ist Ruhe, bis auf die Angst vor der nächsten Attacke."
+          },
+          "need": 3,
+          "points": [
+            {
+              "k": "1 Monat",
+              "t": "Mehrere schwere vegetative Angstanfälle innerhalb von etwa einem Monat",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 152",
+                  "zitat": "several severe attacks of autonomic anxiety should have occurred within a period of about 1 month"
+                }
+              ]
+            },
+            {
+              "k": "keine Gefahr",
+              "t": "In Situationen, in denen keine objektive Gefahr besteht",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 153",
+                  "zitat": "(a) in circumstances where there is no objective danger"
+                }
+              ]
+            },
+            {
+              "k": "unvorhersehbar",
+              "t": "Nicht auf bekannte oder vorhersagbare Situationen begrenzt",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 153",
+                  "zitat": "(b) without being confined to known or predictable situations"
+                }
+              ]
+            },
+            {
+              "k": "dazwischen frei",
+              "t": "Zwischen den Anfällen weitgehend frei von Angstsymptomen – Erwartungsangst ist aber häufig",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 153",
+                  "zitat": "(c) with comparative freedom from anxiety symptoms between attacks (although anticipatory anxiety is common)"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2034,6 +2086,28 @@
                   "ref": "Prüfung Oktober 2025, Frage 1",
                   "zitat": "Zur Therapie einer generalisierten Angststörung eignet sich unter andrem eine sogenannte Exposition in sensu",
                   "wertung": "richtig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "F41-gas-dauer",
+          "w": "dauer",
+          "q": "Wie lange müssen die Angstsymptome bei der generalisierten Angststörung bestehen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Die Angst ist Dauergast: fast jeden Tag, wochenlang am Stück, meist monatelang."
+          },
+          "need": 1,
+          "points": [
+            {
+              "k": "Wochen–Monate",
+              "t": "An den meisten Tagen primäre Angstsymptome, mindestens mehrere Wochen am Stück, meist mehrere Monate",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 153",
+                  "zitat": "The sufferer must have primary symptoms of anxiety most days for at least several weeks at a time, and usually for several months."
                 }
               ]
             }
@@ -3180,6 +3254,38 @@
               "wertung": "falsch"
             }
           ]
+        },
+        {
+          "id": "F42-zwang-dauer",
+          "w": "dauer",
+          "q": "Wie lange müssen Zwangsgedanken oder Zwangshandlungen für die Diagnose bestehen?",
+          "mnemo": {
+            "kind": "Kernsatz",
+            "text": "Zwei Wochen Zwang: fast jeden Tag, zwei Wochen am Stück, und so, dass er quält oder den Alltag stört."
+          },
+          "need": 1,
+          "points": [
+            {
+              "k": "2 Wochen",
+              "t": "Zwangsgedanken, Zwangshandlungen oder beides an den meisten Tagen über mindestens 2 aufeinanderfolgende Wochen",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 156",
+                  "zitat": "obsessional symptoms or compulsive acts, or both, must be present on most days for at least 2 successive weeks"
+                }
+              ]
+            },
+            {
+              "k": "Leiden",
+              "t": "Sie quälen oder behindern die Aktivitäten",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 156",
+                  "zitat": "and be a source of distress or interference with activities"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3763,7 +3869,7 @@
           "q": "Wann beginnt eine PTBS, und wie verläuft sie?",
           "mnemo": {
             "kind": "Wortherkunft",
-            "text": "Post = danach: Die PTBS kommt mit Verzögerung (Wochen bis Monate), verläuft wechselhaft, heilt meist – und wird nur in wenigen Fällen über Jahre zur Persönlichkeitsänderung."
+            "text": "Post = danach: Die PTBS kommt mit Verzögerung (Wochen bis Monate, in der Regel innerhalb eines halben Jahres nach dem Trauma), verläuft wechselhaft, heilt meist – und wird nur in wenigen Fällen über Jahre zur Persönlichkeitsänderung."
           },
           "need": 3,
           "points": [
@@ -3799,6 +3905,16 @@
                 {
                   "ref": "ICD-10-GM F43.1",
                   "zitat": "In wenigen Fällen nimmt die Störung über viele Jahre einen chronischen Verlauf und geht dann in eine andauernde Persönlichkeitsänderung (F62.0) über"
+                }
+              ]
+            },
+            {
+              "k": "6 Monate",
+              "t": "In der Regel nur zu diagnostizieren, wenn die Störung innerhalb von 6 Monaten nach einem außergewöhnlich schweren Trauma begonnen hat",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 161",
+                  "zitat": "This disorder should not generally be diagnosed unless there is evidence that it arose within 6 months of a traumatic event of exceptional severity."
                 }
               ]
             }
@@ -4151,12 +4267,12 @@
         {
           "id": "F43-anpassung-dauer",
           "w": "dauer",
-          "q": "Wie lange halten die Symptome einer Anpassungsstörung meist an?",
+          "q": "Wann beginnt eine Anpassungsstörung, und wie lange halten die Symptome meist an?",
           "mnemo": {
             "kind": "Kernsatz",
-            "text": "Anpassung braucht Zeit – aber meist ist es nach spätestens einem halben Jahr vorbei."
+            "text": "Anpassung beginnt meist innerhalb eines Monats nach der Belastung und ist meist nach spätestens einem halben Jahr vorbei."
           },
-          "need": 1,
+          "need": 2,
           "points": [
             {
               "k": "≤ 6 Monate",
@@ -4171,6 +4287,16 @@
                   "ref": "Prüfung Oktober 2019, Frage 11",
                   "zitat": "Dauer in der Regel länger als 6 Monate",
                   "wertung": "falsch"
+                }
+              ]
+            },
+            {
+              "k": "1 Monat",
+              "t": "Beginn meist innerhalb eines Monats nach dem belastenden Ereignis oder der Lebensveränderung",
+              "src": [
+                {
+                  "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 162",
+                  "zitat": "The onset is usually within 1 month of the occurrence of the stressful event or life change"
                 }
               ]
             }

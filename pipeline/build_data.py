@@ -124,9 +124,32 @@ def exam_parts(q):
     return [(_norm(v), (k in q["answer"]) != neg) for k, v in (q.get("options") or {}).items()]
 
 
+def _pdf_page(p):
+    """Page text for quote checks: as extracted and with line-break hyphens joined ("symp-\\ntoms" -> "symptoms")."""
+    p = unicodedata.normalize("NFKC", p).replace("­", "")
+    return _norm(p) + " ¦ " + _norm(re.sub(r"(?<=[a-zäöüß])-\n(?=[a-zäöüß])", "", p))
+
+
+def pdf_sources():
+    """WHO guidelines and S3 guidelines from fetch_sources.py, cited as "<label>, PDF-S. <n>"."""
+    sys.path.insert(0, HERE)  # also under python -I
+    from fetch_sources import SOURCES
+    idx, texts = {}, {}
+    for label, d, fn, *_ in SOURCES:
+        tj = os.path.join(SRC_DIR, d, "text.json")
+        if not label or not os.path.exists(tj):
+            continue
+        if d not in texts:
+            texts[d] = json.load(open(tj))
+        for i, p in enumerate(texts[d].get(fn, []), 1):
+            idx[f"{label}, PDF-S. {i}"] = {"text": _pdf_page(p)}
+    return idx
+
+
 def icd_sources(questions=None):
     gm = json.load(open(GM_JSON))
     idx = {"ICD-10-GM " + c["code"]: {"text": _norm(" ".join(v for vs in c["rubrics"].values() for v in vs))} for c in gm}
+    idx.update(pdf_sources())
     if questions is None:
         questions = json.load(open(os.path.join(OUT, "data.json")))["questions"]
     for q in questions:
@@ -186,7 +209,8 @@ def gm_blocks(kap, gm):
 
 def load_icd(report, questions=None):
     """ICD-10 chapter F recall cards. Every point needs a source quote that is checked word for word against
-    the official ICD-10-GM text or an original exam question (with the schools' answer key; disputed keys are rejected). Fails loudly otherwise."""
+    the official ICD-10-GM text, the WHO diagnostic guidelines or a German S3 guideline (on the cited PDF page),
+    or an original exam question (with the schools' answer key; disputed keys are rejected). Fails loudly otherwise."""
     kap = json.load(open(os.path.join(ICD_DIR, "kapitel.json")))
     gm, idx = icd_sources(questions)
     topics = list(kap["topics"])

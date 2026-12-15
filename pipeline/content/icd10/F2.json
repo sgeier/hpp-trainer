@@ -1,5 +1,5 @@
 {
- "_info": "ICD-10-Abfragekarten F20–F29. Jede Aussage ist wörtlich belegt: ICD-10-GM 2026 (BfArM) oder Originalprüfungsfrage mit Lösung laut Lösungsschlüssel (wertung). Keine weiteren Quellen.",
+ "_info": "ICD-10-Abfragekarten F20–F29. Jede Aussage ist wörtlich belegt: ICD-10-GM 2026 (BfArM) oder Originalprüfungsfrage mit Lösung laut Lösungsschlüssel (wertung). Keine weiteren Quellen. Zeit- und Diagnosekriterien zusätzlich wörtlich belegt aus den WHO-Leitlinien zur ICD-10 (1992, englisch) und deutschen Leitlinien (NVL, S3).",
  "topics": [
   {
    "id": "F2-ueberblick",
@@ -1307,6 +1307,160 @@
          "ref": "Prüfung Oktober 2023, Frage 6",
          "zitat": "Solange ein Beikonsum mit THC besteht, kann die Diagnose einer Schizophrenie nicht gestellt werden",
          "wertung": "falsch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F20-schizophrenie-dauer",
+     "w": "dauer",
+     "q": "Wie lange und mit wie vielen Symptomen muss eine Schizophrenie bestehen, damit sie diagnostiziert werden kann?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Ein Monat entscheidet: Schizophrene Symptome, die länger als einen Monat die meiste Zeit da sind, machen aus der akuten Psychose eine Schizophrenie."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "1 Monat",
+       "t": "Die Symptome müssen über einen Zeitraum von mindestens einem Monat die meiste Zeit deutlich vorhanden sein",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 101",
+         "zitat": "should have been clearly present for most of the time during a period of 1 month or more"
+        },
+        {
+         "ref": "S3 Schizophrenie 038-009, PDF-S. 12",
+         "zitat": "Die Kriterien der Krankheits-Klassifikation nach ICD-10 umfassen neben den charakteristischen Symptomen, die über mindestens einen Monat vorhanden gewesen sein müssen"
+        }
+       ]
+      },
+      {
+       "k": "1 oder 2",
+       "t": "Mindestens ein sehr eindeutiges Symptom aus den Gruppen (a)–(d) (bei weniger eindeutigen meist zwei oder mehr) oder Symptome aus mindestens zwei der Gruppen (e)–(h)",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 101",
+         "zitat": "a minimum of one very clear symptom (and usually two or more if less clear-cut) belonging to any one of the groups listed as (a) to (d) above, or symptoms from at least two of the groups referred to as (e) to (h)"
+        }
+       ]
+      },
+      {
+       "k": "> 1 Monat",
+       "t": "Akute schizophreniforme Störung (F23.2): Halten die schizophrenen Symptome länger als einen Monat an, wird die Diagnose in Schizophrenie geändert",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 116",
+         "zitat": "If the schizophrenic symptoms last for more than 1 month, the diagnosis should be changed to schizophrenia"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F20-schizophrenie-gruppen-ad",
+     "w": "woran",
+     "q": "Welche Symptomgruppen nennen die Leitlinien, von denen schon ein eindeutiges Symptom für die Diagnose reicht (Gruppen a–d)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die ersten vier Gruppen sind die eindeutigen: Gedanken werden laut, eingegeben oder entzogen, man fühlt sich von außen gesteuert, Stimmen kommentieren, und der Wahn ist völlig unmöglich – davon reicht schon eines."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "(a) Gedanken",
+       "t": "Gedankenlautwerden, Gedankeneingebung oder Gedankenentzug, Gedankenausbreitung",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(a) thought echo, thought insertion or withdrawal, and thought broadcasting"
+        }
+       ]
+      },
+      {
+       "k": "(b) Kontrolle",
+       "t": "Kontroll-, Beeinflussungs- oder Passivitätswahn, deutlich bezogen auf Körper, Bewegungen, Gedanken, Handlungen oder Empfindungen; Wahnwahrnehmung",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(b) delusions of control, influence, or passivity, clearly referred to body or limb movements or specific thoughts, actions, or sensations; delusional perception"
+        }
+       ]
+      },
+      {
+       "k": "(c) Stimmen",
+       "t": "Kommentierende oder dialogische Stimmen oder Stimmen, die aus einem Körperteil kommen",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(c) hallucinatory voices giving a running commentary on the … or discussing the … among themselves, or other types of hallucinatory voices coming from some part of the body"
+        }
+       ]
+      },
+      {
+       "k": "(d) bizarrer Wahn",
+       "t": "Anhaltender, kulturell unangemessener und völlig unmöglicher Wahn, z. B. religiöse oder politische Identität, übermenschliche Kräfte",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(d) persistent delusions of other kinds that are culturally inappropriate and completely impossible, such as religious or political identity, or superhuman powers and abilities"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F20-schizophrenie-gruppen-eh",
+     "w": "woran",
+     "q": "Welche Symptomgruppen zählen erst, wenn Symptome aus mindestens zwei von ihnen vorliegen (Gruppen e–h)?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Die hinteren vier zählen nur zu zweit: Dauerhalluzinationen, zerfahrenes Denken, Katatonie und Minussymptome brauchen Verstärkung aus einer zweiten Gruppe."
+     },
+     "need": 3,
+     "points": [
+      {
+       "k": "(e) Halluzinationen",
+       "t": "Anhaltende Halluzinationen jeder Sinnesmodalität – mit flüchtigem Wahn, mit überwertigen Ideen oder täglich über Wochen bis Monate",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(e) persistent hallucinations in any modality"
+        },
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "or when occurring every day for weeks or months on end"
+        }
+       ]
+      },
+      {
+       "k": "(f) Denken",
+       "t": "Gedankenabreißen oder Einschiebungen in den Gedankenfluss, was zu Zerfahrenheit, Danebenreden oder Neologismen führt",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 100",
+         "zitat": "(f) breaks or interpolations in the train of thought, resulting in incoherence or irrelevant speech, or neologisms"
+        }
+       ]
+      },
+      {
+       "k": "(g) Katatonie",
+       "t": "Katatone Symptome wie Erregung, Haltungsstereotypien, wächserne Biegsamkeit, Negativismus, Mutismus und Stupor",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 101",
+         "zitat": "(g) catatonic behaviour, such as excitement, posturing, or waxy flexibility, negativism, mutism, and stupor"
+        }
+       ]
+      },
+      {
+       "k": "(h) negativ",
+       "t": "Negative Symptome wie Apathie, Sprachverarmung, verflachte oder inadäquate Affekte – sie dürfen nicht durch Depression oder Neuroleptika bedingt sein",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 101",
+         "zitat": "symptoms such as marked apathy, paucity of speech, and blunting or incongruity of emotional responses … it must be clear that these are not due to depression or to neuroleptic medication"
         }
        ]
       }
@@ -2903,6 +3057,48 @@
        ]
       }
      ]
+    },
+    {
+     "id": "F20-postschizophren-dauer",
+     "w": "dauer",
+     "q": "Welche Zeitkriterien gelten für die postschizophrene Depression?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Ein Jahr zurück, zwei Wochen tief: Die Schizophrenie liegt höchstens 12 Monate zurück, die Depression besteht seit mindestens 2 Wochen, und schizophrene Reste sind noch da."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "12 Monate",
+       "t": "Eine Schizophrenie, die die allgemeinen Kriterien erfüllt, bestand innerhalb der letzten 12 Monate",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 106",
+         "zitat": "the patient has had a schizophrenic illness meeting the general criteria for schizophrenia (see introduction to F20 above) within the past 12 months"
+        }
+       ]
+      },
+      {
+       "k": "Reste",
+       "t": "Einige schizophrene Symptome sind noch vorhanden",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 106",
+         "zitat": "some schizophrenic symptoms are still present"
+        }
+       ]
+      },
+      {
+       "k": "2 Wochen",
+       "t": "Die depressiven Symptome erfüllen mindestens die Kriterien einer depressiven Episode und bestehen seit mindestens 2 Wochen",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 106",
+         "zitat": "fulfilling at least the criteria for a depressive episode … and have been present for at least 2 weeks"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3251,6 +3447,38 @@
         {
          "ref": "ICD-10-GM F21",
          "zitat": "Entwicklung und Verlauf entsprechen gewöhnlich einer Persönlichkeitsstörung."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F20-simplex-dauer",
+     "w": "dauer",
+     "q": "Über welchen Zeitraum müssen sich die Veränderungen bei der Schizophrenia simplex zeigen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Ein Jahr leiser Rückzug ohne Wahn und Stimmen – so schleicht sich die Schizophrenia simplex ein."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "1 Jahr",
+       "t": "Deutlicher Interessenverlust, Untätigkeit und sozialer Rückzug über mindestens ein Jahr",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 108",
+         "zitat": "manifest as a marked loss of interest, idleness, and social withdrawal over a period of at least one year"
+        }
+       ]
+      },
+      {
+       "k": "keine Psychose",
+       "t": "Ohne Vorgeschichte von Halluzinationen, Wahn oder anderen Zeichen einer früheren psychotischen Episode",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 108",
+         "zitat": "without any history of hallucinations, delusions, or other manifestations of an earlier psychotic episode"
         }
        ]
       }
@@ -3886,7 +4114,7 @@
      "q": "Wie lange dauert eine wahnhafte Störung – und was gilt bei kurzer Dauer?",
      "mnemo": {
       "kind": "Kernsatz",
-      "text": "Kurz ist akut, lang ist anhaltend: Ein Wahn von wenigen Monaten bleibt vorläufig F23; erst wenn er andauert, wird F22 daraus – 12 Monate verlangt die Leitlinie dafür nicht."
+      "text": "Kurz ist akut, lang ist anhaltend: Ein Wahn von wenigen Monaten bleibt vorläufig F23; ab drei Monaten wird F22 daraus – 12 Monate verlangt die Leitlinie nicht."
      },
      "need": 3,
      "points": [
@@ -3937,6 +4165,16 @@
         {
          "ref": "ICD-10-GM F23.3",
          "zitat": "Wenn die Wahnphänomene andauern, ist die Diagnose in anhaltende wahnhafte Störung (F22.-) zu ändern."
+        }
+       ]
+      },
+      {
+       "k": "3 Monate",
+       "t": "Die Wahnideen müssen mindestens 3 Monate bestehen",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 111",
+         "zitat": "They must be present for at least 3 months and be clearly personal rather than subcultural."
         }
        ]
       }
@@ -4646,6 +4884,52 @@
        ]
       }
      ]
+    },
+    {
+     "id": "F23-akut-umkodieren",
+     "w": "dauer",
+     "q": "Wann muss die Diagnose einer akuten vorübergehenden psychotischen Störung geändert werden?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Einen Monat für die Schizophrenie, drei Monate für alles andere: Bleiben schizophrene Symptome länger als einen Monat, wird F20 daraus; bleiben die Symptome oder der Wahn länger als drei Monate, wird umkodiert."
+     },
+     "need": 2,
+     "points": [
+      {
+       "k": "F23.0: 3 Monate",
+       "t": "Akute polymorphe Störung ohne Symptome einer Schizophrenie (F23.0): Halten die Symptome länger als 3 Monate an, muss die Diagnose geändert werden",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 115",
+         "zitat": "If the symptoms persist for more than 3 months, the diagnosis should be changed."
+        }
+       ]
+      },
+      {
+       "k": "F23.1/.2: 1 Monat",
+       "t": "Mit Symptomen einer Schizophrenie (F23.1) und schizophreniform (F23.2): Halten die schizophrenen Symptome länger als einen Monat an, wird die Diagnose in Schizophrenie geändert",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 115",
+         "zitat": "If the schizophrenic symptoms persist for more than 1 month, the diagnosis should be changed to schizophrenia"
+        },
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 116",
+         "zitat": "If the schizophrenic symptoms last for more than 1 month, the diagnosis should be changed to schizophrenia"
+        }
+       ]
+      },
+      {
+       "k": "F23.3: 3 Monate",
+       "t": "Vorwiegend wahnhaft (F23.3): Hält der Wahn länger als 3 Monate an, wird die Diagnose in anhaltende wahnhafte Störung (F22) geändert",
+       "src": [
+        {
+         "ref": "WHO ICD-10 Leitlinien 1992, PDF-S. 117",
+         "zitat": "If delusions persist for more than 3 months, the diagnosis should be changed to persistent delusional disorder"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4959,6 +5243,28 @@
         {
          "ref": "ICD-10-GM F25.9",
          "zitat": "Schizoaffektive Psychose o.n.A."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "F25-dauer",
+     "w": "dauer",
+     "q": "Wie lange müssen affektive und schizophrene Symptome bei der schizoaffektiven Störung gemeinsam bestehen?",
+     "mnemo": {
+      "kind": "Kernsatz",
+      "text": "Zwei Wochen gemeinsam: Nur wenn Stimmungssymptome und schizophrene Symptome mindestens zwei Wochen gleichzeitig bestehen, ist die Störung schizoaffektiv."
+     },
+     "need": 1,
+     "points": [
+      {
+       "k": "2 Wochen",
+       "t": "Affektive und schizophrene Symptome müssen mindestens zwei Wochen gleichzeitig bestehen",
+       "src": [
+        {
+         "ref": "S3 Schizophrenie 038-009, PDF-S. 21",
+         "zitat": "Das gleichzeitige Auftreten von affektiven Symptomen und der für eine Schizophrenie typischen psychotischen Symptomen muss für die Dauer von mindestens zwei Wochen bestehen, um die Diagnose einer schizoaffektiven Störung zu stellen."
         }
        ]
       }
